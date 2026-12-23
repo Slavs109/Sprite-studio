@@ -2,6 +2,7 @@ import json
 import urllib.request
 from pathlib import Path
 from PIL import Image, ImageTk
+from sprite_library import CATALOG, starter, import_private, private_assets
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
@@ -50,7 +51,7 @@ class Studio:
         for label,var in [("Columns",self.cols),("Rows",self.rows),("FPS",self.fps)]:
             ttk.Label(controls,text=label).pack(side="left")
             ttk.Spinbox(controls,from_=1,to=60,textvariable=var,width=4).pack(side="left",padx=5)
-        for label,fn in [("Import",self.load),("Split",self.split),("Export",self.export),("Queue AI workflow",self.queue)]:
+        for label,fn in [("Sprite library",self.library),("Import",self.load),("Split",self.split),("Export",self.export),("Queue AI workflow",self.queue)]:
             ttk.Button(panel,text=label,command=lambda f=fn:self.guard(f)).pack(fill="x",pady=3)
         self.preview=tk.Label(panel,bg="#202532")
         self.preview.pack(fill="both",expand=True,pady=12)
@@ -67,6 +68,38 @@ class Studio:
             self.frames=[]
             self.status.set(f"Loaded {self.image.size}")
             self.show(self.image)
+    def library(self):
+        win=tk.Toplevel(self.root)
+        win.title("Sprite library")
+        items=tk.Listbox(win,width=65,height=16)
+        items.pack(fill="both",expand=True)
+        paths=private_assets()
+        for name in CATALOG: items.insert("end",name)
+        for p in paths: items.insert("end",f"Private / {p.parent.name} / {p.stem}")
+        def choose():
+            selection=items.curselection()
+            if not selection: return
+            i=selection[0]
+            if i<len(CATALOG):
+                self.image=starter(CATALOG[i])
+                self.cols.set(4)
+                self.rows.set(1)
+                self.split()
+            else:
+                with Image.open(paths[i-len(CATALOG)]) as im: self.image=im.convert("RGBA")
+                self.frames=[]
+                self.show(self.image)
+            win.destroy()
+        ttk.Button(win,text="Open selected sprite",command=lambda:self.guard(choose)).pack(fill="x")
+        category=tk.StringVar(value="Marvel")
+        ttk.Combobox(win,textvariable=category,values=["Marvel","Dragon Ball","Pokemon","Custom"],state="readonly").pack(fill="x")
+        def add():
+            path=filedialog.askopenfilename(filetypes=[("Images","*.png *.webp *.jpg")])
+            if path:
+                import_private(path,category.get())
+                win.destroy()
+                self.library()
+        ttk.Button(win,text="Import into private library",command=lambda:self.guard(add)).pack(fill="x")
     def split(self):
         if self.image is None: raise ValueError("Import an image first")
         self.frames=split_sheet(self.image,self.cols.get(),self.rows.get())
