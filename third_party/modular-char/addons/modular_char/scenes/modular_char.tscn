@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://uyy0hjmuh3y7"]
+
+[ext_resource type="Script" uid="uid://c5aw2sn5jhyny" path="res://addons/modular_char/scripts/modular_char.gd" id="1_sc"]
+
+[node name="ModularChar" type="Node2D" unique_id=1108773901]
+script = ExtResource("1_sc")
+
+[node name="Rig" type="Node2D" parent="." unique_id=1583341952]
+
+[node name="BodyAnchor" type="Node2D" parent="Rig" unique_id=801013539]
+
+[node name="HeadMarker" type="Marker2D" parent="Rig/BodyAnchor" unique_id=763033411]
+position = Vector2(0, -18)
+
+[node name="MouthMarker" type="Marker2D" parent="Rig/BodyAnchor" unique_id=409300531]
+position = Vector2(2, -9)
+
+[node name="CapeMarker" type="Marker2D" parent="Rig/BodyAnchor" unique_id=270532687]
+position = Vector2(-1, 3)
+
+[node name="ShieldMarker" type="Marker2D" parent="Rig/BodyAnchor" unique_id=1583049421]
+position = Vector2(12, 1)
+
+[node name="WeaponMarker" type="Marker2D" parent="Rig/BodyAnchor" unique_id=838006367]
+position = Vector2(10, -1)
+
+[node name="LegFrontMarker" type="Marker2D" parent="Rig" unique_id=647208456]
+position = Vector2(5, 13)
+
+[node name="LegBackMarker" type="Marker2D" parent="Rig" unique_id=1441820749]
+position = Vector2(-5, 13)
+
+[node name="ShadowMarker" type="Marker2D" parent="Rig" unique_id=410030980]
+position = Vector2(0, 22)
