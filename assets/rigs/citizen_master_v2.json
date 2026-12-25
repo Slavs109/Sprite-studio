@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "status": "draft_unvalidated",
+  "bones": [
+    [
+      "root",
+      null
+    ],
+    [
+      "pelvis",
+      "root"
+    ],
+    [
+      "spine_lower",
+      "pelvis"
+    ],
+    [
+      "spine_upper",
+      "spine_lower"
+    ],
+    [
+      "chest",
+      "spine_upper"
+    ],
+    [
+      "neck",
+      "chest"
+    ],
+    [
+      "head",
+      "neck"
+    ],
+    [
+      "jaw",
+      "head"
+    ],
+    [
+      "eye_l",
+      "head"
+    ],
+    [
+      "eye_r",
+      "head"
+    ],
+    [
+      "brow_l",
+      "head"
+    ],
+    [
+      "brow_r",
+      "head"
+    ],
+    [
+      "hair_front",
+      "head"
+    ],
+    [
+      "hair_back",
+      "head"
+    ],
+    [
+      "clavicle_l",
+      "chest"
+    ],
+    [
+      "upper_arm_l",
+      "clavicle_l"
+    ],
+    [
+      "forearm_l",
+      "upper_arm_l"
+    ],
+    [
+      "hand_l",
+      "forearm_l"
+    ],
+    [
+      "thumb_l",
+      "hand_l"
+    ],
+    [
+      "fingers_l",
+      "hand_l"
+    ],
+    [
+      "thigh_l",
+      "pelvis"
+    ],
+    [
+      "shin_l",
+      "thigh_l"
+    ],
+    [
+      "foot_l",
+      "shin_l"
+    ],
+    [
+      "toe_l",
+      "foot_l"
+    ],
+    [
+      "clavicle_r",
+      "chest"
+    ],
+    [
+      "upper_arm_r",
+      "clavicle_r"
+    ],
+    [
+      "forearm_r",
+      "upper_arm_r"
+    ],
+    [
+      "hand_r",
+      "forearm_r"
+    ],
+    [
+      "thumb_r",
+      "hand_r"
+    ],
+    [
+      "fingers_r",
+      "hand_r"
+    ],
+    [
+      "thigh_r",
+      "pelvis"
+    ],
+    [
+      "shin_r",
+      "thigh_r"
+    ],
+    [
+      "foot_r",
+      "shin_r"
+    ],
+    [
+      "toe_r",
+      "foot_r"
+    ],
+    [
+      "cape_upper",
+      "chest"
+    ],
+    [
+      "cape_lower",
+      "cape_upper"
+    ],
+    [
+      "coat_l",
+      "pelvis"
+    ],
+    [
+      "coat_r",
+      "pelvis"
+    ],
+    [
+      "skirt_front",
+      "pelvis"
+    ],
+    [
+      "skirt_back",
+      "pelvis"
+    ]
+  ],
+  "attachments": {
+    "hat": "head",
+    "hair": "head",
+    "shirt": "chest",
+    "belt": "pelvis",
+    "backpack": "chest",
+    "tool": "hand_r",
+    "offhand": "hand_l",
+    "boots": [
+      "foot_l",
+      "foot_r"
+    ],
+    "pants": [
+      "thigh_l",
+      "thigh_r",
+      "shin_l",
+      "shin_r"
+    ]
+  },
+  "clips": [
+    "idle",
+    "walk",
+    "run",
+    "carry",
+    "plant",
+    "dig",
+    "water",
+    "harvest",
+    "chop",
+    "hammer",
+    "saw",
+    "cook",
+    "fish",
+    "eat",
+    "drink",
+    "sleep",
+    "sit",
+    "talk",
+    "wave",
+    "dance",
+    "hurt",
+    "attack"
+  ],
+  "lod": {
+    "near": 40,
+    "mid": 24,
+    "far": 12,
+    "offscreen": 0
+  },
+  "requirements": [
+    "Per-body bind transforms and transparent separated textures",
+    "Foot and hand IK",
+    "Animation blending and additive upper body layers",
+    "Validate attachments across all clips",
+    "Profile on Android before release"
+  ],
+  "animal_targets": {
+    "dog": [
+      30,
+      40
+    ],
+    "cat": [
+      30,
+      40
+    ],
+    "cow": [
+      28,
+      36
+    ],
+    "sheep": [
+      28,
+      36
+    ],
+    "horse": [
+      40,
+      50
+    ],
+    "bird": [
+      24,
+      32
+    ],
+    "rabbit": [
+      24,
+      30
+    ],
+    "dragon": [
+      50,
+      70
+    ]
+  }
+}
