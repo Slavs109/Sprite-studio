@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "status": "draft_metadata_only",
+  "age_profiles": {
+    "juvenile": {
+      "body_scale": 0.65,
+      "head_relative_scale": 1.2,
+      "limb_relative_scale": 0.85
+    },
+    "adult": {
+      "body_scale": 1,
+      "head_relative_scale": 1,
+      "limb_relative_scale": 1
+    },
+    "elder": {
+      "body_scale": 1,
+      "head_relative_scale": 1,
+      "limb_relative_scale": 1,
+      "gait_speed": 0.7
+    }
+  },
+  "sex_profiles": [
+    "female",
+    "male"
+  ],
+  "species": {
+    "dog": {
+      "breeds": [
+        "corgi",
+        "shepherd",
+        "retriever",
+        "hound",
+        "terrier"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "cat": {
+      "breeds": [
+        "shorthair",
+        "longhair",
+        "tabby",
+        "tuxedo"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "cow": {
+      "breeds": [
+        "holstein",
+        "jersey",
+        "highland",
+        "angus"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "sheep": {
+      "breeds": [
+        "merino",
+        "suffolk",
+        "blackface"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "horse": {
+      "breeds": [
+        "draft",
+        "pony",
+        "riding",
+        "desert"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "halter",
+        "saddle",
+        "harness",
+        "blanket"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "rabbit": {
+      "breeds": [
+        "lop",
+        "upright",
+        "dwarf"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "bird": {
+      "breeds": [
+        "chicken",
+        "duck",
+        "goose",
+        "crow",
+        "pigeon"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "leg_band"
+      ],
+      "requires_artwork_per_variant": true
+    },
+    "dragon": {
+      "breeds": [
+        "forest",
+        "fire",
+        "ice",
+        "earth"
+      ],
+      "coat_palettes": [
+        "natural",
+        "black",
+        "white",
+        "brown",
+        "gray"
+      ],
+      "markings": [
+        "solid",
+        "patches",
+        "spotted"
+      ],
+      "equipment": [
+        "collar",
+        "harness"
+      ],
+      "requires_artwork_per_variant": true
+    }
+  },
+  "validation": [
+    "verify species and breed compatibility",
+    "calibrate age proportions against bind pose",
+    "verify equipment fits each body type",
+    "validate texture layers and pivots",
+    "verify animation contact and silhouette"
+  ]
+}
