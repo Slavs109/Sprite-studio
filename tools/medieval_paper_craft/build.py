@@ -21,8 +21,21 @@ PACK = HERE.parents[1] / "assets" / "medieval-paper-craft"
 VERSION = "1.0.0"
 GAP = 4                 # empty pixels between drawings in the packed atlas
 WIDTH = 2048
-FOLDERS = {"character": "characters", "animal": "animals", "building": "buildings", "prop": "props",
-           "equipment": "equipment", "effect": "effects"}
+# Category folders and their numbers are those of assets/SPRITE_CATEGORIES.md.
+CATEGORIES = {
+    "characters": "king queen wizard blacksmith merchant villager market_woman farmer adventurer elder", "military": "knight archer",
+    "medical": "healer", "enemies": "skeleton goblin orc", "bosses": "dragon",
+    "animals": "wolf horse corgi cat cow sheep chickens hen chicks",
+    "buildings": "castle barracks house tavern clinic forge windmill war_tent", "structures": "bridge", "vegetation": "oak cherry_tree pine",
+    "environment": "rocks mine", "props": "banner fountain statue runestone", "weapons": "crossed_swords axe",
+    "armor": "shield helmet armor boots", "tools": "pickaxe", "resources": "crystals logs gold_bars",
+    "consumables": "potion_red potion_blue potion_green", "collectibles": "money_bag",
+    "effects": "fire_slash water_slash magic_orb holy_cross explosion ice_burst lightning leaves hearts sparkles smoke portal"}
+CATEGORY = {name: category for category, names in CATEGORIES.items() for name in names.split()}
+TAGS = {"king": "royalty", "queen": "royalty", "wizard": "magic", "healer": "magic", "clinic": "medical", "potion_red": "medical", "holy_cross": "medical healing",
+        "barracks": "military", "war_tent": "military", "castle": "royalty", "wolf": "enemy wildlife", "horse": "mount", "corgi": "pet", "cat": "pet",
+        "cow": "livestock", "sheep": "livestock", "chickens": "livestock group", "hen": "livestock", "chicks": "livestock group", "dragon": "enemy",
+        "mine": "cave", "runestone": "magic", "money_bag": "treasure", "magic_orb": "magic", "portal": "magic", "crystals": "magic"}
 ORIGIN = "Medieval paper-craft draft pack supplied by the project owner (generated artwork)"
 
 
@@ -65,7 +78,7 @@ def tres_frames(name):
     """A SpriteFrames resource. Paths are relative, so the folder works anywhere inside a Godot project."""
     w, h = animate.CELL
     parts = ['[gd_resource type="SpriteFrames" load_steps=%d format=3]\n' % (sum(animate.COUNT.values()) + 2),
-             '[ext_resource type="Texture2D" path="../../sheets/%s.png" id="1"]\n' % name]
+             '[ext_resource type="Texture2D" path="%s_sheet.png" id="1"]\n' % name]
     rows = []
     for row, (clip, count) in enumerate(animate.COUNT.items()):
         for i in range(count):
@@ -83,8 +96,10 @@ def tres_tile(x, y, w, h):
 
 def main():
     source = PACK / "source"
-    for old in ("sprites", "sheets", "atlas", "godot"):
-        shutil.rmtree(PACK / old, ignore_errors=True)
+    # Only folders this builder made before are cleared; other artwork may share the categories.
+    before = PACK / "manifest.json"
+    for old in json.loads(before.read_text(encoding="utf-8"))["assets"] if before.is_file() else []:
+        shutil.rmtree((PACK / old["file"]).parent, ignore_errors=True)
     cuts = cutout.cut_all(source / "atlas.png")
     foot = (animate.CELL[0] / 2, animate.CELL[1] - animate.ANCHOR_UP)
     painted = knight.frames(source / "previews" / "knight_attack.gif", animate.CELL, foot)
@@ -95,25 +110,24 @@ def main():
     for name, (image, box) in cuts.items():
         kind = cutout.kind_of(name)
         image = animate.bleed(image)
-        path = PACK / "sprites" / FOLDERS[kind] / (name + ".png")
+        path = PACK / CATEGORY[name] / name / (name + ".png")
         save(image, path)
         h, w = image.shape[:2]
         x, y = spots[name]
         page[y:y + h, x:x + w] = image
         pivot, touch, ground = shape_of(image, kind)
-        entry = dict(id="medieval_paper_craft." + name, name=name, kind=kind, file=path.relative_to(PACK).as_posix(),
+        tile = path.with_suffix(".tres")
+        entry = dict(id="medieval_paper_craft." + name, name=name, kind=kind, category=CATEGORY[name], tags=TAGS.get(name, "").split(),
+                     source="source/atlas.png", license="Project-owned generated artwork", validation="checked on Linux; Android and owner approval open", file=path.relative_to(PACK).as_posix(),
                      size=[w, h], source_box=list(box), pivot_px=pivot, pivot=[round(pivot[0] / w, 4), round(pivot[1] / h, 4)],
                      hitbox=touch, footprint=ground, atlas_region=[x, y, w, h],
-                     godot="godot/textures/%s.tres" % name, sha256=digest(path))
-        tile = PACK / "godot" / "textures" / (name + ".tres")
-        tile.parent.mkdir(parents=True, exist_ok=True)
+                     godot=tile.relative_to(PACK).as_posix(), sha256=digest(path))
         tile.write_text(tres_tile(x, y, w, h), encoding="utf-8", newline="\n")
         if name in animate.RIGS:
             sheet, marks = animate.sheet(name, cuts[name][0], {"action": painted} if name == "knight" else None)
-            target = PACK / "sheets" / (name + ".png")
+            target = path.with_name(name + "_sheet.png")
             save(sheet, target)
-            frames = PACK / "godot" / "frames" / (name + ".tres")
-            frames.parent.mkdir(parents=True, exist_ok=True)
+            frames = path.with_name(name + "_frames.tres")
             frames.write_text(tres_frames(name), encoding="utf-8", newline="\n")
             clips = {}
             for row, (clip, count) in enumerate(animate.COUNT.items()):
@@ -122,8 +136,8 @@ def main():
             if animate.RIGS[name]["act"] in ("attack", "work", "cast", "shoot"):
                 clips["action"]["hit_frame"] = animate.HIT
             clips["action"]["made_from"] = "eight painted poses of previews/knight_attack.gif" if name == "knight" else "one drawing, bent and turned"
-            entry["animation"] = dict(file="sheets/%s.png" % name, cell=list(animate.CELL), pivot_px=list(foot), clips=clips,
-                                      godot="godot/frames/%s.tres" % name, sha256=digest(target))
+            entry["animation"] = dict(file=target.relative_to(PACK).as_posix(), cell=list(animate.CELL), pivot_px=list(foot), clips=clips,
+                                      godot=frames.relative_to(PACK).as_posix(), sha256=digest(target))
         assets.append(entry)
         rows.append([path.relative_to(PACK.parents[1]).as_posix(), "source/atlas.png", "Project owner", "Project-owned generated artwork", "", "",
                      "Cut out of the atlas, checkerboard removed, edges cleaned"])

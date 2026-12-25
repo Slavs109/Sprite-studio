@@ -43,8 +43,12 @@ class PaperCraftPack(unittest.TestCase):
         self.assertEqual(set(self.assets), draft | EQUIPMENT | EFFECTS | {"hen", "chicks"})
         self.assertEqual(len({a["id"] for a in self.manifest["assets"]}), len(self.manifest["assets"]))
         listed = {a["file"] for a in self.assets.values()} | {a["animation"]["file"] for a in self.assets.values() if "animation" in a}
-        found = {p.relative_to(PACK).as_posix() for d in ("sprites", "sheets") for p in (PACK / d).rglob("*.png")}
-        self.assertEqual(listed, found)
+        found = {p.relative_to(PACK).as_posix() for p in PACK.rglob("*.png")}      # exact case, on every system
+        self.assertEqual(listed - found, set())
+        table = (PACK.parent / "SPRITE_CATEGORIES.md").read_text(encoding="utf-8")
+        for name, a in self.assets.items():
+            self.assertIn("| %s |" % a["category"], table)
+            self.assertEqual(a["file"], "%s/%s/%s.png" % (a["category"], name, name))
 
     def test_checksums(self):
         for item in self.manifest["source"] + [self.manifest["atlas"]] + self.manifest["assets"] + [

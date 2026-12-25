@@ -6,7 +6,8 @@ work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 for place in pack art/shared/medieval-paper-craft; do
   mkdir -p "$work/$place"
-  for part in manifest.json atlas sheets sprites godot; do cp -r "$here/../../assets/medieval-paper-craft/$part" "$work/$place/"; done
+  cp -r "$here/../../assets/medieval-paper-craft/." "$work/$place/"
+  rm -rf "$work/$place/source" "$work/$place/review" "$work/$place/expansion"
   printf 'config_version=5\n[application]\nconfig/name="Pack check"\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n' > "$work/project.godot"
   cp "$here/godot_check.gd" "$work/check.gd"
   "$G" --headless --path "$work" --import > "$work/import.log" 2>&1

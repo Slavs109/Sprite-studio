@@ -4,14 +4,14 @@
 
 | Folder | What is in it |
 | --- | --- |
-| `sprites/` | One transparent PNG per drawing: 16 characters, 10 animals (hen and chicks also on their own), 8 buildings, 10 props, 14 pieces of equipment, 12 effects |
-| `sheets/` | One animation sheet per figure: rows idle (6 frames), walk (8), action (8), in cells of 320 x 256, feet at 160, 240 |
+| `<category>/<name>/` | Everything about one drawing, in the categories of [SPRITE_CATEGORIES.md](../SPRITE_CATEGORIES.md): `<name>.png` (transparent), `<name>.tres` (Godot `AtlasTexture`) and, for the 25 figures, `<name>_sheet.png` and `<name>_frames.tres` (Godot `SpriteFrames`) |
 | `atlas/` | All still drawings on one 2048 x 1000 page, 4 empty pixels apart |
-| `godot/textures/`, `godot/frames/` | An `AtlasTexture` for every drawing and a `SpriteFrames` for every figure. Paths are relative: copy the whole pack anywhere into a project |
-| `manifest.json` | Stable ID, size, pivot, hitbox, footprint, atlas region, clips, timing, hit frame, head and hand points, checksum |
+| `manifest.json` | Stable ID, category, tags, license, size, pivot, hitbox, footprint, atlas region, clips, timing, hit frame, head and hand points, checksum |
 | `GAME_ASSETS.csv` | Origin of every file in the studio's format |
 | `source/` | The original pack, untouched |
 | `review/` | Pictures from the checks below |
+
+16 characters, 10 animals (hen and chicks also on their own), 8 buildings, 10 props and plants, 14 pieces of equipment, 12 effects. Animation sheets have the rows idle (6 frames), walk (8) and action (8), in cells of 320 x 256 with the feet at 160, 240. Godot paths are relative: copy the whole pack anywhere into a project.
 
 Everybody looks to the right. Pivots of figures and buildings are at the feet, those of equipment and effects in the middle. Use linear filtering without mipmaps.
 
@@ -21,6 +21,8 @@ Everybody looks to the right. Pivots of figures and buildings are at the feet, t
 - The original atlas is opaque: its checkerboard is painted. It was removed from the outside in, the gaps inside drawings were listed by hand, and edge pixels were un-mixed from the white behind them. The 42 draft crops in `source/sprites` had cut-off edges, scraps of their neighbors and white left in the gaps, so all were cut again from the atlas.
 - **Only the knight's attack is painted frame by frame**, lifted out of `source/previews/knight_attack.gif`. Of its nine frames, one is left out (no sword, and a second shield), the second shield was removed from another, and in two the blade that melted into a flash was replaced. The GIF was 256-color and is the softest art in the pack.
 - All other clips bend and turn the one drawing there is: steps are small, faces do not change, and the archer has no real draw of the bow. Behind the orc's axe and the skeleton's sword the body is filled in with flat shapes.
+
+Measured against [ANIMATION_LIBRARY.md](ANIMATION_LIBRARY.md), idle, walk and one action per figure are here. Run, hurt, defeat, interact and the second and third special moves are not. The six sheets in [expansion](expansion/README.md) were not part of this work.
 
 ## Mandatory asset-validation checklist
 
