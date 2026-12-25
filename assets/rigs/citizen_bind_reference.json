@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "status": "reference_only_not_art_calibrated",
+  "units": "pixels",
+  "orientation": "front",
+  "offsets": {
+    "root": [
+      0,
+      0
+    ],
+    "pelvis": [
+      0,
+      -55
+    ],
+    "spine_lower": [
+      0,
+      -12
+    ],
+    "spine_upper": [
+      0,
+      -12
+    ],
+    "chest": [
+      0,
+      -12
+    ],
+    "neck": [
+      0,
+      -12
+    ],
+    "head": [
+      0,
+      -14
+    ],
+    "jaw": [
+      0,
+      9
+    ],
+    "eye_l": [
+      -8,
+      -2
+    ],
+    "eye_r": [
+      8,
+      -2
+    ],
+    "brow_l": [
+      -8,
+      -7
+    ],
+    "brow_r": [
+      8,
+      -7
+    ],
+    "hair_front": [
+      0,
+      -12
+    ],
+    "hair_back": [
+      0,
+      -10
+    ],
+    "cape_upper": [
+      0,
+      0
+    ],
+    "cape_lower": [
+      0,
+      20
+    ],
+    "coat_l": [
+      -8,
+      5
+    ],
+    "coat_r": [
+      8,
+      5
+    ],
+    "skirt_front": [
+      0,
+      5
+    ],
+    "skirt_back": [
+      0,
+      5
+    ],
+    "clavicle_l": [
+      -10,
+      0
+    ],
+    "upper_arm_l": [
+      -8,
+      0
+    ],
+    "forearm_l": [
+      0,
+      18
+    ],
+    "hand_l": [
+      0,
+      16
+    ],
+    "thumb_l": [
+      -3,
+      2
+    ],
+    "fingers_l": [
+      0,
+      5
+    ],
+    "thigh_l": [
+      -8,
+      0
+    ],
+    "shin_l": [
+      0,
+      25
+    ],
+    "foot_l": [
+      0,
+      25
+    ],
+    "toe_l": [
+      -5,
+      0
+    ],
+    "clavicle_r": [
+      10,
+      0
+    ],
+    "upper_arm_r": [
+      8,
+      0
+    ],
+    "forearm_r": [
+      0,
+      18
+    ],
+    "hand_r": [
+      0,
+      16
+    ],
+    "thumb_r": [
+      3,
+      2
+    ],
+    "fingers_r": [
+      0,
+      5
+    ],
+    "thigh_r": [
+      8,
+      0
+    ],
+    "shin_r": [
+      0,
+      25
+    ],
+    "foot_r": [
+      0,
+      25
+    ],
+    "toe_r": [
+      5,
+      0
+    ]
+  },
+  "texture_slots": {
+    "hat": "head",
+    "hair": "head",
+    "shirt": "chest",
+    "belt": "pelvis",
+    "backpack": "chest",
+    "tool": "hand_r",
+    "offhand": "hand_l",
+    "boots": [
+      "foot_l",
+      "foot_r"
+    ],
+    "pants": [
+      "thigh_l",
+      "thigh_r",
+      "shin_l",
+      "shin_r"
+    ]
+  },
+  "texture_requirements": {
+    "format": "RGBA PNG",
+    "pivot": "explicit per layer",
+    "source": "original atlas separated artwork required"
+  },
+  "validation": [
+    "all bones have offsets",
+    "verify foot contact",
+    "verify garment alignment per body type",
+    "verify tool grip during motion"
+  ]
+}
