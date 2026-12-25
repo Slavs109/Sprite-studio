@@ -366,12 +366,15 @@ def build_humans(H, L):
             L.add(n + '.eyes', two, 'eyes', ZH['eyes'], 'eyes', 'eye_l', {'eyes': e})
             L.parts[n + '.eyes'].update(v=m0['v'] + m1['v'], g=[['eye_l', 'eye_l', 4], ['eye_r', 'eye_r', 4]], i=m0['i'] + [i + 4 for i in m1['i']])
             fig['eyes'] = n + '.eyes'
+        if n == 'farmer':       # only the end of his cloak shows in the painting; the rest is behind the arm
+            up = C.shape([((112, 68, 44), [(96, 118), (150, 118), (150, 170), (104, 214), (70, 230), (30, 206), (30, 188), (56, 152)]), ((88, 52, 36), [(120, 122), (148, 122), (148, 168), (104, 210), (84, 214), (96, 160)])])
+            ls['cape'] = C.over(up, ls['cape'])
         neckbound = dict(scarf='chest', mantle='chest', back='chest', cape='cape')
         for k, im in ls.items():
             if k in ('torso', 'face', 'arm_l', 'arm_r', 'leg_l', 'leg_r', 'tool', 'basket', 'offhand'):
                 continue
             if k in ('hat', 'beard', 'ear_l', 'ear_r'):
-                b = {'hat': 'head', 'beard': 'jaw', 'ear_l': 'hair_front', 'ear_r': 'hair_front'}[k]
+                b = {'hat': 'head', 'beard': 'jaw', 'ear_l': 'head', 'ear_r': 'head'}[k]
                 L.add(n + '.' + k, im, k, ZH[k], 'eyes', b, {'eyes': e}, paint=paint)
             elif k == 'hairback':
                 L.add(n + '.hairback', im, k, ZH[k], 'eyes', 'hair_back', {'eyes': e}, paint=paint)

@@ -453,7 +453,16 @@ func _compose() -> void:
 		var hb: Array = hp["box"]
 		_head_floor = (hb[1] + hb[3] - hp["at"]["head"][1]) * scales["head"].y
 		_span = hp.get("span", 60.0) * scales["head"].y
-	_cur.resize(_ch.size())
+	if not Library.clips[kind].has(clip):      # was the other kind a moment ago
+		clip = "idle"
+		phase = 0.0
+	if not Library.clips[kind].has(overlay) or kind != "humans":
+		overlay = ""
+		_over_w = 0.0
+	if _cur.size() != _ch.size():
+		_cur.resize(_ch.size())
+		_cur.fill(0.0)
+		_blend = 1.0
 	_dirty = true
 	order_key = ""
 	_pose()
@@ -756,10 +765,19 @@ func _pose_human() -> void:
 		var tip: Vector2 = sockets.get("tip", sockets["tool"]) - sockets["tool"]
 		var from: Vector2 = P[at["upper_arm_r"]]
 		var reach: float = off[at["forearm_r"]].length() + off[at["hand_r"]].length()
-		var hand := goal - tip.rotated(W[t])
-		hand = from + (hand - from).limit_length(reach * 0.98)
-		W[t] = lerp_angle(W[t], (goal - hand).angle() - tip.angle(), strike)
+		var turn := W[t]
+		var hand := goal
+		for pass_ in 3:     # what the arm cannot reach the wrist makes up for
+			hand = goal - tip.rotated(turn)
+			hand = from + (hand - from).limit_length(reach * 0.98)
+			turn = (goal - hand).angle() - tip.angle()
+		W[t] = lerp_angle(W[t], turn, strike)
 		_arm_ik("r", hand, strike)
+	if slots.has("tool") and strike < 0.5 and not lie and sockets.has("tip"):       # nothing trails through the ground
+		var end: Vector2 = P[at["hand_r"]] + (sockets["tip"] - sockets["tool"]).rotated(W[t])
+		var deep := end.y - _g(end.x) + 4.0
+		if deep > 0.0:
+			_arm_ik("r", P[at["hand_r"]] - Vector2(0.0, deep), 1.0 - strike * 2.0)
 	var feed: float = c[h["feed"]]
 	if feed > 0.01:         # to the mouth, wherever the head is
 		_arm_ik("r", P[at["jaw"]] + Vector2(32.0, 16.0) * scales["face"].x, feed)
@@ -767,9 +785,6 @@ func _pose_human() -> void:
 		_fk(at["thumb_" + side])
 		_fk(at["fingers_" + side])
 	P[t] = P[at["hand_r"]] + off[t].rotated(W[at["hand_r"]])
-	var o: int = at["offhand"]
-	P[o] = P[at["hand_l"]] + off[o].rotated(W[at["hand_l"]])
-	W[o] = W[at["chest"]]
 	# the other hand on a long handle, or on the bowstring
 	var two: bool = slots.has("tool") and sockets.has("grip2") and info_.get("two", false) and not slots.has("offhand")
 	var bow: bool = slots.get("tool", "") == "gear.bow"
@@ -787,6 +802,9 @@ func _pose_human() -> void:
 			_arm_ik("l", P[n], _grip)
 	elif two and _grip > 0.0:
 		_arm_ik("l", P[t] + (sockets["grip2"] - sockets["tool"]).rotated(W[t]), _grip)
+	var o: int = at["offhand"]
+	P[o] = P[at["hand_l"]] + off[o].rotated(W[at["hand_l"]])
+	W[o] = W[at["chest"]]
 	var key := ""
 	if P[at["hand_l"]].y < P[at["upper_arm_l"]].y - 6.0:
 		key = "up"
