@@ -184,6 +184,17 @@ def mesh(im, rule, step):
     return {'box': [int(v) for v in (x0, y0, x1 - x0, y1 - y0)], 'v': [int(c) for o in order for c in P[o]], 'g': g, 'i': [new[t] for t in T]}
 
 
+def paints(paint, slot):
+    """The paints that can be on this part at all. Without this, the brown of boots and trousers claims half the hair."""
+    if not paint:
+        return paint
+    if slot == 'hat':
+        shade = 'cloth' if paint.get('hat', 0) == paint.get('cloth', 1) or 'hat' not in paint else 'hat'
+        return {k: v for k, v in paint.items() if k == shade or k in ('_gold', '_steel', '_band', '_red')}
+    keep = {'face': ('skin', 'hair', '_steel', '_bone'), 'beard': ('skin', 'hair'), 'hairback': ('hair',)}.get(slot)
+    return {k: v for k, v in paint.items() if k in keep} if keep else paint
+
+
 class Library:
     def __init__(self):
         self.parts, self.pics = {}, {}
@@ -198,7 +209,11 @@ class Library:
         x, y, w, h = m['box']
         self.pics[name, ''] = im[y:y + h, x:x + w]
         zs = []
-        for k, q in (C.sort_paint(im, paint) if paint else {}).items():
+        paint = paints(paint, slot) if name.split('.')[0] in humans.F else paint
+        masks = C.sort_paint(im, paint) if paint else {}
+        if slot == 'face' and {'skin', 'hair'} <= set(masks) and name.split('.')[0] in humans.F:
+            C.settle(masks)
+        for k, q in masks.items():
             t = C.tint_layer(im, q)
             if t is not None:
                 zs.append((k, t))

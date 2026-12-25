@@ -271,6 +271,19 @@ func test_motion() -> void:
 	check(f.clip == "idle", "a person keeps the clip of a dog")
 
 func test_node() -> void:
+	# a game that times the blow itself: the clip follows, and counts one hit
+	var timed := human("knight")
+	for way in ["", "attack"]:
+		timed.play("walk" if way != "" else "attack", true)
+		timed.over(way)
+		var before := timed.hits
+		for i in 21:
+			timed.scrub = i / 20.0
+			timed.advance(1.0 / 60.0)
+			check(absf((timed.over_phase if way != "" else timed.phase) - minf(timed.scrub, 0.999)) < 0.001 or i == 20, "a timed blow runs by itself")
+		check(timed.hits == before + 1, "a timed blow lands %d times" % (timed.hits - before))
+		timed.scrub = -1.0
+		timed.over("")
 	var r := SpriteRig.new()
 	root.add_child(r)
 	r.person("villager")

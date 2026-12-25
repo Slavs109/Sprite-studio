@@ -141,6 +141,23 @@ class RigTests(unittest.TestCase):
             both = ImageChops.multiply(*m).histogram()[255]
             self.assertGreater(both / m[0].histogram()[255], .8, n)
 
+    def test_dyes_reach_the_whole_garment(self):
+        """Hats, beards and hair take a new color all over, not in patches."""
+        P = self.lib['humans']['parts']
+        for n, p in P.items():
+            who, slot = n.split('.', 1)
+            if slot not in ('hat', 'beard', 'hairback') or n == 'blacksmith.hat' or who in ('gear', 'king', 'queen', 'knight'):      # metal and glass stay as they are
+                continue
+            zone = 'hair' if slot != 'hat' else [z for z in p['zones'] if z in ('hat', 'cloth')][0]
+            w, h = p['box'][2:]
+            u, z = p['uv'], p['zones'][zone]
+            im = self.atlas['humans']
+            own, dye = im.crop((u[0], u[1], u[0] + w, u[1] + h)), im.crop((z[0], z[1], z[0] + w, z[1] + h))
+            a, b = list(own.get_flattened_data()), list(dye.get_flattened_data())
+            lit = [i for i, c in enumerate(a) if c[3] > 200 and max(c[:3]) > 80 and not (slot == 'hat' and (c[0] > 200 and c[2] < 110 and who != 'farmer' or who == 'healer' and c[1] < c[0] * .6)) and not (slot == 'beard' and c[0] > 225 and c[0] - c[2] > 70)]      # nor trimmings, nor skin
+            done = sum(b[i][3] > 100 for i in lit) / len(lit)
+            self.assertGreater(done, .8, n)
+
     def sources(self):
         man = read(os.path.join(PACK, 'manifest.json')) if os.path.exists(os.path.join(PACK, 'manifest.json')) else None
         assert man, 'no manifest'

@@ -1,0 +1,5 @@
+asset_path,source_url,author,license,license_url,attribution,modifications
+assets/medieval-paper-craft,https://github.com/Slavs109/Sprite-studio/tree/main/assets/medieval-paper-craft,Project owner,Project-owned generated artwork,,,None
+rig-preview/addons/sprite_rigs/data/humans.png,https://github.com/Slavs109/Sprite-studio/tree/main/assets/medieval-paper-craft,Project owner,Project-owned generated artwork,,,Cut into layers; hidden parts filled in; gear drawn by tools/rigs/gear.py
+rig-preview/addons/sprite_rigs/data/animals.png,https://github.com/Slavs109/Sprite-studio/tree/main/assets/medieval-paper-craft,Project owner,Project-owned generated artwork,,,Cut into layers; hidden parts filled in; breed markings and gear drawn by tools/rigs
+rig-preview/addons/modular_char,https://github.com/godot-x/modular-char/tree/cf39d24f18aebd775b70956dbd42831728e11dd4,godot-x,MIT,https://github.com/godot-x/modular-char/blob/cf39d24f18aebd775b70956dbd42831728e11dd4/LICENSE,LICENSE kept in the folder,Resource paths corrected

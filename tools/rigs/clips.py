@@ -134,6 +134,21 @@ H['jump'] = clip(.8, dict(
     spine=K((0, 0), (.2, 14), (.4, -5), (.82, 11), (1, 0)), head=K((0, 0), (.2, -6), (.4, -4), (.82, 6), (1, 0)), arm_l=K((0, 0), (.2, 36), (.42, 96), (.82, 14), (1, 0)), arm_r=K((0, 0), (.2, 26), (.42, -88), (.82, 10), (1, 0)), fore_l=K((0, -8), (.42, -20), (1, -8)), fore_r=K((0, -8), (.42, -20), (1, -8)), scale_y=K((0, 1), (.2, .94), (.38, 1.05), (.54, 1), (.84, .94), (1, 1)), tool=K((0, 14), (.42, -20), (1, 14))), False, air=True)
 H['sweep'] = clip(1.2, dict(spine=wave(5, 0, 6), chest=wave(5, .1, 2), head=wave(2, .5), pelvis_x=wave(3, 0), pelvis_y=wave(1, 0, 2, 8, 2), arm_r=wave(20, .25, -26), fore_r=wave(6, 0, -14), arm_l=wave(14, .25, -58), fore_l=wave(6, 0, -34), tool=wave(26, 0, 4), foot_l_x=K((0, 5), (1, 5))), gear='broom', two=True, hit=.25, dust='earth')
 H['read'] = clip(4.0, dict(spine=wave(.8, 0, 2), chest=wave(1, .1, 1), head=K((0, 6), (.4, 9), (.5, 6), (.9, 9), (1, 6)), pelvis_y=wave(.8, 0, .8), arm_r=wave(1, 0, -38), fore_r=wave(1, .2, -78), arm_l=wave(1, 0, -48), fore_l=K((0, -66), (.44, -66), (.5, -86), (.56, -66), (1, -66)), gaze=K((0, -1), (.4, 2), (.48, -1), (.9, 2), (1, -1)), tool=wave(1.5, 0, 0)), gear='book')
+H['kneel'] = clip(2.6, dict(
+    pelvis_y=wave(.5, 0, 17), pelvis_x=K((0, -4), (1, -4)), spine=wave(.8, 0, 1), chest=wave(1, .1, -2), head=wave(1.2, .3, -7), foot_l_x=K((0, 15), (1, 15)), foot_r_x=K((0, -20), (1, -20)), foot_r_a=K((0, 38), (1, 38)),
+    arm_r=wave(2, .2, -64), fore_r=wave(2, .4, -14), arm_l=wave(1.5, .1, -30), fore_l=K((0, -44), (1, -44)), tool=wave(2, .3, 6)))
+H['sad'] = clip(3.4, dict(
+    pelvis_y=wave(1, 0, 4), spine=wave(1, 0, 8), chest=wave(1.2, .1, 6), head=K((0, 13), (.3, 16), (.45, 11), (.6, 16), (1, 13)), arm_l=wave(1.2, .2, -6), fore_l=wave(1, .3, -6), arm_r=wave(1.2, .5, -8), fore_r=wave(1, .1, -6),
+    blink=K((0, 0), (.28, 0), (.32, 1), (.46, 1), (.5, 0), (1, 0)), tool=K((0, 30), (1, 30))))
+H['hug'] = clip(2.8, dict(
+    pelvis_y=wave(.8, 0, 1), pelvis_x=wave(1.2, .1, 3), spine=wave(1.2, 0, 5), chest=wave(1.2, .1, 3), head=wave(2, .3, 5), arm_r=wave(2, .2, -78), fore_r=wave(2, .1, -18), arm_l=wave(2, .5, -70), fore_l=wave(2, .4, -20),
+    blink=K((0, 1), (.6, 1), (.66, 0), (.9, 0), (.96, 1), (1, 1))), empty=True)
+H['ready'] = clip(.96, dict(
+    pelvis_y=wave(1.8, 0, 5), pelvis_x=wave(1.2, .25), spine=wave(1.2, .1, 5), chest=wave(1.4, .2, 3), head=wave(1.4, .4, -5), foot_l_x=K((0, 9), (1, 9)), foot_r_x=K((0, -8), (1, -8)),
+    arm_r=wave(3, .2, -26), fore_r=wave(3, .1, -26), arm_l=wave(3, .6, -22), fore_l=wave(2, .5, -36), tool=wave(3, .3, 24)))
+H['crouch'] = clip(.9, dict(
+    pelvis_y=wave(1, 0, 19), pelvis_x=K((0, -7), (1, -7)), spine=wave(1, .1, 17), chest=wave(1, .2, 8), head=wave(1, .4, -15), foot_l_x=K((0, 11), (1, 11)), foot_r_x=K((0, -11), (1, -11)),
+    arm_r=wave(2, .2, -18), fore_r=wave(2, .1, -26), arm_l=wave(2, .6, -14), fore_l=wave(2, .5, -20), tool=wave(2, .3, 48)))
 H['die'] = clip(1.0, dict(root=K((0, 0), (.25, -10), (.7, -88), (.8, -80), (1, -84)), root_x=K((0, 0), (.7, 84), (1, 88)), root_y=K((0, 0), (.3, -4), (.7, -36), (.8, -55), (1, -52)), spine=K((0, 0), (.25, -12), (.7, 5), (1, 0)), head=K((0, 0), (.2, -14), (.7, 14), (1, 4)), arm_l=K((0, 0), (.4, -96), (.8, 8), (1, 4)), arm_r=K((0, 0), (.4, -80), (.8, -110), (1, -104)), foot_l_y=K((0, 0), (.5, -18), (.8, -2), (1, 0)), blink=K((0, 0), (.3, 1), (1, 1)), jaw=K((0, 0), (.2, .8), (.7, .2), (1, .1)), tool=K((0, 14), (.4, -60), (.8, 110), (1, 100))), False, hold=True, still=True)
 
 

@@ -1,0 +1,21 @@
+commit d917678a, workflow run 51864540879, Android 14 emulator with software graphics: not a phone
+RIG_BENCH device sdk_gphone64_x86_64, , Android Emulator OpenGL ES Translator (Google SwiftShader)
+RIG_BENCH figures 1 fps 13.7 median_ms 67.0 p95_ms 118.4 draw_calls 0
+RIG_BENCH figures 12 detail 0 pose_ms 1.89 each_us 157
+RIG_BENCH figures 12 detail 1 pose_ms 1.20 each_us 100
+RIG_BENCH figures 12 detail 2 pose_ms 0.21 each_us 17
+RIG_BENCH figures 12 fps 8.3 median_ms 115.2 p95_ms 235.8 draw_calls 0
+RIG_BENCH figures 30 detail 0 pose_ms 11.40 each_us 380
+RIG_BENCH figures 30 detail 1 pose_ms 6.64 each_us 221
+RIG_BENCH figures 30 detail 2 pose_ms 0.64 each_us 21
+RIG_BENCH figures 30 fps 7.4 median_ms 124.0 p95_ms 220.0 draw_calls 0
+RIG_BENCH figures 60 detail 0 pose_ms 12.44 each_us 207
+RIG_BENCH figures 60 detail 1 pose_ms 8.49 each_us 141
+RIG_BENCH figures 60 detail 2 pose_ms 1.76 each_us 29
+RIG_BENCH figures 60 fps 3.7 median_ms 267.1 p95_ms 336.5 draw_calls 0
+RIG_BENCH figures 120 detail 0 pose_ms 16.34 each_us 136
+RIG_BENCH figures 120 detail 1 pose_ms 14.02 each_us 117
+RIG_BENCH figures 120 detail 2 pose_ms 1.69 each_us 14
+RIG_BENCH figures 120 fps 3.7 median_ms 247.7 p95_ms 450.1 draw_calls 0
+RIG_BENCH memory_mb 48 texture_mb 61
+RIG_BENCH done

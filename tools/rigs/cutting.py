@@ -204,6 +204,24 @@ def sort_paint(im, refs):
     return {k: np.isin(best, [i for i, q in enumerate(keys) if q == k]) & lit for k in dict.fromkeys(keys) if not k.startswith('_')}
 
 
+def settle(masks):
+    """A face is one piece: skin-colored islands in the hair are highlights, and thin hair-colored lines on the skin its edge."""
+    skin, hair = masks['skin'], masks['hair']
+    n, at, st, _ = cv2.connectedComponentsWithStats(skin.astype(np.uint8), connectivity=4)
+    if n > 1:
+        face = at == 1 + int(np.argmax(st[1:, 4]))
+        for i in range(1, n):
+            near = cv2.dilate((at == i).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+            if st[i, 4] < 260 and (near & hair).sum() > 3:
+                hair |= at == i
+        skin &= ~hair | face
+    solid = cv2.morphologyEx(hair.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    n, at, st, _ = cv2.connectedComponentsWithStats(hair.astype(np.uint8), connectivity=8)
+    for i in range(1, n):
+        if not (solid[at == i]).any():
+            hair &= at != i
+
+
 def tint_layer(im, m, least=12):
     """The light and shade of one paint without its color. Drawn over the layer, multiplied by any color, it repaints it."""
     n, lab_, st, _ = cv2.connectedComponentsWithStats(m.astype(np.uint8), connectivity=4)

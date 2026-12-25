@@ -34,6 +34,7 @@ var target = null               ## where a tool should land, from the feet; null
 var look := 0.0
 var ground := Callable()        ## x -> height of the ground below the feet (down is positive); empty: level
 var lod := 0                    ## 0 all, 1 no springs, 2 no springs and twelve poses a second
+var scrub := -1.0               ## 0 to 1: a blow timed from outside, in the overlay or, without one, the clip
 var hits := 0                   ## counts blows, so whoever watches can tell a new one
 var finished := false
 
@@ -526,6 +527,8 @@ func advance(delta: float) -> void:
 	var st := stride()
 	if c.get("move", false) and st > 0.0 and absf(speed) > 0.0:
 		phase += speed * dt / st
+	elif scrub >= 0.0 and overlay == "":
+		phase = minf(scrub, 0.999)
 	else:
 		phase += dt / c["dur"] * (pace if not c.get("move", false) else 1.0)
 	if c["loop"]:
@@ -543,7 +546,7 @@ func advance(delta: float) -> void:
 	if overlay != "":
 		var o := info(overlay)
 		var b := over_phase
-		over_phase += dt / o["dur"]
+		over_phase = minf(scrub, 0.999) if scrub >= 0.0 else over_phase + dt / o["dur"]
 		if over_phase >= 1.0:
 			if not o["loop"]:
 				overlay = ""
