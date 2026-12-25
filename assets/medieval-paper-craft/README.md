@@ -37,12 +37,12 @@ Complete before marking any asset game-ready or merging its integration. Record 
 - [x] Animation frame order, dimensions, timing, loop behavior, transitions and attack/hit events are verified; no jitter or unintended jumps.
 - [x] Engine import settings, texture filtering, compression, resource references and collision/hitbox alignment are verified in the target game.
 - [x] Representative assets render correctly in a playable scene at target resolutions; verify layering, camera scaling and effects.
-- [ ] Automated asset checks and game build pass; record performance/memory observations on target hardware where applicable. *Checks pass on Linux. Open: no Android build, no phone.*
+- [ ] Automated asset checks and game build pass; record performance/memory observations on target hardware where applicable. *Checks, game build and Android 15 emulator run pass. Open: speed on a real phone.*
 - [x] Binary assets, metadata, source references and validation evidence are committed; verify repository paths and commit link.
 
 ### Validation record
 
-Status: **Verified on Linux; not on Android, and not yet approved by the owner.**
+Status: **Verified on Linux and on an Android 15 emulator; not on a phone, and not yet approved by the owner.**
 
 | | |
 | --- | --- |
@@ -53,4 +53,5 @@ Status: **Verified on Linux; not on Android, and not yet approved by the owner.*
 | Pack tests | `python -m unittest test_paper_craft`: 11 tests pass. They use Pillow only and share no code with the builder: solid pixels are compared with the original atlas, and every dark pixel of the atlas has to belong to exactly one drawing. Putting a draft crop back makes six of them fail |
 | Engine tests | `G=/path/to/godot bash tools/medieval_paper_craft/godot_check.sh`: 70 drawings and 75 clips load at two folder depths, 0 failed (`review/godot-gallery.jpg`) |
 | Game tests | Full suite passes, with 10,326 new checks in `godot/tests/paper.gd` (`review/tiny-kingdom.jpg`) |
+| Android | [Run 51789821999](https://github.com/Slavs109/tiny-kingdom/actions/runs/51789821999), commit 8c9ab52: the style is switched on by touch, a town and a fight are played in it, and it is kept after a restart (`review/tiny-kingdom-android.jpg`) |
 | Memory | In the game about 14 MB of graphics memory for the shared page and up to 4 MB per figure on screen, calculated from texture sizes and not measured on a phone |
