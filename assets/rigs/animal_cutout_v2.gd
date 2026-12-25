@@ -8,7 +8,13 @@ var layers: Dictionary = {}
 var activity: String = "idle"
 var phase: float = 0.0
 var gait: float = 0.0
+@export var variations: JSON
+@export var age: String = "adult"
+var gait_speed: float = 1.0
+var base_scale: Vector2 = Vector2.ONE
+var base_positions: Dictionary = {}
 func _ready() -> void:
+	base_scale = scale
 	if library == null or not library.data["rigs"].has(species):
 		push_error("Missing animal rig")
 		return
@@ -20,8 +26,10 @@ func _ready() -> void:
 		var offset = offsets.get(entry[0], Vector2.ZERO)
 		joint.position = Vector2(offset[0], offset[1]) if offset is Array else offset
 		joints[entry[0]] = joint
+		base_positions[entry[0]] = joint.position
 		if textures.has(entry[0]):
 			attach(entry[0], entry[0], textures[entry[0]])
+	apply_age(age)
 func attach(slot: String, bone: String, texture: Texture2D, offset := Vector2.ZERO, order := 0) -> void:
 	if not joints.has(bone):
 		return
@@ -43,7 +51,7 @@ func _process(delta: float) -> void:
 		return
 	var target := 1.0 if activity == "run" else (0.55 if activity == "walk" else 0.0)
 	gait = move_toward(gait, target, delta * 3.0)
-	phase += delta * lerpf(3.0, 12.0, gait)
+	phase += delta * lerpf(3.0, 12.0, gait) * gait_speed
 	for side in ["l", "r"]:
 		var sign_value := 1.0 if side == "l" else -1.0
 		for limb in ["front", "hind"]:
@@ -60,3 +68,16 @@ func _process(delta: float) -> void:
 	var feeding := activity in ["eat", "graze", "drink"]
 	turn_joint("neck_0", 0.45 if feeding else 0.0, delta)
 	turn_joint("jaw", maxf(0.0, sin(phase * 4.0)) * 0.15 if feeding else 0.0, delta)
+
+func apply_age(profile: String) -> void:
+	if variations == null or not variations.data["age_profiles"].has(profile):
+		return
+	age = profile
+	var data: Dictionary = variations.data["age_profiles"][profile]
+	scale = base_scale * float(data.get("body_scale", 1.0))
+	gait_speed = float(data.get("gait_speed", 1.0))
+	if joints.has("head"):
+		joints["head"].scale = Vector2.ONE * float(data.get("head_relative_scale", 1.0))
+	for id in joints:
+		if id.begins_with("front_") or id.begins_with("hind_"):
+			joints[id].position = base_positions[id] * float(data.get("limb_relative_scale", 1.0))
