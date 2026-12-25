@@ -1,0 +1,96 @@
+asset_path,source_url,author,license,license_url,attribution,modifications
+assets/medieval-paper-craft/characters/king/king.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/king/king_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/queen/queen.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/queen/queen_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/military/knight/knight.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/military/knight/knight_sheet.png,source/previews/knight_attack.gif,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/military/archer/archer.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/military/archer/archer_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/wizard/wizard.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/wizard/wizard_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/medical/healer/healer.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/medical/healer/healer_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/blacksmith/blacksmith.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/blacksmith/blacksmith_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/merchant/merchant.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/merchant/merchant_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/villager/villager.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/villager/villager_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/market_woman/market_woman.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/market_woman/market_woman_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/farmer/farmer.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/farmer/farmer_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/adventurer/adventurer.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/adventurer/adventurer_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/characters/elder/elder.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/characters/elder/elder_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/enemies/skeleton/skeleton.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/enemies/skeleton/skeleton_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/enemies/goblin/goblin.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/enemies/goblin/goblin_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/enemies/orc/orc.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/enemies/orc/orc_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/bosses/dragon/dragon.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/bosses/dragon/dragon_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/wolf/wolf.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/wolf/wolf_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/horse/horse.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/horse/horse_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/corgi/corgi.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/corgi/corgi_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/cat/cat.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/cat/cat_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/cow/cow.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/cow/cow_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/sheep/sheep.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/sheep/sheep_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/buildings/castle/castle.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/barracks/barracks.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/house/house.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/tavern/tavern.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/clinic/clinic.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/forge/forge.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/windmill/windmill.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/buildings/war_tent/war_tent.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/vegetation/oak/oak.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/vegetation/cherry_tree/cherry_tree.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/vegetation/pine/pine.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/environment/rocks/rocks.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/environment/mine/mine.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/structures/bridge/bridge.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/props/banner/banner.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/props/fountain/fountain.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/props/statue/statue.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/props/runestone/runestone.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/weapons/crossed_swords/crossed_swords.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/armor/shield/shield.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/armor/helmet/helmet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/armor/armor/armor.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/armor/boots/boots.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/tools/pickaxe/pickaxe.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/weapons/axe/axe.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/consumables/potion_red/potion_red.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/consumables/potion_blue/potion_blue.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/consumables/potion_green/potion_green.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/collectibles/money_bag/money_bag.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/resources/crystals/crystals.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/resources/logs/logs.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/resources/gold_bars/gold_bars.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/chickens/chickens.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/hen/hen.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/hen/hen_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/animals/chicks/chicks.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/animals/chicks/chicks_sheet.png,source/atlas.png,Project owner,Project-owned generated artwork,,,Animation frames made from the drawing
+assets/medieval-paper-craft/effects/fire_slash/fire_slash.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/water_slash/water_slash.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/magic_orb/magic_orb.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/holy_cross/holy_cross.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/explosion/explosion.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/ice_burst/ice_burst.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/lightning/lightning.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/leaves/leaves.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/hearts/hearts.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/sparkles/sparkles.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/smoke/smoke.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"
+assets/medieval-paper-craft/effects/portal/portal.png,source/atlas.png,Project owner,Project-owned generated artwork,,,"Cut out of the atlas, checkerboard removed, edges cleaned"

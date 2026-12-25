@@ -1,0 +1,8526 @@
+{
+ "schema": 1,
+ "pack": "medieval-paper-craft",
+ "version": "1.0.0",
+ "origin": "Medieval paper-craft draft pack supplied by the project owner (generated artwork)",
+ "source": [
+  {
+   "file": "source/atlas.png",
+   "sha256": "2acccac646c4343543aaaddb6309fc1664d921003ce93774f6e395e9d2eb3576"
+  },
+  {
+   "file": "source/previews/knight_attack.gif",
+   "sha256": "25aa6291a1514c189304e4d8d6a2f2302ff3a12ae2d41e5f8c49f0b2e70daddb"
+  },
+  {
+   "file": "source/manifest.json",
+   "sha256": "04483583a33711d95862b17052439cbd8921feeb07e9d6a1756ab324e9bdd873"
+  },
+  {
+   "file": "source/README.md",
+   "sha256": "12cd888f6ee31623bcd2c799147301ec210a7115f3a9b90b2a1a303ed18f461a"
+  }
+ ],
+ "atlas": {
+  "file": "atlas/medieval-paper-craft.png",
+  "size": [
+   2048,
+   1000
+  ],
+  "gap": 4,
+  "sha256": "b61b15e0d28a9640fa161494cfbeea4e67c441937e864e19a1c576705e4ff874"
+ },
+ "texture": {
+  "filter": "linear",
+  "mipmaps": false,
+  "fix_alpha_border": true
+ },
+ "facing": "right",
+ "assets": [
+  {
+   "id": "medieval_paper_craft.king",
+   "name": "king",
+   "kind": "character",
+   "category": "characters",
+   "tags": [
+    "royalty"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/king/king.png",
+   "size": [
+    192,
+    195
+   ],
+   "source_box": [
+    1,
+    3,
+    176,
+    179
+   ],
+   "pivot_px": [
+    98.0,
+    186.0
+   ],
+   "pivot": [
+    0.5104,
+    0.9538
+   ],
+   "hitbox": [
+    9,
+    8,
+    175,
+    178
+   ],
+   "footprint": [
+    10,
+    165,
+    174,
+    21
+   ],
+   "atlas_region": [
+    195,
+    4,
+    192,
+    195
+   ],
+   "godot": "characters/king/king.tres",
+   "sha256": "3fc843317cc1d61b881623a9bedd645f2a92967446ed5fdb98febb93902982e8",
+   "animation": {
+    "file": "characters/king/king_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         183.5,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         184.7,
+         60.0
+        ]
+       },
+       {
+        "head": [
+         185.7,
+         60.0
+        ]
+       },
+       {
+        "head": [
+         185.5,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         184.3,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         183.3,
+         64.0
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         186.9,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         188.7,
+         60.2
+        ]
+       },
+       {
+        "head": [
+         186.9,
+         59.4
+        ]
+       },
+       {
+        "head": [
+         185.1,
+         60.2
+        ]
+       },
+       {
+        "head": [
+         186.9,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         188.7,
+         60.2
+        ]
+       },
+       {
+        "head": [
+         186.9,
+         59.4
+        ]
+       },
+       {
+        "head": [
+         185.1,
+         60.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         184.5,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         180.8,
+         64.9
+        ]
+       },
+       {
+        "head": [
+         177.8,
+         67.3
+        ]
+       },
+       {
+        "head": [
+         177.5,
+         67.6
+        ]
+       },
+       {
+        "head": [
+         193.0,
+         55.8
+        ]
+       },
+       {
+        "head": [
+         192.3,
+         56.3
+        ]
+       },
+       {
+        "head": [
+         188.8,
+         58.9
+        ]
+       },
+       {
+        "head": [
+         185.8,
+         61.1
+        ]
+       }
+      ],
+      "means": "command",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/king/king_frames.tres",
+    "sha256": "cfc1f50d2d090d10139df128e6533347fa7d54c857aece20bf004f2abd181b9d"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.queen",
+   "name": "queen",
+   "kind": "character",
+   "category": "characters",
+   "tags": [
+    "royalty"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/queen/queen.png",
+   "size": [
+    169,
+    191
+   ],
+   "source_box": [
+    184,
+    5,
+    153,
+    175
+   ],
+   "pivot_px": [
+    86.5,
+    183.0
+   ],
+   "pivot": [
+    0.5118,
+    0.9581
+   ],
+   "hitbox": [
+    8,
+    8,
+    152,
+    175
+   ],
+   "footprint": [
+    9,
+    162,
+    151,
+    21
+   ],
+   "atlas_region": [
+    1292,
+    4,
+    169,
+    191
+   ],
+   "godot": "characters/queen/queen.tres",
+   "sha256": "585733650678df4ca3cc5f61973e3802064637c629e109e2f9ed5a4fbe95218a",
+   "animation": {
+    "file": "characters/queen/queen_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         167.5,
+         65.0
+        ]
+       },
+       {
+        "head": [
+         168.8,
+         63.0
+        ]
+       },
+       {
+        "head": [
+         169.7,
+         63.0
+        ]
+       },
+       {
+        "head": [
+         169.5,
+         65.0
+        ]
+       },
+       {
+        "head": [
+         168.2,
+         67.0
+        ]
+       },
+       {
+        "head": [
+         167.2,
+         67.0
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         170.9,
+         65.0
+        ]
+       },
+       {
+        "head": [
+         172.7,
+         63.2
+        ]
+       },
+       {
+        "head": [
+         170.9,
+         62.4
+        ]
+       },
+       {
+        "head": [
+         169.1,
+         63.2
+        ]
+       },
+       {
+        "head": [
+         170.9,
+         65.0
+        ]
+       },
+       {
+        "head": [
+         172.7,
+         63.2
+        ]
+       },
+       {
+        "head": [
+         170.9,
+         62.4
+        ]
+       },
+       {
+        "head": [
+         169.1,
+         63.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         168.5,
+         65.0
+        ]
+       },
+       {
+        "head": [
+         171.4,
+         73.4
+        ]
+       },
+       {
+        "head": [
+         172.1,
+         57.1
+        ]
+       },
+       {
+        "head": [
+         171.0,
+         52.0
+        ]
+       },
+       {
+        "head": [
+         168.4,
+         50.9
+        ]
+       },
+       {
+        "head": [
+         165.8,
+         54.1
+        ]
+       },
+       {
+        "head": [
+         164.9,
+         69.3
+        ]
+       },
+       {
+        "head": [
+         165.9,
+         65.0
+        ]
+       }
+      ],
+      "means": "greet",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/queen/queen_frames.tres",
+    "sha256": "483be9be4a61ef562e41ffe711f1d5e982f713cc51bbbac3dd40f62393b9feab"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.knight",
+   "name": "knight",
+   "kind": "character",
+   "category": "military",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "military/knight/knight.png",
+   "size": [
+    193,
+    193
+   ],
+   "source_box": [
+    366,
+    2,
+    177,
+    177
+   ],
+   "pivot_px": [
+    82.5,
+    185.0
+   ],
+   "pivot": [
+    0.4275,
+    0.9585
+   ],
+   "hitbox": [
+    8,
+    9,
+    176,
+    176
+   ],
+   "footprint": [
+    8,
+    164,
+    141,
+    21
+   ],
+   "atlas_region": [
+    745,
+    4,
+    193,
+    193
+   ],
+   "godot": "military/knight/knight.tres",
+   "sha256": "78d9776fc5eef9e54dcae19458f6a56cc967d1b87e5c51baf7b1d641a1669559",
+   "animation": {
+    "file": "military/knight/knight_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         151.0,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         152.4,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         153.3,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         153.0,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         151.6,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         150.7,
+         66.0
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         154.4,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         156.2,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         154.4,
+         61.4
+        ]
+       },
+       {
+        "head": [
+         152.6,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         154.4,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         156.2,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         154.4,
+         61.4
+        ]
+       },
+       {
+        "head": [
+         152.6,
+         62.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         137.4,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         140.4,
+         68.0
+        ]
+       },
+       {
+        "head": [
+         133.9,
+         43.0
+        ]
+       },
+       {
+        "head": [
+         155.5,
+         71.0
+        ]
+       },
+       {
+        "head": [
+         168.7,
+         81.0
+        ]
+       },
+       {
+        "head": [
+         169.9,
+         83.0
+        ]
+       },
+       {
+        "head": [
+         142.9,
+         70.0
+        ]
+       },
+       {
+        "head": [
+         137.8,
+         62.0
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "eight painted poses of previews/knight_attack.gif"
+     }
+    },
+    "godot": "military/knight/knight_frames.tres",
+    "sha256": "8b135a176e465d65a3f523567fff74fbee88b4f2f8e8c884acf71206405b8b27"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.archer",
+   "name": "archer",
+   "kind": "character",
+   "category": "military",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "military/archer/archer.png",
+   "size": [
+    183,
+    185
+   ],
+   "source_box": [
+    549,
+    9,
+    167,
+    169
+   ],
+   "pivot_px": [
+    87.0,
+    176.0
+   ],
+   "pivot": [
+    0.4754,
+    0.9514
+   ],
+   "hitbox": [
+    8,
+    8,
+    167,
+    168
+   ],
+   "footprint": [
+    13,
+    156,
+    133,
+    20
+   ],
+   "atlas_region": [
+    4,
+    209,
+    183,
+    185
+   ],
+   "godot": "military/archer/archer.tres",
+   "sha256": "50d6a62446d6976e81a04bcd9ad90bd97dc1d6f030cbf13c197ff5bbb7f2106d",
+   "animation": {
+    "file": "military/archer/archer_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         150.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         151.4,
+         70.1
+        ]
+       },
+       {
+        "head": [
+         152.3,
+         70.1
+        ]
+       },
+       {
+        "head": [
+         152.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         150.6,
+         73.9
+        ]
+       },
+       {
+        "head": [
+         149.6,
+         73.9
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         153.4,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         155.2,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         153.4,
+         69.4
+        ]
+       },
+       {
+        "head": [
+         151.6,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         153.4,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         155.2,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         153.4,
+         69.4
+        ]
+       },
+       {
+        "head": [
+         151.6,
+         70.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         151.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         145.3,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         140.7,
+         68.6
+        ]
+       },
+       {
+        "head": [
+         140.2,
+         68.5
+        ]
+       },
+       {
+        "head": [
+         136.1,
+         79.6
+        ]
+       },
+       {
+        "head": [
+         140.7,
+         79.0
+        ]
+       },
+       {
+        "head": [
+         146.8,
+         75.8
+        ]
+       },
+       {
+        "head": [
+         150.4,
+         73.1
+        ]
+       }
+      ],
+      "means": "shoot",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "military/archer/archer_frames.tres",
+    "sha256": "e34222e0c4e1aaa881988921dc3b0e62beb0714deee14b59d675835f76430e91"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.wizard",
+   "name": "wizard",
+   "kind": "character",
+   "category": "characters",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/wizard/wizard.png",
+   "size": [
+    198,
+    192
+   ],
+   "source_box": [
+    731,
+    4,
+    182,
+    176
+   ],
+   "pivot_px": [
+    82.0,
+    184.0
+   ],
+   "pivot": [
+    0.4141,
+    0.9583
+   ],
+   "hitbox": [
+    8,
+    8,
+    181,
+    176
+   ],
+   "footprint": [
+    9,
+    163,
+    139,
+    21
+   ],
+   "atlas_region": [
+    1090,
+    4,
+    198,
+    192
+   ],
+   "godot": "characters/wizard/wizard.tres",
+   "sha256": "bf9fcdd3cb2867fd0f13c59cc117eed36837023a37731994be26d95591fcf874",
+   "animation": {
+    "file": "characters/wizard/wizard_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         184.0,
+         64.0
+        ],
+        "hand": [
+         229.7,
+         164.0
+        ]
+       },
+       {
+        "head": [
+         185.2,
+         62.0
+        ],
+        "hand": [
+         229.7,
+         163.1
+        ]
+       },
+       {
+        "head": [
+         186.1,
+         62.0
+        ],
+        "hand": [
+         230.0,
+         163.1
+        ]
+       },
+       {
+        "head": [
+         186.0,
+         64.0
+        ],
+        "hand": [
+         230.3,
+         164.0
+        ]
+       },
+       {
+        "head": [
+         184.8,
+         66.0
+        ],
+        "hand": [
+         230.3,
+         164.9
+        ]
+       },
+       {
+        "head": [
+         183.8,
+         66.0
+        ],
+        "hand": [
+         230.0,
+         164.9
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         187.4,
+         64.0
+        ],
+        "hand": [
+         230.7,
+         164.0
+        ]
+       },
+       {
+        "head": [
+         189.2,
+         62.2
+        ],
+        "hand": [
+         231.2,
+         162.2
+        ]
+       },
+       {
+        "head": [
+         187.4,
+         61.4
+        ],
+        "hand": [
+         230.7,
+         161.4
+        ]
+       },
+       {
+        "head": [
+         185.6,
+         62.2
+        ],
+        "hand": [
+         230.2,
+         162.2
+        ]
+       },
+       {
+        "head": [
+         187.4,
+         64.0
+        ],
+        "hand": [
+         230.7,
+         164.0
+        ]
+       },
+       {
+        "head": [
+         189.2,
+         62.2
+        ],
+        "hand": [
+         231.2,
+         162.2
+        ]
+       },
+       {
+        "head": [
+         187.4,
+         61.4
+        ],
+        "hand": [
+         230.7,
+         161.4
+        ]
+       },
+       {
+        "head": [
+         185.6,
+         62.2
+        ],
+        "hand": [
+         230.2,
+         162.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         185.0,
+         64.0
+        ],
+        "hand": [
+         230.0,
+         164.0
+        ]
+       },
+       {
+        "head": [
+         181.3,
+         66.9
+        ],
+        "hand": [
+         229.1,
+         165.3
+        ]
+       },
+       {
+        "head": [
+         178.3,
+         69.3
+        ],
+        "hand": [
+         228.3,
+         166.3
+        ]
+       },
+       {
+        "head": [
+         178.0,
+         69.5
+        ],
+        "hand": [
+         228.3,
+         166.4
+        ]
+       },
+       {
+        "head": [
+         193.5,
+         57.8
+        ],
+        "hand": [
+         233.5,
+         161.3
+        ]
+       },
+       {
+        "head": [
+         192.8,
+         58.3
+        ],
+        "hand": [
+         233.2,
+         161.6
+        ]
+       },
+       {
+        "head": [
+         189.3,
+         60.9
+        ],
+        "hand": [
+         231.7,
+         162.7
+        ]
+       },
+       {
+        "head": [
+         186.3,
+         63.1
+        ],
+        "hand": [
+         230.5,
+         163.6
+        ]
+       }
+      ],
+      "means": "cast",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/wizard/wizard_frames.tres",
+    "sha256": "231a621aa4454225750e17c7acf08dafaf72f0d22ec0af10a4b750e653095a7a"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.healer",
+   "name": "healer",
+   "kind": "character",
+   "category": "medical",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "medical/healer/healer.png",
+   "size": [
+    172,
+    183
+   ],
+   "source_box": [
+    924,
+    12,
+    156,
+    167
+   ],
+   "pivot_px": [
+    80.5,
+    174.0
+   ],
+   "pivot": [
+    0.468,
+    0.9508
+   ],
+   "hitbox": [
+    8,
+    8,
+    156,
+    166
+   ],
+   "footprint": [
+    24,
+    154,
+    114,
+    20
+   ],
+   "atlas_region": [
+    799,
+    209,
+    172,
+    183
+   ],
+   "godot": "medical/healer/healer.tres",
+   "sha256": "69b806145578829e42a5eecb8536fcd6e1328332da5d65c0a392fb3a98081de8",
+   "animation": {
+    "file": "medical/healer/healer_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         155.5,
+         74.0
+        ],
+        "hand": [
+         205.3,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         156.8,
+         72.1
+        ],
+        "hand": [
+         205.3,
+         177.3
+        ]
+       },
+       {
+        "head": [
+         157.8,
+         72.1
+        ],
+        "hand": [
+         205.5,
+         177.3
+        ]
+       },
+       {
+        "head": [
+         157.5,
+         74.0
+        ],
+        "hand": [
+         205.7,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         156.1,
+         75.9
+        ],
+        "hand": [
+         205.7,
+         178.7
+        ]
+       },
+       {
+        "head": [
+         155.2,
+         75.9
+        ],
+        "hand": [
+         205.5,
+         178.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         158.9,
+         74.0
+        ],
+        "hand": [
+         206.0,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         160.7,
+         72.2
+        ],
+        "hand": [
+         206.5,
+         176.2
+        ]
+       },
+       {
+        "head": [
+         158.9,
+         71.4
+        ],
+        "hand": [
+         206.0,
+         175.4
+        ]
+       },
+       {
+        "head": [
+         157.1,
+         72.2
+        ],
+        "hand": [
+         205.6,
+         176.2
+        ]
+       },
+       {
+        "head": [
+         158.9,
+         74.0
+        ],
+        "hand": [
+         206.0,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         160.7,
+         72.2
+        ],
+        "hand": [
+         206.5,
+         176.2
+        ]
+       },
+       {
+        "head": [
+         158.9,
+         71.4
+        ],
+        "hand": [
+         206.0,
+         175.4
+        ]
+       },
+       {
+        "head": [
+         157.1,
+         72.2
+        ],
+        "hand": [
+         205.6,
+         176.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         156.5,
+         74.0
+        ],
+        "hand": [
+         205.5,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         152.6,
+         76.7
+        ],
+        "hand": [
+         204.6,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         149.4,
+         79.0
+        ],
+        "hand": [
+         203.8,
+         179.9
+        ]
+       },
+       {
+        "head": [
+         149.0,
+         79.2
+        ],
+        "hand": [
+         203.7,
+         180.0
+        ]
+       },
+       {
+        "head": [
+         165.4,
+         68.2
+        ],
+        "hand": [
+         209.1,
+         175.8
+        ]
+       },
+       {
+        "head": [
+         164.7,
+         68.7
+        ],
+        "hand": [
+         208.8,
+         176.0
+        ]
+       },
+       {
+        "head": [
+         161.0,
+         71.1
+        ],
+        "hand": [
+         207.3,
+         176.9
+        ]
+       },
+       {
+        "head": [
+         157.9,
+         73.1
+        ],
+        "hand": [
+         206.0,
+         177.7
+        ]
+       }
+      ],
+      "means": "cast",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "medical/healer/healer_frames.tres",
+    "sha256": "fe795f57c7a4494b75db2b167b29bb0801c8ef15b19e0dfb6c7f1e558621ad0d"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.blacksmith",
+   "name": "blacksmith",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/blacksmith/blacksmith.png",
+   "size": [
+    202,
+    184
+   ],
+   "source_box": [
+    1093,
+    10,
+    186,
+    168
+   ],
+   "pivot_px": [
+    92.5,
+    175.0
+   ],
+   "pivot": [
+    0.4579,
+    0.9511
+   ],
+   "hitbox": [
+    8,
+    8,
+    185,
+    167
+   ],
+   "footprint": [
+    35,
+    155,
+    115,
+    20
+   ],
+   "atlas_region": [
+    191,
+    209,
+    202,
+    184
+   ],
+   "godot": "characters/blacksmith/blacksmith.tres",
+   "sha256": "7f2c7ad039c27acf49531e9f500f00df249d1dae2b06cdac6d61a43c448f995a",
+   "animation": {
+    "file": "characters/blacksmith/blacksmith_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         164.0,
+         73.0
+        ],
+        "hand": [
+         211.3,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         165.3,
+         71.1
+        ],
+        "hand": [
+         211.3,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         166.3,
+         71.1
+        ],
+        "hand": [
+         211.5,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         166.0,
+         73.0
+        ],
+        "hand": [
+         211.7,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         164.7,
+         74.9
+        ],
+        "hand": [
+         211.7,
+         179.7
+        ]
+       },
+       {
+        "head": [
+         163.7,
+         74.9
+        ],
+        "hand": [
+         211.5,
+         179.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         167.4,
+         73.0
+        ],
+        "hand": [
+         212.0,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         169.2,
+         71.2
+        ],
+        "hand": [
+         212.4,
+         177.2
+        ]
+       },
+       {
+        "head": [
+         167.4,
+         70.4
+        ],
+        "hand": [
+         212.0,
+         176.4
+        ]
+       },
+       {
+        "head": [
+         165.6,
+         71.2
+        ],
+        "hand": [
+         211.6,
+         177.2
+        ]
+       },
+       {
+        "head": [
+         167.4,
+         73.0
+        ],
+        "hand": [
+         212.0,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         169.2,
+         71.2
+        ],
+        "hand": [
+         212.4,
+         177.2
+        ]
+       },
+       {
+        "head": [
+         167.4,
+         70.4
+        ],
+        "hand": [
+         212.0,
+         176.4
+        ]
+       },
+       {
+        "head": [
+         165.6,
+         71.2
+        ],
+        "hand": [
+         211.6,
+         177.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         165.0,
+         73.0
+        ],
+        "hand": [
+         211.5,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         157.3,
+         71.2
+        ],
+        "hand": [
+         207.4,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         151.1,
+         69.7
+        ],
+        "hand": [
+         204.0,
+         177.8
+        ]
+       },
+       {
+        "head": [
+         150.4,
+         69.5
+        ],
+        "hand": [
+         203.7,
+         177.7
+        ]
+       },
+       {
+        "head": [
+         190.3,
+         80.5
+        ],
+        "hand": [
+         228.4,
+         181.7
+        ]
+       },
+       {
+        "head": [
+         188.3,
+         79.9
+        ],
+        "hand": [
+         227.0,
+         181.5
+        ]
+       },
+       {
+        "head": [
+         177.6,
+         76.8
+        ],
+        "hand": [
+         219.9,
+         180.4
+        ]
+       },
+       {
+        "head": [
+         168.8,
+         74.1
+        ],
+        "hand": [
+         214.0,
+         179.4
+        ]
+       }
+      ],
+      "means": "work",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/blacksmith/blacksmith_frames.tres",
+    "sha256": "fe45fe56a38d4e81704e1477c7bf133a50cbbdd2e50780a04eeac9f9b7cd297b"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.merchant",
+   "name": "merchant",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/merchant/merchant.png",
+   "size": [
+    183,
+    186
+   ],
+   "source_box": [
+    1277,
+    7,
+    167,
+    170
+   ],
+   "pivot_px": [
+    99.5,
+    177.0
+   ],
+   "pivot": [
+    0.5437,
+    0.9516
+   ],
+   "hitbox": [
+    9,
+    9,
+    165,
+    168
+   ],
+   "footprint": [
+    45,
+    157,
+    118,
+    20
+   ],
+   "atlas_region": [
+    1845,
+    4,
+    183,
+    186
+   ],
+   "godot": "characters/merchant/merchant.tres",
+   "sha256": "d9692c1623a0c8064dc1760bb046469a6ebedbb21927e985ac0fd2e2c5ab241a",
+   "animation": {
+    "file": "characters/merchant/merchant_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         152.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         153.4,
+         70.1
+        ]
+       },
+       {
+        "head": [
+         154.3,
+         70.1
+        ]
+       },
+       {
+        "head": [
+         154.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         152.6,
+         73.9
+        ]
+       },
+       {
+        "head": [
+         151.7,
+         73.9
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         155.4,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         157.1,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         155.4,
+         69.4
+        ]
+       },
+       {
+        "head": [
+         153.6,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         155.4,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         157.1,
+         70.2
+        ]
+       },
+       {
+        "head": [
+         155.4,
+         69.4
+        ]
+       },
+       {
+        "head": [
+         153.6,
+         70.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         153.0,
+         72.0
+        ]
+       },
+       {
+        "head": [
+         155.5,
+         80.1
+        ]
+       },
+       {
+        "head": [
+         156.7,
+         64.3
+        ]
+       },
+       {
+        "head": [
+         155.7,
+         59.2
+        ]
+       },
+       {
+        "head": [
+         153.1,
+         58.1
+        ]
+       },
+       {
+        "head": [
+         150.5,
+         61.2
+        ]
+       },
+       {
+        "head": [
+         149.1,
+         76.1
+        ]
+       },
+       {
+        "head": [
+         150.4,
+         72.0
+        ]
+       }
+      ],
+      "means": "greet",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/merchant/merchant_frames.tres",
+    "sha256": "73abdab4541c498bdf2e18fbb0382a1a6c00bfec6fe5d6548ff8487aa9dc9101"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.villager",
+   "name": "villager",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/villager/villager.png",
+   "size": [
+    144,
+    192
+   ],
+   "source_box": [
+    26,
+    185,
+    128,
+    176
+   ],
+   "pivot_px": [
+    77.5,
+    183.0
+   ],
+   "pivot": [
+    0.5382,
+    0.9531
+   ],
+   "hitbox": [
+    8,
+    9,
+    128,
+    174
+   ],
+   "footprint": [
+    30,
+    162,
+    95,
+    21
+   ],
+   "atlas_region": [
+    942,
+    4,
+    144,
+    192
+   ],
+   "godot": "characters/villager/villager.tres",
+   "sha256": "db47a92cd9d4ded12a4b65a1310fd352f20488f8e930ae2cf9d7c5e53f8bd34e",
+   "animation": {
+    "file": "characters/villager/villager_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         158.0,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         159.3,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         160.3,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         160.0,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         158.7,
+         68.0
+        ]
+       },
+       {
+        "head": [
+         157.7,
+         68.0
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         161.4,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         163.2,
+         64.2
+        ]
+       },
+       {
+        "head": [
+         161.4,
+         63.4
+        ]
+       },
+       {
+        "head": [
+         159.6,
+         64.2
+        ]
+       },
+       {
+        "head": [
+         161.4,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         163.2,
+         64.2
+        ]
+       },
+       {
+        "head": [
+         161.4,
+         63.4
+        ]
+       },
+       {
+        "head": [
+         159.6,
+         64.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         159.0,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         161.7,
+         74.4
+        ]
+       },
+       {
+        "head": [
+         162.7,
+         58.2
+        ]
+       },
+       {
+        "head": [
+         161.6,
+         53.1
+        ]
+       },
+       {
+        "head": [
+         159.0,
+         51.9
+        ]
+       },
+       {
+        "head": [
+         156.4,
+         55.1
+        ]
+       },
+       {
+        "head": [
+         155.2,
+         70.3
+        ]
+       },
+       {
+        "head": [
+         156.4,
+         66.0
+        ]
+       }
+      ],
+      "means": "greet",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/villager/villager_frames.tres",
+    "sha256": "d9bc8794d9b28bc8b3291affd87648ae83bbbe93ea2e71881e2e2edad706b7d2"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.market_woman",
+   "name": "market_woman",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/market_woman/market_woman.png",
+   "size": [
+    170,
+    190
+   ],
+   "source_box": [
+    195,
+    186,
+    154,
+    174
+   ],
+   "pivot_px": [
+    88.0,
+    181.0
+   ],
+   "pivot": [
+    0.5176,
+    0.9526
+   ],
+   "hitbox": [
+    8,
+    8,
+    154,
+    173
+   ],
+   "footprint": [
+    30,
+    160,
+    103,
+    21
+   ],
+   "atlas_region": [
+    1465,
+    4,
+    170,
+    190
+   ],
+   "godot": "characters/market_woman/market_woman.tres",
+   "sha256": "9c1501227a43b0174ce03d0894921197f6afdda444d0021db221c75c228bf3b7",
+   "animation": {
+    "file": "characters/market_woman/market_woman_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         154.0,
+         67.0
+        ],
+        "hand": [
+         175.8,
+         175.0
+        ]
+       },
+       {
+        "head": [
+         155.4,
+         65.1
+        ],
+        "hand": [
+         176.0,
+         174.3
+        ]
+       },
+       {
+        "head": [
+         156.3,
+         65.1
+        ],
+        "hand": [
+         176.2,
+         174.3
+        ]
+       },
+       {
+        "head": [
+         156.0,
+         67.0
+        ],
+        "hand": [
+         176.2,
+         175.0
+        ]
+       },
+       {
+        "head": [
+         154.6,
+         68.9
+        ],
+        "hand": [
+         176.0,
+         175.7
+        ]
+       },
+       {
+        "head": [
+         153.7,
+         68.9
+        ],
+        "hand": [
+         175.8,
+         175.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         157.4,
+         67.0
+        ],
+        "hand": [
+         176.6,
+         175.0
+        ]
+       },
+       {
+        "head": [
+         159.2,
+         65.2
+        ],
+        "hand": [
+         177.0,
+         173.2
+        ]
+       },
+       {
+        "head": [
+         157.4,
+         64.4
+        ],
+        "hand": [
+         176.6,
+         172.4
+        ]
+       },
+       {
+        "head": [
+         155.6,
+         65.2
+        ],
+        "hand": [
+         176.1,
+         173.2
+        ]
+       },
+       {
+        "head": [
+         157.4,
+         67.0
+        ],
+        "hand": [
+         176.6,
+         175.0
+        ]
+       },
+       {
+        "head": [
+         159.2,
+         65.2
+        ],
+        "hand": [
+         177.0,
+         173.2
+        ]
+       },
+       {
+        "head": [
+         157.4,
+         64.4
+        ],
+        "hand": [
+         176.6,
+         172.4
+        ]
+       },
+       {
+        "head": [
+         155.6,
+         65.2
+        ],
+        "hand": [
+         176.1,
+         173.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         155.0,
+         67.0
+        ],
+        "hand": [
+         176.0,
+         175.0
+        ]
+       },
+       {
+        "head": [
+         151.1,
+         69.9
+        ],
+        "hand": [
+         174.8,
+         176.1
+        ]
+       },
+       {
+        "head": [
+         147.9,
+         72.2
+        ],
+        "hand": [
+         173.8,
+         177.0
+        ]
+       },
+       {
+        "head": [
+         147.5,
+         72.4
+        ],
+        "hand": [
+         173.7,
+         177.0
+        ]
+       },
+       {
+        "head": [
+         164.0,
+         60.9
+        ],
+        "hand": [
+         180.1,
+         172.7
+        ]
+       },
+       {
+        "head": [
+         163.3,
+         61.4
+        ],
+        "hand": [
+         179.8,
+         172.9
+        ]
+       },
+       {
+        "head": [
+         159.5,
+         64.0
+        ],
+        "hand": [
+         178.0,
+         173.9
+        ]
+       },
+       {
+        "head": [
+         156.4,
+         66.1
+        ],
+        "hand": [
+         176.6,
+         174.7
+        ]
+       }
+      ],
+      "means": "offer",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/market_woman/market_woman_frames.tres",
+    "sha256": "7ac4112c2d8f4ad3db97155326223462568b08882d979093b227aa128458b443"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.farmer",
+   "name": "farmer",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/farmer/farmer.png",
+   "size": [
+    202,
+    188
+   ],
+   "source_box": [
+    370,
+    186,
+    186,
+    172
+   ],
+   "pivot_px": [
+    82.5,
+    179.0
+   ],
+   "pivot": [
+    0.4084,
+    0.9521
+   ],
+   "hitbox": [
+    8,
+    9,
+    186,
+    170
+   ],
+   "footprint": [
+    10,
+    159,
+    142,
+    20
+   ],
+   "atlas_region": [
+    1639,
+    4,
+    202,
+    188
+   ],
+   "godot": "characters/farmer/farmer.tres",
+   "sha256": "72c5fdd0c8f0245d2430742a3cc22497199eeecf79d1bbba68a198c1121974ac",
+   "animation": {
+    "file": "characters/farmer/farmer_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         187.0,
+         70.0
+        ],
+        "hand": [
+         219.3,
+         171.0
+        ]
+       },
+       {
+        "head": [
+         188.2,
+         68.1
+        ],
+        "hand": [
+         219.3,
+         170.2
+        ]
+       },
+       {
+        "head": [
+         189.1,
+         68.1
+        ],
+        "hand": [
+         219.5,
+         170.2
+        ]
+       },
+       {
+        "head": [
+         189.0,
+         70.0
+        ],
+        "hand": [
+         219.7,
+         171.0
+        ]
+       },
+       {
+        "head": [
+         187.8,
+         71.9
+        ],
+        "hand": [
+         219.8,
+         171.8
+        ]
+       },
+       {
+        "head": [
+         186.9,
+         71.9
+        ],
+        "hand": [
+         219.5,
+         171.8
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         190.4,
+         70.0
+        ],
+        "hand": [
+         220.1,
+         171.0
+        ]
+       },
+       {
+        "head": [
+         192.1,
+         68.2
+        ],
+        "hand": [
+         220.6,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         190.4,
+         67.4
+        ],
+        "hand": [
+         220.1,
+         168.4
+        ]
+       },
+       {
+        "head": [
+         188.6,
+         68.2
+        ],
+        "hand": [
+         219.7,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         190.4,
+         70.0
+        ],
+        "hand": [
+         220.1,
+         171.0
+        ]
+       },
+       {
+        "head": [
+         192.1,
+         68.2
+        ],
+        "hand": [
+         220.6,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         190.4,
+         67.4
+        ],
+        "hand": [
+         220.1,
+         168.4
+        ]
+       },
+       {
+        "head": [
+         188.6,
+         68.2
+        ],
+        "hand": [
+         219.7,
+         169.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         188.0,
+         70.0
+        ],
+        "hand": [
+         219.5,
+         171.0
+        ]
+       },
+       {
+        "head": [
+         180.2,
+         68.1
+        ],
+        "hand": [
+         215.2,
+         170.2
+        ]
+       },
+       {
+        "head": [
+         173.9,
+         66.6
+        ],
+        "hand": [
+         211.6,
+         169.6
+        ]
+       },
+       {
+        "head": [
+         173.2,
+         66.4
+        ],
+        "hand": [
+         211.2,
+         169.6
+        ]
+       },
+       {
+        "head": [
+         213.8,
+         77.6
+        ],
+        "hand": [
+         237.0,
+         174.1
+        ]
+       },
+       {
+        "head": [
+         211.7,
+         77.0
+        ],
+        "hand": [
+         235.6,
+         173.9
+        ]
+       },
+       {
+        "head": [
+         200.8,
+         73.8
+        ],
+        "hand": [
+         228.2,
+         172.6
+        ]
+       },
+       {
+        "head": [
+         191.8,
+         71.1
+        ],
+        "hand": [
+         222.1,
+         171.5
+        ]
+       }
+      ],
+      "means": "work",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/farmer/farmer_frames.tres",
+    "sha256": "3eb6bce1ce5f07573ab17e06005b46595f63f65188b08dc92ce714f4a4982fdf"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.adventurer",
+   "name": "adventurer",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/adventurer/adventurer.png",
+   "size": [
+    173,
+    171
+   ],
+   "source_box": [
+    566,
+    205,
+    157,
+    155
+   ],
+   "pivot_px": [
+    73.5,
+    162.0
+   ],
+   "pivot": [
+    0.4249,
+    0.9474
+   ],
+   "hitbox": [
+    8,
+    8,
+    157,
+    154
+   ],
+   "footprint": [
+    13,
+    144,
+    110,
+    18
+   ],
+   "atlas_region": [
+    4,
+    398,
+    173,
+    171
+   ],
+   "godot": "characters/adventurer/adventurer.tres",
+   "sha256": "89f237c86d800acc9a6911689cba7448401b25a1590ab23ac735de071f03fc74",
+   "animation": {
+    "file": "characters/adventurer/adventurer_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         165.0,
+         86.0
+        ],
+        "hand": [
+         201.3,
+         192.0
+        ]
+       },
+       {
+        "head": [
+         166.3,
+         84.3
+        ],
+        "hand": [
+         201.3,
+         191.5
+        ]
+       },
+       {
+        "head": [
+         167.2,
+         84.3
+        ],
+        "hand": [
+         201.5,
+         191.5
+        ]
+       },
+       {
+        "head": [
+         167.0,
+         86.0
+        ],
+        "hand": [
+         201.7,
+         192.0
+        ]
+       },
+       {
+        "head": [
+         165.7,
+         87.7
+        ],
+        "hand": [
+         201.7,
+         192.5
+        ]
+       },
+       {
+        "head": [
+         164.7,
+         87.7
+        ],
+        "hand": [
+         201.5,
+         192.5
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         168.4,
+         86.0
+        ],
+        "hand": [
+         201.9,
+         192.0
+        ]
+       },
+       {
+        "head": [
+         170.2,
+         84.2
+        ],
+        "hand": [
+         202.2,
+         190.2
+        ]
+       },
+       {
+        "head": [
+         168.4,
+         83.4
+        ],
+        "hand": [
+         201.9,
+         189.4
+        ]
+       },
+       {
+        "head": [
+         166.6,
+         84.2
+        ],
+        "hand": [
+         201.6,
+         190.2
+        ]
+       },
+       {
+        "head": [
+         168.4,
+         86.0
+        ],
+        "hand": [
+         201.9,
+         192.0
+        ]
+       },
+       {
+        "head": [
+         170.2,
+         84.2
+        ],
+        "hand": [
+         202.2,
+         190.2
+        ]
+       },
+       {
+        "head": [
+         168.4,
+         83.4
+        ],
+        "hand": [
+         201.9,
+         189.4
+        ]
+       },
+       {
+        "head": [
+         166.6,
+         84.2
+        ],
+        "hand": [
+         201.6,
+         190.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         166.0,
+         86.0
+        ],
+        "hand": [
+         201.5,
+         192.0
+        ]
+       },
+       {
+        "head": [
+         158.4,
+         84.3
+        ],
+        "hand": [
+         197.7,
+         191.5
+        ]
+       },
+       {
+        "head": [
+         152.1,
+         82.9
+        ],
+        "hand": [
+         194.6,
+         191.0
+        ]
+       },
+       {
+        "head": [
+         151.4,
+         82.8
+        ],
+        "hand": [
+         194.2,
+         191.0
+        ]
+       },
+       {
+        "head": [
+         191.3,
+         92.9
+        ],
+        "hand": [
+         217.6,
+         194.2
+        ]
+       },
+       {
+        "head": [
+         189.2,
+         92.4
+        ],
+        "hand": [
+         216.3,
+         194.0
+        ]
+       },
+       {
+        "head": [
+         178.6,
+         89.5
+        ],
+        "hand": [
+         209.5,
+         193.1
+        ]
+       },
+       {
+        "head": [
+         169.8,
+         87.0
+        ],
+        "hand": [
+         203.9,
+         192.3
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/adventurer/adventurer_frames.tres",
+    "sha256": "4f08f66291faa5ffc8a9786375e4e0bda3100d04d0f411aebeeb4df08371cc52"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.elder",
+   "name": "elder",
+   "kind": "character",
+   "category": "characters",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "characters/elder/elder.png",
+   "size": [
+    159,
+    193
+   ],
+   "source_box": [
+    740,
+    186,
+    143,
+    177
+   ],
+   "pivot_px": [
+    72.0,
+    185.0
+   ],
+   "pivot": [
+    0.4528,
+    0.9585
+   ],
+   "hitbox": [
+    8,
+    9,
+    143,
+    176
+   ],
+   "footprint": [
+    10,
+    164,
+    124,
+    21
+   ],
+   "atlas_region": [
+    582,
+    4,
+    159,
+    193
+   ],
+   "godot": "characters/elder/elder.tres",
+   "sha256": "c535c4b44bc40b099c45a1d410557d4e556948ec06cd52cc08eaf65cd130f03a",
+   "animation": {
+    "file": "characters/elder/elder_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         163.0,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         164.3,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         165.3,
+         62.0
+        ]
+       },
+       {
+        "head": [
+         165.0,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         163.7,
+         66.0
+        ]
+       },
+       {
+        "head": [
+         162.7,
+         66.0
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         166.4,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         168.2,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         166.4,
+         61.4
+        ]
+       },
+       {
+        "head": [
+         164.6,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         166.4,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         168.2,
+         62.2
+        ]
+       },
+       {
+        "head": [
+         166.4,
+         61.4
+        ]
+       },
+       {
+        "head": [
+         164.6,
+         62.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         164.0,
+         64.0
+        ]
+       },
+       {
+        "head": [
+         166.8,
+         72.5
+        ]
+       },
+       {
+        "head": [
+         167.6,
+         56.1
+        ]
+       },
+       {
+        "head": [
+         166.5,
+         51.0
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         49.8
+        ]
+       },
+       {
+        "head": [
+         161.4,
+         53.0
+        ]
+       },
+       {
+        "head": [
+         160.3,
+         68.4
+        ]
+       },
+       {
+        "head": [
+         161.4,
+         64.0
+        ]
+       }
+      ],
+      "means": "greet",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "characters/elder/elder_frames.tres",
+    "sha256": "c76b81da53e06d8777918cfe047d697889df85abaf14ed21a95c524e17c7a835"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.skeleton",
+   "name": "skeleton",
+   "kind": "character",
+   "category": "enemies",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "enemies/skeleton/skeleton.png",
+   "size": [
+    187,
+    194
+   ],
+   "source_box": [
+    911,
+    188,
+    171,
+    178
+   ],
+   "pivot_px": [
+    84.0,
+    186.0
+   ],
+   "pivot": [
+    0.4492,
+    0.9588
+   ],
+   "hitbox": [
+    9,
+    9,
+    170,
+    177
+   ],
+   "footprint": [
+    29,
+    165,
+    110,
+    21
+   ],
+   "atlas_region": [
+    391,
+    4,
+    187,
+    194
+   ],
+   "godot": "enemies/skeleton/skeleton.tres",
+   "sha256": "08158883b3e0e445f2c21ebd7642a4a1a81297bc3c10093c214cc5e0ef0576ef",
+   "animation": {
+    "file": "enemies/skeleton/skeleton_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         160.5,
+         63.0
+        ],
+        "hand": [
+         101.8,
+         170.0
+        ]
+       },
+       {
+        "head": [
+         161.8,
+         61.0
+        ],
+        "hand": [
+         102.4,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         162.8,
+         61.0
+        ],
+        "hand": [
+         102.6,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         162.5,
+         63.0
+        ],
+        "hand": [
+         102.2,
+         170.0
+        ]
+       },
+       {
+        "head": [
+         161.2,
+         65.0
+        ],
+        "hand": [
+         101.6,
+         170.8
+        ]
+       },
+       {
+        "head": [
+         160.2,
+         65.0
+        ],
+        "hand": [
+         101.4,
+         170.8
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         163.9,
+         63.0
+        ],
+        "hand": [
+         102.6,
+         170.0
+        ]
+       },
+       {
+        "head": [
+         165.7,
+         61.2
+        ],
+        "hand": [
+         103.0,
+         168.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         60.4
+        ],
+        "hand": [
+         102.6,
+         167.4
+        ]
+       },
+       {
+        "head": [
+         162.1,
+         61.2
+        ],
+        "hand": [
+         102.1,
+         168.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         63.0
+        ],
+        "hand": [
+         102.6,
+         170.0
+        ]
+       },
+       {
+        "head": [
+         165.7,
+         61.2
+        ],
+        "hand": [
+         103.0,
+         168.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         60.4
+        ],
+        "hand": [
+         102.6,
+         167.4
+        ]
+       },
+       {
+        "head": [
+         162.1,
+         61.2
+        ],
+        "hand": [
+         102.1,
+         168.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         161.5,
+         63.0
+        ],
+        "hand": [
+         102.0,
+         170.0
+        ]
+       },
+       {
+        "head": [
+         153.9,
+         61.1
+        ],
+        "hand": [
+         98.4,
+         169.2
+        ]
+       },
+       {
+        "head": [
+         147.7,
+         59.5
+        ],
+        "hand": [
+         95.4,
+         168.6
+        ]
+       },
+       {
+        "head": [
+         147.0,
+         59.3
+        ],
+        "hand": [
+         95.0,
+         168.5
+        ]
+       },
+       {
+        "head": [
+         186.7,
+         71.0
+        ],
+        "hand": [
+         116.7,
+         173.2
+        ]
+       },
+       {
+        "head": [
+         184.7,
+         70.3
+        ],
+        "hand": [
+         115.5,
+         172.9
+        ]
+       },
+       {
+        "head": [
+         174.0,
+         67.0
+        ],
+        "hand": [
+         109.3,
+         171.6
+        ]
+       },
+       {
+        "head": [
+         165.2,
+         64.2
+        ],
+        "hand": [
+         104.2,
+         170.5
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "enemies/skeleton/skeleton_frames.tres",
+    "sha256": "bf4b5f987803642b88dbb62d6d43730cf88a706ce6781d10a22e0735c16049c8"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.goblin",
+   "name": "goblin",
+   "kind": "character",
+   "category": "enemies",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "enemies/goblin/goblin.png",
+   "size": [
+    184,
+    178
+   ],
+   "source_box": [
+    1096,
+    200,
+    168,
+    162
+   ],
+   "pivot_px": [
+    71.0,
+    170.0
+   ],
+   "pivot": [
+    0.3859,
+    0.9551
+   ],
+   "hitbox": [
+    8,
+    9,
+    167,
+    161
+   ],
+   "footprint": [
+    21,
+    151,
+    93,
+    19
+   ],
+   "atlas_region": [
+    1422,
+    209,
+    184,
+    178
+   ],
+   "godot": "enemies/goblin/goblin.tres",
+   "sha256": "7fc20cbc2fc1a142bbc30df8445b94fc889e1fcd9ca462e71b06fef026cb5f6e",
+   "animation": {
+    "file": "enemies/goblin/goblin_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         175.5,
+         79.0
+        ],
+        "hand": [
+         202.8,
+         188.0
+        ]
+       },
+       {
+        "head": [
+         176.7,
+         77.2
+        ],
+        "hand": [
+         202.8,
+         187.4
+        ]
+       },
+       {
+        "head": [
+         177.7,
+         77.2
+        ],
+        "hand": [
+         203.0,
+         187.4
+        ]
+       },
+       {
+        "head": [
+         177.5,
+         79.0
+        ],
+        "hand": [
+         203.2,
+         188.0
+        ]
+       },
+       {
+        "head": [
+         176.3,
+         80.8
+        ],
+        "hand": [
+         203.2,
+         188.6
+        ]
+       },
+       {
+        "head": [
+         175.3,
+         80.8
+        ],
+        "hand": [
+         203.0,
+         188.6
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         178.9,
+         79.0
+        ],
+        "hand": [
+         203.4,
+         188.0
+        ]
+       },
+       {
+        "head": [
+         180.6,
+         77.2
+        ],
+        "hand": [
+         203.8,
+         186.2
+        ]
+       },
+       {
+        "head": [
+         178.9,
+         76.4
+        ],
+        "hand": [
+         203.4,
+         185.4
+        ]
+       },
+       {
+        "head": [
+         177.1,
+         77.2
+        ],
+        "hand": [
+         203.1,
+         186.2
+        ]
+       },
+       {
+        "head": [
+         178.9,
+         79.0
+        ],
+        "hand": [
+         203.4,
+         188.0
+        ]
+       },
+       {
+        "head": [
+         180.6,
+         77.2
+        ],
+        "hand": [
+         203.8,
+         186.2
+        ]
+       },
+       {
+        "head": [
+         178.9,
+         76.4
+        ],
+        "hand": [
+         203.4,
+         185.4
+        ]
+       },
+       {
+        "head": [
+         177.1,
+         77.2
+        ],
+        "hand": [
+         203.1,
+         186.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         176.5,
+         79.0
+        ],
+        "hand": [
+         203.0,
+         188.0
+        ]
+       },
+       {
+        "head": [
+         168.8,
+         77.2
+        ],
+        "hand": [
+         199.1,
+         187.4
+        ]
+       },
+       {
+        "head": [
+         162.6,
+         75.8
+        ],
+        "hand": [
+         196.0,
+         187.0
+        ]
+       },
+       {
+        "head": [
+         161.9,
+         75.6
+        ],
+        "hand": [
+         195.6,
+         186.9
+        ]
+       },
+       {
+        "head": [
+         201.9,
+         86.2
+        ],
+        "hand": [
+         219.2,
+         190.3
+        ]
+       },
+       {
+        "head": [
+         199.9,
+         85.7
+        ],
+        "hand": [
+         217.9,
+         190.2
+        ]
+       },
+       {
+        "head": [
+         189.2,
+         82.6
+        ],
+        "hand": [
+         211.1,
+         189.2
+        ]
+       },
+       {
+        "head": [
+         180.3,
+         80.1
+        ],
+        "hand": [
+         205.4,
+         188.4
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "enemies/goblin/goblin_frames.tres",
+    "sha256": "196218218191f5ba5bc077959f50fcd16cc18e241a18e21794d1e3b4d373ffdc"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.orc",
+   "name": "orc",
+   "kind": "character",
+   "category": "enemies",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "enemies/orc/orc.png",
+   "size": [
+    187,
+    201
+   ],
+   "source_box": [
+    1274,
+    184,
+    171,
+    185
+   ],
+   "pivot_px": [
+    95.5,
+    192.0
+   ],
+   "pivot": [
+    0.5107,
+    0.9552
+   ],
+   "hitbox": [
+    9,
+    9,
+    170,
+    183
+   ],
+   "footprint": [
+    23,
+    170,
+    145,
+    22
+   ],
+   "atlas_region": [
+    4,
+    4,
+    187,
+    201
+   ],
+   "godot": "enemies/orc/orc.tres",
+   "sha256": "5d3ab3109fefd715d780e36265461e9a7f836f7d04c8cd1a68d5f9d3f9a000c8",
+   "animation": {
+    "file": "enemies/orc/orc_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         160.5,
+         57.0
+        ],
+        "hand": [
+         110.3,
+         186.0
+        ]
+       },
+       {
+        "head": [
+         161.8,
+         54.9
+        ],
+        "hand": [
+         110.8,
+         185.4
+        ]
+       },
+       {
+        "head": [
+         162.8,
+         54.9
+        ],
+        "hand": [
+         111.0,
+         185.4
+        ]
+       },
+       {
+        "head": [
+         162.5,
+         57.0
+        ],
+        "hand": [
+         110.7,
+         186.0
+        ]
+       },
+       {
+        "head": [
+         161.2,
+         59.1
+        ],
+        "hand": [
+         110.2,
+         186.6
+        ]
+       },
+       {
+        "head": [
+         160.2,
+         59.1
+        ],
+        "hand": [
+         110.0,
+         186.6
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         163.9,
+         57.0
+        ],
+        "hand": [
+         110.9,
+         186.0
+        ]
+       },
+       {
+        "head": [
+         165.7,
+         55.2
+        ],
+        "hand": [
+         111.2,
+         184.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         54.4
+        ],
+        "hand": [
+         110.9,
+         183.4
+        ]
+       },
+       {
+        "head": [
+         162.1,
+         55.2
+        ],
+        "hand": [
+         110.6,
+         184.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         57.0
+        ],
+        "hand": [
+         110.9,
+         186.0
+        ]
+       },
+       {
+        "head": [
+         165.7,
+         55.2
+        ],
+        "hand": [
+         111.2,
+         184.2
+        ]
+       },
+       {
+        "head": [
+         163.9,
+         54.4
+        ],
+        "hand": [
+         110.9,
+         183.4
+        ]
+       },
+       {
+        "head": [
+         162.1,
+         55.2
+        ],
+        "hand": [
+         110.6,
+         184.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         161.5,
+         57.0
+        ],
+        "hand": [
+         110.5,
+         186.0
+        ]
+       },
+       {
+        "head": [
+         153.9,
+         55.0
+        ],
+        "hand": [
+         107.2,
+         185.4
+        ]
+       },
+       {
+        "head": [
+         147.6,
+         53.3
+        ],
+        "hand": [
+         104.6,
+         184.9
+        ]
+       },
+       {
+        "head": [
+         147.0,
+         53.2
+        ],
+        "hand": [
+         104.3,
+         184.9
+        ]
+       },
+       {
+        "head": [
+         186.7,
+         65.2
+        ],
+        "hand": [
+         124.3,
+         188.4
+        ]
+       },
+       {
+        "head": [
+         184.7,
+         64.6
+        ],
+        "hand": [
+         123.2,
+         188.2
+        ]
+       },
+       {
+        "head": [
+         174.0,
+         61.1
+        ],
+        "hand": [
+         117.4,
+         187.2
+        ]
+       },
+       {
+        "head": [
+         165.2,
+         58.2
+        ],
+        "hand": [
+         112.6,
+         186.4
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "enemies/orc/orc_frames.tres",
+    "sha256": "791d62f850e089fbdff9293b1516f6ace702b6b9b023dbdb82bd24c1581aacf1"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.dragon",
+   "name": "dragon",
+   "kind": "animal",
+   "category": "bosses",
+   "tags": [
+    "enemy"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "bosses/dragon/dragon.png",
+   "size": [
+    238,
+    170
+   ],
+   "source_box": [
+    4,
+    365,
+    222,
+    154
+   ],
+   "pivot_px": [
+    118.0,
+    162.0
+   ],
+   "pivot": [
+    0.4958,
+    0.9529
+   ],
+   "hitbox": [
+    8,
+    9,
+    221,
+    153
+   ],
+   "footprint": [
+    24,
+    144,
+    182,
+    18
+   ],
+   "atlas_region": [
+    181,
+    398,
+    238,
+    170
+   ],
+   "godot": "bosses/dragon/dragon.tres",
+   "sha256": "d936074d78931f3bad04f41b4a78e7138f4f68892e9647c431856ffabf27569e",
+   "animation": {
+    "file": "bosses/dragon/dragon_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         175.1,
+         87.0
+        ]
+       },
+       {
+        "head": [
+         176.2,
+         85.3
+        ]
+       },
+       {
+        "head": [
+         177.2,
+         85.3
+        ]
+       },
+       {
+        "head": [
+         176.9,
+         87.0
+        ]
+       },
+       {
+        "head": [
+         175.8,
+         88.7
+        ]
+       },
+       {
+        "head": [
+         174.8,
+         88.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         178.3,
+         87.0
+        ]
+       },
+       {
+        "head": [
+         180.1,
+         85.2
+        ]
+       },
+       {
+        "head": [
+         178.3,
+         84.4
+        ]
+       },
+       {
+        "head": [
+         176.6,
+         85.2
+        ]
+       },
+       {
+        "head": [
+         178.3,
+         87.0
+        ]
+       },
+       {
+        "head": [
+         180.1,
+         85.2
+        ]
+       },
+       {
+        "head": [
+         178.3,
+         84.4
+        ]
+       },
+       {
+        "head": [
+         176.6,
+         85.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         176.0,
+         87.0
+        ]
+       },
+       {
+        "head": [
+         166.7,
+         85.3
+        ]
+       },
+       {
+        "head": [
+         159.1,
+         83.9
+        ]
+       },
+       {
+        "head": [
+         158.3,
+         83.8
+        ]
+       },
+       {
+        "head": [
+         204.4,
+         93.9
+        ]
+       },
+       {
+        "head": [
+         202.1,
+         93.3
+        ]
+       },
+       {
+        "head": [
+         190.1,
+         90.4
+        ]
+       },
+       {
+        "head": [
+         180.2,
+         88.0
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "bosses/dragon/dragon_frames.tres",
+    "sha256": "ae7c2ca1640644130655829eb3f37ccfd2922393737c47aeba6d78234787c65e"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.wolf",
+   "name": "wolf",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "enemy",
+    "wildlife"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/wolf/wolf.png",
+   "size": [
+    195,
+    155
+   ],
+   "source_box": [
+    216,
+    379,
+    179,
+    139
+   ],
+   "pivot_px": [
+    97.5,
+    147.0
+   ],
+   "pivot": [
+    0.5,
+    0.9484
+   ],
+   "hitbox": [
+    9,
+    8,
+    178,
+    139
+   ],
+   "footprint": [
+    37,
+    130,
+    121,
+    17
+   ],
+   "atlas_region": [
+    584,
+    573,
+    195,
+    155
+   ],
+   "godot": "animals/wolf/wolf.tres",
+   "sha256": "9512df21952454a9f0d4d751d10279ef9e48fe8ef1ba577fea64e1d3789fd9db",
+   "animation": {
+    "file": "animals/wolf/wolf_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         199.6,
+         101.0
+        ]
+       },
+       {
+        "head": [
+         200.6,
+         99.4
+        ]
+       },
+       {
+        "head": [
+         201.5,
+         99.4
+        ]
+       },
+       {
+        "head": [
+         201.4,
+         101.0
+        ]
+       },
+       {
+        "head": [
+         200.4,
+         102.6
+        ]
+       },
+       {
+        "head": [
+         199.4,
+         102.6
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         202.9,
+         101.0
+        ]
+       },
+       {
+        "head": [
+         204.6,
+         99.2
+        ]
+       },
+       {
+        "head": [
+         202.9,
+         98.4
+        ]
+       },
+       {
+        "head": [
+         201.1,
+         99.2
+        ]
+       },
+       {
+        "head": [
+         202.9,
+         101.0
+        ]
+       },
+       {
+        "head": [
+         204.6,
+         99.2
+        ]
+       },
+       {
+        "head": [
+         202.9,
+         98.4
+        ]
+       },
+       {
+        "head": [
+         201.1,
+         99.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         200.5,
+         101.0
+        ]
+       },
+       {
+        "head": [
+         181.0,
+         97.4
+        ]
+       },
+       {
+        "head": [
+         164.8,
+         95.5
+        ]
+       },
+       {
+        "head": [
+         163.0,
+         95.3
+        ]
+       },
+       {
+        "head": [
+         253.3,
+         114.8
+        ]
+       },
+       {
+        "head": [
+         249.1,
+         113.5
+        ]
+       },
+       {
+        "head": [
+         227.1,
+         107.2
+        ]
+       },
+       {
+        "head": [
+         208.5,
+         102.7
+        ]
+       }
+      ],
+      "means": "attack",
+      "hit_frame": 4,
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/wolf/wolf_frames.tres",
+    "sha256": "9256cb28933b1736a9b6ab2759157a34383de69655284ed45b881be85889ee3e"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.horse",
+   "name": "horse",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "mount"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/horse/horse.png",
+   "size": [
+    191,
+    163
+   ],
+   "source_box": [
+    390,
+    368,
+    175,
+    147
+   ],
+   "pivot_px": [
+    88.5,
+    155.0
+   ],
+   "pivot": [
+    0.4634,
+    0.9509
+   ],
+   "hitbox": [
+    8,
+    8,
+    175,
+    147
+   ],
+   "footprint": [
+    36,
+    137,
+    105,
+    18
+   ],
+   "atlas_region": [
+    753,
+    398,
+    191,
+    163
+   ],
+   "godot": "animals/horse/horse.tres",
+   "sha256": "3cf1465339ca7bd0dfaf4b1d134b209b0a52316f049a4524706bd3024a5fcec1",
+   "animation": {
+    "file": "animals/horse/horse_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         213.0,
+         93.0
+        ]
+       },
+       {
+        "head": [
+         214.0,
+         91.3
+        ]
+       },
+       {
+        "head": [
+         215.0,
+         91.3
+        ]
+       },
+       {
+        "head": [
+         215.0,
+         93.0
+        ]
+       },
+       {
+        "head": [
+         214.0,
+         94.7
+        ]
+       },
+       {
+        "head": [
+         213.0,
+         94.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         216.4,
+         93.0
+        ]
+       },
+       {
+        "head": [
+         218.1,
+         91.2
+        ]
+       },
+       {
+        "head": [
+         216.4,
+         90.4
+        ]
+       },
+       {
+        "head": [
+         214.6,
+         91.2
+        ]
+       },
+       {
+        "head": [
+         216.4,
+         93.0
+        ]
+       },
+       {
+        "head": [
+         218.1,
+         91.2
+        ]
+       },
+       {
+        "head": [
+         216.4,
+         90.4
+        ]
+       },
+       {
+        "head": [
+         214.6,
+         91.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         214.0,
+         93.0
+        ]
+       },
+       {
+        "head": [
+         198.8,
+         84.3
+        ]
+       },
+       {
+        "head": [
+         185.3,
+         78.2
+        ]
+       },
+       {
+        "head": [
+         176.1,
+         74.8
+        ]
+       },
+       {
+        "head": [
+         172.8,
+         73.7
+        ]
+       },
+       {
+        "head": [
+         176.1,
+         74.8
+        ]
+       },
+       {
+        "head": [
+         185.3,
+         78.2
+        ]
+       },
+       {
+        "head": [
+         198.8,
+         84.3
+        ]
+       }
+      ],
+      "means": "rear",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/horse/horse_frames.tres",
+    "sha256": "83c05aa082a0f7ef5dbc6dd22e42458c1f3b74a069ed2911c1a26d3ce2650468"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.corgi",
+   "name": "corgi",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "pet"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/corgi/corgi.png",
+   "size": [
+    162,
+    145
+   ],
+   "source_box": [
+    568,
+    386,
+    146,
+    129
+   ],
+   "pivot_px": [
+    77.0,
+    137.0
+   ],
+   "pivot": [
+    0.4753,
+    0.9448
+   ],
+   "hitbox": [
+    8,
+    8,
+    146,
+    129
+   ],
+   "footprint": [
+    23,
+    122,
+    108,
+    15
+   ],
+   "atlas_region": [
+    974,
+    573,
+    162,
+    145
+   ],
+   "godot": "animals/corgi/corgi.tres",
+   "sha256": "c9a7ad35b377ea8630744c565a7147890dffcd4f8832d17957278f0f2f1d341a",
+   "animation": {
+    "file": "animals/corgi/corgi_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         184.6,
+         111.0
+        ]
+       },
+       {
+        "head": [
+         185.7,
+         109.5
+        ]
+       },
+       {
+        "head": [
+         186.6,
+         109.5
+        ]
+       },
+       {
+        "head": [
+         186.4,
+         111.0
+        ]
+       },
+       {
+        "head": [
+         185.3,
+         112.5
+        ]
+       },
+       {
+        "head": [
+         184.4,
+         112.5
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         187.8,
+         111.0
+        ]
+       },
+       {
+        "head": [
+         189.6,
+         109.2
+        ]
+       },
+       {
+        "head": [
+         187.8,
+         108.4
+        ]
+       },
+       {
+        "head": [
+         186.1,
+         109.2
+        ]
+       },
+       {
+        "head": [
+         187.8,
+         111.0
+        ]
+       },
+       {
+        "head": [
+         189.6,
+         109.2
+        ]
+       },
+       {
+        "head": [
+         187.8,
+         108.4
+        ]
+       },
+       {
+        "head": [
+         186.1,
+         109.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         185.5,
+         111.0
+        ]
+       },
+       {
+        "head": [
+         188.8,
+         117.0
+        ]
+       },
+       {
+        "head": [
+         188.9,
+         100.1
+        ]
+       },
+       {
+        "head": [
+         187.7,
+         92.9
+        ]
+       },
+       {
+        "head": [
+         185.1,
+         91.3
+        ]
+       },
+       {
+        "head": [
+         182.7,
+         95.7
+        ]
+       },
+       {
+        "head": [
+         182.3,
+         111.3
+        ]
+       },
+       {
+        "head": [
+         182.9,
+         111.0
+        ]
+       }
+      ],
+      "means": "play",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/corgi/corgi_frames.tres",
+    "sha256": "c7f2c78b0199d7612bba132c832134bf31d92c997152b9c5668cc6812f03a144"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.cat",
+   "name": "cat",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "pet"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/cat/cat.png",
+   "size": [
+    138,
+    141
+   ],
+   "source_box": [
+    726,
+    388,
+    122,
+    125
+   ],
+   "pivot_px": [
+    71.5,
+    132.0
+   ],
+   "pivot": [
+    0.5181,
+    0.9362
+   ],
+   "hitbox": [
+    8,
+    8,
+    122,
+    124
+   ],
+   "footprint": [
+    27,
+    117,
+    86,
+    15
+   ],
+   "atlas_region": [
+    1686,
+    573,
+    138,
+    141
+   ],
+   "godot": "animals/cat/cat.tres",
+   "sha256": "b28e2114bfb39a1dfe15081561b879853e9c91f68974ca5d1dc4d001fbb3f8f5",
+   "animation": {
+    "file": "animals/cat/cat_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         171.1,
+         116.0
+        ]
+       },
+       {
+        "head": [
+         172.3,
+         114.6
+        ]
+       },
+       {
+        "head": [
+         173.2,
+         114.6
+        ]
+       },
+       {
+        "head": [
+         172.9,
+         116.0
+        ]
+       },
+       {
+        "head": [
+         171.7,
+         117.4
+        ]
+       },
+       {
+        "head": [
+         170.8,
+         117.4
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         164.2,
+         122.9
+        ]
+       },
+       {
+        "head": [
+         165.6,
+         108.9
+        ]
+       },
+       {
+        "head": [
+         171.6,
+         95.2
+        ]
+       },
+       {
+        "head": [
+         178.1,
+         94.0
+        ]
+       },
+       {
+        "head": [
+         180.7,
+         105.8
+        ]
+       },
+       {
+        "head": [
+         178.1,
+         124.2
+        ]
+       },
+       {
+        "head": [
+         172.4,
+         123.4
+        ]
+       },
+       {
+        "head": [
+         166.6,
+         123.0
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         172.0,
+         116.0
+        ]
+       },
+       {
+        "head": [
+         174.9,
+         121.8
+        ]
+       },
+       {
+        "head": [
+         175.5,
+         105.1
+        ]
+       },
+       {
+        "head": [
+         174.4,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         171.8,
+         96.5
+        ]
+       },
+       {
+        "head": [
+         169.3,
+         100.9
+        ]
+       },
+       {
+        "head": [
+         168.5,
+         116.1
+        ]
+       },
+       {
+        "head": [
+         169.4,
+         116.0
+        ]
+       }
+      ],
+      "means": "play",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/cat/cat_frames.tres",
+    "sha256": "b26784910f05bb2fbcc4b22bc00f45358f391f4bce3811bded8e1974c4d7a2a9"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.cow",
+   "name": "cow",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "livestock"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/cow/cow.png",
+   "size": [
+    222,
+    158
+   ],
+   "source_box": [
+    1045,
+    373,
+    206,
+    142
+   ],
+   "pivot_px": [
+    87.5,
+    150.0
+   ],
+   "pivot": [
+    0.3941,
+    0.9494
+   ],
+   "hitbox": [
+    9,
+    8,
+    204,
+    142
+   ],
+   "footprint": [
+    31,
+    133,
+    113,
+    17
+   ],
+   "atlas_region": [
+    4,
+    573,
+    222,
+    158
+   ],
+   "godot": "animals/cow/cow.tres",
+   "sha256": "48c187ad0241803f9bc984a68f4328bcd74f72178f419b66d837c9b9ab7f0d49",
+   "animation": {
+    "file": "animals/cow/cow_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         228.5,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         229.4,
+         96.4
+        ]
+       },
+       {
+        "head": [
+         230.4,
+         96.4
+        ]
+       },
+       {
+        "head": [
+         230.5,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         229.6,
+         99.6
+        ]
+       },
+       {
+        "head": [
+         228.6,
+         99.6
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         231.9,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         233.6,
+         96.2
+        ]
+       },
+       {
+        "head": [
+         231.9,
+         95.4
+        ]
+       },
+       {
+        "head": [
+         230.1,
+         96.2
+        ]
+       },
+       {
+        "head": [
+         231.9,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         233.6,
+         96.2
+        ]
+       },
+       {
+        "head": [
+         231.9,
+         95.4
+        ]
+       },
+       {
+        "head": [
+         230.1,
+         96.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         229.5,
+         98.0
+        ]
+       },
+       {
+        "head": [
+         242.0,
+         102.1
+        ]
+       },
+       {
+        "head": [
+         244.8,
+         103.2
+        ]
+       },
+       {
+        "head": [
+         252.3,
+         106.4
+        ]
+       },
+       {
+        "head": [
+         248.9,
+         104.9
+        ]
+       },
+       {
+        "head": [
+         252.3,
+         106.4
+        ]
+       },
+       {
+        "head": [
+         244.8,
+         103.2
+        ]
+       },
+       {
+        "head": [
+         242.0,
+         102.1
+        ]
+       }
+      ],
+      "means": "graze",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/cow/cow_frames.tres",
+    "sha256": "858a4359866548e836ef7538b60b58e14e1c3b82a3d41f18dffd44aa555e0a21"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.sheep",
+   "name": "sheep",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "livestock"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/sheep/sheep.png",
+   "size": [
+    187,
+    148
+   ],
+   "source_box": [
+    1267,
+    384,
+    171,
+    132
+   ],
+   "pivot_px": [
+    83.0,
+    139.0
+   ],
+   "pivot": [
+    0.4439,
+    0.9392
+   ],
+   "hitbox": [
+    8,
+    9,
+    171,
+    130
+   ],
+   "footprint": [
+    27,
+    123,
+    112,
+    16
+   ],
+   "atlas_region": [
+    783,
+    573,
+    187,
+    148
+   ],
+   "godot": "animals/sheep/sheep.tres",
+   "sha256": "355cb4daa0e13c5883b593682a55378782655f4ea116069c48ad5c03a476a625",
+   "animation": {
+    "file": "animals/sheep/sheep_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         167.1,
+         110.0
+        ]
+       },
+       {
+        "head": [
+         168.3,
+         108.5
+        ]
+       },
+       {
+        "head": [
+         169.2,
+         108.5
+        ]
+       },
+       {
+        "head": [
+         168.9,
+         110.0
+        ]
+       },
+       {
+        "head": [
+         167.7,
+         111.5
+        ]
+       },
+       {
+        "head": [
+         166.8,
+         111.5
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         170.3,
+         110.0
+        ]
+       },
+       {
+        "head": [
+         172.1,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         170.3,
+         107.4
+        ]
+       },
+       {
+        "head": [
+         168.6,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         170.3,
+         110.0
+        ]
+       },
+       {
+        "head": [
+         172.1,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         170.3,
+         107.4
+        ]
+       },
+       {
+        "head": [
+         168.6,
+         108.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         168.0,
+         110.0
+        ]
+       },
+       {
+        "head": [
+         179.7,
+         108.6
+        ]
+       },
+       {
+        "head": [
+         182.3,
+         108.4
+        ]
+       },
+       {
+        "head": [
+         189.7,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         186.3,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         189.7,
+         108.2
+        ]
+       },
+       {
+        "head": [
+         182.3,
+         108.4
+        ]
+       },
+       {
+        "head": [
+         179.7,
+         108.6
+        ]
+       }
+      ],
+      "means": "graze",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/sheep/sheep_frames.tres",
+    "sha256": "76e7dfb3e4c207091e7a6e223f8dea3e0c73c714cb0c4527059f4a484c2738c3"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.castle",
+   "name": "castle",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [
+    "royalty"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/castle/castle.png",
+   "size": [
+    234,
+    182
+   ],
+   "source_box": [
+    2,
+    522,
+    218,
+    166
+   ],
+   "pivot_px": [
+    116.5,
+    174.0
+   ],
+   "pivot": [
+    0.4979,
+    0.956
+   ],
+   "hitbox": [
+    8,
+    8,
+    217,
+    166
+   ],
+   "footprint": [
+    8,
+    141,
+    217,
+    33
+   ],
+   "atlas_region": [
+    975,
+    209,
+    234,
+    182
+   ],
+   "godot": "buildings/castle/castle.tres",
+   "sha256": "a680abb56c35031567ecae5c51592fc3b8a1aaef521d7ddd3fcafcbc32cef183"
+  },
+  {
+   "id": "medieval_paper_craft.barracks",
+   "name": "barracks",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [
+    "military"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/barracks/barracks.png",
+   "size": [
+    157,
+    176
+   ],
+   "source_box": [
+    222,
+    529,
+    141,
+    160
+   ],
+   "pivot_px": [
+    78.5,
+    168.0
+   ],
+   "pivot": [
+    0.5,
+    0.9545
+   ],
+   "hitbox": [
+    8,
+    9,
+    141,
+    159
+   ],
+   "footprint": [
+    10,
+    136,
+    136,
+    32
+   ],
+   "atlas_region": [
+    1790,
+    209,
+    157,
+    176
+   ],
+   "godot": "buildings/barracks/barracks.tres",
+   "sha256": "227c98f78a673c8b4a230cadf8f297f0e15fd0f2f8b99d8a0209c18f12a264a4"
+  },
+  {
+   "id": "medieval_paper_craft.house",
+   "name": "house",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/house/house.png",
+   "size": [
+    187,
+    162
+   ],
+   "source_box": [
+    363,
+    543,
+    171,
+    146
+   ],
+   "pivot_px": [
+    93.0,
+    154.0
+   ],
+   "pivot": [
+    0.4973,
+    0.9506
+   ],
+   "hitbox": [
+    8,
+    8,
+    170,
+    146
+   ],
+   "footprint": [
+    10,
+    125,
+    166,
+    29
+   ],
+   "atlas_region": [
+    1243,
+    398,
+    187,
+    162
+   ],
+   "godot": "buildings/house/house.tres",
+   "sha256": "7e952ea3e58da9b388244e576b55287cec7eb9fdaad137ab8a85baaffc2833a6"
+  },
+  {
+   "id": "medieval_paper_craft.tavern",
+   "name": "tavern",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/tavern/tavern.png",
+   "size": [
+    205,
+    181
+   ],
+   "source_box": [
+    532,
+    526,
+    189,
+    165
+   ],
+   "pivot_px": [
+    102.5,
+    173.0
+   ],
+   "pivot": [
+    0.5,
+    0.9558
+   ],
+   "hitbox": [
+    9,
+    9,
+    187,
+    164
+   ],
+   "footprint": [
+    16,
+    140,
+    175,
+    33
+   ],
+   "atlas_region": [
+    1213,
+    209,
+    205,
+    181
+   ],
+   "godot": "buildings/tavern/tavern.tres",
+   "sha256": "bc13bbccca62a4d3d1ec8da37bcd981626834a0faa15485814820805dbde45d0"
+  },
+  {
+   "id": "medieval_paper_craft.clinic",
+   "name": "clinic",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [
+    "medical"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/clinic/clinic.png",
+   "size": [
+    176,
+    177
+   ],
+   "source_box": [
+    719,
+    531,
+    160,
+    161
+   ],
+   "pivot_px": [
+    88.0,
+    168.0
+   ],
+   "pivot": [
+    0.5,
+    0.9492
+   ],
+   "hitbox": [
+    8,
+    8,
+    160,
+    160
+   ],
+   "footprint": [
+    9,
+    136,
+    156,
+    32
+   ],
+   "atlas_region": [
+    1610,
+    209,
+    176,
+    177
+   ],
+   "godot": "buildings/clinic/clinic.tres",
+   "sha256": "6950f566f171b325c5b08328e49543eb368ef2295db56f1d47be9748fbc34d04"
+  },
+  {
+   "id": "medieval_paper_craft.forge",
+   "name": "forge",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/forge/forge.png",
+   "size": [
+    205,
+    184
+   ],
+   "source_box": [
+    885,
+    521,
+    189,
+    168
+   ],
+   "pivot_px": [
+    102.5,
+    176.0
+   ],
+   "pivot": [
+    0.5,
+    0.9565
+   ],
+   "hitbox": [
+    8,
+    8,
+    189,
+    168
+   ],
+   "footprint": [
+    12,
+    142,
+    185,
+    34
+   ],
+   "atlas_region": [
+    397,
+    209,
+    205,
+    184
+   ],
+   "godot": "buildings/forge/forge.tres",
+   "sha256": "819e29bf262c136245e839011b37f263553618fe5d11df35061eb30bd490b575"
+  },
+  {
+   "id": "medieval_paper_craft.windmill",
+   "name": "windmill",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/windmill/windmill.png",
+   "size": [
+    189,
+    184
+   ],
+   "source_box": [
+    1077,
+    525,
+    173,
+    168
+   ],
+   "pivot_px": [
+    94.5,
+    176.0
+   ],
+   "pivot": [
+    0.5,
+    0.9565
+   ],
+   "hitbox": [
+    8,
+    8,
+    173,
+    168
+   ],
+   "footprint": [
+    9,
+    142,
+    172,
+    34
+   ],
+   "atlas_region": [
+    606,
+    209,
+    189,
+    184
+   ],
+   "godot": "buildings/windmill/windmill.tres",
+   "sha256": "a1da66311a3dfa000f506c27585b5c1586afe4ae3e52b5d6741a05984a1869d1"
+  },
+  {
+   "id": "medieval_paper_craft.war_tent",
+   "name": "war_tent",
+   "kind": "building",
+   "category": "buildings",
+   "tags": [
+    "military"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "buildings/war_tent/war_tent.png",
+   "size": [
+    202,
+    161
+   ],
+   "source_box": [
+    1254,
+    532,
+    186,
+    145
+   ],
+   "pivot_px": [
+    101.0,
+    153.0
+   ],
+   "pivot": [
+    0.5,
+    0.9503
+   ],
+   "hitbox": [
+    8,
+    8,
+    186,
+    145
+   ],
+   "footprint": [
+    8,
+    124,
+    186,
+    29
+   ],
+   "atlas_region": [
+    1572,
+    398,
+    202,
+    161
+   ],
+   "godot": "buildings/war_tent/war_tent.tres",
+   "sha256": "2c1fe97558ba14fba0f490314d8b0be9efbb3b734007a81659d9e6d700843a48"
+  },
+  {
+   "id": "medieval_paper_craft.oak",
+   "name": "oak",
+   "kind": "prop",
+   "category": "vegetation",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "vegetation/oak/oak.png",
+   "size": [
+    166,
+    163
+   ],
+   "source_box": [
+    3,
+    695,
+    150,
+    147
+   ],
+   "pivot_px": [
+    82.5,
+    155.0
+   ],
+   "pivot": [
+    0.497,
+    0.9509
+   ],
+   "hitbox": [
+    8,
+    8,
+    149,
+    147
+   ],
+   "footprint": [
+    46,
+    126,
+    89,
+    29
+   ],
+   "atlas_region": [
+    948,
+    398,
+    166,
+    163
+   ],
+   "godot": "vegetation/oak/oak.tres",
+   "sha256": "7c138eafe26f0aac2dc823b076da9423dc4b8fc3662327a9bf3c3b24d1bcaf38"
+  },
+  {
+   "id": "medieval_paper_craft.cherry_tree",
+   "name": "cherry_tree",
+   "kind": "prop",
+   "category": "vegetation",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "vegetation/cherry_tree/cherry_tree.png",
+   "size": [
+    160,
+    157
+   ],
+   "source_box": [
+    156,
+    698,
+    144,
+    141
+   ],
+   "pivot_px": [
+    80.5,
+    148.0
+   ],
+   "pivot": [
+    0.5031,
+    0.9427
+   ],
+   "hitbox": [
+    9,
+    9,
+    143,
+    139
+   ],
+   "footprint": [
+    54,
+    120,
+    58,
+    28
+   ],
+   "atlas_region": [
+    230,
+    573,
+    160,
+    157
+   ],
+   "godot": "vegetation/cherry_tree/cherry_tree.tres",
+   "sha256": "9468a19e1ac023f258621c72065f54b68436adc77cee5bce38b7a36b1e66d9c2"
+  },
+  {
+   "id": "medieval_paper_craft.pine",
+   "name": "pine",
+   "kind": "prop",
+   "category": "vegetation",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "vegetation/pine/pine.png",
+   "size": [
+    130,
+    159
+   ],
+   "source_box": [
+    300,
+    693,
+    114,
+    143
+   ],
+   "pivot_px": [
+    65.0,
+    151.0
+   ],
+   "pivot": [
+    0.5,
+    0.9497
+   ],
+   "hitbox": [
+    9,
+    8,
+    112,
+    143
+   ],
+   "footprint": [
+    21,
+    122,
+    80,
+    29
+   ],
+   "atlas_region": [
+    1778,
+    398,
+    130,
+    159
+   ],
+   "godot": "vegetation/pine/pine.tres",
+   "sha256": "712a4141dfd1ed5ba800ba1717e1e3ca8fbbb90ec04ea69138d266b3fe7543ce"
+  },
+  {
+   "id": "medieval_paper_craft.rocks",
+   "name": "rocks",
+   "kind": "prop",
+   "category": "environment",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "environment/rocks/rocks.png",
+   "size": [
+    153,
+    134
+   ],
+   "source_box": [
+    415,
+    718,
+    137,
+    118
+   ],
+   "pivot_px": [
+    76.5,
+    126.0
+   ],
+   "pivot": [
+    0.5,
+    0.9403
+   ],
+   "hitbox": [
+    8,
+    9,
+    137,
+    117
+   ],
+   "footprint": [
+    10,
+    103,
+    135,
+    23
+   ],
+   "atlas_region": [
+    132,
+    735,
+    153,
+    134
+   ],
+   "godot": "environment/rocks/rocks.tres",
+   "sha256": "ddc568dee8d92b81c0f1e2d9f3f2af5a537c07d826fd4dcbbad97e837c2f00bd"
+  },
+  {
+   "id": "medieval_paper_craft.mine",
+   "name": "mine",
+   "kind": "prop",
+   "category": "environment",
+   "tags": [
+    "cave"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "environment/mine/mine.png",
+   "size": [
+    186,
+    155
+   ],
+   "source_box": [
+    556,
+    701,
+    170,
+    139
+   ],
+   "pivot_px": [
+    92.5,
+    147.0
+   ],
+   "pivot": [
+    0.4973,
+    0.9484
+   ],
+   "hitbox": [
+    8,
+    9,
+    169,
+    138
+   ],
+   "footprint": [
+    8,
+    119,
+    169,
+    28
+   ],
+   "atlas_region": [
+    394,
+    573,
+    186,
+    155
+   ],
+   "godot": "environment/mine/mine.tres",
+   "sha256": "777d9c723903859fdd0be73559c07065604f5b18e8282d00ad372880dc7a4bba"
+  },
+  {
+   "id": "medieval_paper_craft.bridge",
+   "name": "bridge",
+   "kind": "prop",
+   "category": "structures",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "structures/bridge/bridge.png",
+   "size": [
+    226,
+    144
+   ],
+   "source_box": [
+    724,
+    716,
+    210,
+    128
+   ],
+   "pivot_px": [
+    113.0,
+    135.0
+   ],
+   "pivot": [
+    0.5,
+    0.9375
+   ],
+   "hitbox": [
+    8,
+    8,
+    210,
+    127
+   ],
+   "footprint": [
+    24,
+    110,
+    192,
+    25
+   ],
+   "atlas_region": [
+    1140,
+    573,
+    226,
+    144
+   ],
+   "godot": "structures/bridge/bridge.tres",
+   "sha256": "a10bddad864cc1c9b4e42e195ffdb6db5a6d72ceabc9de9c53fa37df8df646b5"
+  },
+  {
+   "id": "medieval_paper_craft.banner",
+   "name": "banner",
+   "kind": "prop",
+   "category": "props",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "props/banner/banner.png",
+   "size": [
+    121,
+    162
+   ],
+   "source_box": [
+    936,
+    698,
+    105,
+    146
+   ],
+   "pivot_px": [
+    60.5,
+    154.0
+   ],
+   "pivot": [
+    0.5,
+    0.9506
+   ],
+   "hitbox": [
+    8,
+    9,
+    105,
+    145
+   ],
+   "footprint": [
+    40,
+    125,
+    35,
+    29
+   ],
+   "atlas_region": [
+    1118,
+    398,
+    121,
+    162
+   ],
+   "godot": "props/banner/banner.tres",
+   "sha256": "4edba9f2bd3b660581a73b271ca343ec6be01339ef741efbb748b42f80129296"
+  },
+  {
+   "id": "medieval_paper_craft.fountain",
+   "name": "fountain",
+   "kind": "prop",
+   "category": "props",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "props/fountain/fountain.png",
+   "size": [
+    183,
+    163
+   ],
+   "source_box": [
+    1040,
+    701,
+    167,
+    147
+   ],
+   "pivot_px": [
+    91.0,
+    154.0
+   ],
+   "pivot": [
+    0.4973,
+    0.9448
+   ],
+   "hitbox": [
+    8,
+    8,
+    166,
+    146
+   ],
+   "footprint": [
+    8,
+    125,
+    166,
+    29
+   ],
+   "atlas_region": [
+    566,
+    398,
+    183,
+    163
+   ],
+   "godot": "props/fountain/fountain.tres",
+   "sha256": "a1adbe4afe669936f92b4c63316d8d3103fb0f36dce2221c7280093bc719245a"
+  },
+  {
+   "id": "medieval_paper_craft.statue",
+   "name": "statue",
+   "kind": "prop",
+   "category": "props",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "props/statue/statue.png",
+   "size": [
+    139,
+    170
+   ],
+   "source_box": [
+    1200,
+    692,
+    123,
+    154
+   ],
+   "pivot_px": [
+    69.5,
+    162.0
+   ],
+   "pivot": [
+    0.5,
+    0.9529
+   ],
+   "hitbox": [
+    8,
+    8,
+    123,
+    154
+   ],
+   "footprint": [
+    27,
+    131,
+    89,
+    31
+   ],
+   "atlas_region": [
+    423,
+    398,
+    139,
+    170
+   ],
+   "godot": "props/statue/statue.tres",
+   "sha256": "2b0170abe2cfa84a46cbbdf8ac8c730633737b8a3d865a8212035e231f4b01a6"
+  },
+  {
+   "id": "medieval_paper_craft.runestone",
+   "name": "runestone",
+   "kind": "prop",
+   "category": "props",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "props/runestone/runestone.png",
+   "size": [
+    134,
+    161
+   ],
+   "source_box": [
+    1322,
+    697,
+    118,
+    145
+   ],
+   "pivot_px": [
+    67.0,
+    153.0
+   ],
+   "pivot": [
+    0.5,
+    0.9503
+   ],
+   "hitbox": [
+    8,
+    9,
+    118,
+    144
+   ],
+   "footprint": [
+    8,
+    124,
+    118,
+    29
+   ],
+   "atlas_region": [
+    1434,
+    398,
+    134,
+    161
+   ],
+   "godot": "props/runestone/runestone.tres",
+   "sha256": "bab0a049625cc2b1212e4ad54c49c47580d4d2b3e8fdca904d9df1e7e8ad0a89"
+  },
+  {
+   "id": "medieval_paper_craft.crossed_swords",
+   "name": "crossed_swords",
+   "kind": "equipment",
+   "category": "weapons",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "weapons/crossed_swords/crossed_swords.png",
+   "size": [
+    138,
+    126
+   ],
+   "source_box": [
+    10,
+    855,
+    122,
+    110
+   ],
+   "pivot_px": [
+    69.0,
+    63.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    9,
+    122,
+    108
+   ],
+   "footprint": null,
+   "atlas_region": [
+    811,
+    735,
+    138,
+    126
+   ],
+   "godot": "weapons/crossed_swords/crossed_swords.tres",
+   "sha256": "fc67007e5f05002e804f42e68927a8cf365bd5fcf6a6e65254d4597f2948c113"
+  },
+  {
+   "id": "medieval_paper_craft.shield",
+   "name": "shield",
+   "kind": "equipment",
+   "category": "armor",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "armor/shield/shield.png",
+   "size": [
+    134,
+    139
+   ],
+   "source_box": [
+    145,
+    847,
+    118,
+    123
+   ],
+   "pivot_px": [
+    67.0,
+    69.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    9,
+    9,
+    116,
+    121
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1828,
+    573,
+    134,
+    139
+   ],
+   "godot": "armor/shield/shield.tres",
+   "sha256": "72b7ad82a1cbbc1b0e78cb0dce0e50a0b5aef59ead16957256f25c7224b5fbb2"
+  },
+  {
+   "id": "medieval_paper_craft.helmet",
+   "name": "helmet",
+   "kind": "equipment",
+   "category": "armor",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "armor/helmet/helmet.png",
+   "size": [
+    124,
+    137
+   ],
+   "source_box": [
+    271,
+    844,
+    108,
+    121
+   ],
+   "pivot_px": [
+    61.5,
+    68.0
+   ],
+   "pivot": [
+    0.496,
+    0.4964
+   ],
+   "hitbox": [
+    8,
+    8,
+    107,
+    120
+   ],
+   "footprint": null,
+   "atlas_region": [
+    4,
+    735,
+    124,
+    137
+   ],
+   "godot": "armor/helmet/helmet.tres",
+   "sha256": "6381006ab84dd8fb0b1712b1bfa93f94562b7d549990ce349c742db47b22d0bc"
+  },
+  {
+   "id": "medieval_paper_craft.armor",
+   "name": "armor",
+   "kind": "equipment",
+   "category": "armor",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "armor/armor/armor.png",
+   "size": [
+    138,
+    129
+   ],
+   "source_box": [
+    382,
+    849,
+    122,
+    113
+   ],
+   "pivot_px": [
+    68.5,
+    64.5
+   ],
+   "pivot": [
+    0.4964,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    9,
+    121,
+    111
+   ],
+   "footprint": null,
+   "atlas_region": [
+    423,
+    735,
+    138,
+    129
+   ],
+   "godot": "armor/armor/armor.tres",
+   "sha256": "6e2b4e6b0fcf071e4f3f8808553a93aff7398820f3eab53ec0fe480dc428daf7"
+  },
+  {
+   "id": "medieval_paper_craft.boots",
+   "name": "boots",
+   "kind": "equipment",
+   "category": "armor",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "armor/boots/boots.png",
+   "size": [
+    122,
+    107
+   ],
+   "source_box": [
+    511,
+    858,
+    106,
+    91
+   ],
+   "pivot_px": [
+    61.0,
+    53.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    8,
+    106,
+    91
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1027,
+    876,
+    122,
+    107
+   ],
+   "godot": "armor/boots/boots.tres",
+   "sha256": "e0c0948620b4f361e307189c90f420993a778844042090467297b84a2af2b1a2"
+  },
+  {
+   "id": "medieval_paper_craft.pickaxe",
+   "name": "pickaxe",
+   "kind": "equipment",
+   "category": "tools",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "tools/pickaxe/pickaxe.png",
+   "size": [
+    115,
+    117
+   ],
+   "source_box": [
+    619,
+    856,
+    99,
+    101
+   ],
+   "pivot_px": [
+    57.5,
+    58.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    8,
+    99,
+    101
+   ],
+   "footprint": null,
+   "atlas_region": [
+    119,
+    876,
+    115,
+    117
+   ],
+   "godot": "tools/pickaxe/pickaxe.tres",
+   "sha256": "a12344cca4d9d18590bb8e0da2bcf278ace9ec56e3b8d3be12c2fa845d07a65d"
+  },
+  {
+   "id": "medieval_paper_craft.axe",
+   "name": "axe",
+   "kind": "equipment",
+   "category": "weapons",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "weapons/axe/axe.png",
+   "size": [
+    89,
+    121
+   ],
+   "source_box": [
+    720,
+    855,
+    73,
+    105
+   ],
+   "pivot_px": [
+    44.0,
+    60.0
+   ],
+   "pivot": [
+    0.4944,
+    0.4959
+   ],
+   "hitbox": [
+    8,
+    8,
+    72,
+    104
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1492,
+    735,
+    89,
+    121
+   ],
+   "godot": "weapons/axe/axe.tres",
+   "sha256": "d05dca65013958120de0b322d26f891201a8645dd585a92f3843348fe029074a"
+  },
+  {
+   "id": "medieval_paper_craft.potion_red",
+   "name": "potion_red",
+   "kind": "equipment",
+   "category": "consumables",
+   "tags": [
+    "medical"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "consumables/potion_red/potion_red.png",
+   "size": [
+    95,
+    117
+   ],
+   "source_box": [
+    801,
+    853,
+    79,
+    101
+   ],
+   "pivot_px": [
+    47.5,
+    58.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    9,
+    79,
+    99
+   ],
+   "footprint": null,
+   "atlas_region": [
+    238,
+    876,
+    95,
+    117
+   ],
+   "godot": "consumables/potion_red/potion_red.tres",
+   "sha256": "0ebce5befca82a43290c6cbe219f80cae37df91b31d31c61c626997b89141f24"
+  },
+  {
+   "id": "medieval_paper_craft.potion_blue",
+   "name": "potion_blue",
+   "kind": "equipment",
+   "category": "consumables",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "consumables/potion_blue/potion_blue.png",
+   "size": [
+    89,
+    116
+   ],
+   "source_box": [
+    882,
+    853,
+    73,
+    100
+   ],
+   "pivot_px": [
+    44.5,
+    57.5
+   ],
+   "pivot": [
+    0.5,
+    0.4957
+   ],
+   "hitbox": [
+    9,
+    8,
+    71,
+    99
+   ],
+   "footprint": null,
+   "atlas_region": [
+    337,
+    876,
+    89,
+    116
+   ],
+   "godot": "consumables/potion_blue/potion_blue.tres",
+   "sha256": "71994476a93b7f63ff5851e541ea8ffea45847fdfd4db7991b87a1ec1715cbff"
+  },
+  {
+   "id": "medieval_paper_craft.potion_green",
+   "name": "potion_green",
+   "kind": "equipment",
+   "category": "consumables",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "consumables/potion_green/potion_green.png",
+   "size": [
+    87,
+    110
+   ],
+   "source_box": [
+    957,
+    860,
+    71,
+    94
+   ],
+   "pivot_px": [
+    43.5,
+    54.5
+   ],
+   "pivot": [
+    0.5,
+    0.4955
+   ],
+   "hitbox": [
+    8,
+    8,
+    71,
+    93
+   ],
+   "footprint": null,
+   "atlas_region": [
+    936,
+    876,
+    87,
+    110
+   ],
+   "godot": "consumables/potion_green/potion_green.tres",
+   "sha256": "ab5f6c9a463d43aeeb9753a1050731d24a93b209797e09b024104278a27b6248"
+  },
+  {
+   "id": "medieval_paper_craft.money_bag",
+   "name": "money_bag",
+   "kind": "equipment",
+   "category": "collectibles",
+   "tags": [
+    "treasure"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "collectibles/money_bag/money_bag.png",
+   "size": [
+    111,
+    117
+   ],
+   "source_box": [
+    1030,
+    856,
+    95,
+    101
+   ],
+   "pivot_px": [
+    55.5,
+    59.0
+   ],
+   "pivot": [
+    0.5,
+    0.5043
+   ],
+   "hitbox": [
+    9,
+    9,
+    93,
+    100
+   ],
+   "footprint": null,
+   "atlas_region": [
+    4,
+    876,
+    111,
+    117
+   ],
+   "godot": "collectibles/money_bag/money_bag.tres",
+   "sha256": "e64b76c57e229943059024a598fb62d19343f4cdf28bd3736eb745f65dc5e2ca"
+  },
+  {
+   "id": "medieval_paper_craft.crystals",
+   "name": "crystals",
+   "kind": "equipment",
+   "category": "resources",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "resources/crystals/crystals.png",
+   "size": [
+    99,
+    111
+   ],
+   "source_box": [
+    1127,
+    855,
+    83,
+    95
+   ],
+   "pivot_px": [
+    49.0,
+    56.0
+   ],
+   "pivot": [
+    0.4949,
+    0.5045
+   ],
+   "hitbox": [
+    8,
+    9,
+    82,
+    94
+   ],
+   "footprint": null,
+   "atlas_region": [
+    833,
+    876,
+    99,
+    111
+   ],
+   "godot": "resources/crystals/crystals.tres",
+   "sha256": "180a15c2639c0a1145783c5c78ed5287a413c82a4602642389b3c8b64fb7cdeb"
+  },
+  {
+   "id": "medieval_paper_craft.logs",
+   "name": "logs",
+   "kind": "equipment",
+   "category": "resources",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "resources/logs/logs.png",
+   "size": [
+    133,
+    114
+   ],
+   "source_box": [
+    1213,
+    855,
+    117,
+    98
+   ],
+   "pivot_px": [
+    66.0,
+    57.0
+   ],
+   "pivot": [
+    0.4962,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    8,
+    116,
+    98
+   ],
+   "footprint": null,
+   "atlas_region": [
+    430,
+    876,
+    133,
+    114
+   ],
+   "godot": "resources/logs/logs.tres",
+   "sha256": "83db5031af3dde4c46cda4327e24786c97689554bceeb32c896c197a27e888b2"
+  },
+  {
+   "id": "medieval_paper_craft.gold_bars",
+   "name": "gold_bars",
+   "kind": "equipment",
+   "category": "resources",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "resources/gold_bars/gold_bars.png",
+   "size": [
+    136,
+    99
+   ],
+   "source_box": [
+    1325,
+    865,
+    120,
+    83
+   ],
+   "pivot_px": [
+    67.5,
+    49.5
+   ],
+   "pivot": [
+    0.4963,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    8,
+    119,
+    83
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1153,
+    876,
+    136,
+    99
+   ],
+   "godot": "resources/gold_bars/gold_bars.tres",
+   "sha256": "6cf77731a24dab73da203078710761e0eb2094410a1f86098e7c80d7e4f1f517"
+  },
+  {
+   "id": "medieval_paper_craft.chickens",
+   "name": "chickens",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "livestock",
+    "group"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/chickens/chickens.png",
+   "size": [
+    182,
+    142
+   ],
+   "source_box": [
+    867,
+    388,
+    166,
+    126
+   ],
+   "pivot_px": [
+    100.5,
+    133.0
+   ],
+   "pivot": [
+    0.5522,
+    0.9366
+   ],
+   "hitbox": [
+    9,
+    8,
+    164,
+    125
+   ],
+   "footprint": [
+    35,
+    118,
+    131,
+    15
+   ],
+   "atlas_region": [
+    1370,
+    573,
+    182,
+    142
+   ],
+   "godot": "animals/chickens/chickens.tres",
+   "sha256": "4ed570092814f3cfc389102601b61845779c40fb10961661da56f713790d82a1"
+  },
+  {
+   "id": "medieval_paper_craft.hen",
+   "name": "hen",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "livestock"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/hen/hen.png",
+   "size": [
+    126,
+    142
+   ],
+   "source_box": [
+    867,
+    388,
+    110,
+    126
+   ],
+   "pivot_px": [
+    60.0,
+    133.0
+   ],
+   "pivot": [
+    0.4762,
+    0.9366
+   ],
+   "hitbox": [
+    9,
+    8,
+    108,
+    125
+   ],
+   "footprint": [
+    35,
+    118,
+    50,
+    15
+   ],
+   "atlas_region": [
+    1556,
+    573,
+    126,
+    142
+   ],
+   "godot": "animals/hen/hen.tres",
+   "sha256": "1055769a141c9d00d7d5da6a46f44c2bd8475e1f1abbf1aac00d70892ccedc1f",
+   "animation": {
+    "file": "animals/hen/hen_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         171.1,
+         115.0
+        ]
+       },
+       {
+        "head": [
+         172.3,
+         113.6
+        ]
+       },
+       {
+        "head": [
+         173.2,
+         113.6
+        ]
+       },
+       {
+        "head": [
+         172.9,
+         115.0
+        ]
+       },
+       {
+        "head": [
+         171.7,
+         116.4
+        ]
+       },
+       {
+        "head": [
+         170.8,
+         116.4
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         174.3,
+         115.0
+        ]
+       },
+       {
+        "head": [
+         176.1,
+         113.2
+        ]
+       },
+       {
+        "head": [
+         174.3,
+         112.4
+        ]
+       },
+       {
+        "head": [
+         172.6,
+         113.2
+        ]
+       },
+       {
+        "head": [
+         174.3,
+         115.0
+        ]
+       },
+       {
+        "head": [
+         176.1,
+         113.2
+        ]
+       },
+       {
+        "head": [
+         174.3,
+         112.4
+        ]
+       },
+       {
+        "head": [
+         172.6,
+         113.2
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         172.0,
+         115.0
+        ]
+       },
+       {
+        "head": [
+         193.3,
+         113.8
+        ]
+       },
+       {
+        "head": [
+         201.3,
+         114.2
+        ]
+       },
+       {
+        "head": [
+         211.5,
+         115.5
+        ]
+       },
+       {
+        "head": [
+         209.3,
+         115.2
+        ]
+       },
+       {
+        "head": [
+         211.5,
+         115.5
+        ]
+       },
+       {
+        "head": [
+         201.3,
+         114.2
+        ]
+       },
+       {
+        "head": [
+         193.3,
+         113.8
+        ]
+       }
+      ],
+      "means": "peck",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/hen/hen_frames.tres",
+    "sha256": "3cba86e0aebc914bbe2eddf4b20807b623c080d8bb6995152dad5efaf362d9b6"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.chicks",
+   "name": "chicks",
+   "kind": "animal",
+   "category": "animals",
+   "tags": [
+    "livestock",
+    "group"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "animals/chicks/chicks.png",
+   "size": [
+    97,
+    79
+   ],
+   "source_box": [
+    952,
+    449,
+    81,
+    63
+   ],
+   "pivot_px": [
+    47.0,
+    70.0
+   ],
+   "pivot": [
+    0.4845,
+    0.8861
+   ],
+   "hitbox": [
+    8,
+    9,
+    80,
+    61
+   ],
+   "footprint": [
+    20,
+    62,
+    55,
+    8
+   ],
+   "atlas_region": [
+    1293,
+    876,
+    97,
+    79
+   ],
+   "godot": "animals/chicks/chicks.tres",
+   "sha256": "43ceeeb3256563e840f76fa266bdde78aa3a7191dc19e5e55d310c7a0e89c69d",
+   "animation": {
+    "file": "animals/chicks/chicks_sheet.png",
+    "cell": [
+     320,
+     256
+    ],
+    "pivot_px": [
+     160.0,
+     240
+    ],
+    "clips": {
+     "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         177.7,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         178.7,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         179.5,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         179.3,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         178.3,
+         179.7
+        ]
+       },
+       {
+        "head": [
+         177.5,
+         179.7
+        ]
+       }
+      ]
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "marks": [
+       {
+        "head": [
+         175.1,
+         183.6
+        ]
+       },
+       {
+        "head": [
+         175.3,
+         174.2
+        ]
+       },
+       {
+        "head": [
+         177.9,
+         162.1
+        ]
+       },
+       {
+        "head": [
+         181.1,
+         160.0
+        ]
+       },
+       {
+        "head": [
+         182.6,
+         169.1
+        ]
+       },
+       {
+        "head": [
+         181.9,
+         182.2
+        ]
+       },
+       {
+        "head": [
+         179.1,
+         182.7
+        ]
+       },
+       {
+        "head": [
+         176.3,
+         183.3
+        ]
+       }
+      ]
+     },
+     "action": {
+      "row": 2,
+      "frames": 8,
+      "fps": 11,
+      "loop": false,
+      "marks": [
+       {
+        "head": [
+         178.5,
+         179.0
+        ]
+       },
+       {
+        "head": [
+         188.9,
+         177.9
+        ]
+       },
+       {
+        "head": [
+         192.9,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         197.9,
+         178.4
+        ]
+       },
+       {
+        "head": [
+         196.8,
+         178.3
+        ]
+       },
+       {
+        "head": [
+         197.9,
+         178.4
+        ]
+       },
+       {
+        "head": [
+         192.9,
+         178.0
+        ]
+       },
+       {
+        "head": [
+         188.9,
+         177.9
+        ]
+       }
+      ],
+      "means": "peck",
+      "made_from": "one drawing, bent and turned"
+     }
+    },
+    "godot": "animals/chicks/chicks_frames.tres",
+    "sha256": "16da204e16ab7852657b16efd384065cb28e93cc66692e0964a051f652822f49"
+   }
+  },
+  {
+   "id": "medieval_paper_craft.fire_slash",
+   "name": "fire_slash",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/fire_slash/fire_slash.png",
+   "size": [
+    153,
+    119
+   ],
+   "source_box": [
+    4,
+    972,
+    137,
+    103
+   ],
+   "pivot_px": [
+    77.0,
+    59.5
+   ],
+   "pivot": [
+    0.5033,
+    0.5
+   ],
+   "hitbox": [
+    9,
+    9,
+    136,
+    101
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1585,
+    735,
+    153,
+    119
+   ],
+   "godot": "effects/fire_slash/fire_slash.tres",
+   "sha256": "82177b615070836ef452302cbc71f9233b185045039ca7b185b7fd492a447b6a"
+  },
+  {
+   "id": "medieval_paper_craft.water_slash",
+   "name": "water_slash",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/water_slash/water_slash.png",
+   "size": [
+    132,
+    112
+   ],
+   "source_box": [
+    149,
+    975,
+    116,
+    96
+   ],
+   "pivot_px": [
+    66.0,
+    56.5
+   ],
+   "pivot": [
+    0.5,
+    0.5045
+   ],
+   "hitbox": [
+    9,
+    9,
+    114,
+    95
+   ],
+   "footprint": null,
+   "atlas_region": [
+    697,
+    876,
+    132,
+    112
+   ],
+   "godot": "effects/water_slash/water_slash.tres",
+   "sha256": "1398e79bb8d070ecd5ba320ca6247e6aa4ea5b35995bf3605b18a6dfb7a18b56"
+  },
+  {
+   "id": "medieval_paper_craft.magic_orb",
+   "name": "magic_orb",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/magic_orb/magic_orb.png",
+   "size": [
+    126,
+    114
+   ],
+   "source_box": [
+    274,
+    978,
+    110,
+    98
+   ],
+   "pivot_px": [
+    63.0,
+    57.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    9,
+    8,
+    108,
+    98
+   ],
+   "footprint": null,
+   "atlas_region": [
+    567,
+    876,
+    126,
+    114
+   ],
+   "godot": "effects/magic_orb/magic_orb.tres",
+   "sha256": "e2e9ba0a0c5358299d4b19bc99066408a65c7998d75112cdbaa1b9bcd80add7f"
+  },
+  {
+   "id": "medieval_paper_craft.holy_cross",
+   "name": "holy_cross",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [
+    "medical",
+    "healing"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/holy_cross/holy_cross.png",
+   "size": [
+    122,
+    122
+   ],
+   "source_box": [
+    394,
+    972,
+    106,
+    106
+   ],
+   "pivot_px": [
+    61.0,
+    60.5
+   ],
+   "pivot": [
+    0.5,
+    0.4959
+   ],
+   "hitbox": [
+    8,
+    8,
+    106,
+    105
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1366,
+    735,
+    122,
+    122
+   ],
+   "godot": "effects/holy_cross/holy_cross.tres",
+   "sha256": "0a2016e6019d2cec40a975a046132c7d610dd65305d25119e7a8855927ad6d32"
+  },
+  {
+   "id": "medieval_paper_craft.explosion",
+   "name": "explosion",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/explosion/explosion.png",
+   "size": [
+    140,
+    123
+   ],
+   "source_box": [
+    507,
+    969,
+    124,
+    107
+   ],
+   "pivot_px": [
+    69.5,
+    62.0
+   ],
+   "pivot": [
+    0.4964,
+    0.5041
+   ],
+   "hitbox": [
+    8,
+    9,
+    123,
+    106
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1222,
+    735,
+    140,
+    123
+   ],
+   "godot": "effects/explosion/explosion.tres",
+   "sha256": "d99aece89ad2575713dd9a2fc04e823ef9925ba547224ad739e404d24597e276"
+  },
+  {
+   "id": "medieval_paper_craft.ice_burst",
+   "name": "ice_burst",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/ice_burst/ice_burst.png",
+   "size": [
+    141,
+    125
+   ],
+   "source_box": [
+    640,
+    968,
+    125,
+    109
+   ],
+   "pivot_px": [
+    70.5,
+    62.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    9,
+    125,
+    107
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1077,
+    735,
+    141,
+    125
+   ],
+   "godot": "effects/ice_burst/ice_burst.tres",
+   "sha256": "6bd37940cc3e514455081884dc7957e6a886c73dca3d16c54fdd9279ed2adfab"
+  },
+  {
+   "id": "medieval_paper_craft.lightning",
+   "name": "lightning",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/lightning/lightning.png",
+   "size": [
+    120,
+    126
+   ],
+   "source_box": [
+    769,
+    965,
+    104,
+    110
+   ],
+   "pivot_px": [
+    59.5,
+    63.0
+   ],
+   "pivot": [
+    0.4958,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    8,
+    103,
+    110
+   ],
+   "footprint": null,
+   "atlas_region": [
+    953,
+    735,
+    120,
+    126
+   ],
+   "godot": "effects/lightning/lightning.tres",
+   "sha256": "72eb9c68563f37ffdb1072540d33b89872bf469f4fbac9af8686bb2ccb0b7965"
+  },
+  {
+   "id": "medieval_paper_craft.leaves",
+   "name": "leaves",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/leaves/leaves.png",
+   "size": [
+    129,
+    117
+   ],
+   "source_box": [
+    881,
+    973,
+    113,
+    101
+   ],
+   "pivot_px": [
+    64.5,
+    59.0
+   ],
+   "pivot": [
+    0.5,
+    0.5043
+   ],
+   "hitbox": [
+    9,
+    9,
+    111,
+    100
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1864,
+    735,
+    129,
+    117
+   ],
+   "godot": "effects/leaves/leaves.tres",
+   "sha256": "cbbe10127115ca8f592d30d46afd5c7d3086c869bc08ead27f9fe1d35e198d29"
+  },
+  {
+   "id": "medieval_paper_craft.hearts",
+   "name": "hearts",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/hearts/hearts.png",
+   "size": [
+    118,
+    118
+   ],
+   "source_box": [
+    1004,
+    971,
+    102,
+    102
+   ],
+   "pivot_px": [
+    59.0,
+    59.5
+   ],
+   "pivot": [
+    0.5,
+    0.5042
+   ],
+   "hitbox": [
+    9,
+    9,
+    100,
+    101
+   ],
+   "footprint": null,
+   "atlas_region": [
+    1742,
+    735,
+    118,
+    118
+   ],
+   "godot": "effects/hearts/hearts.tres",
+   "sha256": "eebadb92dc1eea5c5dcf858a02e8ce0d6dd8c1b7f45b23b8aa973d406707742e"
+  },
+  {
+   "id": "medieval_paper_craft.sparkles",
+   "name": "sparkles",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/sparkles/sparkles.png",
+   "size": [
+    113,
+    127
+   ],
+   "source_box": [
+    1112,
+    964,
+    97,
+    111
+   ],
+   "pivot_px": [
+    56.5,
+    63.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "hitbox": [
+    8,
+    9,
+    97,
+    109
+   ],
+   "footprint": null,
+   "atlas_region": [
+    694,
+    735,
+    113,
+    127
+   ],
+   "godot": "effects/sparkles/sparkles.tres",
+   "sha256": "fb791b139bc7f997a6258cdf8cfec9b8e8a98b68a4888b2233126eb803d07c01"
+  },
+  {
+   "id": "medieval_paper_craft.smoke",
+   "name": "smoke",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/smoke/smoke.png",
+   "size": [
+    125,
+    128
+   ],
+   "source_box": [
+    1215,
+    963,
+    109,
+    112
+   ],
+   "pivot_px": [
+    63.0,
+    64.5
+   ],
+   "pivot": [
+    0.504,
+    0.5039
+   ],
+   "hitbox": [
+    9,
+    9,
+    108,
+    111
+   ],
+   "footprint": null,
+   "atlas_region": [
+    565,
+    735,
+    125,
+    128
+   ],
+   "godot": "effects/smoke/smoke.tres",
+   "sha256": "b49509b01047c833f614ea3f9290c6b6469d903174b32e71f62597550bbf6afb"
+  },
+  {
+   "id": "medieval_paper_craft.portal",
+   "name": "portal",
+   "kind": "effect",
+   "category": "effects",
+   "tags": [
+    "magic"
+   ],
+   "source": "source/atlas.png",
+   "license": "Project-owned generated artwork",
+   "validation": "checked on Linux; Android and owner approval open",
+   "file": "effects/portal/portal.png",
+   "size": [
+    130,
+    132
+   ],
+   "source_box": [
+    1328,
+    962,
+    114,
+    116
+   ],
+   "pivot_px": [
+    65.5,
+    66.5
+   ],
+   "pivot": [
+    0.5038,
+    0.5038
+   ],
+   "hitbox": [
+    9,
+    9,
+    113,
+    115
+   ],
+   "footprint": null,
+   "atlas_region": [
+    289,
+    735,
+    130,
+    132
+   ],
+   "godot": "effects/portal/portal.tres",
+   "sha256": "e88ac0116ece01f5953b00c4ad6f21d85164dad0816a0e34137cd5e22c27e0e8"
+  }
+ ]
+}

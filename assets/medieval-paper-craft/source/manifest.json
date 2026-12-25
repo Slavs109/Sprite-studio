@@ -1,0 +1,380 @@
+[
+  {
+    "name": "king",
+    "file": "sprites/king.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "queen",
+    "file": "sprites/queen.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "knight",
+    "file": "sprites/knight.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "archer",
+    "file": "sprites/archer.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "wizard",
+    "file": "sprites/wizard.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "healer",
+    "file": "sprites/healer.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "blacksmith",
+    "file": "sprites/blacksmith.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "merchant",
+    "file": "sprites/merchant.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "villager",
+    "file": "sprites/villager.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "market_woman",
+    "file": "sprites/market_woman.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "farmer",
+    "file": "sprites/farmer.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "adventurer",
+    "file": "sprites/adventurer.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "elder",
+    "file": "sprites/elder.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "skeleton",
+    "file": "sprites/skeleton.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "goblin",
+    "file": "sprites/goblin.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "orc",
+    "file": "sprites/orc.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "dragon",
+    "file": "sprites/dragon.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "wolf",
+    "file": "sprites/wolf.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "horse",
+    "file": "sprites/horse.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "corgi",
+    "file": "sprites/corgi.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "cat",
+    "file": "sprites/cat.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "chickens",
+    "file": "sprites/chickens.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "cow",
+    "file": "sprites/cow.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "sheep",
+    "file": "sprites/sheep.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "castle",
+    "file": "sprites/castle.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "barracks",
+    "file": "sprites/barracks.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "house",
+    "file": "sprites/house.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "tavern",
+    "file": "sprites/tavern.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "clinic",
+    "file": "sprites/clinic.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "forge",
+    "file": "sprites/forge.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "windmill",
+    "file": "sprites/windmill.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "war_tent",
+    "file": "sprites/war_tent.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "oak",
+    "file": "sprites/oak.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "cherry_tree",
+    "file": "sprites/cherry_tree.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "pine",
+    "file": "sprites/pine.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "rocks",
+    "file": "sprites/rocks.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "mine",
+    "file": "sprites/mine.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "bridge",
+    "file": "sprites/bridge.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "banner",
+    "file": "sprites/banner.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "fountain",
+    "file": "sprites/fountain.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "statue",
+    "file": "sprites/statue.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  },
+  {
+    "name": "runestone",
+    "file": "sprites/runestone.png",
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "status": "draft crop; review edges"
+  }
+]
