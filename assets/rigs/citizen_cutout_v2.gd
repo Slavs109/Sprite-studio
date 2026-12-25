@@ -57,3 +57,35 @@ func _process(delta: float) -> void:
 	joints["spine_upper"].rotation = sin(phase) * blend * 0.04
 	joints["head"].rotation = -joints["spine_upper"].rotation
 	joints["cape_lower"].rotation = sin(phase - 0.5) * blend * 0.15
+	apply_activity(delta)
+
+@export var activity_library: JSON
+var activity := ""
+var activity_time := 0.0
+func play_activity(id: String) -> void:
+	if activity_library != null and activity_library.data["clips"].has(id):
+		activity = id
+		activity_time = 0.0
+func stop_activity() -> void:
+	activity = ""
+func apply_activity(delta: float) -> void:
+	if activity.is_empty() or activity_library == null:
+		return
+	var clip: Dictionary = activity_library.data["clips"][activity]
+	activity_time += delta
+	var progress: float = activity_time / float(clip["duration"])
+	if progress >= 1.0 and not clip["loop"]:
+		stop_activity()
+		return
+	progress = fposmod(progress, 1.0)
+	var keys: Array = clip["keys"]
+	var channels: Array = activity_library.data["channels"]
+	for i in range(keys.size() - 1):
+		var a: Array = keys[i]
+		var b: Array = keys[i+1]
+		if progress >= float(a[0]) and progress <= float(b[0]):
+			var weight := inverse_lerp(float(a[0]), float(b[0]), progress)
+			for j in range(channels.size()):
+				if joints.has(channels[j]):
+					joints[channels[j]].rotation = lerpf(float(a[j+1]), float(b[j+1]), weight)
+			break
