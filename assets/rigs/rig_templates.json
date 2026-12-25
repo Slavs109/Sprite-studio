@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "status": "draft",
+  "coordinate_system": "pixels_y_down",
+  "rigs": {
+    "humanoid": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "torso",
+          "root"
+        ],
+        [
+          "head",
+          "torso"
+        ],
+        [
+          "upper_arm_l",
+          "torso"
+        ],
+        [
+          "forearm_l",
+          "upper_arm_l"
+        ],
+        [
+          "hand_l",
+          "forearm_l"
+        ],
+        [
+          "upper_arm_r",
+          "torso"
+        ],
+        [
+          "forearm_r",
+          "upper_arm_r"
+        ],
+        [
+          "hand_r",
+          "forearm_r"
+        ],
+        [
+          "thigh_l",
+          "root"
+        ],
+        [
+          "shin_l",
+          "thigh_l"
+        ],
+        [
+          "foot_l",
+          "shin_l"
+        ],
+        [
+          "thigh_r",
+          "root"
+        ],
+        [
+          "shin_r",
+          "thigh_r"
+        ],
+        [
+          "foot_r",
+          "shin_r"
+        ],
+        [
+          "cape",
+          "torso"
+        ],
+        [
+          "weapon",
+          "hand_r"
+        ]
+      ]
+    },
+    "quadruped": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "body",
+          "root"
+        ],
+        [
+          "head",
+          "body"
+        ],
+        [
+          "tail",
+          "body"
+        ],
+        [
+          "upper_fl",
+          "body"
+        ],
+        [
+          "lower_fl",
+          "upper_fl"
+        ],
+        [
+          "paw_fl",
+          "lower_fl"
+        ],
+        [
+          "upper_fr",
+          "body"
+        ],
+        [
+          "lower_fr",
+          "upper_fr"
+        ],
+        [
+          "paw_fr",
+          "lower_fr"
+        ],
+        [
+          "upper_bl",
+          "body"
+        ],
+        [
+          "lower_bl",
+          "upper_bl"
+        ],
+        [
+          "paw_bl",
+          "lower_bl"
+        ],
+        [
+          "upper_br",
+          "body"
+        ],
+        [
+          "lower_br",
+          "upper_br"
+        ],
+        [
+          "paw_br",
+          "lower_br"
+        ]
+      ]
+    },
+    "dragon": {
+      "extends": "quadruped",
+      "bones": [
+        [
+          "wing_l",
+          "body"
+        ],
+        [
+          "wing_r",
+          "body"
+        ],
+        [
+          "jaw",
+          "head"
+        ]
+      ]
+    },
+    "bird": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "body",
+          "root"
+        ],
+        [
+          "neck",
+          "body"
+        ],
+        [
+          "head",
+          "neck"
+        ],
+        [
+          "beak",
+          "head"
+        ],
+        [
+          "tail",
+          "body"
+        ],
+        [
+          "wing_upper_l",
+          "body"
+        ],
+        [
+          "wing_tip_l",
+          "wing_upper_l"
+        ],
+        [
+          "leg_l",
+          "body"
+        ],
+        [
+          "foot_l",
+          "leg_l"
+        ],
+        [
+          "wing_upper_r",
+          "body"
+        ],
+        [
+          "wing_tip_r",
+          "wing_upper_r"
+        ],
+        [
+          "leg_r",
+          "body"
+        ],
+        [
+          "foot_r",
+          "leg_r"
+        ]
+      ]
+    },
+    "fish": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "body",
+          "root"
+        ],
+        [
+          "head",
+          "body"
+        ],
+        [
+          "tail_base",
+          "body"
+        ],
+        [
+          "tail_tip",
+          "tail_base"
+        ],
+        [
+          "fin_l",
+          "body"
+        ],
+        [
+          "fin_r",
+          "body"
+        ],
+        [
+          "dorsal",
+          "body"
+        ]
+      ]
+    },
+    "serpent": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "head",
+          "root"
+        ],
+        [
+          "segment_1",
+          "head"
+        ],
+        [
+          "segment_2",
+          "segment_1"
+        ],
+        [
+          "segment_3",
+          "segment_2"
+        ],
+        [
+          "segment_4",
+          "segment_3"
+        ],
+        [
+          "segment_5",
+          "segment_4"
+        ],
+        [
+          "segment_6",
+          "segment_5"
+        ],
+        [
+          "segment_7",
+          "segment_6"
+        ],
+        [
+          "segment_8",
+          "segment_7"
+        ]
+      ]
+    },
+    "insect": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "body",
+          "root"
+        ],
+        [
+          "head",
+          "body"
+        ],
+        [
+          "wing_l",
+          "body"
+        ],
+        [
+          "wing_r",
+          "body"
+        ],
+        [
+          "leg_l_1",
+          "body"
+        ],
+        [
+          "leg_l_2",
+          "body"
+        ],
+        [
+          "leg_l_3",
+          "body"
+        ],
+        [
+          "leg_r_1",
+          "body"
+        ],
+        [
+          "leg_r_2",
+          "body"
+        ],
+        [
+          "leg_r_3",
+          "body"
+        ]
+      ]
+    }
+  },
+  "clips": {
+    "idle": {
+      "loop": true,
+      "duration": 1.2
+    },
+    "walk": {
+      "loop": true,
+      "duration": 0.8
+    },
+    "run": {
+      "loop": true,
+      "duration": 0.5
+    },
+    "attack": {
+      "loop": false,
+      "duration": 0.7,
+      "event": {
+        "name": "hit",
+        "time": 0.4
+      }
+    },
+    "hurt": {
+      "loop": false,
+      "duration": 0.3
+    },
+    "defeat": {
+      "loop": false,
+      "duration": 1
+    }
+  },
+  "requirements": [
+    "layered transparent body parts",
+    "per-character bind transforms",
+    "stable foot anchor",
+    "keyframes and interpolation",
+    "engine preview and validation"
+  ],
+  "animal_catalog": {
+    "bird": [
+      "eagle",
+      "owl",
+      "raven",
+      "crow",
+      "hawk",
+      "falcon",
+      "pigeon",
+      "sparrow",
+      "robin",
+      "parrot",
+      "duck",
+      "goose",
+      "swan",
+      "chicken",
+      "rooster",
+      "turkey",
+      "peacock",
+      "seagull",
+      "woodpecker",
+      "hummingbird"
+    ],
+    "quadruped": [
+      "corgi",
+      "black_white_corgi",
+      "cat",
+      "horse",
+      "donkey",
+      "cow",
+      "sheep",
+      "goat",
+      "pig",
+      "rabbit",
+      "fox",
+      "wolf",
+      "bear",
+      "deer",
+      "boar",
+      "squirrel",
+      "raccoon",
+      "badger",
+      "otter",
+      "lion",
+      "tiger",
+      "elephant"
+    ],
+    "fish": [
+      "trout",
+      "salmon",
+      "carp",
+      "goldfish",
+      "shark"
+    ],
+    "serpent": [
+      "snake",
+      "eel",
+      "worm"
+    ],
+    "insect": [
+      "bee",
+      "butterfly",
+      "dragonfly",
+      "beetle",
+      "ant"
+    ],
+    "special": [
+      "frog",
+      "turtle",
+      "crocodile",
+      "spider",
+      "crab",
+      "octopus",
+      "bat"
+    ]
+  },
+  "animal_clips": {
+    "bird": [
+      "idle",
+      "walk",
+      "hop",
+      "takeoff",
+      "fly",
+      "glide",
+      "land",
+      "peck",
+      "perch",
+      "sleep",
+      "hurt"
+    ],
+    "quadruped": [
+      "idle",
+      "walk",
+      "run",
+      "eat",
+      "drink",
+      "sleep",
+      "interact",
+      "hurt"
+    ],
+    "fish": [
+      "idle",
+      "swim",
+      "turn",
+      "dart"
+    ],
+    "serpent": [
+      "idle",
+      "slither",
+      "strike"
+    ],
+    "insect": [
+      "idle",
+      "crawl",
+      "fly",
+      "land"
+    ],
+    "special": [
+      "species_specific_motion"
+    ]
+  }
+}
