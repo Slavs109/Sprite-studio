@@ -1,0 +1,2 @@
+# Checksums in the manifest are of the files as they are: no line-ending changes on Windows.
+assets/medieval-paper-craft/** -text
