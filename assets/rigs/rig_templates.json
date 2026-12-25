@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "status": "draft",
+  "coordinate_system": "pixels_y_down",
+  "rigs": {
+    "humanoid": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "torso",
+          "root"
+        ],
+        [
+          "head",
+          "torso"
+        ],
+        [
+          "upper_arm_l",
+          "torso"
+        ],
+        [
+          "forearm_l",
+          "upper_arm_l"
+        ],
+        [
+          "hand_l",
+          "forearm_l"
+        ],
+        [
+          "upper_arm_r",
+          "torso"
+        ],
+        [
+          "forearm_r",
+          "upper_arm_r"
+        ],
+        [
+          "hand_r",
+          "forearm_r"
+        ],
+        [
+          "thigh_l",
+          "root"
+        ],
+        [
+          "shin_l",
+          "thigh_l"
+        ],
+        [
+          "foot_l",
+          "shin_l"
+        ],
+        [
+          "thigh_r",
+          "root"
+        ],
+        [
+          "shin_r",
+          "thigh_r"
+        ],
+        [
+          "foot_r",
+          "shin_r"
+        ],
+        [
+          "cape",
+          "torso"
+        ],
+        [
+          "weapon",
+          "hand_r"
+        ]
+      ]
+    },
+    "quadruped": {
+      "bones": [
+        [
+          "root",
+          null
+        ],
+        [
+          "body",
+          "root"
+        ],
+        [
+          "head",
+          "body"
+        ],
+        [
+          "tail",
+          "body"
+        ],
+        [
+          "upper_fl",
+          "body"
+        ],
+        [
+          "lower_fl",
+          "upper_fl"
+        ],
+        [
+          "paw_fl",
+          "lower_fl"
+        ],
+        [
+          "upper_fr",
+          "body"
+        ],
+        [
+          "lower_fr",
+          "upper_fr"
+        ],
+        [
+          "paw_fr",
+          "lower_fr"
+        ],
+        [
+          "upper_bl",
+          "body"
+        ],
+        [
+          "lower_bl",
+          "upper_bl"
+        ],
+        [
+          "paw_bl",
+          "lower_bl"
+        ],
+        [
+          "upper_br",
+          "body"
+        ],
+        [
+          "lower_br",
+          "upper_br"
+        ],
+        [
+          "paw_br",
+          "lower_br"
+        ]
+      ]
+    },
+    "dragon": {
+      "extends": "quadruped",
+      "bones": [
+        [
+          "wing_l",
+          "body"
+        ],
+        [
+          "wing_r",
+          "body"
+        ],
+        [
+          "jaw",
+          "head"
+        ]
+      ]
+    }
+  },
+  "clips": {
+    "idle": {
+      "loop": true,
+      "duration": 1.2
+    },
+    "walk": {
+      "loop": true,
+      "duration": 0.8
+    },
+    "run": {
+      "loop": true,
+      "duration": 0.5
+    },
+    "attack": {
+      "loop": false,
+      "duration": 0.7,
+      "event": {
+        "name": "hit",
+        "time": 0.4
+      }
+    },
+    "hurt": {
+      "loop": false,
+      "duration": 0.3
+    },
+    "defeat": {
+      "loop": false,
+      "duration": 1
+    }
+  },
+  "requirements": [
+    "layered transparent body parts",
+    "per-character bind transforms",
+    "stable foot anchor",
+    "keyframes and interpolation",
+    "engine preview and validation"
+  ]
+}
