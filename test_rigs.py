@@ -153,7 +153,7 @@ class RigTests(unittest.TestCase):
             u, z = p['uv'], p['zones'][zone]
             im = self.atlas['humans']
             own, dye = im.crop((u[0], u[1], u[0] + w, u[1] + h)), im.crop((z[0], z[1], z[0] + w, z[1] + h))
-            a, b = list(own.get_flattened_data()), list(dye.get_flattened_data())
+            a, b = ([q[i:i + 4] for i in range(0, len(q), 4)] for q in (own.tobytes(), dye.tobytes()))      # the same in every Pillow
             lit = [i for i, c in enumerate(a) if c[3] > 200 and max(c[:3]) > 80 and not (slot == 'hat' and (c[0] > 200 and c[2] < 110 and who != 'farmer' or who == 'healer' and c[1] < c[0] * .6)) and not (slot == 'beard' and c[0] > 225 and c[0] - c[2] > 70)]      # nor trimmings, nor skin
             done = sum(b[i][3] > 100 for i in lit) / len(lit)
             self.assertGreater(done, .8, n)
