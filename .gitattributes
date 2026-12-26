@@ -1,0 +1,8 @@
+# Keep generated JSON byte-for-byte stable for SHA-256 manifests on Windows.
+assets/3d/v2/**/*.json text eol=lf
+assets/2d/v2/**/*.json text eol=lf
+# Asset binaries should never undergo checkout newline conversion.
+*.glb binary
+*.blend binary
+*.png binary
+*.gif binary
