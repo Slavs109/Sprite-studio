@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="PBR Peasant Validation"
+[rendering]
+renderer/rendering_method="gl_compatibility"

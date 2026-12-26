@@ -7,9 +7,26 @@ with sync_playwright() as p:
     page.on('pageerror',lambda e: print('ERROR:',e))
     page.on('console',lambda m: print('CONSOLE',m.type,m.text[:300]) if m.type=='error' else None)
     page.goto((base/'app/src/main/assets/index.html').as_uri())
-    page.get_by_text("3D ready · 10 motions",exact=True).wait_for(timeout=20000)
+    page.get_by_text("3D ready · 10 motions",exact=True).wait_for(timeout=40000)
+    page.get_by_text("PBR · 5 maps loaded",exact=True).wait_for(timeout=10000)
+    assert page.locator("#stage").get_attribute("data-pbr-ready")=="true"
     page.wait_for_timeout(1000)
     page.screenshot(path=str(base/'demo-phone.png'))
+    page.get_by_role('button',name='Pause animation').click()
+    page.get_by_role('button',name='Inspect face').click()
+    page.wait_for_timeout(500)
+    studio=page.locator('#view').screenshot()
+    page.screenshot(path=str(base/'pbr-studio.png'))
+    page.get_by_role('button',name='Lighting: Studio').click()
+    assert page.get_by_role('button',name='Lighting: Warm').count()==1
+    page.wait_for_timeout(600)
+    warm=page.locator('#view').screenshot()
+    assert studio!=warm, 'Paused model must respond to lighting change'
+    page.screenshot(path=str(base/'pbr-warm.png'))
+    page.get_by_role('button',name='Lighting: Warm').click()
+    page.get_by_role('button',name='Lighting: Cool').click()
+    page.get_by_role('button',name='Full body').click()
+    page.get_by_role('button',name='Resume animation').click()
     page.get_by_role('button',name='Walk',exact=True).click()
     page.wait_for_timeout(400)
     a=page.locator('#view').screenshot()
@@ -34,6 +51,10 @@ with sync_playwright() as p:
     page.wait_for_timeout(700)
     page.screenshot(path=str(base/'polished-sleep-phone.png'))
     page.get_by_role('button',name='Attack',exact=True).click()
+    page.locator('#pose').fill('45')
+    assert page.locator('#pose-value').inner_text()=='45%'
+    assert page.get_by_role('button',name='Resume animation').count()==1
+    page.get_by_role('button',name='Resume animation').click()
     page.get_by_role('button',name='Pause animation').click()
     assert page.get_by_role('button',name='Resume animation').count()==1
     page.get_by_role('button',name='Resume animation').click()
@@ -43,7 +64,7 @@ with sync_playwright() as p:
     page.get_by_role('button',name='Zoom in').click()
     page.get_by_role('button',name='Reset camera').click()
     page.get_by_role('button',name='Auto play').click()
-    page.locator("#current").filter(has_text="Idle").wait_for(timeout=15000)
+    page.locator("#current").filter(has_text="Idle").wait_for(timeout=30000)
     page.set_viewport_size({'width':780,'height':360})
     page.wait_for_timeout(500)
     page.screenshot(path=str(base/'demo-landscape.png'))

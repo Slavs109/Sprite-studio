@@ -1,0 +1,21 @@
+{
+  "resolution": 1024,
+  "uv_layer": "PeasantUV",
+  "material_region_samples": {
+    "hair": 44864,
+    "skin": 10021,
+    "cloth": 21053,
+    "leather": 13775,
+    "gold": 287
+  },
+  "maps": [
+    "Peasant_BaseColor.png",
+    "Peasant_Normal.png",
+    "Peasant_AO.png",
+    "Peasant_Roughness.png",
+    "Peasant_Metallic.png",
+    "Peasant_ORM.png"
+  ],
+  "normal_source_triangles": 145086,
+  "body_triangles": 30000
+}

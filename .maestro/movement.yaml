@@ -4,6 +4,19 @@ appId: com.slavs109.peasantmotion
 - extendedWaitUntil:
     visible: "3D ready · 10 motions"
     timeout: 60000
+- assertVisible: "PBR · 5 maps loaded"
+- tapOn: "Pause animation"
+- tapOn: "Inspect face"
+- takeScreenshot: pbr-studio
+- tapOn: "Lighting: Studio"
+- assertVisible: "Lighting: Warm"
+- takeScreenshot: pbr-warm
+- tapOn: "Lighting: Warm"
+- assertVisible: "Lighting: Cool"
+- tapOn: "Lighting: Cool"
+- assertVisible: "Lighting: Studio"
+- tapOn: "Full body"
+- tapOn: "Resume animation"
 - tapOn: "Walk"
 - assertVisible: "Walk"
 - takeScreenshot: peasant-walk
