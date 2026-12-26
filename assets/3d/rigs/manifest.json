@@ -1,0 +1,236 @@
+{
+ "bones": {
+  "root": null,
+  "hips": "root",
+  "spine": "hips",
+  "chest": "spine",
+  "neck": "chest",
+  "head": "neck",
+  "upper_arm.L": "chest",
+  "lower_arm.L": "upper_arm.L",
+  "hand.L": "lower_arm.L",
+  "upper_leg.L": "hips",
+  "lower_leg.L": "upper_leg.L",
+  "foot.L": "lower_leg.L",
+  "upper_arm.R": "chest",
+  "lower_arm.R": "upper_arm.R",
+  "hand.R": "lower_arm.R",
+  "upper_leg.R": "hips",
+  "lower_leg.R": "upper_leg.R",
+  "foot.R": "lower_leg.R"
+ },
+ "clips": {
+  "Idle": {
+   "frames": 48,
+   "fps": 24,
+   "loop": true
+  },
+  "Walk": {
+   "frames": 24,
+   "fps": 24,
+   "loop": true
+  },
+  "Run": {
+   "frames": 16,
+   "fps": 24,
+   "loop": true
+  },
+  "Jump": {
+   "frames": 30,
+   "fps": 24,
+   "loop": false
+  },
+  "Work": {
+   "frames": 28,
+   "fps": 24,
+   "loop": true
+  },
+  "Interact": {
+   "frames": 40,
+   "fps": 24,
+   "loop": true
+  },
+  "Emote": {
+   "frames": 40,
+   "fps": 24,
+   "loop": true
+  },
+  "Sleep": {
+   "frames": 64,
+   "fps": 24,
+   "loop": true
+  }
+ },
+ "models": {
+  "peasant": {
+   "file": "exports-glb/peasant.glb",
+   "triangles": 4642,
+   "parts": [
+    "Head",
+    "Hair_messy",
+    "Top_peasant",
+    "Legs_navy",
+    "Boots_brown"
+   ]
+  },
+  "villager": {
+   "file": "exports-glb/villager.glb",
+   "triangles": 3962,
+   "parts": [
+    "Head",
+    "Hair_long",
+    "Hat_kerchief",
+    "Top_villager",
+    "Skirt_villager",
+    "Boots_dark"
+   ]
+  },
+  "smith": {
+   "file": "exports-glb/smith.glb",
+   "triangles": 6070,
+   "parts": [
+    "Head",
+    "Hair_short",
+    "Beard_grey",
+    "Hat_goggles",
+    "Top_smith",
+    "Legs_smith",
+    "Skirt_smithapron",
+    "Boots_smith",
+    "Item_hammer"
+   ]
+  },
+  "knight": {
+   "file": "exports-glb/knight.glb",
+   "triangles": 4482,
+   "parts": [
+    "Head",
+    "Hat_helmet",
+    "Top_knight",
+    "Legs_knight",
+    "Boots_steel",
+    "Cape_red",
+    "Item_shield",
+    "Item_sword"
+   ]
+  },
+  "mage": {
+   "file": "exports-glb/mage.glb",
+   "triangles": 4084,
+   "parts": [
+    "Head",
+    "Hair_long",
+    "Hat_wizard",
+    "Top_mage",
+    "Skirt_mage",
+    "Boots_mage",
+    "Item_staff"
+   ]
+  },
+  "archer": {
+   "file": "exports-glb/archer.glb",
+   "triangles": 5288,
+   "parts": [
+    "Head",
+    "Hair_short",
+    "Hat_hood",
+    "Top_archer",
+    "Legs_archer",
+    "Boots_archer",
+    "Item_quiver"
+   ]
+  },
+  "king": {
+   "file": "exports-glb/king.glb",
+   "triangles": 6564,
+   "parts": [
+    "Head",
+    "Hair_short",
+    "Beard_dbrown",
+    "Hat_crown",
+    "Top_king",
+    "Legs_king",
+    "Skirt_king",
+    "Boots_king",
+    "Cape_royal"
+   ]
+  },
+  "princess": {
+   "file": "exports-glb/princess.glb",
+   "triangles": 4082,
+   "parts": [
+    "Head",
+    "Hair_long",
+    "Hat_tiara",
+    "Top_princess",
+    "Skirt_princess",
+    "Boots_pink"
+   ]
+  },
+  "citizen_kit": {
+   "file": "exports-glb/citizen_kit.glb",
+   "parts": [
+    "Beard_dbrown",
+    "Beard_grey",
+    "Boots_archer",
+    "Boots_brown",
+    "Boots_build_average",
+    "Boots_build_heavy",
+    "Boots_build_slim",
+    "Boots_build_stocky",
+    "Boots_dark",
+    "Boots_king",
+    "Boots_mage",
+    "Boots_pink",
+    "Boots_smith",
+    "Boots_steel",
+    "Cape_red",
+    "Cape_royal",
+    "Hair_long",
+    "Hair_messy",
+    "Hair_short",
+    "Hat_crown",
+    "Hat_goggles",
+    "Hat_helmet",
+    "Hat_hood",
+    "Hat_kerchief",
+    "Hat_straw",
+    "Hat_tiara",
+    "Hat_wizard",
+    "Head",
+    "Item_hammer",
+    "Item_pitchfork",
+    "Item_quiver",
+    "Item_shield",
+    "Item_staff",
+    "Item_sword",
+    "Legs_archer",
+    "Legs_build_average",
+    "Legs_build_heavy",
+    "Legs_build_slim",
+    "Legs_build_stocky",
+    "Legs_king",
+    "Legs_knight",
+    "Legs_navy",
+    "Legs_smith",
+    "Skirt_king",
+    "Skirt_mage",
+    "Skirt_princess",
+    "Skirt_smithapron",
+    "Skirt_villager",
+    "Top_archer",
+    "Top_build_average",
+    "Top_build_heavy",
+    "Top_build_slim",
+    "Top_build_stocky",
+    "Top_king",
+    "Top_knight",
+    "Top_mage",
+    "Top_peasant",
+    "Top_princess",
+    "Top_smith",
+    "Top_villager"
+   ]
+  }
+ }
+}
