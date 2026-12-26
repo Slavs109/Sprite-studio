@@ -1,0 +1,73 @@
+{
+  "cores": 2,
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "engine": "4.5.1-stable (official)",
+  "mode": "headless_cpu",
+  "note": "Cloud container, not an Android device. No phone performance is implied.",
+  "results": [
+    {
+      "animate_ms_per_frame": 1.14,
+      "citizens": 25,
+      "cpu_frame_ms": 6.9,
+      "distance_throttle": false,
+      "spawn_ms": 316,
+      "static_memory_mb": 112.4
+    },
+    {
+      "animate_ms_per_frame": 4.43,
+      "citizens": 100,
+      "cpu_frame_ms": 6.84,
+      "distance_throttle": false,
+      "spawn_ms": 341,
+      "static_memory_mb": 52.6
+    },
+    {
+      "animate_ms_per_frame": 15.1,
+      "citizens": 250,
+      "cpu_frame_ms": 19.08,
+      "distance_throttle": false,
+      "spawn_ms": 769,
+      "static_memory_mb": 111.2
+    },
+    {
+      "animate_ms_per_frame": 31.51,
+      "citizens": 500,
+      "cpu_frame_ms": 42.23,
+      "distance_throttle": false,
+      "spawn_ms": 1486,
+      "static_memory_mb": 213.1
+    },
+    {
+      "animate_ms_per_frame": 0.23,
+      "citizens": 25,
+      "cpu_frame_ms": 6.9,
+      "distance_throttle": true,
+      "spawn_ms": 117,
+      "static_memory_mb": 24.3
+    },
+    {
+      "animate_ms_per_frame": 1.02,
+      "citizens": 100,
+      "cpu_frame_ms": 6.9,
+      "distance_throttle": true,
+      "spawn_ms": 340,
+      "static_memory_mb": 61.5
+    },
+    {
+      "animate_ms_per_frame": 2.41,
+      "citizens": 250,
+      "cpu_frame_ms": 6.9,
+      "distance_throttle": true,
+      "spawn_ms": 767,
+      "static_memory_mb": 106.2
+    },
+    {
+      "animate_ms_per_frame": 4.64,
+      "citizens": 500,
+      "cpu_frame_ms": 7.98,
+      "distance_throttle": true,
+      "spawn_ms": 1497,
+      "static_memory_mb": 183.6
+    }
+  ]
+}

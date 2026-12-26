@@ -32,3 +32,7 @@ Decisions:
 - Retargeted the existing citizen 40-joint hierarchy and all 38 authored human animations directly from the shared `skeletons.json` and `clips.json`. Three socket joints and role-specific work/talk/cheer aliases result in 43 joints and 41 clips per model. Source duration and gameplay event/gear metadata are retained. No changes to the existing 2D sprite assets.
 - Local verification: Blender 4.3.2 exports; all 16 desktop/regression tests passed, 45 GLBs validated for geometry/weights/joint hierarchy/durations and aliases, 1,845 actual animation clips imported and exercised in Godot 4.8 headless, checksum list verified. Three Blender renders visually reviewed for the atlas, turnaround and motion. Approx. 94 MB standalone GLB total, 4,768–7,276 triangles per model.
 - Limitations: baked motion retargeting is not the original 2D live terrain/target IK solver. Dynamic tool switching, precise two-handed grips, mobile profiling and integration into Tiny Kingdom are not yet done. No APK claimed for this asset-only update.
+
+## Citizen library (2026-12-26, branch character-library)
+
+Second, fuller 3D set in `3D/` and `2D/`, closer to the reference atlas: 36 citizens, 185 clips, Godot runtime. `assets/3d` is untouched. Checks and limits: `3D/documentation/VALIDATION.md`. Next: owner review of the look, then choose which of the two 3D sets to keep; phone test; Tiny Kingdom integration.

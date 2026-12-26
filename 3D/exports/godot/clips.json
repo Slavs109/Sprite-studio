@@ -1,0 +1,2355 @@
+{
+ "walk_fwd": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "walk_fwd_left": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "walk_left": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.686
+ },
+ "walk_back_left": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "walk_back": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "walk_back_right": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "walk_right": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.686
+ },
+ "walk_fwd_right": {
+  "category": "locomotion",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.814
+ },
+ "jog_fwd": {
+  "category": "locomotion",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.091
+ },
+ "jog_left": {
+  "category": "locomotion",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.091
+ },
+ "jog_back": {
+  "category": "locomotion",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.091
+ },
+ "jog_right": {
+  "category": "locomotion",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.091
+ },
+ "run_fwd": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.533
+ },
+ "run_left": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.533
+ },
+ "run_back": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.533
+ },
+ "run_right": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.533
+ },
+ "sprint": {
+  "category": "locomotion",
+  "frames": 14,
+  "fps": 30,
+  "seconds": 0.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 2.486
+ },
+ "sneak_walk": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.48
+ },
+ "crouch_walk": {
+  "category": "locomotion",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.488
+ },
+ "walk_uphill": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.68
+ },
+ "walk_downhill": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.64
+ },
+ "walk_tired": {
+  "category": "locomotion",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.371
+ },
+ "walk_happy": {
+  "category": "locomotion",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.1
+ },
+ "walk_proud": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.8
+ },
+ "walk_sad": {
+  "category": "locomotion",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.3
+ },
+ "walk_elder": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.33
+ },
+ "walk_child_skip": {
+  "category": "locomotion",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 1.08
+ },
+ "walk_injured": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.54
+ },
+ "patrol_walk": {
+  "category": "professions",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.635
+ },
+ "carry_light_walk": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.72
+ },
+ "carry_heavy_walk": {
+  "category": "locomotion",
+  "frames": 38,
+  "fps": 30,
+  "seconds": 1.267,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.379
+ },
+ "carry_shoulder_walk": {
+  "category": "locomotion",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "plank"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.6
+ },
+ "carry_person_walk": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.39
+ },
+ "carry_basket_walk": {
+  "category": "farming",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.68
+ },
+ "torch_walk": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "torch"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.76
+ },
+ "push_wheelbarrow": {
+  "category": "farming",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.533
+ },
+ "idle": {
+  "category": "locomotion",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_look_around": {
+  "category": "locomotion",
+  "frames": 150,
+  "fps": 30,
+  "seconds": 5.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_shift_weight": {
+  "category": "locomotion",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_stretch": {
+  "category": "locomotion",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_scratch_head": {
+  "category": "locomotion",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_arms_crossed": {
+  "category": "locomotion",
+  "frames": 110,
+  "fps": 30,
+  "seconds": 3.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_hands_hips": {
+  "category": "locomotion",
+  "frames": 110,
+  "fps": 30,
+  "seconds": 3.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "idle_tap_foot": {
+  "category": "locomotion",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "turn_left_90": {
+  "category": "locomotion",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "turn_right_90": {
+  "category": "locomotion",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "turn_180": {
+  "category": "locomotion",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "start_walk": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "stop_walk": {
+  "category": "locomotion",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "crouch_idle": {
+  "category": "locomotion",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sneak_idle": {
+  "category": "locomotion",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "crawl_fwd": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.25
+ },
+ "crawl_idle": {
+  "category": "locomotion",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "jump_start": {
+  "category": "locomotion",
+  "frames": 12,
+  "fps": 30,
+  "seconds": 0.4,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "falling": {
+  "category": "locomotion",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "jump_land": {
+  "category": "locomotion",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "land_hard": {
+  "category": "locomotion",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "jump_full": {
+  "category": "locomotion",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "hop_forward": {
+  "category": "locomotion",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "climb_up": {
+  "category": "locomotion",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "climb_down": {
+  "category": "locomotion",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "swim_fwd": {
+  "category": "locomotion",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.4
+ },
+ "tread_water": {
+  "category": "locomotion",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sit_down": {
+  "category": "daily_life",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sit_idle": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "stand_up": {
+  "category": "daily_life",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sleep": {
+  "category": "daily_life",
+  "frames": 150,
+  "fps": 30,
+  "seconds": 5.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "wake_up": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "eat": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "bread"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "drink": {
+  "category": "daily_life",
+  "frames": 75,
+  "fps": 30,
+  "seconds": 2.5,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "mug"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_calm": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_excited": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_explain": {
+  "category": "daily_life",
+  "frames": 96,
+  "fps": 30,
+  "seconds": 3.2,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "listen_nod": {
+  "category": "daily_life",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "read": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "book"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "write": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "quill",
+   "scroll"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sweep": {
+  "category": "daily_life",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "broom"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "scrub": {
+  "category": "daily_life",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shop_browse": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "thinking",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "trade_offer": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "coin_pouch"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "trade_receive": {
+  "category": "daily_life",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "open_door": {
+  "category": "daily_life",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pick_up": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "put_down": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pet_animal": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dance_jig": {
+  "category": "daily_life",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "laughing",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dance_spin": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "celebrate_jump": {
+  "category": "daily_life",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "rest_lean": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "nod_yes": {
+  "category": "daily_life",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shake_no": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_greet": {
+  "category": "daily_life",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "point": {
+  "category": "daily_life",
+  "frames": 50,
+  "fps": 30,
+  "seconds": 1.667,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "wave": {
+  "category": "daily_life",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "waving",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shrug": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "clap": {
+  "category": "daily_life",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "beckon": {
+  "category": "daily_life",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "till_hoe": {
+  "category": "farming",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hoe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dig_shovel": {
+  "category": "farming",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "shovel"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "plant_seeds": {
+  "category": "farming",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "herbs"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "water_crops": {
+  "category": "farming",
+  "frames": 75,
+  "fps": 30,
+  "seconds": 2.5,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "watering_can"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "harvest_scythe": {
+  "category": "farming",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scythe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "harvest_pick": {
+  "category": "farming",
+  "frames": 50,
+  "fps": 30,
+  "seconds": 1.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pull_weeds": {
+  "category": "farming",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "feed_animals": {
+  "category": "farming",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "bucket"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "milk_cow": {
+  "category": "farming",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "bucket"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "collect_eggs": {
+  "category": "farming",
+  "frames": 72,
+  "fps": 30,
+  "seconds": 2.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cut_grass": {
+  "category": "farming",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scythe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pitch_hay": {
+  "category": "farming",
+  "frames": 46,
+  "fps": 30,
+  "seconds": 1.533,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "pitchfork"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "mine_overhead": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "pickaxe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "mine_low": {
+  "category": "professions",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "pickaxe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "chop_tree": {
+  "category": "professions",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "split_log": {
+  "category": "professions",
+  "frames": 46,
+  "fps": 30,
+  "seconds": 1.533,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "saw_wood": {
+  "category": "professions",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "saw"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hammer_bench": {
+  "category": "professions",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "forge_hammer": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "sledge"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "forge_bellows": {
+  "category": "professions",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cook_stir": {
+  "category": "professions",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "ladle"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cook_flip": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "pan"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_cast": {
+  "category": "professions",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_wait": {
+  "category": "professions",
+  "frames": 110,
+  "fps": 30,
+  "seconds": 3.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_reel": {
+  "category": "professions",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sew": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "needle"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cut_cloth": {
+  "category": "professions",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scissors"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "build_wall": {
+  "category": "professions",
+  "frames": 58,
+  "fps": 30,
+  "seconds": 1.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "nail_high": {
+  "category": "professions",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "repair_kneel": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "brew_potion": {
+  "category": "professions",
+  "frames": 64,
+  "fps": 30,
+  "seconds": 2.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "thinking",
+  "items": [
+   "flask"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "inspect_flask": {
+  "category": "professions",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [
+   "flask"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cast_spell_circle": {
+  "category": "professions",
+  "frames": 72,
+  "fps": 30,
+  "seconds": 2.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "play_lute": {
+  "category": "professions",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "lute"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "lute_sing": {
+  "category": "professions",
+  "frames": 96,
+  "fps": 30,
+  "seconds": 3.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [
+   "lute"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "heal_patient": {
+  "category": "professions",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bandage": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "bandage"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "guard_stand": {
+  "category": "professions",
+  "frames": 140,
+  "fps": 30,
+  "seconds": 4.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "serve_mug": {
+  "category": "professions",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "mug"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "read_scroll": {
+  "category": "professions",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "scroll"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "rope_coil": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "rope"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "present_scepter": {
+  "category": "professions",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scepter"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "combat_idle": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "punch_left": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "punch_right": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "kick_front": {
+  "category": "combat",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_slash": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_backhand": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_thrust": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "axe_swing": {
+  "category": "combat",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "axe_overhead": {
+  "category": "combat",
+  "frames": 38,
+  "fps": 30,
+  "seconds": 1.267,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hammer_slam": {
+  "category": "combat",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sledge"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "spear_thrust": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "spear_sweep": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_draw": {
+  "category": "combat",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "bow",
+   "arrow"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_release": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "bow"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "magic_bolt": {
+  "category": "combat",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "magic_area": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "block_shield": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "shield",
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "block_weapon": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dodge_left": {
+  "category": "combat",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "dodge_right": {
+  "category": "combat",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "dodge_back": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "parry": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_front": {
+  "category": "combat",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_back": {
+  "category": "combat",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_heavy": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "stagger": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "knockout": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "knocked_idle": {
+  "category": "combat",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "get_up": {
+  "category": "combat",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "victory_fist": {
+  "category": "combat",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "victory_weapon": {
+  "category": "combat",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "laughing",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_neutral": {
+  "category": "emotions",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_happy": {
+  "category": "emotions",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_excited": {
+  "category": "emotions",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_sad": {
+  "category": "emotions",
+  "frames": 110,
+  "fps": 30,
+  "seconds": 3.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_angry": {
+  "category": "emotions",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_afraid": {
+  "category": "emotions",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "afraid",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_surprised": {
+  "category": "emotions",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_confused": {
+  "category": "emotions",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_thinking": {
+  "category": "emotions",
+  "frames": 130,
+  "fps": 30,
+  "seconds": 4.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "thinking",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_embarrassed": {
+  "category": "emotions",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "embarrassed",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_tired": {
+  "category": "emotions",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_laughing": {
+  "category": "emotions",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "laughing",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_crying": {
+  "category": "emotions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "crying",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_winking": {
+  "category": "emotions",
+  "frames": 50,
+  "fps": 30,
+  "seconds": 1.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "winking",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "emo_sleepy_standing": {
+  "category": "emotions",
+  "frames": 130,
+  "fps": 30,
+  "seconds": 4.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ }
+}

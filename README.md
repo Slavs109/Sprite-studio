@@ -20,3 +20,7 @@ The people and animals of `assets/medieval-paper-craft` as separate transparent 
 ## 3D citizen library
 
 [45 modular skinned chibi models](assets/3d/README.md) with original editable Blender sources, 20 profession outfits, royalty and age/body presets, faction colors, expressions and 38 shared citizen clips (plus three aliases) per character. Browse the [rendered atlas](assets/3d/references/citizen_atlas_preview.png). The original 2D library is unchanged.
+
+## Citizen library
+
+`3D/` holds animated chibi citizens with a Godot runtime, `2D/` sprites rendered from them. Start at [3D/documentation](3D/documentation/README.md).

@@ -1,0 +1,423 @@
+{
+ "sit_down": {
+  "category": "daily_life",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sit_idle": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "stand_up": {
+  "category": "daily_life",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sleep": {
+  "category": "daily_life",
+  "frames": 150,
+  "fps": 30,
+  "seconds": 5.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "wake_up": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "eat": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "bread"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "drink": {
+  "category": "daily_life",
+  "frames": 75,
+  "fps": 30,
+  "seconds": 2.5,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "mug"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_calm": {
+  "category": "daily_life",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_excited": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "talk_explain": {
+  "category": "daily_life",
+  "frames": 96,
+  "fps": 30,
+  "seconds": 3.2,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "listen_nod": {
+  "category": "daily_life",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "read": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "book"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "write": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "quill",
+   "scroll"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sweep": {
+  "category": "daily_life",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "broom"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "scrub": {
+  "category": "daily_life",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shop_browse": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "thinking",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "trade_offer": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "coin_pouch"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "trade_receive": {
+  "category": "daily_life",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "open_door": {
+  "category": "daily_life",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pick_up": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "put_down": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pet_animal": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dance_jig": {
+  "category": "daily_life",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "laughing",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dance_spin": {
+  "category": "daily_life",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "celebrate_jump": {
+  "category": "daily_life",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "rest_lean": {
+  "category": "daily_life",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "nod_yes": {
+  "category": "daily_life",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shake_no": {
+  "category": "daily_life",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_greet": {
+  "category": "daily_life",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "point": {
+  "category": "daily_life",
+  "frames": 50,
+  "fps": 30,
+  "seconds": 1.667,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "wave": {
+  "category": "daily_life",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "waving",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "shrug": {
+  "category": "daily_life",
+  "frames": 45,
+  "fps": 30,
+  "seconds": 1.5,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "clap": {
+  "category": "daily_life",
+  "frames": 18,
+  "fps": 30,
+  "seconds": 0.6,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "beckon": {
+  "category": "daily_life",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ }
+}

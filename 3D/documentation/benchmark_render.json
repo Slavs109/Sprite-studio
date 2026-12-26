@@ -1,0 +1,45 @@
+{
+  "cores": 2,
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "engine": "4.5.1-stable (official)",
+  "mode": "software_render_counts",
+  "note": "Cloud container, not an Android device. No phone performance is implied.",
+  "results": [
+    {
+      "citizens": 25,
+      "distance_throttle": false,
+      "draw_calls": 275.0,
+      "primitives": 89291.0,
+      "spawn_ms": 431,
+      "static_memory_mb": 24.6,
+      "video_memory_mb": 90.9
+    },
+    {
+      "citizens": 100,
+      "distance_throttle": false,
+      "draw_calls": 1125.0,
+      "primitives": 376454.0,
+      "spawn_ms": 737,
+      "static_memory_mb": 41.8,
+      "video_memory_mb": 138.9
+    },
+    {
+      "citizens": 25,
+      "distance_throttle": true,
+      "draw_calls": 127.0,
+      "primitives": 36527.0,
+      "spawn_ms": 231,
+      "static_memory_mb": 8.3,
+      "video_memory_mb": 100.9
+    },
+    {
+      "citizens": 100,
+      "distance_throttle": true,
+      "draw_calls": 561.0,
+      "primitives": 187295.0,
+      "spawn_ms": 736,
+      "static_memory_mb": 33.2,
+      "video_memory_mb": 163.0
+    }
+  ]
+}

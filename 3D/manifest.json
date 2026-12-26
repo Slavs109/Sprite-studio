@@ -1,0 +1,2737 @@
+{
+ "skeleton": {
+  "bones": {
+   "root": null,
+   "pelvis": "root",
+   "spine_01": "pelvis",
+   "spine_02": "spine_01",
+   "chest": "spine_02",
+   "upper_chest": "chest",
+   "neck": "upper_chest",
+   "head": "neck",
+   "jaw": "head",
+   "eye.L": "head",
+   "eye.R": "head",
+   "hair_back": "head",
+   "hat": "head",
+   "cape_01": "upper_chest",
+   "cape_02": "cape_01",
+   "skirt_front": "pelvis",
+   "skirt_back": "pelvis",
+   "clavicle.L": "upper_chest",
+   "upper_arm.L": "clavicle.L",
+   "upper_arm_twist.L": "upper_arm.L",
+   "forearm.L": "upper_arm.L",
+   "forearm_twist.L": "forearm.L",
+   "hand.L": "forearm.L",
+   "thumb_01.L": "hand.L",
+   "thumb_02.L": "thumb_01.L",
+   "fingers_01.L": "hand.L",
+   "fingers_02.L": "fingers_01.L",
+   "thigh.L": "pelvis",
+   "thigh_twist.L": "thigh.L",
+   "shin.L": "thigh.L",
+   "shin_twist.L": "shin.L",
+   "foot.L": "shin.L",
+   "toe.L": "foot.L",
+   "socket_hand.L": "hand.L",
+   "socket_hip.L": "pelvis",
+   "socket_shoulder.L": "upper_chest",
+   "clavicle.R": "upper_chest",
+   "upper_arm.R": "clavicle.R",
+   "upper_arm_twist.R": "upper_arm.R",
+   "forearm.R": "upper_arm.R",
+   "forearm_twist.R": "forearm.R",
+   "hand.R": "forearm.R",
+   "thumb_01.R": "hand.R",
+   "thumb_02.R": "thumb_01.R",
+   "fingers_01.R": "hand.R",
+   "fingers_02.R": "fingers_01.R",
+   "thigh.R": "pelvis",
+   "thigh_twist.R": "thigh.R",
+   "shin.R": "thigh.R",
+   "shin_twist.R": "shin.R",
+   "foot.R": "shin.R",
+   "toe.R": "foot.R",
+   "socket_hand.R": "hand.R",
+   "socket_hip.R": "pelvis",
+   "socket_shoulder.R": "upper_chest",
+   "socket_head": "head",
+   "socket_back": "upper_chest",
+   "socket_chest": "upper_chest",
+   "socket_waist": "pelvis"
+  },
+  "deform_bones": 49,
+  "sockets": 10
+ },
+ "characters": {
+  "base_peasant": {
+   "file": "exports/glb/professions/base_peasant.glb",
+   "triangles": 14215,
+   "triangles_with_items": 14215,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_messy_brown",
+    "Top_tunic_cream_leather",
+    "Legs_trousers_navy",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "sweep",
+    "carry_light_walk"
+   ],
+   "lod1_triangles": 4993,
+   "lod2_triangles": 1585
+  },
+  "base_villager": {
+   "file": "exports/glb/professions/base_villager.glb",
+   "triangles": 15387,
+   "triangles_with_items": 15387,
+   "modules": [
+    "Head_skin",
+    "Face_skin_red_f",
+    "Hair_long_red_hat",
+    "Hat_kerchief",
+    "Top_tunic_linen_leather",
+    "Apron_linen_0",
+    "Legs_trousers_leather",
+    "Skirt_long_leather_",
+    "Boots_boots_dleather"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "hammer_bench"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1579
+  },
+  "base_elder": {
+   "file": "exports/glb/professions/base_elder.glb",
+   "triangles": 17302,
+   "triangles_with_items": 17302,
+   "modules": [
+    "Head_skin",
+    "Face_skin_stone",
+    "Hair_short_grey",
+    "Beard_elder_grey",
+    "Hat_goggles",
+    "Top_sailor_blue_leather",
+    "Apron_leather_0",
+    "Legs_trousers_navy",
+    "Boots_boots_dleather"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {
+    "stocky": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "hammer_bench"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1577
+  },
+  "base_knight": {
+   "file": "exports/glb/professions/base_knight.glb",
+   "triangles": 18352,
+   "triangles_with_items": 18744,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_knight",
+    "Top_armor_steel_",
+    "Legs_greaves_dsteel",
+    "Boots_sabatons_steel",
+    "Cape_cape_red_"
+   ],
+   "items": {
+    "right": null,
+    "left": "shield"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "sword_slash",
+    "block_shield"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1574
+  },
+  "base_mage": {
+   "file": "exports/glb/professions/base_mage.glb",
+   "triangles": 13674,
+   "triangles_with_items": 14168,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown_f",
+    "Hair_long_dbrown_hat",
+    "Hat_wizard",
+    "Top_robe_purple_",
+    "Legs_trousers_purple",
+    "Skirt_long_purple_gold",
+    "Boots_boots_leather",
+    "Cape_cape_purple_"
+   ],
+   "items": {
+    "right": "staff",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "cast_spell_circle",
+    "magic_area"
+   ],
+   "lod1_triangles": 4992,
+   "lod2_triangles": 1582
+  },
+  "base_archer": {
+   "file": "exports/glb/professions/base_archer.glb",
+   "triangles": 14971,
+   "triangles_with_items": 14971,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_hood",
+    "Top_tunic_green_dgreen",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather",
+    "Acc_quiver"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "bow_draw",
+    "bow_release"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1582
+  },
+  "base_king": {
+   "file": "exports/glb/professions/base_king.glb",
+   "triangles": 19992,
+   "triangles_with_items": 19992,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown",
+    "Hair_short_dbrown",
+    "Beard_full_dbrown",
+    "Hat_crown",
+    "Top_royal_red_",
+    "Legs_trousers_dleather",
+    "Skirt_coat_red_linen",
+    "Boots_boots_leather",
+    "Cape_cape_red_linen"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {
+    "stocky": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "present_scepter",
+    "wave"
+   ],
+   "lod1_triangles": 4996,
+   "lod2_triangles": 1558
+  },
+  "base_princess": {
+   "file": "exports/glb/professions/base_princess.glb",
+   "triangles": 14588,
+   "triangles_with_items": 14588,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_long_brown",
+    "Hat_tiara",
+    "Top_dress_pink_",
+    "Legs_trousers_pink",
+    "Skirt_gown_pink_gold",
+    "Boots_boots_pink",
+    "Acc_necklace"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "wave",
+    "bow_greet"
+   ],
+   "lod1_triangles": 4987,
+   "lod2_triangles": 1573
+  },
+  "peasant": {
+   "file": "exports/glb/professions/peasant.glb",
+   "triangles": 14215,
+   "triangles_with_items": 14215,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_messy_brown",
+    "Top_tunic_cream_leather",
+    "Legs_trousers_navy",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "sweep",
+    "carry_light_walk"
+   ],
+   "lod1_triangles": 4993,
+   "lod2_triangles": 1585
+  },
+  "farmer": {
+   "file": "exports/glb/professions/farmer.glb",
+   "triangles": 13379,
+   "triangles_with_items": 13892,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_straw",
+    "Top_tunic_cream_leather",
+    "Legs_patched_leather",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "pitchfork",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "till_hoe",
+    "pitch_hay"
+   ],
+   "lod1_triangles": 4988,
+   "lod2_triangles": 1584
+  },
+  "rancher": {
+   "file": "exports/glb/professions/rancher.glb",
+   "triangles": 13043,
+   "triangles_with_items": 13907,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_cowboy",
+    "Top_tunic_cream_leather",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "rope",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "feed_animals",
+    "rope_coil"
+   ],
+   "lod1_triangles": 4993,
+   "lod2_triangles": 1583
+  },
+  "fisher": {
+   "file": "exports/glb/professions/fisher.glb",
+   "triangles": 13397,
+   "triangles_with_items": 13791,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_cap",
+    "Top_sailor_blue_leather",
+    "Legs_trousers_navy",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "fishing_rod",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "fish_cast",
+    "fish_reel"
+   ],
+   "lod1_triangles": 4986,
+   "lod2_triangles": 1580
+  },
+  "miner": {
+   "file": "exports/glb/professions/miner.glb",
+   "triangles": 14090,
+   "triangles_with_items": 14332,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_miner",
+    "Top_tunic_cream_leather",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather",
+    "Acc_pouches"
+   ],
+   "items": {
+    "right": "pickaxe",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "mine_overhead",
+    "mine_low"
+   ],
+   "lod1_triangles": 4990,
+   "lod2_triangles": 1584
+  },
+  "lumberjack": {
+   "file": "exports/glb/professions/lumberjack.glb",
+   "triangles": 15282,
+   "triangles_with_items": 15502,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown",
+    "Hair_under_dbrown_hat",
+    "Beard_short_dbrown",
+    "Hat_beanie",
+    "Top_lumber_red_",
+    "Legs_trousers_navy",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "axe",
+    "left": null
+   },
+   "morphs": {
+    "stocky": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "chop_tree",
+    "split_log"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1584
+  },
+  "builder": {
+   "file": "exports/glb/professions/builder.glb",
+   "triangles": 13606,
+   "triangles_with_items": 13810,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_hardhat",
+    "Top_tunic_blue_leather",
+    "Legs_trousers_navy",
+    "Boots_boots_leather",
+    "Acc_pouches"
+   ],
+   "items": {
+    "right": "hammer",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "build_wall",
+    "nail_high"
+   ],
+   "lod1_triangles": 4988,
+   "lod2_triangles": 1580
+  },
+  "blacksmith": {
+   "file": "exports/glb/professions/blacksmith.glb",
+   "triangles": 15458,
+   "triangles_with_items": 15662,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown",
+    "Hair_short_dbrown",
+    "Beard_full_dbrown",
+    "Top_smith_navy_",
+    "Apron_leather_1",
+    "Legs_trousers_black",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "sledge",
+    "left": null
+   },
+   "morphs": {
+    "stocky": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "forge_hammer",
+    "forge_bellows"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1582
+  },
+  "carpenter": {
+   "file": "exports/glb/professions/carpenter.glb",
+   "triangles": 13801,
+   "triangles_with_items": 14149,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_short_brown",
+    "Top_tunic_cream_",
+    "Apron_leather_1",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "saw",
+    "left": "plank"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "saw_wood",
+    "hammer_bench"
+   ],
+   "lod1_triangles": 4990,
+   "lod2_triangles": 1579
+  },
+  "tailor": {
+   "file": "exports/glb/professions/tailor.glb",
+   "triangles": 12222,
+   "triangles_with_items": 12668,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_ponytail_brown",
+    "Top_tunic_linen_leather",
+    "Legs_trousers_dleather",
+    "Skirt_long_dleather_",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "scissors",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "cut_cloth",
+    "sew"
+   ],
+   "lod1_triangles": 4994,
+   "lod2_triangles": 1585
+  },
+  "chef": {
+   "file": "exports/glb/professions/chef.glb",
+   "triangles": 14763,
+   "triangles_with_items": 15167,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_chef",
+    "Top_tunic_linen_",
+    "Apron_linen_1",
+    "Legs_trousers_navy",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "pan",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "cook_stir",
+    "cook_flip"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1578
+  },
+  "merchant": {
+   "file": "exports/glb/professions/merchant.glb",
+   "triangles": 14809,
+   "triangles_with_items": 15081,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_messy_brown",
+    "Top_tunic_cream_dleather",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather",
+    "Acc_backpack"
+   ],
+   "items": {
+    "right": null,
+    "left": "coin_pouch"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "trade_offer",
+    "trade_receive"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1584
+  },
+  "innkeeper": {
+   "file": "exports/glb/professions/innkeeper.glb",
+   "triangles": 13718,
+   "triangles_with_items": 14142,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_long_brown",
+    "Top_tunic_cream_leather",
+    "Apron_cream_0",
+    "Legs_trousers_dleather",
+    "Skirt_long_dleather_",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "mug",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "serve_mug",
+    "scrub"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1583
+  },
+  "healer": {
+   "file": "exports/glb/professions/healer.glb",
+   "triangles": 13008,
+   "triangles_with_items": 13060,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_bun_brown_hat",
+    "Hat_nurse",
+    "Top_dress_linen_",
+    "Legs_trousers_linen",
+    "Skirt_long_linen_red",
+    "Boots_boots_leather",
+    "Acc_satchel"
+   ],
+   "items": {
+    "right": "bandage",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "heal_patient",
+    "bandage"
+   ],
+   "lod1_triangles": 4990,
+   "lod2_triangles": 1582
+  },
+  "alchemist": {
+   "file": "exports/glb/professions/alchemist.glb",
+   "triangles": 13387,
+   "triangles_with_items": 13907,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_long_brown_hat",
+    "Hat_alchemist",
+    "Top_robe_dgreen_",
+    "Legs_trousers_navy",
+    "Skirt_coat_dgreen_leather",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "flask",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "brew_potion",
+    "inspect_flask"
+   ],
+   "lod1_triangles": 4992,
+   "lod2_triangles": 1582
+  },
+  "mage": {
+   "file": "exports/glb/professions/mage.glb",
+   "triangles": 13674,
+   "triangles_with_items": 14168,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown_f",
+    "Hair_long_dbrown_hat",
+    "Hat_wizard",
+    "Top_robe_purple_",
+    "Legs_trousers_purple",
+    "Skirt_long_purple_gold",
+    "Boots_boots_leather",
+    "Cape_cape_purple_"
+   ],
+   "items": {
+    "right": "staff",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "cast_spell_circle",
+    "magic_area"
+   ],
+   "lod1_triangles": 4992,
+   "lod2_triangles": 1582
+  },
+  "scholar": {
+   "file": "exports/glb/professions/scholar.glb",
+   "triangles": 15069,
+   "triangles_with_items": 15573,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_messy_brown",
+    "Hat_glasses",
+    "Top_tunic_blue_navy",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "book",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "read",
+    "write"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1579
+  },
+  "guard": {
+   "file": "exports/glb/professions/guard.glb",
+   "triangles": 15196,
+   "triangles_with_items": 15244,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_guard",
+    "Top_guard_dsteel_",
+    "Legs_greaves_dsteel",
+    "Skirt_tabard_faction_",
+    "Boots_sabatons_dsteel"
+   ],
+   "items": {
+    "right": "spear",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "guard_stand",
+    "patrol_walk"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1583
+  },
+  "knight": {
+   "file": "exports/glb/professions/knight.glb",
+   "triangles": 18352,
+   "triangles_with_items": 19104,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_knight",
+    "Top_armor_steel_",
+    "Legs_greaves_dsteel",
+    "Boots_sabatons_steel",
+    "Cape_cape_red_"
+   ],
+   "items": {
+    "right": "sword",
+    "left": "shield"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "sword_slash",
+    "block_shield"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1572
+  },
+  "archer": {
+   "file": "exports/glb/professions/archer.glb",
+   "triangles": 14971,
+   "triangles_with_items": 15193,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_under_brown_hat",
+    "Hat_hood",
+    "Top_tunic_green_dgreen",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather",
+    "Acc_quiver"
+   ],
+   "items": {
+    "right": null,
+    "left": "bow"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "bow_draw",
+    "bow_release"
+   ],
+   "lod1_triangles": 4990,
+   "lod2_triangles": 1577
+  },
+  "bard": {
+   "file": "exports/glb/professions/bard.glb",
+   "triangles": 13508,
+   "triangles_with_items": 14436,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown",
+    "Hair_long_brown_hat",
+    "Beard_goatee_brown",
+    "Hat_bard",
+    "Top_bard_plaid_",
+    "Legs_trousers_dleather",
+    "Boots_boots_leather",
+    "Cape_cape_plaid_"
+   ],
+   "items": {
+    "right": null,
+    "left": "lute"
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "play_lute",
+    "lute_sing"
+   ],
+   "lod1_triangles": 4988,
+   "lod2_triangles": 1577
+  },
+  "king": {
+   "file": "exports/glb/professions/king.glb",
+   "triangles": 19992,
+   "triangles_with_items": 20360,
+   "modules": [
+    "Head_skin",
+    "Face_skin_dbrown",
+    "Hair_short_dbrown",
+    "Beard_full_dbrown",
+    "Hat_crown",
+    "Top_royal_red_",
+    "Legs_trousers_dleather",
+    "Skirt_coat_red_linen",
+    "Boots_boots_leather",
+    "Cape_cape_red_linen"
+   ],
+   "items": {
+    "right": "scepter",
+    "left": null
+   },
+   "morphs": {
+    "stocky": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "present_scepter",
+    "wave"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1558
+  },
+  "queen": {
+   "file": "exports/glb/professions/queen.glb",
+   "triangles": 14588,
+   "triangles_with_items": 14588,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_long_brown",
+    "Hat_tiara",
+    "Top_dress_pink_",
+    "Legs_trousers_pink",
+    "Skirt_gown_pink_gold",
+    "Boots_boots_pink",
+    "Acc_necklace"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "wave",
+    "bow_greet"
+   ],
+   "lod1_triangles": 4987,
+   "lod2_triangles": 1573
+  },
+  "noble": {
+   "file": "exports/glb/professions/noble.glb",
+   "triangles": 16712,
+   "triangles_with_items": 16924,
+   "modules": [
+    "Head_skin",
+    "Face_skin_blond",
+    "Hair_curly_blond",
+    "Hat_circlet",
+    "Top_royal_blue_",
+    "Legs_trousers_navy",
+    "Skirt_coat_blue_gold",
+    "Boots_boots_leather",
+    "Acc_necklace"
+   ],
+   "items": {
+    "right": "scroll",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "bow_greet",
+    "talk_explain"
+   ],
+   "lod1_triangles": 4989,
+   "lod2_triangles": 1567
+  },
+  "undead": {
+   "file": "exports/glb/professions/undead.glb",
+   "triangles": 10118,
+   "triangles_with_items": 10118,
+   "modules": [
+    "Head_skull",
+    "Hat_darkhood",
+    "Top_robe_shadow_",
+    "Legs_trousers_black",
+    "Skirt_coat_shadow_",
+    "Boots_boots_black"
+   ],
+   "items": {
+    "right": null,
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "stagger",
+    "cast_spell_circle"
+   ],
+   "lod1_triangles": 4992,
+   "lod2_triangles": 1594
+  },
+  "shepherd": {
+   "file": "exports/glb/professions/shepherd.glb",
+   "triangles": 15992,
+   "triangles_with_items": 16486,
+   "modules": [
+    "Head_skin",
+    "Face_skin_stone",
+    "Hair_under_grey_hat",
+    "Beard_elder_grey",
+    "Hat_straw",
+    "Top_robe_dleather_",
+    "Legs_trousers_navy",
+    "Skirt_coat_dleather_",
+    "Boots_boots_leather",
+    "Acc_shoulder_fur"
+   ],
+   "items": {
+    "right": "staff",
+    "left": null
+   },
+   "morphs": {},
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "feed_animals",
+    "pet_animal"
+   ],
+   "lod1_triangles": 4991,
+   "lod2_triangles": 1578
+  },
+  "gardener": {
+   "file": "exports/glb/professions/gardener.glb",
+   "triangles": 13772,
+   "triangles_with_items": 13971,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_braids_brown_hat",
+    "Hat_straw",
+    "Top_tunic_cream_green",
+    "Legs_trousers_green",
+    "Skirt_long_green_",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "watering_can",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "water_crops",
+    "plant_seeds"
+   ],
+   "lod1_triangles": 4994,
+   "lod2_triangles": 1579
+  },
+  "baker": {
+   "file": "exports/glb/professions/baker.glb",
+   "triangles": 14434,
+   "triangles_with_items": 14686,
+   "modules": [
+    "Head_skin",
+    "Face_skin_brown_f",
+    "Hair_bun_brown_hat",
+    "Hat_kerchief",
+    "Top_tunic_linen_",
+    "Apron_linen_1",
+    "Legs_trousers_leather",
+    "Skirt_long_leather_",
+    "Boots_boots_leather"
+   ],
+   "items": {
+    "right": "bread",
+    "left": null
+   },
+   "morphs": {
+    "female": 1
+   },
+   "clips": [
+    "idle",
+    "walk_fwd",
+    "run_fwd",
+    "emo_happy",
+    "cook_stir",
+    "serve_mug"
+   ],
+   "lod1_triangles": 4986,
+   "lod2_triangles": 1577
+  }
+ },
+ "modules": {
+  "Head_skin": {
+   "slot": "head",
+   "triangles": 1672
+  },
+  "Face_skin_brown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Hair_messy_brown": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Top_tunic_cream_leather": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Legs_trousers_navy": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Boots_boots_leather": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Hair_under_brown_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hat_straw": {
+   "slot": "hat",
+   "triangles": 436
+  },
+  "Legs_patched_leather": {
+   "slot": "legs",
+   "triangles": 904
+  },
+  "Hat_cowboy": {
+   "slot": "hat",
+   "triangles": 436
+  },
+  "Legs_trousers_dleather": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Hat_cap": {
+   "slot": "hat",
+   "triangles": 766
+  },
+  "Top_sailor_blue_leather": {
+   "slot": "top",
+   "triangles": 4258
+  },
+  "Hat_miner": {
+   "slot": "hat",
+   "triangles": 1147
+  },
+  "Acc_pouches": {
+   "slot": "accessory",
+   "triangles": 336
+  },
+  "Face_skin_dbrown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Hair_under_dbrown_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Beard_short_dbrown": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Hat_beanie": {
+   "slot": "hat",
+   "triangles": 1770
+  },
+  "Top_lumber_red_": {
+   "slot": "top",
+   "triangles": 3704
+  },
+  "Hat_hardhat": {
+   "slot": "hat",
+   "triangles": 663
+  },
+  "Top_tunic_blue_leather": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Hair_short_dbrown": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Beard_full_dbrown": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Top_smith_navy_": {
+   "slot": "top",
+   "triangles": 3540
+  },
+  "Apron_leather_1": {
+   "slot": "apron",
+   "triangles": 706
+  },
+  "Legs_trousers_black": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Hair_short_brown": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Top_tunic_cream_": {
+   "slot": "top",
+   "triangles": 3516
+  },
+  "Face_skin_brown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Hair_ponytail_brown": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Top_tunic_linen_leather": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Skirt_long_dleather_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Hat_chef": {
+   "slot": "hat",
+   "triangles": 2168
+  },
+  "Top_tunic_linen_": {
+   "slot": "top",
+   "triangles": 3516
+  },
+  "Apron_linen_1": {
+   "slot": "apron",
+   "triangles": 706
+  },
+  "Top_tunic_cream_dleather": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Acc_backpack": {
+   "slot": "back",
+   "triangles": 594
+  },
+  "Hair_long_brown": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Apron_cream_0": {
+   "slot": "apron",
+   "triangles": 476
+  },
+  "Hair_bun_brown_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hat_nurse": {
+   "slot": "hat",
+   "triangles": 746
+  },
+  "Top_dress_linen_": {
+   "slot": "top",
+   "triangles": 3184
+  },
+  "Legs_trousers_linen": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Skirt_long_linen_red": {
+   "slot": "skirt",
+   "triangles": 480
+  },
+  "Acc_satchel": {
+   "slot": "accessory",
+   "triangles": 439
+  },
+  "Hair_long_brown_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hat_alchemist": {
+   "slot": "hat",
+   "triangles": 865
+  },
+  "Top_robe_dgreen_": {
+   "slot": "top",
+   "triangles": 3418
+  },
+  "Skirt_coat_dgreen_leather": {
+   "slot": "skirt",
+   "triangles": 480
+  },
+  "Face_skin_dbrown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Hair_long_dbrown_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hat_wizard": {
+   "slot": "hat",
+   "triangles": 592
+  },
+  "Top_robe_purple_": {
+   "slot": "top",
+   "triangles": 3418
+  },
+  "Legs_trousers_purple": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Skirt_long_purple_gold": {
+   "slot": "skirt",
+   "triangles": 480
+  },
+  "Cape_cape_purple_": {
+   "slot": "cape",
+   "triangles": 560
+  },
+  "Hat_glasses": {
+   "slot": "hat",
+   "triangles": 854
+  },
+  "Top_tunic_blue_navy": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Hat_guard": {
+   "slot": "hat",
+   "triangles": 1335
+  },
+  "Top_guard_dsteel_": {
+   "slot": "top",
+   "triangles": 4664
+  },
+  "Legs_greaves_dsteel": {
+   "slot": "legs",
+   "triangles": 1008
+  },
+  "Skirt_tabard_faction_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Boots_sabatons_dsteel": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Hat_knight": {
+   "slot": "hat",
+   "triangles": 4431
+  },
+  "Top_armor_steel_": {
+   "slot": "top",
+   "triangles": 4548
+  },
+  "Boots_sabatons_steel": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Cape_cape_red_": {
+   "slot": "cape",
+   "triangles": 560
+  },
+  "Hat_hood": {
+   "slot": "hat",
+   "triangles": 1832
+  },
+  "Top_tunic_green_dgreen": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Acc_quiver": {
+   "slot": "back",
+   "triangles": 532
+  },
+  "Beard_goatee_brown": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Hat_bard": {
+   "slot": "hat",
+   "triangles": 659
+  },
+  "Top_bard_plaid_": {
+   "slot": "top",
+   "triangles": 3442
+  },
+  "Cape_cape_plaid_": {
+   "slot": "cape",
+   "triangles": 560
+  },
+  "Hat_crown": {
+   "slot": "hat",
+   "triangles": 1256
+  },
+  "Top_royal_red_": {
+   "slot": "top",
+   "triangles": 3844
+  },
+  "Skirt_coat_red_linen": {
+   "slot": "skirt",
+   "triangles": 480
+  },
+  "Cape_cape_red_linen": {
+   "slot": "cape",
+   "triangles": 3200
+  },
+  "Hat_tiara": {
+   "slot": "hat",
+   "triangles": 1444
+  },
+  "Top_dress_pink_": {
+   "slot": "top",
+   "triangles": 3184
+  },
+  "Legs_trousers_pink": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Skirt_gown_pink_gold": {
+   "slot": "skirt",
+   "triangles": 492
+  },
+  "Boots_boots_pink": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Acc_necklace": {
+   "slot": "accessory",
+   "triangles": 844
+  },
+  "Face_skin_blond": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Hair_curly_blond": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hat_circlet": {
+   "slot": "hat",
+   "triangles": 212
+  },
+  "Top_royal_blue_": {
+   "slot": "top",
+   "triangles": 3844
+  },
+  "Skirt_coat_blue_gold": {
+   "slot": "skirt",
+   "triangles": 480
+  },
+  "Head_skull": {
+   "slot": "head",
+   "triangles": 2460
+  },
+  "Hat_darkhood": {
+   "slot": "hat",
+   "triangles": 1832
+  },
+  "Top_robe_shadow_": {
+   "slot": "top",
+   "triangles": 3418
+  },
+  "Skirt_coat_shadow_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Boots_boots_black": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Face_skin_stone": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Hair_under_grey_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Beard_elder_grey": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Top_robe_dleather_": {
+   "slot": "top",
+   "triangles": 3418
+  },
+  "Skirt_coat_dleather_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Acc_shoulder_fur": {
+   "slot": "accessory",
+   "triangles": 1760
+  },
+  "Hair_braids_brown_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Top_tunic_cream_green": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Legs_trousers_green": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Skirt_long_green_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Hat_kerchief": {
+   "slot": "hat",
+   "triangles": 1669
+  },
+  "Legs_trousers_leather": {
+   "slot": "legs",
+   "triangles": 568
+  },
+  "Skirt_long_leather_": {
+   "slot": "skirt",
+   "triangles": 384
+  },
+  "Face_skin_red_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Hair_long_red_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Apron_linen_0": {
+   "slot": "apron",
+   "triangles": 476
+  },
+  "Boots_boots_dleather": {
+   "slot": "boots",
+   "triangles": 1456
+  },
+  "Hair_short_grey": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hat_goggles": {
+   "slot": "hat",
+   "triangles": 1368
+  },
+  "Apron_leather_0": {
+   "slot": "apron",
+   "triangles": 476
+  },
+  "Head_skin5": {
+   "slot": "head",
+   "triangles": 1672
+  },
+  "Head_skin2": {
+   "slot": "head",
+   "triangles": 1672
+  },
+  "Head_skin3": {
+   "slot": "head",
+   "triangles": 1672
+  },
+  "Head_skin4": {
+   "slot": "head",
+   "triangles": 1672
+  },
+  "Hair_messy_dbrown": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_black": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_auburn": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_ginger": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_blond": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_grey": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_messy_red": {
+   "slot": "hair",
+   "triangles": 4029
+  },
+  "Hair_short_black": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hair_short_auburn": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hair_short_ginger": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hair_short_blond": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hair_short_red": {
+   "slot": "hair",
+   "triangles": 3627
+  },
+  "Hair_spiky_brown": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_dbrown": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_black": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_auburn": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_ginger": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_blond": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_grey": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_spiky_red": {
+   "slot": "hair",
+   "triangles": 4565
+  },
+  "Hair_long_dbrown": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_black": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_auburn": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_ginger": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_blond": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_grey": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_red": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_braids_brown": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_dbrown": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_black": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_auburn": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_ginger": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_blond": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_grey": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_red": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_ponytail_dbrown": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_black": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_auburn": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_ginger": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_blond": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_grey": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_red": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_bun_brown": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_dbrown": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_black": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_auburn": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_ginger": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_blond": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_grey": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_red": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_curly_brown": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_dbrown": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_black": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_auburn": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_ginger": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_grey": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_curly_red": {
+   "slot": "hair",
+   "triangles": 5380
+  },
+  "Hair_fringe_only_brown": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_dbrown": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_black": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_auburn": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_ginger": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_blond": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_grey": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_fringe_only_red": {
+   "slot": "hair",
+   "triangles": 196
+  },
+  "Hair_under_brown": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_dbrown": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_black": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_auburn": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_ginger": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_blond": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_grey": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_red": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_black_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_auburn_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_ginger_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_blond_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_under_red_hat": {
+   "slot": "hair",
+   "triangles": 2421
+  },
+  "Hair_long_black_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_auburn_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_ginger_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_blond_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_long_grey_hat": {
+   "slot": "hair",
+   "triangles": 2586
+  },
+  "Hair_braids_dbrown_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_black_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_auburn_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_ginger_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_blond_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_grey_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_braids_red_hat": {
+   "slot": "hair",
+   "triangles": 2680
+  },
+  "Hair_ponytail_brown_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_dbrown_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_black_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_auburn_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_ginger_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_blond_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_grey_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_ponytail_red_hat": {
+   "slot": "hair",
+   "triangles": 1566
+  },
+  "Hair_bun_dbrown_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_black_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_auburn_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_ginger_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_blond_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_grey_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Hair_bun_red_hat": {
+   "slot": "hair",
+   "triangles": 2121
+  },
+  "Beard_short_brown": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Beard_short_black": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Beard_short_grey": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Beard_short_blond": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Beard_short_ginger": {
+   "slot": "beard",
+   "triangles": 1435
+  },
+  "Beard_full_brown": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Beard_full_black": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Beard_full_grey": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Beard_full_blond": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Beard_full_ginger": {
+   "slot": "beard",
+   "triangles": 1633
+  },
+  "Beard_elder_brown": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Beard_elder_dbrown": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Beard_elder_black": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Beard_elder_blond": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Beard_elder_ginger": {
+   "slot": "beard",
+   "triangles": 1621
+  },
+  "Beard_mustache_brown": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_mustache_dbrown": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_mustache_black": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_mustache_grey": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_mustache_blond": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_mustache_ginger": {
+   "slot": "beard",
+   "triangles": 206
+  },
+  "Beard_goatee_dbrown": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Beard_goatee_black": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Beard_goatee_grey": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Beard_goatee_blond": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Beard_goatee_ginger": {
+   "slot": "beard",
+   "triangles": 309
+  },
+  "Face_skin_black": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin_black_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin_auburn": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin_auburn_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin_ginger": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin_ginger_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin_blond_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin_stone_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin_red": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_brown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_brown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_dbrown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_dbrown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_black": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_black_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_auburn": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_auburn_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_ginger": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_ginger_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_blond": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_blond_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_stone": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_stone_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin5_red": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin5_red_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_brown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_brown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_dbrown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_dbrown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_black": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_black_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_auburn": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_auburn_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_ginger": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_ginger_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_blond": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_blond_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_stone": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_stone_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin2_red": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin2_red_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_brown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_brown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_dbrown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_dbrown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_black": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_black_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_auburn": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_auburn_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_ginger": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_ginger_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_blond": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_blond_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_stone": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_stone_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin3_red": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin3_red_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_brown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_brown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_dbrown": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_dbrown_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_black": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_black_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_auburn": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_auburn_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_ginger": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_ginger_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_blond": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_blond_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_stone": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_stone_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Face_skin4_red": {
+   "slot": "face",
+   "triangles": 2256
+  },
+  "Face_skin4_red_f": {
+   "slot": "face",
+   "triangles": 2342
+  },
+  "Cape_cape_faction_": {
+   "slot": "cape",
+   "triangles": 560
+  },
+  "Cape_cape_green_": {
+   "slot": "cape",
+   "triangles": 560
+  },
+  "Acc_basket": {
+   "slot": "back",
+   "triangles": 680
+  },
+  "Acc_scarf": {
+   "slot": "accessory",
+   "triangles": 151
+  },
+  "Top_tunic_faction_leather": {
+   "slot": "top",
+   "triangles": 4234
+  },
+  "Legs_trousers_faction": {
+   "slot": "legs",
+   "triangles": 568
+  }
+ },
+ "items": {
+  "hammer": {
+   "file": "exports/glb/items/hammer.glb",
+   "triangles": 204,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "sledge": {
+   "file": "exports/glb/items/sledge.glb",
+   "triangles": 204,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "axe": {
+   "file": "exports/glb/items/axe.glb",
+   "triangles": 220,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "pickaxe": {
+   "file": "exports/glb/items/pickaxe.glb",
+   "triangles": 242,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "pitchfork": {
+   "file": "exports/glb/items/pitchfork.glb",
+   "triangles": 513,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "hoe": {
+   "file": "exports/glb/items/hoe.glb",
+   "triangles": 204,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "shovel": {
+   "file": "exports/glb/items/shovel.glb",
+   "triangles": 372,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "scythe": {
+   "file": "exports/glb/items/scythe.glb",
+   "triangles": 139,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "broom": {
+   "file": "exports/glb/items/broom.glb",
+   "triangles": 963,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "saw": {
+   "file": "exports/glb/items/saw.glb",
+   "triangles": 180,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "sword": {
+   "file": "exports/glb/items/sword.glb",
+   "triangles": 360,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "spear": {
+   "file": "exports/glb/items/spear.glb",
+   "triangles": 48,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "shield": {
+   "file": "exports/glb/items/shield.glb",
+   "triangles": 392,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "staff": {
+   "file": "exports/glb/items/staff.glb",
+   "triangles": 494,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "wand": {
+   "file": "exports/glb/items/wand.glb",
+   "triangles": 176,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "scepter": {
+   "file": "exports/glb/items/scepter.glb",
+   "triangles": 368,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "bow": {
+   "file": "exports/glb/items/bow.glb",
+   "triangles": 222,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "arrow": {
+   "file": "exports/glb/items/arrow.glb",
+   "triangles": 44,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "fishing_rod": {
+   "file": "exports/glb/items/fishing_rod.glb",
+   "triangles": 394,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "pan": {
+   "file": "exports/glb/items/pan.glb",
+   "triangles": 404,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "ladle": {
+   "file": "exports/glb/items/ladle.glb",
+   "triangles": 204,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "mug": {
+   "file": "exports/glb/items/mug.glb",
+   "triangles": 424,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "flask": {
+   "file": "exports/glb/items/flask.glb",
+   "triangles": 520,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "book": {
+   "file": "exports/glb/items/book.glb",
+   "triangles": 504,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "scroll": {
+   "file": "exports/glb/items/scroll.glb",
+   "triangles": 212,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "quill": {
+   "file": "exports/glb/items/quill.glb",
+   "triangles": 103,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "lute": {
+   "file": "exports/glb/items/lute.glb",
+   "triangles": 928,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "scissors": {
+   "file": "exports/glb/items/scissors.glb",
+   "triangles": 446,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "needle": {
+   "file": "exports/glb/items/needle.glb",
+   "triangles": 36,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "plank": {
+   "file": "exports/glb/items/plank.glb",
+   "triangles": 168,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "rope": {
+   "file": "exports/glb/items/rope.glb",
+   "triangles": 864,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "basket_hand": {
+   "file": "exports/glb/items/basket_hand.glb",
+   "triangles": 762,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "bucket": {
+   "file": "exports/glb/items/bucket.glb",
+   "triangles": 358,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "watering_can": {
+   "file": "exports/glb/items/watering_can.glb",
+   "triangles": 199,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "torch": {
+   "file": "exports/glb/items/torch.glb",
+   "triangles": 345,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "herbs": {
+   "file": "exports/glb/items/herbs.glb",
+   "triangles": 721,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "bread": {
+   "file": "exports/glb/items/bread.glb",
+   "triangles": 252,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "coin_pouch": {
+   "file": "exports/glb/items/coin_pouch.glb",
+   "triangles": 272,
+   "hand": "left",
+   "grip": "origin; +Y (glTF) points along the tool"
+  },
+  "bandage": {
+   "file": "exports/glb/items/bandage.glb",
+   "triangles": 52,
+   "hand": "right",
+   "grip": "origin; +Y (glTF) points along the tool"
+  }
+ },
+ "clip_count": 185
+}

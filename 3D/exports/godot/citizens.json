@@ -1,0 +1,791 @@
+{
+ "base_peasant": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_messy_brown",
+   "Top_tunic_cream_leather",
+   "Legs_trousers_navy",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "sweep",
+   "carry_light_walk"
+  ]
+ },
+ "base_villager": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_red_f",
+   "Hair_long_red_hat",
+   "Hat_kerchief",
+   "Top_tunic_linen_leather",
+   "Apron_linen_0",
+   "Legs_trousers_leather",
+   "Skirt_long_leather_",
+   "Boots_boots_dleather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "hammer_bench"
+  ]
+ },
+ "base_elder": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_stone",
+   "Hair_short_grey",
+   "Beard_elder_grey",
+   "Hat_goggles",
+   "Top_sailor_blue_leather",
+   "Apron_leather_0",
+   "Legs_trousers_navy",
+   "Boots_boots_dleather"
+  ],
+  "morphs": {
+   "stocky": 1
+  },
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "hammer_bench"
+  ]
+ },
+ "base_knight": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_knight",
+   "Top_armor_steel_",
+   "Legs_greaves_dsteel",
+   "Boots_sabatons_steel",
+   "Cape_cape_red_"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": "shield"
+  },
+  "work": [
+   "sword_slash",
+   "block_shield"
+  ]
+ },
+ "base_mage": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown_f",
+   "Hair_long_dbrown_hat",
+   "Hat_wizard",
+   "Top_robe_purple_",
+   "Legs_trousers_purple",
+   "Skirt_long_purple_gold",
+   "Boots_boots_leather",
+   "Cape_cape_purple_"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "staff",
+   "left": null
+  },
+  "work": [
+   "cast_spell_circle",
+   "magic_area"
+  ]
+ },
+ "base_archer": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_hood",
+   "Top_tunic_green_dgreen",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather",
+   "Acc_quiver"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "bow_draw",
+   "bow_release"
+  ]
+ },
+ "base_king": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown",
+   "Hair_short_dbrown",
+   "Beard_full_dbrown",
+   "Hat_crown",
+   "Top_royal_red_",
+   "Legs_trousers_dleather",
+   "Skirt_coat_red_linen",
+   "Boots_boots_leather",
+   "Cape_cape_red_linen"
+  ],
+  "morphs": {
+   "stocky": 1
+  },
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "present_scepter",
+   "wave"
+  ]
+ },
+ "base_princess": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_long_brown",
+   "Hat_tiara",
+   "Top_dress_pink_",
+   "Legs_trousers_pink",
+   "Skirt_gown_pink_gold",
+   "Boots_boots_pink",
+   "Acc_necklace"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "wave",
+   "bow_greet"
+  ]
+ },
+ "peasant": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_messy_brown",
+   "Top_tunic_cream_leather",
+   "Legs_trousers_navy",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "sweep",
+   "carry_light_walk"
+  ]
+ },
+ "farmer": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_straw",
+   "Top_tunic_cream_leather",
+   "Legs_patched_leather",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "pitchfork",
+   "left": null
+  },
+  "work": [
+   "till_hoe",
+   "pitch_hay"
+  ]
+ },
+ "rancher": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_cowboy",
+   "Top_tunic_cream_leather",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "rope",
+   "left": null
+  },
+  "work": [
+   "feed_animals",
+   "rope_coil"
+  ]
+ },
+ "fisher": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_cap",
+   "Top_sailor_blue_leather",
+   "Legs_trousers_navy",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "fishing_rod",
+   "left": null
+  },
+  "work": [
+   "fish_cast",
+   "fish_reel"
+  ]
+ },
+ "miner": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_miner",
+   "Top_tunic_cream_leather",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather",
+   "Acc_pouches"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "pickaxe",
+   "left": null
+  },
+  "work": [
+   "mine_overhead",
+   "mine_low"
+  ]
+ },
+ "lumberjack": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown",
+   "Hair_under_dbrown_hat",
+   "Beard_short_dbrown",
+   "Hat_beanie",
+   "Top_lumber_red_",
+   "Legs_trousers_navy",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "stocky": 1
+  },
+  "items": {
+   "right": "axe",
+   "left": null
+  },
+  "work": [
+   "chop_tree",
+   "split_log"
+  ]
+ },
+ "builder": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_hardhat",
+   "Top_tunic_blue_leather",
+   "Legs_trousers_navy",
+   "Boots_boots_leather",
+   "Acc_pouches"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "hammer",
+   "left": null
+  },
+  "work": [
+   "build_wall",
+   "nail_high"
+  ]
+ },
+ "blacksmith": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown",
+   "Hair_short_dbrown",
+   "Beard_full_dbrown",
+   "Top_smith_navy_",
+   "Apron_leather_1",
+   "Legs_trousers_black",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "stocky": 1
+  },
+  "items": {
+   "right": "sledge",
+   "left": null
+  },
+  "work": [
+   "forge_hammer",
+   "forge_bellows"
+  ]
+ },
+ "carpenter": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_short_brown",
+   "Top_tunic_cream_",
+   "Apron_leather_1",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "saw",
+   "left": "plank"
+  },
+  "work": [
+   "saw_wood",
+   "hammer_bench"
+  ]
+ },
+ "tailor": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_ponytail_brown",
+   "Top_tunic_linen_leather",
+   "Legs_trousers_dleather",
+   "Skirt_long_dleather_",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "scissors",
+   "left": null
+  },
+  "work": [
+   "cut_cloth",
+   "sew"
+  ]
+ },
+ "chef": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_chef",
+   "Top_tunic_linen_",
+   "Apron_linen_1",
+   "Legs_trousers_navy",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "pan",
+   "left": null
+  },
+  "work": [
+   "cook_stir",
+   "cook_flip"
+  ]
+ },
+ "merchant": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_messy_brown",
+   "Top_tunic_cream_dleather",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather",
+   "Acc_backpack"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": "coin_pouch"
+  },
+  "work": [
+   "trade_offer",
+   "trade_receive"
+  ]
+ },
+ "innkeeper": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_long_brown",
+   "Top_tunic_cream_leather",
+   "Apron_cream_0",
+   "Legs_trousers_dleather",
+   "Skirt_long_dleather_",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "mug",
+   "left": null
+  },
+  "work": [
+   "serve_mug",
+   "scrub"
+  ]
+ },
+ "healer": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_bun_brown_hat",
+   "Hat_nurse",
+   "Top_dress_linen_",
+   "Legs_trousers_linen",
+   "Skirt_long_linen_red",
+   "Boots_boots_leather",
+   "Acc_satchel"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "bandage",
+   "left": null
+  },
+  "work": [
+   "heal_patient",
+   "bandage"
+  ]
+ },
+ "alchemist": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_long_brown_hat",
+   "Hat_alchemist",
+   "Top_robe_dgreen_",
+   "Legs_trousers_navy",
+   "Skirt_coat_dgreen_leather",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "flask",
+   "left": null
+  },
+  "work": [
+   "brew_potion",
+   "inspect_flask"
+  ]
+ },
+ "mage": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown_f",
+   "Hair_long_dbrown_hat",
+   "Hat_wizard",
+   "Top_robe_purple_",
+   "Legs_trousers_purple",
+   "Skirt_long_purple_gold",
+   "Boots_boots_leather",
+   "Cape_cape_purple_"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "staff",
+   "left": null
+  },
+  "work": [
+   "cast_spell_circle",
+   "magic_area"
+  ]
+ },
+ "scholar": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_messy_brown",
+   "Hat_glasses",
+   "Top_tunic_blue_navy",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "book",
+   "left": null
+  },
+  "work": [
+   "read",
+   "write"
+  ]
+ },
+ "guard": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_guard",
+   "Top_guard_dsteel_",
+   "Legs_greaves_dsteel",
+   "Skirt_tabard_faction_",
+   "Boots_sabatons_dsteel"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "spear",
+   "left": null
+  },
+  "work": [
+   "guard_stand",
+   "patrol_walk"
+  ]
+ },
+ "knight": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_knight",
+   "Top_armor_steel_",
+   "Legs_greaves_dsteel",
+   "Boots_sabatons_steel",
+   "Cape_cape_red_"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "sword",
+   "left": "shield"
+  },
+  "work": [
+   "sword_slash",
+   "block_shield"
+  ]
+ },
+ "archer": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_under_brown_hat",
+   "Hat_hood",
+   "Top_tunic_green_dgreen",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather",
+   "Acc_quiver"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": "bow"
+  },
+  "work": [
+   "bow_draw",
+   "bow_release"
+  ]
+ },
+ "bard": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown",
+   "Hair_long_brown_hat",
+   "Beard_goatee_brown",
+   "Hat_bard",
+   "Top_bard_plaid_",
+   "Legs_trousers_dleather",
+   "Boots_boots_leather",
+   "Cape_cape_plaid_"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": "lute"
+  },
+  "work": [
+   "play_lute",
+   "lute_sing"
+  ]
+ },
+ "king": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_dbrown",
+   "Hair_short_dbrown",
+   "Beard_full_dbrown",
+   "Hat_crown",
+   "Top_royal_red_",
+   "Legs_trousers_dleather",
+   "Skirt_coat_red_linen",
+   "Boots_boots_leather",
+   "Cape_cape_red_linen"
+  ],
+  "morphs": {
+   "stocky": 1
+  },
+  "items": {
+   "right": "scepter",
+   "left": null
+  },
+  "work": [
+   "present_scepter",
+   "wave"
+  ]
+ },
+ "queen": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_long_brown",
+   "Hat_tiara",
+   "Top_dress_pink_",
+   "Legs_trousers_pink",
+   "Skirt_gown_pink_gold",
+   "Boots_boots_pink",
+   "Acc_necklace"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "wave",
+   "bow_greet"
+  ]
+ },
+ "noble": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_blond",
+   "Hair_curly_blond",
+   "Hat_circlet",
+   "Top_royal_blue_",
+   "Legs_trousers_navy",
+   "Skirt_coat_blue_gold",
+   "Boots_boots_leather",
+   "Acc_necklace"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "scroll",
+   "left": null
+  },
+  "work": [
+   "bow_greet",
+   "talk_explain"
+  ]
+ },
+ "undead": {
+  "modules": [
+   "Head_skull",
+   "Hat_darkhood",
+   "Top_robe_shadow_",
+   "Legs_trousers_black",
+   "Skirt_coat_shadow_",
+   "Boots_boots_black"
+  ],
+  "morphs": {},
+  "items": {
+   "right": null,
+   "left": null
+  },
+  "work": [
+   "stagger",
+   "cast_spell_circle"
+  ]
+ },
+ "shepherd": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_stone",
+   "Hair_under_grey_hat",
+   "Beard_elder_grey",
+   "Hat_straw",
+   "Top_robe_dleather_",
+   "Legs_trousers_navy",
+   "Skirt_coat_dleather_",
+   "Boots_boots_leather",
+   "Acc_shoulder_fur"
+  ],
+  "morphs": {},
+  "items": {
+   "right": "staff",
+   "left": null
+  },
+  "work": [
+   "feed_animals",
+   "pet_animal"
+  ]
+ },
+ "gardener": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_braids_brown_hat",
+   "Hat_straw",
+   "Top_tunic_cream_green",
+   "Legs_trousers_green",
+   "Skirt_long_green_",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "watering_can",
+   "left": null
+  },
+  "work": [
+   "water_crops",
+   "plant_seeds"
+  ]
+ },
+ "baker": {
+  "modules": [
+   "Head_skin",
+   "Face_skin_brown_f",
+   "Hair_bun_brown_hat",
+   "Hat_kerchief",
+   "Top_tunic_linen_",
+   "Apron_linen_1",
+   "Legs_trousers_leather",
+   "Skirt_long_leather_",
+   "Boots_boots_leather"
+  ],
+  "morphs": {
+   "female": 1
+  },
+  "items": {
+   "right": "bread",
+   "left": null
+  },
+  "work": [
+   "cook_stir",
+   "serve_mug"
+  ]
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "patrol_walk": {
+  "category": "professions",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.635
+ },
+ "mine_overhead": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "pickaxe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "mine_low": {
+  "category": "professions",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "pickaxe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "chop_tree": {
+  "category": "professions",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "split_log": {
+  "category": "professions",
+  "frames": 46,
+  "fps": 30,
+  "seconds": 1.533,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "saw_wood": {
+  "category": "professions",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "saw"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hammer_bench": {
+  "category": "professions",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "forge_hammer": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "sledge"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "forge_bellows": {
+  "category": "professions",
+  "frames": 44,
+  "fps": 30,
+  "seconds": 1.467,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cook_stir": {
+  "category": "professions",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "ladle"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cook_flip": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "pan"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_cast": {
+  "category": "professions",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_wait": {
+  "category": "professions",
+  "frames": 110,
+  "fps": 30,
+  "seconds": 3.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "fish_reel": {
+  "category": "professions",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [
+   "fishing_rod"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sew": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "needle"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cut_cloth": {
+  "category": "professions",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scissors"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "build_wall": {
+  "category": "professions",
+  "frames": 58,
+  "fps": 30,
+  "seconds": 1.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "nail_high": {
+  "category": "professions",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "repair_kneel": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hammer"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "brew_potion": {
+  "category": "professions",
+  "frames": 64,
+  "fps": 30,
+  "seconds": 2.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "thinking",
+  "items": [
+   "flask"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "inspect_flask": {
+  "category": "professions",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [
+   "flask"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cast_spell_circle": {
+  "category": "professions",
+  "frames": 72,
+  "fps": 30,
+  "seconds": 2.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "play_lute": {
+  "category": "professions",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "lute"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "lute_sing": {
+  "category": "professions",
+  "frames": 96,
+  "fps": 30,
+  "seconds": 3.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [
+   "lute"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "heal_patient": {
+  "category": "professions",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bandage": {
+  "category": "professions",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "bandage"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "guard_stand": {
+  "category": "professions",
+  "frames": 140,
+  "fps": 30,
+  "seconds": 4.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "serve_mug": {
+  "category": "professions",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "happy",
+  "items": [
+   "mug"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "read_scroll": {
+  "category": "professions",
+  "frames": 100,
+  "fps": 30,
+  "seconds": 3.333,
+  "loop": true,
+  "upper_body_ok": true,
+  "expression": "neutral",
+  "items": [
+   "scroll"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "rope_coil": {
+  "category": "professions",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "rope"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "present_scepter": {
+  "category": "professions",
+  "frames": 90,
+  "fps": 30,
+  "seconds": 3.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scepter"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ }
+}

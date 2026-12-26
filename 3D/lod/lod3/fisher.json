@@ -1,0 +1,29 @@
+{
+ "image": "fisher.png",
+ "character": "fisher",
+ "clip": "idle",
+ "view": "topdown",
+ "cell": [
+  128,
+  128
+ ],
+ "frames": 1,
+ "directions": [
+  "s",
+  "se",
+  "e",
+  "ne",
+  "n",
+  "nw",
+  "w",
+  "sw"
+ ],
+ "layout": "one row per direction, frames left to right",
+ "frame_duration_ms": 3000.0,
+ "loop": true,
+ "pivot": [
+  0.5,
+  0.8398
+ ],
+ "pixels_per_metre": 47.41
+}

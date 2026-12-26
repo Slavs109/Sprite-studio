@@ -1,0 +1,74 @@
+{
+ "neutral": {},
+ "happy": {
+  "smile": 1,
+  "open": 0.45
+ },
+ "excited": {
+  "smile": 1,
+  "open": 1,
+  "wide": 0.5,
+  "brow_up": 0.6
+ },
+ "sad": {
+  "frown": 1,
+  "brow_sad": 1
+ },
+ "angry": {
+  "frown": 0.7,
+  "brow_angry": 1
+ },
+ "afraid": {
+  "wide": 1,
+  "brow_sad": 1,
+  "open": 0.5
+ },
+ "surprised": {
+  "wide": 1,
+  "brow_up": 1,
+  "open": 0.9
+ },
+ "confused": {
+  "brow_sad": 0.5,
+  "brow_up": 0.3,
+  "frown": 0.3
+ },
+ "thinking": {
+  "brow_up": 0.5,
+  "frown": 0.2
+ },
+ "embarrassed": {
+  "squint_happy": 0.4,
+  "brow_sad": 0.7,
+  "smile": 0.3
+ },
+ "tired": {
+  "blink_L": 0.6,
+  "blink_R": 0.6,
+  "frown": 0.25
+ },
+ "laughing": {
+  "squint_happy": 1,
+  "smile": 1,
+  "open": 1
+ },
+ "crying": {
+  "blink_L": 1,
+  "blink_R": 1,
+  "frown": 1,
+  "brow_sad": 1,
+  "open": 0.6
+ },
+ "winking": {
+  "blink_L": 1,
+  "smile": 1
+ },
+ "waving": {
+  "smile": 1,
+  "open": 0.3
+ },
+ "sleeping": {
+  "blink_L": 1,
+  "blink_R": 1
+ }
+}

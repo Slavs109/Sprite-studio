@@ -1,0 +1,25 @@
+{
+ "image": "blacksmith_forge_hammer_topdown_4dir_256.png",
+ "character": "blacksmith",
+ "clip": "forge_hammer",
+ "view": "topdown",
+ "cell": [
+  256,
+  256
+ ],
+ "frames": 16,
+ "directions": [
+  "s",
+  "e",
+  "n",
+  "w"
+ ],
+ "layout": "one row per direction, frames left to right",
+ "frame_duration_ms": 75.0,
+ "loop": true,
+ "pivot": [
+  0.5,
+  0.8398
+ ],
+ "pixels_per_metre": 94.81
+}

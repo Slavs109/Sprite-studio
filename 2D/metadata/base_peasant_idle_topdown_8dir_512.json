@@ -1,0 +1,29 @@
+{
+ "image": "base_peasant_idle_topdown_8dir_512.png",
+ "character": "base_peasant",
+ "clip": "idle",
+ "view": "topdown",
+ "cell": [
+  512,
+  512
+ ],
+ "frames": 8,
+ "directions": [
+  "s",
+  "se",
+  "e",
+  "ne",
+  "n",
+  "nw",
+  "w",
+  "sw"
+ ],
+ "layout": "one row per direction, frames left to right",
+ "frame_duration_ms": 375.0,
+ "loop": true,
+ "pivot": [
+  0.5,
+  0.8398
+ ],
+ "pixels_per_metre": 189.63
+}

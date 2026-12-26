@@ -1,0 +1,194 @@
+{
+ "carry_basket_walk": {
+  "category": "farming",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.68
+ },
+ "push_wheelbarrow": {
+  "category": "farming",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.533
+ },
+ "till_hoe": {
+  "category": "farming",
+  "frames": 42,
+  "fps": 30,
+  "seconds": 1.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "hoe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dig_shovel": {
+  "category": "farming",
+  "frames": 54,
+  "fps": 30,
+  "seconds": 1.8,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "shovel"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "plant_seeds": {
+  "category": "farming",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "herbs"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "water_crops": {
+  "category": "farming",
+  "frames": 75,
+  "fps": 30,
+  "seconds": 2.5,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "watering_can"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "harvest_scythe": {
+  "category": "farming",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scythe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "harvest_pick": {
+  "category": "farming",
+  "frames": 50,
+  "fps": 30,
+  "seconds": 1.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pull_weeds": {
+  "category": "farming",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "feed_animals": {
+  "category": "farming",
+  "frames": 56,
+  "fps": 30,
+  "seconds": 1.867,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "bucket"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "milk_cow": {
+  "category": "farming",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "bucket"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "collect_eggs": {
+  "category": "farming",
+  "frames": 72,
+  "fps": 30,
+  "seconds": 2.4,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "basket_hand"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "cut_grass": {
+  "category": "farming",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "neutral",
+  "items": [
+   "scythe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "pitch_hay": {
+  "category": "farming",
+  "frames": 46,
+  "fps": 30,
+  "seconds": 1.533,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "happy",
+  "items": [
+   "pitchfork"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ }
+}

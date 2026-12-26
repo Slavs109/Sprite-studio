@@ -1,0 +1,408 @@
+{
+ "combat_idle": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "punch_left": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "punch_right": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": true,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "kick_front": {
+  "category": "combat",
+  "frames": 32,
+  "fps": 30,
+  "seconds": 1.067,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_slash": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_backhand": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "sword_thrust": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "axe_swing": {
+  "category": "combat",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "axe_overhead": {
+  "category": "combat",
+  "frames": 38,
+  "fps": 30,
+  "seconds": 1.267,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "axe"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hammer_slam": {
+  "category": "combat",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sledge"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "spear_thrust": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "spear_sweep": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "spear"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_draw": {
+  "category": "combat",
+  "frames": 36,
+  "fps": 30,
+  "seconds": 1.2,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "bow",
+   "arrow"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "bow_release": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "bow"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "magic_bolt": {
+  "category": "combat",
+  "frames": 34,
+  "fps": 30,
+  "seconds": 1.133,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "magic_area": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "staff"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "block_shield": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "shield",
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "block_weapon": {
+  "category": "combat",
+  "frames": 30,
+  "fps": 30,
+  "seconds": 1.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "dodge_left": {
+  "category": "combat",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "dodge_right": {
+  "category": "combat",
+  "frames": 26,
+  "fps": 30,
+  "seconds": 0.867,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "dodge_back": {
+  "category": "combat",
+  "frames": 28,
+  "fps": 30,
+  "seconds": 0.933,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "surprised",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "parry": {
+  "category": "combat",
+  "frames": 24,
+  "fps": 30,
+  "seconds": 0.8,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_front": {
+  "category": "combat",
+  "frames": 20,
+  "fps": 30,
+  "seconds": 0.667,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "angry",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_back": {
+  "category": "combat",
+  "frames": 22,
+  "fps": 30,
+  "seconds": 0.733,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "hit_heavy": {
+  "category": "combat",
+  "frames": 40,
+  "fps": 30,
+  "seconds": 1.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sad",
+  "items": [],
+  "root_motion": true,
+  "ground_speed": 0.0
+ },
+ "stagger": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "confused",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "knockout": {
+  "category": "combat",
+  "frames": 60,
+  "fps": 30,
+  "seconds": 2.0,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "knocked_idle": {
+  "category": "combat",
+  "frames": 120,
+  "fps": 30,
+  "seconds": 4.0,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "sleeping",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "get_up": {
+  "category": "combat",
+  "frames": 70,
+  "fps": 30,
+  "seconds": 2.333,
+  "loop": false,
+  "upper_body_ok": false,
+  "expression": "tired",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "victory_fist": {
+  "category": "combat",
+  "frames": 48,
+  "fps": 30,
+  "seconds": 1.6,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "excited",
+  "items": [],
+  "root_motion": false,
+  "ground_speed": 0.0
+ },
+ "victory_weapon": {
+  "category": "combat",
+  "frames": 80,
+  "fps": 30,
+  "seconds": 2.667,
+  "loop": true,
+  "upper_body_ok": false,
+  "expression": "laughing",
+  "items": [
+   "sword"
+  ],
+  "root_motion": false,
+  "ground_speed": 0.0
+ }
+}
