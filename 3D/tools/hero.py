@@ -104,6 +104,103 @@ def P(px, py, y):
     X, Z = (px-395)/400, (895-py)/400
     return Vector(((X + y*math.sin(YAW))/math.cos(YAW), y, Z))
 
+# ------------------------------------------------------------------ tracing: outlines in atlas pixels, inflated in 3D
+TILT, CZ = math.radians(5), 1.1125
+
+def world(px, py, y):
+    """The point at depth y that the compare camera shows on atlas pixel (px, py)."""
+    X = ((px-395)/400 + y*math.sin(YAW))/math.cos(YAW)
+    Z = CZ + ((895-py)/400 - CZ - y*math.sin(TILT))/math.cos(TILT)
+    return Vector((X, y, Z))
+
+def on_head(px, py):
+    for i in range(400):
+        y = -.65 + i*.002
+        p = world(px, py, y)
+        if abs(p.x) < .53 and abs(p.z-HC.z) < .47 and y >= face_y(p.x, p.z): return y
+    return 0.0
+
+def on_hair(px, py):
+    best, by = 9.0, 0.0
+    for i in range(180):
+        y = -.55 + i*.005
+        p = world(px, py, y)
+        v = abs(p.x/.545)**2.3 + abs((y-.09)/.47)**2.3 + abs((p.z-1.62)/.41)**2.3
+        if v <= 1: return y
+        if v < best: best, by = v, y
+    return by
+
+def on_torso(px, py):
+    p = world(px, py, -.22)
+    return -.262 if p.z < .9 else -.262 + (p.z-.9)*.55
+
+def smooth_loop(pts, n=8):
+    out = []
+    m = len(pts)
+    for i in range(m):
+        a, b, c, d = (Vector(pts[(i+k-1) % m]) for k in range(4))
+        for j in range(n):
+            t = j/n
+            out.append(.5*((2*b)+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t**3))
+    return out
+
+def pillow(name, outline, material, surf, lift=.0, front=.05, back=.05, round_px=28, step=4, sharp=False):
+    """Inflate a traced outline: rounded in the middle, thin at the rim, draped on surf(px, py)."""
+    from mathutils.geometry import delaunay_2d_cdt, intersect_point_line
+    loop = [Vector((v.x, v.y)) for v in (Vector((q[0], q[1], 0)) for q in (outline if sharp else smooth_loop(outline)))]
+    def dist(q):
+        best = 1e9
+        for a, b in zip(loop, loop[1:]+loop[:1]):
+            h, t = intersect_point_line(q, a, b)
+            h = a if t < 0 else b if t > 1 else h
+            best = min(best, (q-h).length)
+        return best
+    def inside(q):
+        c = False
+        for a, b in zip(loop, loop[1:]+loop[:1]):
+            if (a.y > q.y) != (b.y > q.y) and q.x < a.x + (q.y-a.y)*(b.x-a.x)/(b.y-a.y): c = not c
+        return c
+    xs, ys = [v.x for v in loop], [v.y for v in loop]
+    pts = list(loop)
+    y = min(ys)
+    while y < max(ys):
+        x = min(xs)
+        while x < max(xs):
+            q = Vector((x, y))
+            if inside(q) and dist(q) > step*.7: pts.append(q)
+            x += step
+        y += step
+    n = len(loop)
+    verts, _, faces, orig, _, _ = delaunay_2d_cdt(pts, [], [list(range(n))], 1, 1e-4)
+    ds = [dist(v) for v in verts]
+    base = [surf(v.x, v.y) for v in verts]
+    bm = bmesh.new()
+    def side(sign, amp):
+        out = []
+        for v, d, b in zip(verts, ds, base):
+            t = min(1.0, d/round_px)
+            h = math.sqrt(max(0, t*(2-t)))
+            out.append(bm.verts.new(world(v.x, v.y, b - lift + sign*amp*h)))
+        return out
+    f, k = side(-1, front), side(1, back)
+    for tri in faces:
+        bm.faces.new([f[i] for i in tri]); bm.faces.new([k[i] for i in reversed(tri)])
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=.0008)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = obj(name, bm, material)
+    if name == "Clump":
+        apply(o, "REMESH", mode="VOXEL", voxel_size=.008, use_smooth_shade=True)
+        apply(o, "SMOOTH", iterations=6, factor=.6)
+    return o
+
+def oval(cx, cy, rx, ry, n=2.0, k=28):
+    out = []
+    for i in range(k):
+        a = 2*math.pi*i/k; c, s = math.cos(a), math.sin(a)
+        q = (abs(c)**n + abs(s)**n)**(-1/n)
+        out.append((cx + rx*c*q, cy + ry*s*q))
+    return out
+
 # ------------------------------------------------------------------ head
 HC, HR, HN = Vector((0, 0, 1.49)), Vector((.505, .455, .475)), 2.35
 def cheeks(p):
@@ -119,29 +216,17 @@ def face_y(x, z):
 def head():
     skin = mat("skin", "ffb272", .46, spec=.3)
     parts = [supere(HC, HR, skin, HN, shape=cheeks)]
-    parts.append(supere((0, face_y(0, 1.315)+.004, 1.315), (.038,.026,.028), skin))
-    for x in (-1, 1):
-        parts.append(supere((.512*x, .015, 1.31), (.082,.090,.130), skin))
     o = fuse(parts, "Head", .011, 3)
-    for x in (-1, 1):   # inner ear
-        supere((.572*x, -.018, 1.31), (.030,.040,.070), mat("inner", "e89064", .5))
-    eye = mat("eye", "140a08", .22, spec=.22); white = mat("glint", "ffffff", .3)
-    brow = mat("brow", "3d2014", .55)
-    for x in (-1, 1):
-        cx, cz = .185*x, 1.425
-        y = face_y(cx, cz)
-        rot = Matrix.Rotation(math.atan2(cx, .42)*.85, 3, "Z")
-        supere((cx, y+.018, cz), (.072,.042,.124), eye, 2.2, shape=lambda p: rot @ p)
-        supere((cx-.016, y-.026, cz+.055), (.013,.006,.018), white)
-        pts = [(cx+dx*x, cz+dz) for dx, dz in ((-.088,.158), (-.015,.200), (.082,.180))]
-        path = [((px, face_y(px, pz)-.004, pz), r) for (px, pz), r in zip(pts, (.022,.033,.015))]
-        tube(path, brow, 12, flat=.6, normal=(cx*1.4, -.8, .1))
-        blush = mat("blush", "ff9a6c", .55, spec=.2)
-        supere((.295*x, face_y(.295*x, 1.27)+.036, 1.27), (.070,.036,.042), blush,
-               shape=lambda p, a=math.atan2(.295*x, .34): Matrix.Rotation(a, 3, "Z") @ p)
-    mouth = mat("mouth", "a4442f", .5)
-    path = [((x, face_y(x, z)-.003, z), r) for x, z, r in ((-.072,1.205,.005), (-.035,1.190,.008), (.0,1.186,.009), (.04,1.192,.008), (.075,1.212,.005))]
-    tube(path, mouth, 10)
+    ear_y = lambda px, py: -.055
+    pillow("Ear", [(150,368),(170,340),(196,336),(218,352),(234,385),(232,425),(214,446),(188,444),(162,425),(148,398)], skin, ear_y, front=.055, back=.09, round_px=20)
+    pillow("EarIn", [(176,368),(194,356),(210,366),(218,392),(214,420),(202,424),(206,398),(198,378),(184,374),(170,388)], mat("inner", "d9713f", .5), ear_y, lift=.056, front=.012, back=.02, round_px=9)
+    eye = mat("eye", "140a08", .24, spec=.2); white = mat("glint", "ffffff", .3); brow = mat("brow", "35190e", .55)
+    for ex, rx, gx in ((366, 24, 376), (519, 20, 525)):
+        pillow("Eye", oval(ex, 326, rx, 50, 2.7), eye, on_head, lift=.006, front=.022, back=.02, round_px=20)
+        pillow("Glint", oval(gx, 297, 7, 9), white, on_head, lift=.030, front=.006, back=.006, round_px=6, step=3)
+    pillow("BrowL", [(313,272),(320,252),(343,237),(372,234),(394,248),(391,267),(370,257),(346,257),(326,274)], brow, on_head, lift=.008, front=.022, back=.02, round_px=10, step=3)
+    pillow("BrowR", [(491,256),(500,244),(521,240),(541,250),(551,275),(537,270),(521,260),(498,264)], brow, on_head, lift=.008, front=.022, back=.02, round_px=10, step=3)
+    pillow("Mouth", [(413,414),(431,419),(449,421),(467,418),(485,412),(470,423),(450,426),(429,424)], mat("mouth", "c4622e", .5), on_head, lift=.004, front=.008, back=.01, round_px=6, step=3)
     return o
 
 # ------------------------------------------------------------------ hair: thick tufts traced from the atlas
@@ -163,41 +248,38 @@ def tuft(a, b, c, r, material, flat=.55):
     return o
 
 def hair():
-    m = mat("hair", "6a3a26", .44, spec=.38, bump=.04)
-    parts = [supere((0, .125, 1.675), (.505,.430,.360), m, 2.3)]
+    m = mat("hair", "6a3a26", .66, spec=.18, bump=.02)
+    parts = [supere((0, .16, 1.66), (.47,.39,.345), m, 2.3)]
     parts.append(supere((0, .215, 1.53), (.455,.325,.305), m, 2.2))
-    T = lambda a, b, c, r, f=.62: parts.append(tuft(P(*a), P(*b), P(*c), r, m, f))
-    # crown
-    T((420,150,-.02), (355,58,-.10), (258,74,-.14), .125)
-    T((330,150,.05), (400,42,.02), (325,30,-.02), .105)
-    T((350,140,-.10), (465,60,-.12), (548,108,-.12), .130)
-    T((430,160,.02), (555,95,.02), (622,98,.05), .110)
-    T((440,170,-.08), (575,150,-.06), (668,238,-.05), .140)
-    T((510,200,.05), (615,240,.08), (640,335,.08), .115)
-    T((530,260,.10), (615,330,.12), (585,430,.14), .105)
-    T((300,130,-.05), (195,85,-.02), (158,150,.0), .110)
-    T((310,145,-.06), (150,135,-.10), (66,232,-.08), .135)
-    T((270,190,.02), (130,215,-.02), (62,300,.06), .120)
-    T((240,220,.24), (120,295,.28), (135,395,.30), .105)
-    T((225,290,.34), (140,370,.36), (200,450,.34), .095)
-    # fringe
-    T((330,120,-.33), (500,105,-.47), (438,252,-.50), .120, .55)
-    T((420,120,-.30), (545,165,-.42), (548,268,-.40), .095, .55)
-    T((430,110,-.30), (330,140,-.50), (292,262,-.49), .125, .55)
-    T((330,115,-.34), (232,150,-.47), (212,262,-.42), .108, .55)
-    T((262,150,-.22), (170,170,-.34), (125,262,-.18), .085)
-    T((285,200,-.34), (262,262,-.43), (272,352,-.39), .042)
-    T((515,195,-.34), (578,278,-.33), (572,362,-.28), .060)
+    hull = lambda px, py: min(on_hair(px, py), on_head(px, py) - .02 if on_head(px, py) else 9)
+    def clump(pts, lift, front=.095, round_px=36):
+        return pillow("Clump", pts, m, hull, lift=lift, front=front*1.15, back=.085, round_px=round_px, step=5)
+    clump([(68,232),(120,180),(158,122),(215,88),(262,75),(280,48),(400,42),(475,50),(490,80),(560,82),(610,100),(600,140),(630,180),(664,232),(625,245),(632,300),(628,335),(604,345),(588,398),(572,330),(545,255),(500,215),(440,200),(360,215),(300,262),(262,320),(245,345),(232,335),(195,322),(150,340),(143,400),(150,420),(128,405),(104,388),(68,384),(62,330),(95,262),(70,245)], -.02, .03, 40)
+    pillow("Clump", [(100,340),(160,315),(225,330),(250,400),(252,450),(232,480),(185,474),(140,452),(108,405)], m, lambda px, py: .13, front=.10, back=.09, round_px=40, step=5)
+    clump([(548,238),(592,280),(602,350),(588,400),(570,368),(560,300)], .02, .05, 22)
+    clump([(228,170),(180,214),(138,235),(106,268),(84,305),(63,384),(108,376),(150,328),(198,292),(228,252),(236,200)], .045)
+    clump([(498,182),(560,198),(610,238),(634,300),(626,342),(602,348),(574,298),(540,240)], .045)
+    clump([(152,142),(172,122),(202,93),(262,80),(302,98),(312,126),(250,134),(200,148)], .045, .13, 26)
+    clump([(256,92),(276,48),(326,44),(348,70),(332,100),(342,128),(300,122),(262,112)], .05, .13, 26)
+    clump([(470,84),(545,77),(614,98),(596,128),(560,152),(500,142),(468,112)], .05, .13, 26)
+    clump([(486,128),(560,138),(602,174),(668,236),(620,242),(576,218),(530,192),(492,166)], .07)
+    clump([(318,96),(346,56),(400,43),(470,50),(484,90),(472,112),(420,100),(370,106),(330,128)], .08, .13, 26)
+    clump([(348,118),(300,112),(232,128),(170,158),(118,196),(62,236),(108,248),(160,242),(228,204),(298,172),(350,142)], .09)
+    clump([(350,128),(344,178),(322,214),(280,254),(228,288),(220,246),(226,196),(258,158),(300,132)], .11)
+    clump([(214,258),(264,262),(270,308),(262,350),(253,392),(232,376),(214,332),(204,290)], .11, .055, 22)
+    clump([(340,138),(388,100),(450,106),(492,140),(482,194),(446,226),(418,252),(396,226),(362,192),(344,166)], .13, .085)
+    clump([(470,140),(520,160),(552,205),(556,262),(528,232),(492,206),(468,180)], .09, .06, 24)
+
     # back, for the turnaround: big clumps swirling out of one crown point, as in the atlas
     def S(az, el, grow=1.0):     # point on the hair's outer surface; az 90 = straight back
         az, el = math.radians(az), math.radians(el)
         return Vector((.515*math.cos(el)*math.cos(az)*grow, .125 + .445*math.cos(el)*math.sin(az)*grow, 1.675 + .375*math.sin(el)*grow))
     for az0, el0, az1, el1, az2, el2, r in (
             (90,80, 55,48, 22,30, .15), (90,82, 92,45, 62,8, .16), (90,80, 128,46, 156,22, .15),
-            (60,45, 52,8, 30,-28, .13), (95,35, 100,0, 80,-40, .15), (130,38, 130,5, 152,-30, .13),
-            (35,28, 24,0, 8,-30, .11), (148,25, 158,-2, 174,-26, .11),
-            (75,0, 62,-26, 48,-52, .11), (112,2, 118,-28, 104,-55, .12)):
-        parts.append(tuft(S(az0, el0, .96), S(az1, el1, 1.05), S(az2, el2, 1.04), r, m, .5))
+            (60,45, 52,8, 30,-28, .13), (95,35, 100,0, 80,-40, .15), 
+            (40,28, 36,0, 26,-24, .10), 
+            (75,0, 66,-18, 56,-30, .11), (112,2, 116,-18, 108,-32, .12)):
+        parts.append(tuft(S(az0, el0, .90), S(az1, el1, .98), S(az2, el2, .95), r, m, .5))
     for o in parts: o.scale = (.975, 1, .975); o.location.z = .036
 
 # ------------------------------------------------------------------ body
@@ -241,16 +323,17 @@ def body():
     out = [(z, rx+.014, ry+.014) for z, rx, ry in TORSO[:-1]]
     shell(out, vest, gap=lambda z: .045 + max(0, z-.58)*1.35, thick=.030, name="Vest")
     skin = mat("skin", "ffb77a")
-    for x in (-1, 1):   # collar points and studs
-        tube([((.135*x,-.165,1.045), .012), ((.085*x,-.232,.985), .040), ((.018*x,-.262,.905), .007)], shirt, 12, flat=.35, normal=(0,-1,.35))
+    pillow("NeckV", [(392,498),(424,490),(458,498),(442,515),(426,530),(408,515)], skin, on_torso, lift=.004, front=.012, back=.03, round_px=10)
+    for pts in ([(368,500),(388,496),(412,520),(430,540),(424,556),(398,532)], [(462,496),(482,500),(458,532),(436,556),(430,540),(446,518)]):
+        pillow("Collar", pts, shirt, on_torso, lift=.014, front=.018, back=.03, round_px=10, step=3)
+    for x in (-1, 1):
         supere((.195*x, -.262, .865), (.024,.014,.024), mat("stud", "c8752c", .35, metal=.7))
-    supere((0, -.222, .975), (.078,.040,.085), skin)
     for i in range(3): supere((0, -.262, .80-i*.085), (.016,.010,.016), belt)
     shell([(.455,.372,.282), (.475,.385,.295), (.545,.385,.295), (.565,.372,.282)], belt, name="Belt")
-    by, bz = -.300, .510
+    by, bz = -.300, .505
     for a, b in (((-.090,.070),(.090,.070)), ((.090,.070),(.090,-.070)), ((.090,-.070),(-.090,-.070)), ((-.090,-.070),(-.090,.070))):
-        tube([((a[0], by, bz+a[1]), .026), ((b[0], by, bz+b[1]), .026)], gold, 14, flat=.8)
-    tube([((-.07, by-.012, bz), .013), ((.02, by-.018, bz), .013)], gold, 8)
+        tube([((.115+a[0], by, bz+a[1]), .026), ((.115+b[0], by, bz+b[1]), .026)], gold, 14, flat=.8)
+    tube([((.045, by-.012, bz), .013), ((.135, by-.018, bz), .013)], gold, 8)
     # hips and short legs
     hips = [supere((0,0,.40), (.305,.225,.115), pants, 2.6)]
     for x in (-1, 1): hips.append(tube([((.155*x,0,.42), .140), ((.185*x,-.005,.19), .128)], pants))
@@ -260,11 +343,11 @@ def body():
             if p.z < -.062: p.z = -.062 + (p.z+.062)*.12
             if p.y > 0: p.y *= .72
             return p
-        toe = supere((.208*x,-.058,.088), (.170,.245,.108), boot, 2.3, shape=flat_sole)
-        ankle = tube([((.198*x,.0,.135), .143), ((.192*x,.0,.215), .143)], boot)
+        toe = supere((.232*x,-.058,.086), (.205,.250,.108), boot, 2.3, shape=flat_sole)
+        ankle = tube([((.215*x,.0,.110), .150), ((.205*x,.0,.150), .140)], boot)
         fuse([toe, ankle], f"Boot{x}", .009, 3)
         pass
-        supere((.208*x,-.060,.024), (.150,.222,.020), sole, 3.0, shape=lambda p: Vector((p.x, p.y*(.74 if p.y > 0 else 1), p.z)))
+        supere((.232*x,-.060,.022), (.182,.228,.020), sole, 3.0, shape=lambda p: Vector((p.x, p.y*(.74 if p.y > 0 else 1), p.z)))
         # arms: puffed short sleeve, rolled cuff, chunky forearm and fist
         sl = [supere((.305*x,0,.915), (.130,.140,.115), shirt),
               tube([((.305*x,0,.915), .112), ((.430*x,0,.800), .146), ((.495*x,-.005,.685), .133)], shirt)]
@@ -277,9 +360,13 @@ def body():
             arm.append(supere(((.525+.012*i)*x, -.135+.012*i, .388+.004*i - .045*(i-1)), (.078,.045,.030), skin))
         fuse(arm, f"Arm{x}", .008, 3)
 
+TINT = {}
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     head(); hair(); body()
+    for name, c in TINT.items():
+        b = bpy.data.materials[name].node_tree.nodes["Principled BSDF"].inputs["Base Color"]
+        b.default_value = (*c, 1)
     root = bpy.data.objects.new("Peasant", None); bpy.context.collection.objects.link(root)
     for o in list(bpy.context.collection.objects):
         if o is not root: o.parent = root
@@ -293,14 +380,14 @@ def studio(w, h, span, cz, samples):
     sc.view_settings.view_transform = "Standard"
     world = bpy.data.worlds.new("w"); sc.world = world; world.use_nodes = True
     nt = world.node_tree; out = nt.nodes["World Output"]
-    amb = nt.nodes["Background"]; amb.inputs[0].default_value = lin("8d7f9a"); amb.inputs[1].default_value = .85
+    amb = nt.nodes["Background"]; amb.inputs[0].default_value = lin("8d6f86"); amb.inputs[1].default_value = .75
     sc.render.film_transparent = True
     def area(pos, energy, size, color):
         l = bpy.data.lights.new("a", "AREA"); l.energy = energy; l.size = size; l.color = color
         o = bpy.data.objects.new("a", l); sc.collection.objects.link(o); o.location = pos
         o.rotation_euler = (Vector((0,0,1.1))-Vector(pos)).to_track_quat("-Z","Y").to_euler()
     k = max(1.0, span/2.25)
-    area((-2.2*k,-3.8,2.7), 138*k, 2.4, (1.0,.86,.68))
+    area((-2.2*k,-3.8,2.7), 225*k, 2.2, (1.0,.80,.58))
     area((.4*k,-4.0,1.2), 34*k, 3.0, (1.0,.76,.55))
     area((3.2*k,-2.2,1.2), 30*k, 3.0, (.80,.80,1.0))
     area((2.4*k,1.9,2.4), 230*k, .9, (1.0,.50,.22))
@@ -327,18 +414,54 @@ def shot(path):
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(unit*.04))); bg.alpha_composite(fg)
     bg.convert("RGB").save(path)
 
-def compare():
-    from PIL import Image, ImageDraw, ImageFont
+SAMPLES = dict(skin=[(300,440),(450,225),(530,400),(140,720)], hair=[(300,140),(150,200),(390,150),(100,330),(580,230)],
+    vest=[(270,655),(300,585),(505,610)], shirt=[(185,615),(420,585)], belt=[(290,710),(530,710)], pants=[(300,775),(500,775)], boot=[(285,855),(510,855)])
+
+def _lin(img, pts):
+    px = []
+    for x, y in pts:
+        px += list(img.crop((x-7, y-7, x+7, y+7)).getdata())
+    return [sorted((q[i]/255)**2.2 for q in px)[len(px)//2] for i in range(3)]
+
+def reference():
+    from PIL import Image
+    return Image.open(LIB/"references/citizen_atlas.png").convert("RGB").crop((15,105,165,285)).resize((750,900), Image.LANCZOS)
+
+def render_hero(samples):
     root = build(); root.rotation_euler.z = YAW
-    studio(750, 900, 2.25, 1.125 - .0125, 64)
+    studio(750, 900, 2.25, CZ, samples)
     shot(LIB/"previews/_hero.png")
-    ref = Image.open(LIB/"references/citizen_atlas.png").convert("RGB").crop((15,105,165,285)).resize((750,900), Image.LANCZOS)
-    got = Image.open(LIB/"previews/_hero.png").convert("RGB")
+    from PIL import Image
+    return Image.open(LIB/"previews/_hero.png").convert("RGB")
+
+def fit():
+    """Nudge each material's colour until the render's pixels match the atlas's."""
+    import json
+    ref = reference(); TINT.clear()
+    for it in range(4):
+        got = render_hero(12)
+        for name, pts in SAMPLES.items():
+            cur = TINT.get(name) or list(bpy.data.materials[name].node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value)[:3]
+            a, b = _lin(ref, pts), _lin(got, pts)
+            if cur[0] >= .999 and b[0] < a[0]:
+                a = [u*b[0]/a[0] for u in a]
+            TINT[name] = [min(1.0, c*max(.6, min(1.6, (u+.004)/(v+.004)))**.8) for c, u, v in zip(cur, a, b)]
+    (LIB/"tools/hero_colors.json").write_text(json.dumps(TINT))
+
+def compare():
+    import json
+    from PIL import Image, ImageDraw
+    f = LIB/"tools/hero_colors.json"
+    if f.exists(): TINT.update(json.loads(f.read_text()))
+    got = render_hero(64); ref = reference()
     s = Image.new("RGB", (1510, 960), (12,12,18)); s.paste(ref, (0,60)); s.paste(got, (760,60))
     d = ImageDraw.Draw(s); d.text((375,30), "Your atlas", fill="white", font_size=32, anchor="mm"); d.text((1135,30), "New model", fill="white", font_size=32, anchor="mm")
     s.save(LIB/"previews/peasant_compare.png"); (LIB/"previews/_hero.png").unlink()
 
 def turn():
+    import json
+    f = LIB/"tools/hero_colors.json"
+    if f.exists(): TINT.update(json.loads(f.read_text()))
     root = build()
     studio(1600, 500, 7.5, 1.09, 40)
     kids = list(root.children)
@@ -352,4 +475,4 @@ def turn():
     shot(LIB/"previews/peasant_turnaround.png")
 
 if __name__ == "__main__":
-    {"compare": compare, "turn": turn}[sys.argv[1] if len(sys.argv) > 1 else "compare"]()
+    {"compare": compare, "turn": turn, "fit": fit}[sys.argv[1] if len(sys.argv) > 1 else "compare"]()
