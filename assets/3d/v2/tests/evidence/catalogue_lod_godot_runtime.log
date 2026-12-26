@@ -1,0 +1,35 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+LOD_ROLE_GODOT_PASS alchemist_sculpt tiers=2
+LOD_ROLE_GODOT_PASS archer_sculpt tiers=2
+LOD_ROLE_GODOT_PASS bard_sculpt tiers=2
+LOD_ROLE_GODOT_PASS blacksmith_sculpt tiers=2
+LOD_ROLE_GODOT_PASS builder_sculpt tiers=2
+LOD_ROLE_GODOT_PASS carpenter_sculpt tiers=2
+LOD_ROLE_GODOT_PASS chef_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_child_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_elder_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_female_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_heavy_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_slim_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_stocky_sculpt tiers=2
+LOD_ROLE_GODOT_PASS citizen_teen_sculpt tiers=2
+LOD_ROLE_GODOT_PASS farmer_sculpt tiers=2
+LOD_ROLE_GODOT_PASS fisher_sculpt tiers=2
+LOD_ROLE_GODOT_PASS guard_sculpt tiers=2
+LOD_ROLE_GODOT_PASS healer_sculpt tiers=2
+LOD_ROLE_GODOT_PASS innkeeper_sculpt tiers=2
+LOD_ROLE_GODOT_PASS king_sculpt tiers=2
+LOD_ROLE_GODOT_PASS knight_sculpt tiers=2
+LOD_ROLE_GODOT_PASS lumberjack_sculpt tiers=2
+LOD_ROLE_GODOT_PASS mage_sculpt tiers=2
+LOD_ROLE_GODOT_PASS merchant_sculpt tiers=2
+LOD_ROLE_GODOT_PASS miner_sculpt tiers=2
+LOD_ROLE_GODOT_PASS noble_sculpt tiers=2
+LOD_ROLE_GODOT_PASS peasant_sculpt tiers=2
+LOD_ROLE_GODOT_PASS queen_sculpt tiers=2
+LOD_ROLE_GODOT_PASS rancher_sculpt tiers=2
+LOD_ROLE_GODOT_PASS scholar_sculpt tiers=2
+LOD_ROLE_GODOT_PASS tailor_sculpt tiers=2
+LOD_ROLE_GODOT_PASS undead_sculpt tiers=2
+LOD_CATALOGUE_GODOT_PASS models=64 clips=540 morphs=1822

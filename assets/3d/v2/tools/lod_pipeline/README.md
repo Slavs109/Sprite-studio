@@ -125,3 +125,31 @@ Rendered billboards remain role/clip-specific and generated separately from
 real source GLBs; don't attach another role's or an earlier artwork version's
 atlas. The batch records no visual approval; per-role visual and deformation
 review remains a separate gate.
+
+### Final revision selection and entire catalogue runtime QA
+
+The assembler can select an overriding refined-role batch and a separately
+validated core peasant while keeping non-overridden roles from the original
+batch. It requires the matching source .blend and source reference GLB for
+every selected role. It revalidates exported SHAs, named morphs, clip duration,
+joint parents and transform/inverse-bind values against the chosen original.
+It emits exactly LOD1/2 plus role-specific validated billboard pages, never a
+duplicated LOD0.
+
+    python3 tools/lod_pipeline/assemble_role_lods.py --base-batch /tmp/base_lods --base-sources /tmp/base/citizens/base_models --base-refs /tmp/base/exports/glb --refined-batch /tmp/refined_lods --refined-sources /tmp/refined/citizens/base_models --refined-refs /tmp/refined/exports/glb --core-lods /tmp/core_lods --core-source /tmp/core/citizens/base_models/peasant_sculpt.blend --core-reference /tmp/core/exports/glb/peasant_sculpt.glb --output /tmp/merged_lods
+    bash tests/verify_role_lod_catalogue.sh /tmp/merged_lods/final_lod_manifest.json
+    blender -b --factory-startup --python-exit-code 1 --python tools/lod_pipeline/render_role_lod_catalog.py -- /tmp/merged_lods /tmp/catalogue.png --tier 1 --resolution 1840
+
+Current merged output measured 32 selected art revisions (25 professions,
+7 presets), 64 total GLBs: standard 7,480–7,498 triangles, distant 2,168–2,194.
+The final source referenced one corrected core peasant and eight refined
+profession revisions; no obsolete version is silently substituted.
+All 95 joint names, hierarchy, socket names, local transforms and inverse
+bind matrices matched source in each tier (zero measured maximum error).
+50 reduced exports retained the reference's animation accessor data exactly;
+the earlier 14 used Blender's normal animation baking. Actual Godot
+GLTFDocument runtime loading and four-time skeleton pose sampling passed all
+64 selected assets and 540 preview animation instances, plus all 1,822 runtime
+morph controls. Complete structural/runtime evidence is in tests/evidence.
+This is not a blanket all-angle deformation and art-quality pass, nor proof
+that every 150+ shared-library action is embedded in these per-role LODs.

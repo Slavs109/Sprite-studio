@@ -1,0 +1,2073 @@
+{
+  "schema": 1,
+  "expected_roles": 32,
+  "roles": [
+    {
+      "role": "alchemist_sculpt",
+      "version": "base",
+      "source_sha256": "6f7916d1de008767a2d06aa6eec68c94f7251c0319485453b97eb3bed5478322",
+      "reference_glb": "alchemist_sculpt.glb",
+      "reference_sha256": "387727e53195d51368b913518896042eb4f1bd8632d37944482ef79a662c53b7",
+      "source_triangles": 23286,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "alchemist_sculpt_lod1.glb",
+          "sha256": "0a3b10b62a664d667bae208070e1cfe6547142e8af39e7363f83890bab824ced",
+          "triangles": 7494,
+          "bytes": 1783504,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "alchemist_sculpt_lod2.glb",
+          "sha256": "031b785ba015186de17eedbfbcfe209c0f85733c8adf448bd004293aced94f8c",
+          "triangles": 2192,
+          "bytes": 1377656,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "archer_sculpt",
+      "version": "base",
+      "source_sha256": "b1ae32cb23f569a64bdd521d49c9399589456448200174ea6cafc990667cfbf7",
+      "reference_glb": "archer_sculpt.glb",
+      "reference_sha256": "d46d371fd0131135d1131d88d127837b16bf1be4397e02b52a1651a8a06d676a",
+      "source_triangles": 25342,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "archer_sculpt_lod1.glb",
+          "sha256": "82fd0d09d5a8bdd801894e74878699c831d2a02368fc3a78e14d624da5bed097",
+          "triangles": 7491,
+          "bytes": 1714296,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "archer_sculpt_lod2.glb",
+          "sha256": "f7ee4a2e91145c2b87952d98c9c682cf7f1df234e4aa88e01bea46bb0e8bff5b",
+          "triangles": 2182,
+          "bytes": 1281072,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "bard_sculpt",
+      "version": "base",
+      "source_sha256": "eaa03d57a296ebcee6ed54916e9f8626de0c5928b15514a0ead0be06ce025876",
+      "reference_glb": "bard_sculpt.glb",
+      "reference_sha256": "e9a3e95dbe70fab35836c5c7fa1c907d6e1ce7ab6ddf47fd2bcd9e05ffdc6cc3",
+      "source_triangles": 23642,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "bard_sculpt_lod1.glb",
+          "sha256": "d70d0559a471e4b10424513eb484982e16b46c6ba4f367c46b2099a0608c30e4",
+          "triangles": 7492,
+          "bytes": 1675844,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "bard_sculpt_lod2.glb",
+          "sha256": "09a792db81a35bd8071a9312fb55dfd5fb3e2c73f2e36d80dd6290faefc79dbe",
+          "triangles": 2188,
+          "bytes": 1263132,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "blacksmith_sculpt",
+      "version": "refined",
+      "source_sha256": "0ee86bb002a273c265ed655406942660c6eca082a87af0bbf5c39c906afed35e",
+      "reference_glb": "blacksmith_sculpt.glb",
+      "reference_sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+      "source_triangles": 29428,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "blacksmith_sculpt_lod1.glb",
+          "sha256": "acfaaef4e3ab20fbdabcd0bcd9bf778468a68578402733c555df972e08d04e31",
+          "triangles": 7493,
+          "bytes": 1518480,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "blacksmith_sculpt_lod2.glb",
+          "sha256": "0a44b79f5df6bfb69d7a3df84e8451ee1ca33de34b0f33524a51dc18e9201628",
+          "triangles": 2187,
+          "bytes": 1142376,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "builder_sculpt",
+      "version": "base",
+      "source_sha256": "d91575ed3c36962d6a74e335ce999c6c3c5dd608b4eb1dace1cede37bb055e0d",
+      "reference_glb": "builder_sculpt.glb",
+      "reference_sha256": "fc623808f0ada34e0f6025d1974d6df3947b1608988ffc97e61fe64454a2b86d",
+      "source_triangles": 21406,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "builder_sculpt_lod1.glb",
+          "sha256": "77ba9b024d178562058a1ab64f81c7d20eb24410615a64394e30d9fa0cfa5750",
+          "triangles": 7496,
+          "bytes": 1571456,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "builder_sculpt_lod2.glb",
+          "sha256": "4ad9775cb0dd2d1179da50b4e0c91c3bc5ff438bf878b8f29e10e5da1f6668aa",
+          "triangles": 2188,
+          "bytes": 1163392,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "carpenter_sculpt",
+      "version": "base",
+      "source_sha256": "57bf37a504e26b9c2f212231acdefe21bf4af8a07fe0c16424f69063794ecbf0",
+      "reference_glb": "carpenter_sculpt.glb",
+      "reference_sha256": "f32c102ab7507c693a985329a05837ecab85ca084a314dfd32607d2e1982ed26",
+      "source_triangles": 23284,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "carpenter_sculpt_lod1.glb",
+          "sha256": "5c44c59cd382a18c0a04c4df6ff87161e54e78e0864ef7f0551148ee3f26eddc",
+          "triangles": 7496,
+          "bytes": 1683248,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "carpenter_sculpt_lod2.glb",
+          "sha256": "5d2266f621dbe17e1c4b374e83c0bb0f8c879411820b17974480efb5700ed65d",
+          "triangles": 2181,
+          "bytes": 1290532,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "chef_sculpt",
+      "version": "base",
+      "source_sha256": "09a9041891f13645e0d1ca789929c009998c7051d00798dd69e81bf350b00b8b",
+      "reference_glb": "chef_sculpt.glb",
+      "reference_sha256": "8d0dbfb23a7abd5d692e3ab51919a7b9b157046367b9ba0d2ed96d29a48c0ce9",
+      "source_triangles": 21206,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "chef_sculpt_lod1.glb",
+          "sha256": "af7abcf10511e8a67ebc7f4066a0107579267774d03d412786072bb9267f958a",
+          "triangles": 7494,
+          "bytes": 1749116,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "chef_sculpt_lod2.glb",
+          "sha256": "e0ce72914aa810bd7f0ba7c0d17ab84561b9825eeae62f73344e08a52af5d930",
+          "triangles": 2187,
+          "bytes": 1346048,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_child_sculpt",
+      "version": "base",
+      "source_sha256": "f438b3197901f69e3b65e5b2d8e45c86a5549b0d22b95494481df3551aa48757",
+      "reference_glb": "citizen_child_sculpt.glb",
+      "reference_sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+      "source_triangles": 23250,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_child_sculpt_lod1.glb",
+          "sha256": "43b6916a143a831fe56463632d04c02c7361b210cb3e6716ec39d3c12bb68eda",
+          "triangles": 7496,
+          "bytes": 1283728,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_child_sculpt_lod2.glb",
+          "sha256": "61ddec46ca70535e6dfdec12725fd68892a2abe20f63a11b0e2d0bf5652f9b2a",
+          "triangles": 2192,
+          "bytes": 876432,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_elder_sculpt",
+      "version": "base",
+      "source_sha256": "2ae52a0cb55a8210560e9833ada83d2cddd92e10f2081f96b01be260a25fb572",
+      "reference_glb": "citizen_elder_sculpt.glb",
+      "reference_sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+      "source_triangles": 25166,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_elder_sculpt_lod1.glb",
+          "sha256": "8586ce4e7b28fc3858773c72dbc710d93fbe6b9c5e44b8008c0dcd001a0715b5",
+          "triangles": 7496,
+          "bytes": 1256308,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_elder_sculpt_lod2.glb",
+          "sha256": "b6c2ca68a038f15aedb002637df773e247f0df84a296935ffb3b832d924bb184",
+          "triangles": 2194,
+          "bytes": 868800,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_female_sculpt",
+      "version": "base",
+      "source_sha256": "167773151634ec425a784305d1fb997be9fd7eb44c1d6783789b21c9f7d491de",
+      "reference_glb": "citizen_female_sculpt.glb",
+      "reference_sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+      "source_triangles": 25498,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_female_sculpt_lod1.glb",
+          "sha256": "54e0a657a52150516cddd316083dc310cbd3b23231aa3df2778106764fd0085c",
+          "triangles": 7496,
+          "bytes": 1210380,
+          "joints": [
+            95
+          ],
+          "morph_targets": 25,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_female_sculpt_lod2.glb",
+          "sha256": "1d8fbfacca5228c40337a51819082dbff332d6e422bde961f43379ef9d6a4fde",
+          "triangles": 2190,
+          "bytes": 849988,
+          "joints": [
+            95
+          ],
+          "morph_targets": 25,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_heavy_sculpt",
+      "version": "base",
+      "source_sha256": "601881e69e90a800e32cb9acde971703e7bc0bf96d8ecba9fcc1f5b3e7b36b64",
+      "reference_glb": "citizen_heavy_sculpt.glb",
+      "reference_sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+      "source_triangles": 21818,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_heavy_sculpt_lod1.glb",
+          "sha256": "3dda21840f45cfa8b1fda2c0eda1b0340cdab3ecca72dbffb832661678ee5910",
+          "triangles": 7494,
+          "bytes": 1212588,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_heavy_sculpt_lod2.glb",
+          "sha256": "c6462bb7bc03a384b5f77167a67585519682d6f7e28dfa54fde0974984329da1",
+          "triangles": 2194,
+          "bytes": 845916,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_slim_sculpt",
+      "version": "base",
+      "source_sha256": "66a2e1ad085af24ac306bba7a4929fb9f6e2a8a7cd6baa310aaaf3792a7ddc29",
+      "reference_glb": "citizen_slim_sculpt.glb",
+      "reference_sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+      "source_triangles": 21818,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_slim_sculpt_lod1.glb",
+          "sha256": "5d9f0dcdbde096b462a48e9f5e7a1be2311ff178b76f90d23639ebd717cc4afc",
+          "triangles": 7494,
+          "bytes": 1212588,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_slim_sculpt_lod2.glb",
+          "sha256": "e7982c98f325026bdccdb5ebaf596a8a5580b0fd1d33c93a57707ae2d4b30c92",
+          "triangles": 2194,
+          "bytes": 845916,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_stocky_sculpt",
+      "version": "base",
+      "source_sha256": "6fffb75b26224570f165293d69cbfb87508964fe6a0471446507b872b0dc27fe",
+      "reference_glb": "citizen_stocky_sculpt.glb",
+      "reference_sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+      "source_triangles": 21818,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_stocky_sculpt_lod1.glb",
+          "sha256": "a83d456b7e75c3b9d65f2d907a010688ca482bf338cf7ea6490fe936cf17336f",
+          "triangles": 7494,
+          "bytes": 1212588,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_stocky_sculpt_lod2.glb",
+          "sha256": "6886358ef508db08f0b1f1a7839f7a2e9f6af9f4666d11cefc1cf6a7df4e3e83",
+          "triangles": 2194,
+          "bytes": 845916,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "citizen_teen_sculpt",
+      "version": "base",
+      "source_sha256": "a533832596ffd920e62da471611e7bb82be54dcef27fe6840ad4794d639427b4",
+      "reference_glb": "citizen_teen_sculpt.glb",
+      "reference_sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+      "source_triangles": 21818,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "citizen_teen_sculpt_lod1.glb",
+          "sha256": "25e28d3b32532e691b42d5905a5b69c0201c38819a0393c2910ed1472cdf2252",
+          "triangles": 7494,
+          "bytes": 1271144,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "citizen_teen_sculpt_lod2.glb",
+          "sha256": "9d660e716734208ad73610629a3ed38c2fb988d1ad79f9686f04e7f0abf0c213",
+          "triangles": 2194,
+          "bytes": 869344,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 5,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+            "clip_count": 5,
+            "accessor_count": 1435,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "farmer_sculpt",
+      "version": "base",
+      "source_sha256": "477823a309be35cfba87b59deb3e16b0da5ebcf2686b7cea8bddf11bd0fc3225",
+      "reference_glb": "farmer_sculpt.glb",
+      "reference_sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+      "source_triangles": 24816,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "farmer_sculpt_lod1.glb",
+          "sha256": "eadeae553dbdce4de3f6368db060ba7236c7bfda4e7e1943249946a460127bed",
+          "triangles": 7494,
+          "bytes": 1877232,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "farmer_sculpt_lod2.glb",
+          "sha256": "6fc33df4055157f63de87591aaa8e59059b65010cc3c1a7e9282bb1fe73905d2",
+          "triangles": 2192,
+          "bytes": 1457488,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "fisher_sculpt",
+      "version": "base",
+      "source_sha256": "21d196e41c4b5a2170eafc99455c5990d54e36dcfb4628138cde8508603ece93",
+      "reference_glb": "fisher_sculpt.glb",
+      "reference_sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+      "source_triangles": 21424,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "fisher_sculpt_lod1.glb",
+          "sha256": "3ea438704cc79a670425b3caa5cc603fffa389023be87ae0d8af6a749e9edf8e",
+          "triangles": 7494,
+          "bytes": 1787732,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "fisher_sculpt_lod2.glb",
+          "sha256": "985f1da4c284a9f5f818c0c5f6949058773023a6ea8d51f0884c30515dab4bae",
+          "triangles": 2191,
+          "bytes": 1388860,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "guard_sculpt",
+      "version": "base",
+      "source_sha256": "452fcd7b02624fcfe04242016a1d1fcf3c6d2f3da32fa8195a6694087dee0aa3",
+      "reference_glb": "guard_sculpt.glb",
+      "reference_sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe",
+      "source_triangles": 18020,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "guard_sculpt_lod1.glb",
+          "sha256": "77db58c776b5ab652b19c6fe3b26a79ad610016f4fef2d3eb16551d2b9720743",
+          "triangles": 7496,
+          "bytes": 1872028,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "guard_sculpt_lod2.glb",
+          "sha256": "9f57ca8cb274c0a210cc41361d5856504682d7876f9e8434e1e1db5f5894e379",
+          "triangles": 2187,
+          "bytes": 1427244,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "healer_sculpt",
+      "version": "base",
+      "source_sha256": "9956cc9402340c3797e9a896b5d6c2694de1e9a46691e6c15646e2c8be869a95",
+      "reference_glb": "healer_sculpt.glb",
+      "reference_sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+      "source_triangles": 20636,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "healer_sculpt_lod1.glb",
+          "sha256": "091f81170e296455e6e3c7a0ddebbe0fb45852a126d2da0d5e057569457f1aff",
+          "triangles": 7494,
+          "bytes": 1598148,
+          "joints": [
+            95
+          ],
+          "morph_targets": 34,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "healer_sculpt_lod2.glb",
+          "sha256": "b8919a02bbf28c432714ff42a3394907c0a5bf18c8f588c6d0b358dc872b53cb",
+          "triangles": 2185,
+          "bytes": 1183588,
+          "joints": [
+            95
+          ],
+          "morph_targets": 34,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "innkeeper_sculpt",
+      "version": "base",
+      "source_sha256": "0899b28570753145c141c8663c4c24cbca8417a45697bc500d40efab52cf7c78",
+      "reference_glb": "innkeeper_sculpt.glb",
+      "reference_sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+      "source_triangles": 27938,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "innkeeper_sculpt_lod1.glb",
+          "sha256": "d1808f6c8ab500ced6e10da544aad346046d81b13b8c4e60c898049d234e8d50",
+          "triangles": 7487,
+          "bytes": 1660844,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "innkeeper_sculpt_lod2.glb",
+          "sha256": "36cecd1df35f4dae6ea61150439aebc4427dfb578f22934e9256aa70e639255b",
+          "triangles": 2186,
+          "bytes": 1271204,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "king_sculpt",
+      "version": "refined",
+      "source_sha256": "b25ef6d262b5f860d26f19f6a1e8426e0b4b42f1b31de3756de541de9b1105b1",
+      "reference_glb": "king_sculpt.glb",
+      "reference_sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+      "source_triangles": 30714,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "king_sculpt_lod1.glb",
+          "sha256": "3aa9fe1a142c48ef180333bafaa12f302e6732b5767ea1b47ea56cbefb4e6a6d",
+          "triangles": 7494,
+          "bytes": 1713404,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "king_sculpt_lod2.glb",
+          "sha256": "c0224761a1dc863a9df4fe46322d08ec3c5688dedcf3b7c22ac35fa8eae5be88",
+          "triangles": 2180,
+          "bytes": 1292968,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "knight_sculpt",
+      "version": "refined",
+      "source_sha256": "cdb9fc720cfb85b836086e91695fce0c506a53b33bcf249652c4586e5a40db8b",
+      "reference_glb": "knight_sculpt.glb",
+      "reference_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+      "source_triangles": 24136,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "knight_sculpt_lod1.glb",
+          "sha256": "6853efcd8fe9ee584e720f6bef28cf6dd3c06db87e3316861be80d1162b87725",
+          "triangles": 7494,
+          "bytes": 1824948,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "knight_sculpt_lod2.glb",
+          "sha256": "f2edfb6b4832c8d689edaf9beab95d20a2af61099997b679445b5da83a7bb11c",
+          "triangles": 2182,
+          "bytes": 1353884,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "lumberjack_sculpt",
+      "version": "refined",
+      "source_sha256": "8aefd114f0f98d790c70d25bbb27bcab5920a8fd582521245e23fc9e9d034619",
+      "reference_glb": "lumberjack_sculpt.glb",
+      "reference_sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+      "source_triangles": 26604,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "lumberjack_sculpt_lod1.glb",
+          "sha256": "d13ec46460871ae6e59a1d364fa9db6a7e33ba539f67816176561cf4246bc24b",
+          "triangles": 7480,
+          "bytes": 1695452,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "lumberjack_sculpt_lod2.glb",
+          "sha256": "8a421d4410859ca015ff2fe4b3ebf5ecc248dc373eee37c996e44ce6e22778d1",
+          "triangles": 2168,
+          "bytes": 1315628,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "mage_sculpt",
+      "version": "base",
+      "source_sha256": "224c0137f53e1969aedde57b699292a1d8258f406a37a23a1e64546252616f0d",
+      "reference_glb": "mage_sculpt.glb",
+      "reference_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+      "source_triangles": 21854,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "mage_sculpt_lod1.glb",
+          "sha256": "c3b4c8501ff7bafac7bdbf6d3005d600148b3877509d824f1f5b9154a6768d0f",
+          "triangles": 7494,
+          "bytes": 1694088,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "mage_sculpt_lod2.glb",
+          "sha256": "a1d12e0feecfea59c758b6fa248c0ad88fd5973fc8f019ea13da9ebfbc451955",
+          "triangles": 2192,
+          "bytes": 1291668,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "merchant_sculpt",
+      "version": "base",
+      "source_sha256": "f43d6668be4d7199759905bd3f4af1942e2e4cf6d177b4f0db49fc880b36639d",
+      "reference_glb": "merchant_sculpt.glb",
+      "reference_sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+      "source_triangles": 24302,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "merchant_sculpt_lod1.glb",
+          "sha256": "bfadc2a4df460c21fe07c10007be2fc8696869bc41fbbf682ad193995c278599",
+          "triangles": 7498,
+          "bytes": 1540588,
+          "joints": [
+            95
+          ],
+          "morph_targets": 25,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "merchant_sculpt_lod2.glb",
+          "sha256": "795ba06d1b54ba5b9ac637caeda2b0f07a2c7ee8aafa04412466e7e134746521",
+          "triangles": 2185,
+          "bytes": 1131640,
+          "joints": [
+            95
+          ],
+          "morph_targets": 25,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "miner_sculpt",
+      "version": "refined",
+      "source_sha256": "15588d66cc95d61e2513b3f5810ba73ef411bca1da19ff35daf53d077f04baa2",
+      "reference_glb": "miner_sculpt.glb",
+      "reference_sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+      "source_triangles": 27872,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "miner_sculpt_lod1.glb",
+          "sha256": "42a813068b5a2be47abab8de4b9d0641915f794d014d56809df8b8403b43cab7",
+          "triangles": 7493,
+          "bytes": 1712084,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "miner_sculpt_lod2.glb",
+          "sha256": "0a17520c1fbfad2fa609b7f85e33da8878a4c26ef39448f265bc1c3c9180f637",
+          "triangles": 2186,
+          "bytes": 1323312,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+            "clip_count": 10,
+            "accessor_count": 2866,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "noble_sculpt",
+      "version": "refined",
+      "source_sha256": "f4cdefce0244ddb7759cc294f749ee6115cddcf26698501fce9e85c3dce3d8b9",
+      "reference_glb": "noble_sculpt.glb",
+      "reference_sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+      "source_triangles": 28418,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "noble_sculpt_lod1.glb",
+          "sha256": "eff230cc5f800852f1d5febeb2ba8211ec6fa6a1f7740d30cdda7120b443e599",
+          "triangles": 7498,
+          "bytes": 1599020,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "noble_sculpt_lod2.glb",
+          "sha256": "e215492a102e2a885b2e05713f6f597817f3180cc86f0c3764f70c5a78b4b451",
+          "triangles": 2188,
+          "bytes": 1207980,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+            "clip_count": 8,
+            "accessor_count": 2292,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "peasant_sculpt",
+      "version": "core",
+      "source_sha256": "55a1c4ccdadf5b74ed5a3f535afec55a14d60c913afe86b087ad3e6b4a6f7efd",
+      "reference_glb": "peasant_sculpt.glb",
+      "reference_sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300",
+      "source_triangles": 21818,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "peasant_sculpt_lod1.glb",
+          "sha256": "75b7989bd9d0f3835b9de38832a21245929984bd08db6f79946220c80052743f",
+          "triangles": 7494,
+          "bytes": 1676548,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "peasant_sculpt_lod2.glb",
+          "sha256": "7e6c1f4fe84876f81c3451aff1b94fe1e1b3b1b9106baaf5222c0549f82ee92d",
+          "triangles": 2194,
+          "bytes": 1309876,
+          "joints": [
+            95
+          ],
+          "morph_targets": 22,
+          "clips": 10,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": null,
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": true,
+        "metadata": "peasant_sculpt_lod3.json",
+        "metadata_sha256": "6e089a37117b9bc06c2e75ff321d3a7487876344a92479fef5b28d579428ee6e",
+        "pages": [
+          {
+            "path": "peasant_sculpt_lod3_00.png",
+            "sha256": "6c79060c4369c3b871ca05c96b114da47109f9e3ee5f2c268a1f2e9f26a20b66"
+          },
+          {
+            "path": "peasant_sculpt_lod3_01.png",
+            "sha256": "1254f0598c6a32d68c3164955517e7fc1ed8c77b67d00d44f6b6aeeff7bd7092"
+          }
+        ],
+        "frame_count": 64,
+        "source_sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "queen_sculpt",
+      "version": "base",
+      "source_sha256": "48e6fb32c4f873be5e75329c2b3ca1d13be3d077c31f758b280b9c070d3803f8",
+      "reference_glb": "queen_sculpt.glb",
+      "reference_sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+      "source_triangles": 26386,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "queen_sculpt_lod1.glb",
+          "sha256": "a6676b3d39490e717bd0f9af0160b2c49f0ccb944a0ff9e71304cec8a7142476",
+          "triangles": 7496,
+          "bytes": 1733796,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "queen_sculpt_lod2.glb",
+          "sha256": "2058d24980e8ea331e45c17e97ff6f924d9eb6aa412afa6445ade40bb130d2b6",
+          "triangles": 2184,
+          "bytes": 1295152,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "rancher_sculpt",
+      "version": "base",
+      "source_sha256": "f3668f4c88a2fcce6a802e47f02d875ae0ba8bff4550519f1348028fbea10e5e",
+      "reference_glb": "rancher_sculpt.glb",
+      "reference_sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+      "source_triangles": 22034,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "rancher_sculpt_lod1.glb",
+          "sha256": "ed22d5fc097962d7fda53fc3806f69cbf1396447c9aa2df3ac146ebdff40ad7e",
+          "triangles": 7492,
+          "bytes": 1795892,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "rancher_sculpt_lod2.glb",
+          "sha256": "37ef2378d0ed81efa09c878a01563bca460144768ccaeac67d3a77ccffbbf175",
+          "triangles": 2190,
+          "bytes": 1397096,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "scholar_sculpt",
+      "version": "refined",
+      "source_sha256": "c53631b95db931a6acda509c10ad877f95f948bd75fd37ef3625743d6a511cea",
+      "reference_glb": "scholar_sculpt.glb",
+      "reference_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+      "source_triangles": 25902,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "scholar_sculpt_lod1.glb",
+          "sha256": "65a63da507745f52541ba44d42bff2034a85d3d94cbf2ced43405b69b3c9185e",
+          "triangles": 7493,
+          "bytes": 1705196,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "scholar_sculpt_lod2.glb",
+          "sha256": "4d47ead7c56f64072448294d8471b9f64a7ce39f55c2672f311e09a852988319",
+          "triangles": 2188,
+          "bytes": 1317376,
+          "joints": [
+            95
+          ],
+          "morph_targets": 28,
+          "clips": 9,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+            "clip_count": 9,
+            "accessor_count": 2579,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "tailor_sculpt",
+      "version": "base",
+      "source_sha256": "11468f84db37cf7c4d0a6ed57af2824896bc9769b75208ecc391a6c68b8b0e8f",
+      "reference_glb": "tailor_sculpt.glb",
+      "reference_sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+      "source_triangles": 27878,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "tailor_sculpt_lod1.glb",
+          "sha256": "809df1d74e35ea71ce3c017942005e2282640310c51d400110a741cb6f88daee",
+          "triangles": 7495,
+          "bytes": 1531232,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+            "clip_count": 8,
+            "accessor_count": 2294,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "tailor_sculpt_lod2.glb",
+          "sha256": "dcfe60ebca78a610aa194db3bfed4b995220c367e672d86aafff81dda8d10789",
+          "triangles": 2182,
+          "bytes": 1138496,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 8,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+            "clip_count": 8,
+            "accessor_count": 2294,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    },
+    {
+      "role": "undead_sculpt",
+      "version": "refined",
+      "source_sha256": "44f3264e604982d0b4d4a804c73104dccd3f98763765f37e52edbdda2ad2d42b",
+      "reference_glb": "undead_sculpt.glb",
+      "reference_sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa",
+      "source_triangles": 18596,
+      "tiers": [
+        {
+          "level": 1,
+          "path": "undead_sculpt_lod1.glb",
+          "sha256": "6ca3c51411f6fa6dd337e30b47b6c1e032ca57f5dc0d6f6c61a3a95a28cc5481",
+          "triangles": 7492,
+          "bytes": 1860852,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        },
+        {
+          "level": 2,
+          "path": "undead_sculpt_lod2.glb",
+          "sha256": "d7ba7f4d14df65a48fcb21afc91bcdd791a4da9139b54ab452b0a66f3071174d",
+          "triangles": 2190,
+          "bytes": 1423580,
+          "joints": [
+            95
+          ],
+          "morph_targets": 31,
+          "clips": 11,
+          "rig_comparison": {
+            "joint_count": 95,
+            "maximum_transform_inverse_bind_error": 0.0,
+            "parent_and_socket_names_match": true
+          },
+          "animation_transfer": {
+            "method": "Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+            "reference_sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa",
+            "clip_count": 11,
+            "accessor_count": 3153,
+            "mapped_animated_node_count": 95,
+            "decoded_accessors_equal": true
+          },
+          "preset_default_morph_weights_match": true
+        }
+      ],
+      "billboard": {
+        "available": false,
+        "reason": "No role-specific rendered atlas assembled"
+      },
+      "visual_status": "NOT_REVIEWED"
+    }
+  ],
+  "failures": [],
+  "policy": "Final source SHA and exact reference GLB, mesh/morph/UV/material/weights, rig parent/sockets/binds, animation clip/timing. Structural validation; no blanket art/Android pass.",
+  "lod0_duplicated": false,
+  "validated_roles": 32,
+  "validated_lods": 64,
+  "complete": true,
+  "default_morph_weights_match_count": 64,
+  "layout": "flat role filename layout for Godot preview preparer; tier paths relocated from the verified merged catalogue without changing file bytes"
+}

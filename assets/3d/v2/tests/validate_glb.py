@@ -213,6 +213,7 @@ def validate(path, policy=None):
                              f"Material {i}: invalid {k} reference")
         tri_count = vertices = primitives = weighted = missing_uv = bad_uv = 0
         morph_targets = {}
+        morph_default_weights = {}
         # Validate mesh instances against the actual skin used by each node.
         for ni, node in enumerate(nodes):
             if "mesh" not in node:
@@ -258,6 +259,9 @@ def validate(path, policy=None):
                     if "weights" in mesh:
                         need(len(mesh["weights"])==len(targets), f"{label}: invalid default morph weights")
                     morph_targets[mesh.get("name",str(mi))]=names
+                    weights=mesh.get("weights",[0.]*len(targets))
+                    need(all(math.isfinite(w) for w in weights),f"{label}: invalid default morph weight")
+                    morph_default_weights[mesh.get("name",str(mi))]=weights
                     for t in targets:
                         need("POSITION" in t,f"{label}: morph target missing POSITION displacement")
                         for attr,access in t.items():
@@ -325,11 +329,49 @@ def validate(path, policy=None):
                                 "materials": len(materials), "embedded_images": len(images),
                                 "missing_uv_primitive_count": missing_uv, "bad_uv_primitive_count": bad_uv,
                                 "clip_count": len(animations), "clip_durations_s": durations,
-                                "morph_targets":morph_targets,"morph_target_count":sum(len(v) for v in morph_targets.values())})
+                                "morph_targets":morph_targets,"morph_default_weights":morph_default_weights,"morph_target_count":sum(len(v) for v in morph_targets.values())})
     except (InvalidGLB, KeyError, IndexError, TypeError, ValueError, OSError, struct.error) as exc:
         verdict.error(str(exc))
     verdict.ok = not verdict.issues
     return verdict
+
+
+def rig_signature(path):
+    """Name-keyed hierarchy, bind matrices and joint transforms (all sockets are joints)."""
+    g=GLB(path); nodes=g.doc["nodes"]
+    parent_of={child:pid for pid,n in enumerate(nodes) for child in n.get("children",[])}
+    signature={}
+    for skin in g.doc.get("skins",[]):
+        indices=skin["joints"]; joint_set=set(indices)
+        binds=g.array(skin["inverseBindMatrices"]) if "inverseBindMatrices" in skin else [None]*len(indices)
+        for ix,bind in zip(indices,binds):
+            n=nodes[ix];name=n.get("name")
+            if not name or name in signature:raise RuntimeError("Rig comparison requires globally unique named joints")
+            par=parent_of.get(ix)
+            par_name=nodes[par].get("name") if par in joint_set else None
+            signature[name]={"parent":par_name,"translation":n.get("translation",[0.,0.,0.]),
+                "rotation":n.get("rotation",[0.,0.,0.,1.]),"scale":n.get("scale",[1.,1.,1.]),
+                "matrix":n.get("matrix"),"inverse_bind":bind}
+    return signature
+
+
+def compare_rigs(reference,candidate):
+    if reference.keys()!=candidate.keys():raise RuntimeError("LOD rig/socket joint name set differs from source")
+    max_error=0.
+    for name in reference:
+        a,b=reference[name],candidate[name]
+        if a["parent"]!=b["parent"]:raise RuntimeError(f"LOD joint parent changed: {name}")
+        for prop in ("translation","rotation","scale","matrix","inverse_bind"):
+            x,y=a[prop],b[prop]
+            if x is None and y is None:continue
+            if x is None or y is None or len(x)!=len(y):raise RuntimeError(f"LOD joint {name}: mismatched {prop}")
+            err=max(abs(m-n) for m,n in zip(x,y))
+            if prop=="rotation":err=min(err,max(abs(m+n) for m,n in zip(x,y)))
+            max_error=max(max_error,err)
+            if err>0.0001:raise RuntimeError(f"LOD joint {name}: {prop} changed by {err:.8f}")
+    return {"joint_count":len(reference),"maximum_transform_inverse_bind_error":max_error,
+            "parent_and_socket_names_match":True}
+
 
 
 def verify_provenance(asset_paths, manifest, repo_root):

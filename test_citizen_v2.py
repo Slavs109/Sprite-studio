@@ -34,4 +34,19 @@ class V2AssetTests(unittest.TestCase):
         self.assertEqual(len(all_clips),265)
         source=json.loads((ROOT/'animations/motion_manifest.json').read_text())['clips']
         self.assertEqual(all_clips,set(source)|{'work','interact','emote'}|{n+'_root' for n,r in source.items() if r.get('root_motion')})
+    def test_lod_integrity(self):
+        m=json.loads((ROOT/'lod/final_lod_manifest.json').read_text())
+        self.assertTrue(m['complete'])
+        self.assertEqual(len(m['roles']),32)
+        self.assertEqual(sum(len(r['tiers']) for r in m['roles']),64)
+        files=set()
+        for r in m['roles']:
+            self.assertEqual(hashlib.sha256((ROOT/'exports/glb'/r['reference_glb']).read_bytes()).hexdigest(),r['reference_sha256'])
+            for t in r['tiers']:
+                data,d=read_glb(ROOT/'lod'/t['path'])
+                self.assertEqual(hashlib.sha256(data).hexdigest(),t['sha256'])
+                self.assertEqual(len(d['skins'][0]['joints']),95)
+                self.assertLessEqual(t['triangles'],7500 if t['level']==1 else 2200)
+                files.add(t['path'])
+        self.assertEqual(files,{p.name for p in (ROOT/'lod').glob('*_lod[12].glb')})
 if __name__=='__main__':unittest.main()

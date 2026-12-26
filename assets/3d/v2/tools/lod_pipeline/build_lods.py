@@ -25,7 +25,7 @@ from mathutils.bvhtree import BVHTree
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent / "tests"))
-from validate_glb import GLB, Policy, validate
+from validate_glb import GLB, Policy, validate, rig_signature, compare_rigs
 
 
 def mesh_triangles(obj):
@@ -384,43 +384,6 @@ def billboard_metadata(metadata_path, output, frameset_id, expected_source_sha=N
     return {"available":True, "textures":[p["file"] for p in out_pages], "metadata": normalized_path.name,
             "frame_count":len(normalized), "triangles":2, "source_sha256":source_sha}
 
-
-
-def rig_signature(path):
-    """Name-keyed hierarchy, bind matrices and joint transforms (all sockets are joints)."""
-    g=GLB(path); nodes=g.doc["nodes"]
-    parent_of={child:pid for pid,n in enumerate(nodes) for child in n.get("children",[])}
-    signature={}
-    for skin in g.doc.get("skins",[]):
-        indices=skin["joints"]; joint_set=set(indices)
-        binds=g.array(skin["inverseBindMatrices"]) if "inverseBindMatrices" in skin else [None]*len(indices)
-        for ix,bind in zip(indices,binds):
-            n=nodes[ix];name=n.get("name")
-            if not name or name in signature:raise RuntimeError("Rig comparison requires globally unique named joints")
-            par=parent_of.get(ix)
-            par_name=nodes[par].get("name") if par in joint_set else None
-            signature[name]={"parent":par_name,"translation":n.get("translation",[0.,0.,0.]),
-                "rotation":n.get("rotation",[0.,0.,0.,1.]),"scale":n.get("scale",[1.,1.,1.]),
-                "matrix":n.get("matrix"),"inverse_bind":bind}
-    return signature
-
-
-def compare_rigs(reference,candidate):
-    if reference.keys()!=candidate.keys():raise RuntimeError("LOD rig/socket joint name set differs from source")
-    max_error=0.
-    for name in reference:
-        a,b=reference[name],candidate[name]
-        if a["parent"]!=b["parent"]:raise RuntimeError(f"LOD joint parent changed: {name}")
-        for prop in ("translation","rotation","scale","matrix","inverse_bind"):
-            x,y=a[prop],b[prop]
-            if x is None and y is None:continue
-            if x is None or y is None or len(x)!=len(y):raise RuntimeError(f"LOD joint {name}: mismatched {prop}")
-            err=max(abs(m-n) for m,n in zip(x,y))
-            if prop=="rotation":err=min(err,max(abs(m+n) for m,n in zip(x,y)))
-            max_error=max(max_error,err)
-            if err>0.0001:raise RuntimeError(f"LOD joint {name}: {prop} changed by {err:.8f}")
-    return {"joint_count":len(reference),"maximum_transform_inverse_bind_error":max_error,
-            "parent_and_socket_names_match":True}
 
 
 def copy_reference_animation_tracks(source_path,target_path):

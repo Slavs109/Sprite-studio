@@ -12,9 +12,9 @@ From this directory, using Godot 4 installed as `godot`:
 python prepare_preview.py \
   --destination /tmp/tiny-citizen-preview \
   --models ../glb \
-  --shared-dir /path/to/motion-category-glbs \
+  --shared-dir ../../animations/glb \
   --motion-manifest ../../animations/motion_manifest.json \
-  --lod-dir /path/to/matching-lods
+  --lod-dir ../../lod
 godot --editor --path /tmp/tiny-citizen-preview --import
 godot --path /tmp/tiny-citizen-preview
 ```
@@ -75,10 +75,11 @@ Changing clothes, colors, visibility or body morph invalidates pre-baked lower m
 ```sh
 tests/run_runtime_test.sh /path/to/peasant_sculpt.glb /path/to/farmer_sculpt.glb 9
 godot --headless --path . --script tests/catalog_test.gd -- /path/to/role-glbs - /path/to/motion_manifest.json
-godot --headless --path . --script tests/shared_motion_test.gd -- /path/to/farmer_sculpt.glb 100 /path/to/category1.glb /path/to/category2.glb
+godot --headless --path . --script tests/shared_motion_test.gd -- ../glb/peasant_sculpt.glb 265 ../../animations/glb/*.glb
+godot --headless --path . --script tests/all_clips_test.gd -- ../glb/peasant_sculpt.glb 265 ../../animations/glb/*.glb
 godot --headless --path . --script tests/navigation_test.gd
 godot --headless --path . --script tests/lod_test.gd -- /path/to/peasant_lod0.glb /path/to/peasant_lod1.glb /path/to/peasant_lod2.glb /path/to/peasant_lod3.json
 python tests/run_crowd_benchmarks.py /path/to/peasant_sculpt.glb --frames 60 --output /tmp/runtime-benchmark.json
 ```
 
-Local verification was Godot **4.8 headless**, not an Android installation. The addon uses Godot 4.3-era features where available; named blend points use a runtime signature check for later versions. Godot 4.3 execution is not verified here. Initial real v2 role candidates: 52/52 detailed peasant/farmer checks, 32 role/variant imports and observed occupational motion, 271 local clip entries, 30/30 actual LOD+appearance checks using compatible previous rig LOD samples, route with a real NavigationRegion3D around an obstacle, and interactive workshop startup without errors. No physical-device performance, UI visual review, universal clothing collision, or guaranteed perfect two-handed/terrain contact is claimed. See `tests/runtime_cpu_benchmark.json` for the measured host CPU-only crowd report. It excludes rendering, physics/nav and full animated billboard draw costs.
+Local verification was Godot **4.8 headless**, not an Android installation. The addon uses Godot 4.3-era features where available; named blend points use a runtime signature check for later versions. Godot 4.3 execution is not verified here. Final exact v2 exports: 52/52 detailed peasant/farmer checks, 32 role/variant imports with all seven shared libraries (minimum 265 available clips each) and observed occupational motion, 265/265 imported clips changed actual skeleton or shape poses during direct Godot AnimationPlayer sampling, 46/46 final LOD+appearance checks using the exact peasant LOD meshes and billboard pages, a route with a real NavigationRegion3D around an obstacle, and generated 32-role workshop project import/startup without errors. An exported walk_root variant produced 0.126416 m forward movement in the sample. See tests/runtime_verification.json for evidence and source hashes. No physical-device performance, UI visual review, universal clothing collision, or guaranteed perfect two-handed/terrain contact is claimed. See `tests/runtime_cpu_benchmark.json` for the measured host CPU-only crowd report. It uses a 95-joint, 11-clip pre-refinement role candidate with the same runtime; it excludes rendering, physics/nav and full animated billboard draw costs and is not a final-device benchmark.

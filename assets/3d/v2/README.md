@@ -17,3 +17,7 @@ This is an asset project, not a Tiny Kingdom APK. Final reference quality, cloth
 [32 role/body GLBs](exports/glb/) · [265 actual shared runtime clips in seven category GLBs](animations/glb/) · [Complete model and clip manifest](citizens/asset_manifest.json) · [Three-angle review](previews/role_review/review_summary.json) · [Actual PBR models](previews/actual_pbr_material_study.png).
 
 The same canonical 95-joint runtime skeleton supports all model variants. Use the shared Godot runtime and isolated preview prep script, not a separate model per wardrobe change.
+
+### Standard/distant catalogue
+
+All 32 model revisions include verified LOD1/2 at approximately 7.5k/2.2k triangles. [Exact LOD manifest and source hashes](lod/final_lod_manifest.json) · [Actual standard LOD contact sheet](lod/standard_catalogue_review.png). See the [runtime tests](exports/godot/tests/runtime_verification.json) and [CPU population benchmark evidence](tests/evidence/peasant_headless_billboard_mix.json); this is not an Android render benchmark.

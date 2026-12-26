@@ -13,10 +13,12 @@ import traceback
 
 import bpy
 from mathutils import Vector
+from bpy_extras.object_utils import world_to_camera_view
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from render_blender import configure_stage, choose_rig, hide_unrelated, activate_clip, activate_related_tracks
 
-VIEWS=(("front_three_quarter",35.),("side",90.),("rear",180.))
+REVIEW_VIEWS=("front_three_quarter","side","rear")
+VIEWS=(("front",0.),("front_three_quarter",35.),("right",90.),("side",90.),("rear",180.),("left",270.))
 
 def parse():
     p=argparse.ArgumentParser(description=__doc__)
@@ -30,7 +32,7 @@ def parse():
     p.add_argument("--target-height",type=float,default=1.1)
     p.add_argument("--ortho-scale",type=float,default=3.0)
     p.add_argument("--elevation",type=float,default=10.)
-    p.add_argument("--views",nargs="+",choices=tuple(name for name,_ in VIEWS),default=[name for name,_ in VIEWS])
+    p.add_argument("--views",nargs="+",choices=tuple(name for name,_ in VIEWS),default=list(REVIEW_VIEWS))
     return p.parse_args(sys.argv[sys.argv.index("--")+1:])
 
 def complete_glb(path):
@@ -88,8 +90,10 @@ def main():
                     fn=f"{path.stem}.{view}.png"
                     scene.render.filepath=str((args.output/fn).resolve())
                     bpy.ops.render.render(write_still=True)
+                    pivot=world_to_camera_view(scene,camera,Vector((0.,0.,0.)))
                     item["angles"].append({"view":view,"degrees":angle,"file":fn,
-                                          "sha256":digest(args.output/fn)})
+                                          "sha256":digest(args.output/fn),
+                                          "pivot_px":[round(pivot.x*args.size,4),round((1-pivot.y)*args.size,4)]})
                 if digest(path)!=source_digest:
                     raise ValueError(f"Source changed while rendering {path.name}")
                 records[path.name]=item

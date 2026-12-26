@@ -16,13 +16,17 @@ def main(argv):
     p.add_argument("--resolution",type=int,default=1800)
     p.add_argument("--yaw",type=float,default=18)
     args=p.parse_args(argv)
-    batch=json.loads((args.batch_root/"batch_lod_manifest.json").read_text())
-    roles=[r for r in batch['roles'] if r['status'] in ('validated','verified_existing')]
+    manifest=args.batch_root/"final_lod_manifest.json"
+    merged=manifest.is_file()
+    if not merged:manifest=args.batch_root/"batch_lod_manifest.json"
+    batch=json.loads(manifest.read_text())
+    roles=batch["roles"] if merged else [r for r in batch["roles"] if r["status"] in ("validated","verified_existing")]
     if not roles:raise RuntimeError("No validated role LODs to review")
     bpy.ops.wm.read_factory_settings(use_empty=True)
     imported=[];width=height=0.
     for row in roles:
-        f=args.batch_root/row["output"]/next(t["file"] for t in row["tiers"] if t["level"]==args.tier)
+        tier=next(t for t in row["tiers"] if t["level"]==args.tier)
+        f=args.batch_root/tier["path"] if merged else args.batch_root/row["output"]/tier["file"]
         before=set(bpy.data.objects);bpy.ops.import_scene.gltf(filepath=str(f.resolve()))
         objs=[o for o in bpy.data.objects if o not in before]
         for ob in objs:

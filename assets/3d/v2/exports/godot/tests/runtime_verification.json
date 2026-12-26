@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "environment": "Linux CPU, headless, no display/GPU/device rendering test",
+  "role_models": [
+    {
+      "name": "alchemist_sculpt.glb",
+      "bytes": 2892304,
+      "sha256": "387727e53195d51368b913518896042eb4f1bd8632d37944482ef79a662c53b7"
+    },
+    {
+      "name": "archer_sculpt.glb",
+      "bytes": 3022744,
+      "sha256": "d46d371fd0131135d1131d88d127837b16bf1be4397e02b52a1651a8a06d676a"
+    },
+    {
+      "name": "bard_sculpt.glb",
+      "bytes": 2806940,
+      "sha256": "e9a3e95dbe70fab35836c5c7fa1c907d6e1ce7ab6ddf47fd2bcd9e05ffdc6cc3"
+    },
+    {
+      "name": "blacksmith_sculpt.glb",
+      "bytes": 2958764,
+      "sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94"
+    },
+    {
+      "name": "builder_sculpt.glb",
+      "bytes": 2583984,
+      "sha256": "fc623808f0ada34e0f6025d1974d6df3947b1608988ffc97e61fe64454a2b86d"
+    },
+    {
+      "name": "carpenter_sculpt.glb",
+      "bytes": 2787888,
+      "sha256": "f32c102ab7507c693a985329a05837ecab85ca084a314dfd32607d2e1982ed26"
+    },
+    {
+      "name": "chef_sculpt.glb",
+      "bytes": 2736008,
+      "sha256": "8d0dbfb23a7abd5d692e3ab51919a7b9b157046367b9ba0d2ed96d29a48c0ce9"
+    },
+    {
+      "name": "citizen_child_sculpt.glb",
+      "bytes": 2434420,
+      "sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016"
+    },
+    {
+      "name": "citizen_elder_sculpt.glb",
+      "bytes": 2512276,
+      "sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0"
+    },
+    {
+      "name": "citizen_female_sculpt.glb",
+      "bytes": 2385744,
+      "sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6"
+    },
+    {
+      "name": "citizen_heavy_sculpt.glb",
+      "bytes": 2173732,
+      "sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239"
+    },
+    {
+      "name": "citizen_slim_sculpt.glb",
+      "bytes": 2173732,
+      "sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f"
+    },
+    {
+      "name": "citizen_stocky_sculpt.glb",
+      "bytes": 2173732,
+      "sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e"
+    },
+    {
+      "name": "citizen_teen_sculpt.glb",
+      "bytes": 2329360,
+      "sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0"
+    },
+    {
+      "name": "farmer_sculpt.glb",
+      "bytes": 3076144,
+      "sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f"
+    },
+    {
+      "name": "fisher_sculpt.glb",
+      "bytes": 2772452,
+      "sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509"
+    },
+    {
+      "name": "guard_sculpt.glb",
+      "bytes": 2675464,
+      "sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe"
+    },
+    {
+      "name": "healer_sculpt.glb",
+      "bytes": 2574208,
+      "sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe"
+    },
+    {
+      "name": "innkeeper_sculpt.glb",
+      "bytes": 3047200,
+      "sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936"
+    },
+    {
+      "name": "king_sculpt.glb",
+      "bytes": 3302612,
+      "sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956"
+    },
+    {
+      "name": "knight_sculpt.glb",
+      "bytes": 3062680,
+      "sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9"
+    },
+    {
+      "name": "lumberjack_sculpt.glb",
+      "bytes": 3000668,
+      "sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296"
+    },
+    {
+      "name": "mage_sculpt.glb",
+      "bytes": 2700184,
+      "sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf"
+    },
+    {
+      "name": "merchant_sculpt.glb",
+      "bytes": 2738640,
+      "sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d"
+    },
+    {
+      "name": "miner_sculpt.glb",
+      "bytes": 3081908,
+      "sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f"
+    },
+    {
+      "name": "noble_sculpt.glb",
+      "bytes": 3004632,
+      "sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a"
+    },
+    {
+      "name": "peasant_sculpt.glb",
+      "bytes": 2639128,
+      "sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300"
+    },
+    {
+      "name": "queen_sculpt.glb",
+      "bytes": 3105700,
+      "sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893"
+    },
+    {
+      "name": "rancher_sculpt.glb",
+      "bytes": 2828132,
+      "sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a"
+    },
+    {
+      "name": "scholar_sculpt.glb",
+      "bytes": 2948624,
+      "sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018"
+    },
+    {
+      "name": "tailor_sculpt.glb",
+      "bytes": 2935748,
+      "sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c"
+    },
+    {
+      "name": "undead_sculpt.glb",
+      "bytes": 2697992,
+      "sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa"
+    }
+  ],
+  "motion_categories": [
+    {
+      "name": "combat_motion.glb",
+      "bytes": 4482916,
+      "sha256": "ef53e3a20ebc50336309eeef94e2847e443b6a1f9e3b8280eb9d404ce2552d95"
+    },
+    {
+      "name": "daily_life_motion.glb",
+      "bytes": 6483812,
+      "sha256": "d1f6fe22643198bdf988c2ebe3633cc72b13cc02a4aa70581bc529d71857405d"
+    },
+    {
+      "name": "emotions_motion.glb",
+      "bytes": 4299208,
+      "sha256": "89c535fa0184d66a0b167f187b17e1ece19dc27c08b5764a71a4a6e2c2100434"
+    },
+    {
+      "name": "farming_motion.glb",
+      "bytes": 3587096,
+      "sha256": "a5ea327fd9b986359418f401215090b17f1da0e58214aff32e6cc86ebde58924"
+    },
+    {
+      "name": "locomotion_motion.glb",
+      "bytes": 6467344,
+      "sha256": "cf255dfff83d5ac54cb465fee85ba4d481f5b95e751246bc444f8c8f3cfecf07"
+    },
+    {
+      "name": "professions_motion.glb",
+      "bytes": 4834984,
+      "sha256": "6f27a893e4db7b27cbada87a406affe5d3bc7183bb635e05e1e457fb54b2e164"
+    },
+    {
+      "name": "root_motion_motion.glb",
+      "bytes": 5019660,
+      "sha256": "b1b04c2f7621898055e8363ac1c34a827afcaca75067b0c670f0e3ce500c7219"
+    }
+  ],
+  "lod_inputs": [
+    {
+      "name": "peasant_sculpt_lod1.glb",
+      "bytes": 1676548,
+      "sha256": "75b7989bd9d0f3835b9de38832a21245929984bd08db6f79946220c80052743f"
+    },
+    {
+      "name": "peasant_sculpt_lod2.glb",
+      "bytes": 1309876,
+      "sha256": "7e6c1f4fe84876f81c3451aff1b94fe1e1b3b1b9106baaf5222c0549f82ee92d"
+    },
+    {
+      "name": "peasant_sculpt_lod3.json",
+      "bytes": 18209,
+      "sha256": "6e089a37117b9bc06c2e75ff321d3a7487876344a92479fef5b28d579428ee6e"
+    },
+    {
+      "name": "peasant_sculpt_lod3_00.png",
+      "bytes": 1245764,
+      "sha256": "6c79060c4369c3b871ca05c96b114da47109f9e3ee5f2c268a1f2e9f26a20b66"
+    },
+    {
+      "name": "peasant_sculpt_lod3_01.png",
+      "bytes": 340961,
+      "sha256": "1254f0598c6a32d68c3164955517e7fc1ed8c77b67d00d44f6b6aeeff7bd7092"
+    }
+  ],
+  "tests": {
+    "detailed_runtime": {
+      "passed": 52,
+      "total": 52,
+      "inputs": [
+        "peasant_sculpt.glb",
+        "farmer_sculpt.glb"
+      ],
+      "notes": "actual 95-joint models; module donor swap/add/remove, shared body morph, equipment socket motion, masked blending, event, two-bone IK, procedural blink/slope foot rotation"
+    },
+    "shared_catalog": {
+      "roles": 32,
+      "occupation_playback_checks": 32,
+      "min_available_unique_clips": 265,
+      "failures": 0,
+      "notes": "final role models and seven actual category GLBs"
+    },
+    "every_clip": {
+      "sampled": 265,
+      "moving": 265,
+      "static": 0,
+      "missing": 0,
+      "notes": "direct AnimationPlayer time sampling with shared clip tracks remapped to final peasant skeleton"
+    },
+    "shared_playback_and_root_motion": {
+      "eight_shared_actions_played": true,
+      "unique_clips": 265,
+      "local_role_clip_priority": true,
+      "sample_forward_root_motion_m": 0.126416,
+      "notes": "actual exported walk_root motion variant"
+    },
+    "lod_appearance": {
+      "passed": 46,
+      "total": 46,
+      "notes": "exact final peasant LOD1/2 and real rendered sprite atlas; skin cloning, triangles, frame advance, visibility, customization"
+    },
+    "navigation": {
+      "path_points": 4,
+      "arrival_distance_m": 0.29798486828804,
+      "max_notch_detour_z_m": 1.0534600019455,
+      "passed": true
+    },
+    "generated_project": {
+      "definitions": 32,
+      "scenes": 32,
+      "asset_import": "passed",
+      "workshop_headless_startup": "passed",
+      "notes": "isolated preview prepared, imported and launched with all final roles + seven category libraries and peasant LODs; no rendered UI validation"
+    },
+    "cpu_benchmark": "runtime_cpu_benchmark.json; host CPU-only pre-refinement 95-joint role candidate"
+  },
+  "limitations": [
+    "No Android device or emulator rendering/performance measurement",
+    "No Godot 4.3 execution; 4.8 verified",
+    "No complete visual verification of every clip trajectory or garment collision",
+    "Lower-quality meshes and billboards must match custom appearance; fallback uses the master skinned mesh when unavailable."
+  ]
+}
