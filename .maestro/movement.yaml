@@ -1,0 +1,24 @@
+appId: com.slavs109.peasantmotion
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "3D ready · 10 motions"
+    timeout: 60000
+- tapOn: "Walk"
+- assertVisible: "Walk"
+- tapOn: "Run"
+- assertVisible: "Run"
+- takeScreenshot: peasant-run
+- tapOn: "Sleep"
+- assertVisible: "Sleep"
+- tapOn: "Harvest"
+- assertVisible: "Harvest"
+- tapOn: "Pause animation"
+- assertVisible: "Resume animation"
+- tapOn: "Resume animation"
+- tapOn: "Change playback speed"
+- assertVisible: "1.5× speed"
+- tapOn: "Zoom in"
+- tapOn: "Reset camera"
+- tapOn: "Idle"
+- takeScreenshot: peasant-idle

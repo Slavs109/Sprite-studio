@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none';"><title>Peasant Motion Studio</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div><div class="eyebrow">TINY KINGDOM · CHARACTER LAB</div><h1>Peasant<span> / 3D</span></h1></div><div class="version">V1.0<br><span>OFFLINE</span></div></header>
+<section id="stage" aria-label="Interactive 3D peasant">
+<canvas id="view" aria-label="Drag to rotate the peasant"></canvas>
+<div class="top-badge"><span class="dot"></span><span id="status" role="status">Loading peasant</span></div>
+<div class="stage-caption"><strong id="current">Idle</strong><span>95-joint skeletal rig · real-time 3D</span></div>
+<div class="camera"><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset camera">◎</button><button id="zoom-in" aria-label="Zoom in">+</button></div>
+<div class="hint">Drag to orbit · pinch to zoom</div>
+</section>
+<section class="control">
+<div class="section-head"><div><div class="eyebrow">MOVEMENT LIBRARY</div><h2>Choose an action</h2></div><button class="auto" id="auto" aria-pressed="false">Auto play</button></div>
+<div class="motions" id="motions"></div>
+<div class="playback"><button id="play" aria-pressed="false" aria-label="Pause animation">Pause</button><button id="speed" aria-label="Change playback speed">1× speed</button><label for="orbit">Turn</label><input id="orbit" type="range" min="-180" max="180" value="0" aria-label="Rotate character"></div>
+<div class="footer">REFERENCE MESH PILOT · 10 ANIMATIONS · NO INTERNET</div>
+</section>
+</main><script src="peasant-data.js"></script><script src="viewer.js"></script></body></html>

@@ -1,0 +1,38 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+base=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path=str(base/'browser-cache/chrome-headless-shell-linux64/chrome-headless-shell'),headless=True,args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage'])
+    page=browser.new_page(viewport={'width':360,'height':640},device_scale_factor=1,has_touch=True,is_mobile=True)
+    page.on('pageerror',lambda e: print('ERROR:',e))
+    page.on('console',lambda m: print('CONSOLE',m.type,m.text[:300]) if m.type=='error' else None)
+    page.goto((base/'app/src/main/assets/index.html').as_uri())
+    page.get_by_text("3D ready · 10 motions",exact=True).wait_for(timeout=20000)
+    page.wait_for_timeout(1000)
+    page.screenshot(path=str(base/'demo-phone.png'))
+    page.get_by_role('button',name='Walk',exact=True).click()
+    page.wait_for_timeout(400)
+    a=page.locator('#view').screenshot()
+    page.wait_for_timeout(450)
+    b=page.locator('#view').screenshot()
+    assert a!=b, 'Walk rendered frames must differ'
+    page.screenshot(path=str(base/'demo-walk.png'))
+    for name in ('Idle','Walk','Run','Sit','Sleep','Talk','Work','Dig','Harvest','Attack'):
+        page.get_by_role('button',name=name,exact=True).click()
+        assert page.locator('#current').inner_text()==name
+        page.wait_for_timeout(100)
+    page.get_by_role('button',name='Pause animation').click()
+    assert page.get_by_role('button',name='Resume animation').count()==1
+    page.get_by_role('button',name='Resume animation').click()
+    page.get_by_role('button',name='Change playback speed').click()
+    assert page.locator('#speed').inner_text()=='1.5× speed'
+    page.get_by_role('button',name='Zoom in').click()
+    page.get_by_role('button',name='Reset camera').click()
+    page.get_by_role('button',name='Auto play').click()
+    page.locator("#current").filter(has_text="Idle").wait_for(timeout=15000)
+    page.set_viewport_size({'width':780,'height':360})
+    page.wait_for_timeout(500)
+    page.screenshot(path=str(base/'demo-landscape.png'))
+    assert page.locator('#motions').is_visible()
+    print('PASS all 10 controls, pause/resume, speed, zoom/reset, autoplay, landscape')
+    browser.close()
