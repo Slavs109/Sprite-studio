@@ -79,6 +79,11 @@ func run() -> void:
 		quit(2)
 		return
 	var citizen: TinyCitizen = Scene.instantiate()
+	var definition := TinyCitizenDefinition.new()
+	var manifest := ProjectSettings.globalize_path("res://../../animations/motion_manifest.json")
+	if FileAccess.file_exists(manifest):
+		definition.motion_manifest_path = manifest
+	citizen.definition = definition
 	root.add_child(citizen)
 	citizen.active_controller = false
 	citizen.auto_lod = false
@@ -118,6 +123,14 @@ func run() -> void:
 	citizen.cancel_action()
 	assert_that(citizen.current_action() == &"", "action cancellation")
 	assert_that(citizen.play_expression(&"idle"), "face animation layer accepts clip")
+	if not citizen._motion_meta.is_empty() and citizen.available_clips().has("harvest"):
+		var events := []
+		citizen.animation_event.connect(func(clip, name_key, time): events.append([clip, name_key, time]))
+		citizen.play_action(&"harvest")
+		for i in 60:
+			citizen.advance_animation(0.04)
+		var hits := events.filter(func(event): return event[0] == &"harvest" and event[1] == &"hit")
+		assert_that(hits.size() == 1 and absf(hits[0][2] - 0.5) < 0.01, "authored harvest event marker emitted exactly once")
 	# Equipment scene can be independent geometry, with transform retained by attachment.
 	var equipment := MeshInstance3D.new()
 	equipment.mesh = SphereMesh.new()

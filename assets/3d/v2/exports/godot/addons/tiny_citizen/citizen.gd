@@ -103,6 +103,9 @@ func _ready() -> void:
 		set_model(definition.character_scene)
 		if appearance != null:
 			apply_appearance(appearance)
+	_configure_physics()
+
+func _configure_physics() -> void:
 	var collision := $CollisionShape3D as CollisionShape3D
 	var shape := CapsuleShape3D.new()
 	shape.radius = definition.radius
@@ -177,9 +180,10 @@ func set_model_node(instance: Node3D) -> bool:
 	_lod_models[0] = visual
 	lod_level = 0
 	_index_modules()
+	_configure_physics()
 	_build_sockets()
 	_load_motion_metadata()
-	if definition.animation_source_scene != null or definition.animation_source_glb != "":
+	if definition.animation_source_scene != null or definition.animation_source_glb != "" or not definition.animation_source_scenes.is_empty() or not definition.animation_source_glbs.is_empty():
 		if not _load_shared_animations():
 			push_warning("Optional shared animation source was rejected; using local clips.")
 	_build_animation_tree()
@@ -259,14 +263,30 @@ func _packed_source(path: String) -> PackedScene:
 	return result
 
 func _load_shared_animations() -> bool:
-	var source_scene := definition.animation_source_scene
-	if source_scene == null:
-		source_scene = _packed_source(definition.animation_source_glb)
-	if source_scene == null:
-		return false
-	return add_shared_animations(source_scene)
+	var sources: Array[PackedScene] = []
+	if definition.animation_source_scene != null:
+		sources.append(definition.animation_source_scene)
+	sources.append_array(definition.animation_source_scenes)
+	var paths := definition.animation_source_glbs.duplicate()
+	if not definition.animation_source_glb.is_empty():
+		paths.append(definition.animation_source_glb)
+	for source_path in paths:
+		var packed := _packed_source(source_path)
+		if packed != null:
+			sources.append(packed)
+	var seen := {}
+	var success := 0
+	for source_scene in sources:
+		if source_scene == null or seen.has(source_scene.get_instance_id()):
+			continue
+		seen[source_scene.get_instance_id()] = true
+		if add_shared_animations(source_scene):
+			success += 1
+		else:
+			push_warning("Rejected shared animation source %s" % source_scene.resource_path)
+	return success > 0
 
-func add_shared_animations(source_scene: PackedScene) -> bool:
+func add_shared_animations(source_scene: PackedScene, library_name: StringName = &"") -> bool:
 	# Compatible rest hierarchy required: copy skeletal tracks only and remap their
 	# NodePath to the target model's Skeleton3D, not to the source GLB root.
 	var source := source_scene.instantiate()
@@ -306,9 +326,17 @@ func add_shared_animations(source_scene: PackedScene) -> bool:
 	source.free()
 	if shared.get_animation_list().is_empty():
 		return false
-	if player.has_animation_library(&"shared"):
-		player.remove_animation_library(&"shared")
-	player.add_animation_library(&"shared", shared)
+	if library_name == &"":
+		var index := 0
+		library_name = &"shared"
+		while player.has_animation_library(library_name):
+			if player.get_animation_library(library_name) == shared:
+				return true
+			index += 1
+			library_name = StringName("shared_" + str(index))
+	elif player.has_animation_library(library_name):
+		player.remove_animation_library(library_name)
+	player.add_animation_library(library_name, shared)
 	return true
 
 func _register_lod(level: int, scene: PackedScene) -> void:
@@ -669,7 +697,7 @@ func _build_animation_tree() -> void:
 		player.add_animation_library(library_name, cloned)
 	for full_name in player.get_animation_list():
 		var canonical := String(full_name).get_file().to_lower()
-		if not _available.has(StringName(canonical)) or not String(full_name).begins_with("shared/"):
+		if not _available.has(StringName(canonical)) or not String(full_name).begins_with("shared"):
 			_available[StringName(canonical)] = StringName(full_name)
 		if canonical in ["idle","walk","run","jog","sprint","strafe_left","strafe_right","walk_brisk","walk_backward","walk_forward_left","walk_forward_right","walk_back_left","walk_back_right"]:
 			player.get_animation(full_name).loop_mode = Animation.LOOP_LINEAR
@@ -1017,6 +1045,9 @@ func set_lod(level: int) -> void:
 	if modifier != null:
 		modifier.enabled = requested < 2
 	if previous != requested:
+		# Stable per-citizen phase avoids synchronized 30/15/6 Hz updates across crowds.
+		var interval: float = [0.0, 1.0 / 30.0, 1.0 / 15.0, 1.0 / 6.0][requested]
+		_anim_accum = interval * float(posmod(appearance_seed * 7919, 997)) / 997.0
 		lod_changed.emit(requested)
 
 func _update_lod(delta: float) -> void:

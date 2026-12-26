@@ -1,0 +1,208 @@
+{
+  "presets": [
+    {
+      "role": "peasant",
+      "variant": "citizen_female",
+      "file": "citizen_female_sculpt.glb",
+      "size_bytes": 2385744,
+      "sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+      "joints": 95,
+      "triangles": 25498,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "skirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_teen",
+      "file": "citizen_teen_sculpt.glb",
+      "size_bytes": 2329360,
+      "sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+      "joints": 95,
+      "triangles": 21818,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_child",
+      "file": "citizen_child_sculpt.glb",
+      "size_bytes": 2434420,
+      "sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+      "joints": 95,
+      "triangles": 23250,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_elder",
+      "file": "citizen_elder_sculpt.glb",
+      "size_bytes": 2512276,
+      "sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+      "joints": 95,
+      "triangles": 25166,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_slim",
+      "file": "citizen_slim_sculpt.glb",
+      "size_bytes": 2173732,
+      "sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+      "joints": 95,
+      "triangles": 21818,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_stocky",
+      "file": "citizen_stocky_sculpt.glb",
+      "size_bytes": 2173732,
+      "sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+      "joints": 95,
+      "triangles": 21818,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    },
+    {
+      "role": "peasant",
+      "variant": "citizen_heavy",
+      "file": "citizen_heavy_sculpt.glb",
+      "size_bytes": 2173732,
+      "sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+      "joints": 95,
+      "triangles": 21818,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work"
+      ],
+      "mesh_modules": [
+        "belt",
+        "body",
+        "boots",
+        "face",
+        "hair",
+        "pants",
+        "shirt",
+        "vest"
+      ],
+      "materials": 3,
+      "texture_images": 1
+    }
+  ],
+  "morphs": [
+    "Body_Slim",
+    "Body_Stocky",
+    "Body_Heavy"
+  ],
+  "note": "Common bind rig; modest torso morphs preserve paired garment compatibility; actual skin fit still reviewed per outfit.",
+  "editable_library": "../professions/refinement_v2/wardrobe_library.blend"
+}

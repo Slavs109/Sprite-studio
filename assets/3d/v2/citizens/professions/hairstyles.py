@@ -103,17 +103,33 @@ def apply_beard(style,part,spec=None,color=None):
                 t=i/16;x=s*(.065+.24*t);z=1.147+.09*t
                 g.ell((x,-.317+.036*t,z),(.009,.008,.01),'jaw',tint(color,.95),seg=8,rings=5)
         return
-    long=.20 if style in ('elder','royal') else .105 if style=='full' else .07
+    length={'elder':.19,'royal':.135,'full':.115,'short':.074,'goatee':.16}.get(style,.1)
     if style=='goatee':
         _curve(g,[(0,-.337,1.19),(0,-.40,1.155),(.015,-.395,1.05),(.0,-.33,1.03)],
                [.04,.095,.069,.029,.004],'jaw',color)
     else:
-        for i in range(7):
-            x=(i-3)*.073;side=abs(i-3)/3
-            _curve(g,[(x*1.30,-.294,1.245+.061*side),(x*1.25,-.386,1.189),(x*.92,-.374,1.125-long*.70),(x*.63,-.295,1.112-long+.07*side)],
-                   [.030,.074,.069,.042,.004],'jaw',tint(color,1+.055*cos(i)),flat=.8)
+        # Foundation follows jaw shape: broad, contiguous rounded beard under the chin.
+        # It unifies roots of curved overlapping pointed locks instead of exposing individual rods.
+        g.ell((0,-.262,1.171),(.263,.118,.146+length*.19),'jaw',tint(color,.87),seg=24,rings=15,power=.89)
+        locks=[
+          (-.251, -.316, 1.30, -.286, -.397, 1.20, -.222, -.372, 1.091, -.112, -.29,1.075-length*.35, .089,.97),
+          (.251, -.316, 1.30, .286, -.397, 1.20, .222, -.372, 1.091, .112, -.29,1.075-length*.35, .089,.95),
+          (-.166,-.351,1.247,-.207,-.411,1.155,-.157,-.409,1.074,-.036,-.337,1.025-length*.45,.104,1.05),
+          (.166,-.351,1.247,.207,-.411,1.155,.157,-.409,1.074,.036,-.337,1.025-length*.45,.101,.99),
+          (-.085,-.370,1.213,-.110,-.448,1.14,-.053,-.435,1.05,.015,-.349,1.026-length*.58,.091,1.1),
+          (.079,-.369,1.213,.11,-.442,1.134,.055,-.434,1.048,-.009,-.344,1.020-length*.57,.085,1.04),
+        ]
+        for x,y,z,x1,y1,z1,x2,y2,z2,x3,y3,z3,w,f in locks:
+            # Short/full/royal retain same contour but shorten the lower sweep.
+            z3+=max(0,.135-length)*.62;z2+=max(0,.135-length)*.35
+            _curve(g,[(x,y,z),(x1,y1,z1),(x2,y2,z2),(x3,y3,z3)],
+                   [.018,w,w*.97,w*.56,.003],'jaw',tint(color,f),flat=.70)
+        # Offset center tuft lifts silhouettes and avoids symmetrical stalactites.
+        _curve(g,[(-.016,-.383,1.205),(.016,-.448,1.112),(.041,-.423,1.025),(.002,-.318,1.02-length*.71)],
+               [.024,.101,.093,.038,.004],'jaw',tint(color,1.02),flat=.72)
+    # Rounded swept moustache: two flowing locks taper toward slightly curled ends.
     for s in (-1,1):
-        _curve(g,[(s*.034,-.363,1.287),(s*.104,-.415,1.274),(s*.179,-.397,1.235),(s*.211,-.326,1.245)],
-               [.012,.044,.039,.022,.004],'jaw',tint(color,1.12),flat=.8)
+        _curve(g,[(s*.022,-.367,1.291),(s*.093,-.420,1.303),(s*.157,-.417,1.235),(s*.229,-.334,1.255)],
+               [.009,.046,.043,.020,.003],'jaw',tint(color,1.14),flat=.72)
 
 ROLE_BEARD={'king':'royal','miner':'elder','blacksmith':'full','lumberjack':'short','noble':'goatee'}

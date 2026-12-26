@@ -262,11 +262,20 @@ def _helmet(g,knight=True):
     g.pipe([(-.32,-.351,1.64),(-.2,-.374,1.628),(0,-.38,1.641),(.2,-.374,1.628),(.32,-.351,1.64)],.013,'head',STEEL,'metal')
     g.pipe([(0,-.372,1.84),(0,-.30,1.89),(0,-.18,1.941),(0,.04,1.972)],.017,'head',SILVER,'metal')
     if knight:
-        # layered red swept crest, distinct silhouette
-        for i in range(5):
-            x=(i-2)*.033
-            g.sweep([(x,-.038,1.94),(x,.00,2.04),(x,.13,2.12),(x,.28,2.075),(x,.345,1.93)],
-                    [(.035,.023),(.059,.034),(.072,.037),(.063,.030),(.012,.010)],'head',tint('b92e37',1-.035*abs(i-2)),seg=12)
+        # Sculpted continuous crest: asymmetrically swept layered plume locks, not short cylinders.
+        from mathutils import Vector
+        layers=[
+            ([(-.025,-.070,1.936),(-.015,-.124,2.170),(-.025,.12,2.225),(-.012,.315,1.958)],[.032,.100,.105,.062,.008],1.02),
+            ([(.048,-.066,1.943),(.085,-.076,2.154),(.093,.16,2.20),(.084,.298,1.968)],[.029,.085,.090,.055,.006],.93),
+            ([(-.074,-.025,1.932),(-.112,.026,2.121),(-.107,.22,2.158),(-.065,.338,1.943)],[.025,.071,.078,.041,.006],.90),
+            ([(.012,.021,1.941),(.021,.12,2.105),(.025,.30,2.084),(.018,.358,1.911)],[.023,.071,.073,.039,.005],.84),
+        ]
+        for c,rs,f in layers:
+            ps=[Vector(p) for p in c];pts=[];rad=[]
+            for j in range(21):
+                t=j/20;pts.append(ps[0]*(1-t)**3+ps[1]*(3*t*(1-t)**2)+ps[2]*(3*t*t*(1-t))+ps[3]*t**3)
+                a=t*(len(rs)-1);i=min(int(a),len(rs)-2);r=rs[i]*(1-a+i)+rs[i+1]*(a-i);rad.append((r,r*.79))
+            g.sweep(pts,rad,'head',tint('bd2c3a',f),seg=16)
         g.revolve((0,0,1.931),[(-.018,.087),(.027,.077)],'head',GOLD,'metal',seg=20,ratio=.60)
 
 def _crown(g,queen=False):
@@ -684,6 +693,24 @@ def apply_equipment(gear,g,left,torso):
         return
     raise ValueError(gear)
 
+def apply_round_glasses(part,spec):
+    # Open, removable metallic round frames with arcing bridge, side arms and hinge rivets.
+    # Existing eye meshes remain unobscured; no opaque lens quads.
+    g=_coords(spec,part,'head')
+    col='9d713b';edge='edc681'
+    for side in (-1,1):
+        x=side*.136
+        g.ring((x,-.369,1.425),.093,.112,.013,'head',col,'metal',vertical=True,seg=36)
+        # Raised light-catching upper rim segment.
+        pts=[(x+.093*cos(pi*j/18),-.380,1.425+.112*sin(pi*j/18)) for j in range(19)]
+        g.sweep(pts,[.003+.0045*sin(pi*j/18) for j in range(19)],'head',edge,'metal',seg=8)
+        g.ell((x+side*.095,-.369,1.438),(.020,.015,.019),'head',GOLD,'metal',seg=12,rings=7)
+        g.sweep([(side*.232,-.363,1.444),(side*.282,-.297,1.449),(side*.327,-.193,1.452),(side*.375,-.052,1.449),(side*.377,.001,1.41)],
+                [(.015,.013),(.014,.012),(.012,.010),(.010,.009),(.006,.006)],'head',col,'metal',seg=11)
+    g.sweep([(-.044,-.370,1.444),(-.027,-.380,1.463),(0,-.382,1.468),(.027,-.380,1.463),(.044,-.370,1.444)],
+            [.011,.012,.012,.012,.011],'head',GOLD,'metal',seg=11)
+    return part
+
 def apply_profession(role,parts,spec=None):
     """Apply profession overlay. Returns selected configuration. Call once per citizen.
 
@@ -703,4 +730,7 @@ def apply_profession(role,parts,spec=None):
     apply_headwear(opts['hat'],head,opts['palette'])
     apply_garment(opts['garment'],torso,opts['palette'],opts['trim'])
     apply_equipment(opts['gear'],rg,lg,torso)
+    if role=='scholar' or spec.get('glasses')=='round':
+        p=parts.setdefault('accessory_face',type(parts['face'])())
+        apply_round_glasses(p,spec)
     return opts

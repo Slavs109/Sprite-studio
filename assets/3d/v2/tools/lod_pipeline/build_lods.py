@@ -9,12 +9,14 @@ vertex groups are checked and normalized exclusively against deform bones.
 """
 from __future__ import annotations
 import argparse
+import copy
 import hashlib
 import json
 import math
 import pathlib
 import re
 import shutil
+import struct
 import sys
 
 import bpy
@@ -23,7 +25,7 @@ from mathutils.bvhtree import BVHTree
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent / "tests"))
-from validate_glb import Policy, validate
+from validate_glb import GLB, Policy, validate
 
 
 def mesh_triangles(obj):
@@ -295,13 +297,16 @@ def export(path, meshes, rigs, *, include_animations, animation_mode):
                               export_extras=True, export_apply=False)
 
 
-def billboard_metadata(metadata_path, output, frameset_id):
+def billboard_metadata(metadata_path, output, frameset_id, expected_source_sha=None):
     """Adapt rendered Sprite Studio multi-page atlases for distant Sprite3D."""
     if metadata_path is None:
         return {"available": False, "reason": "No validated 2D atlas supplied",
                 "contract": {"texture": "PNG with transparency", "metadata": "direction/clip/frame timing + pixel pivot",
                              "runtime": "Sprite3D billboard with atlas sub-rect; replace distant skinned mesh"}}
     meta = json.loads(metadata_path.read_text())
+    source_sha=meta.get("source_sha256")
+    if expected_source_sha and source_sha!=expected_source_sha:
+        raise RuntimeError("Billboard source art checksum differs from expected source GLB")
     frames = meta.get("frames")
     if not isinstance(frames, list) or not frames:
         raise RuntimeError("Billboard frame metadata must contain non-empty frames array")
@@ -375,10 +380,118 @@ def billboard_metadata(metadata_path, output, frameset_id):
     tile_px=meta.get("size_px")
     pixel_scale=(float(tile_px)/float(scale_world)) if tile_px and scale_world and scale_world>0 else None
     normalized_path.write_text(json.dumps({"schema":1,"pages":out_pages,"frames":normalized,
-       "loop":bool(meta.get("loop",True)), "pixels_per_world_unit":pixel_scale}, indent=2)+"\n")
+       "loop":bool(meta.get("loop",True)), "pixels_per_world_unit":pixel_scale,"source_sha256":source_sha}, indent=2)+"\n")
     return {"available":True, "textures":[p["file"] for p in out_pages], "metadata": normalized_path.name,
-            "frame_count":len(normalized), "triangles":2}
+            "frame_count":len(normalized), "triangles":2, "source_sha256":source_sha}
 
+
+
+def rig_signature(path):
+    """Name-keyed hierarchy, bind matrices and joint transforms (all sockets are joints)."""
+    g=GLB(path); nodes=g.doc["nodes"]
+    parent_of={child:pid for pid,n in enumerate(nodes) for child in n.get("children",[])}
+    signature={}
+    for skin in g.doc.get("skins",[]):
+        indices=skin["joints"]; joint_set=set(indices)
+        binds=g.array(skin["inverseBindMatrices"]) if "inverseBindMatrices" in skin else [None]*len(indices)
+        for ix,bind in zip(indices,binds):
+            n=nodes[ix];name=n.get("name")
+            if not name or name in signature:raise RuntimeError("Rig comparison requires globally unique named joints")
+            par=parent_of.get(ix)
+            par_name=nodes[par].get("name") if par in joint_set else None
+            signature[name]={"parent":par_name,"translation":n.get("translation",[0.,0.,0.]),
+                "rotation":n.get("rotation",[0.,0.,0.,1.]),"scale":n.get("scale",[1.,1.,1.]),
+                "matrix":n.get("matrix"),"inverse_bind":bind}
+    return signature
+
+
+def compare_rigs(reference,candidate):
+    if reference.keys()!=candidate.keys():raise RuntimeError("LOD rig/socket joint name set differs from source")
+    max_error=0.
+    for name in reference:
+        a,b=reference[name],candidate[name]
+        if a["parent"]!=b["parent"]:raise RuntimeError(f"LOD joint parent changed: {name}")
+        for prop in ("translation","rotation","scale","matrix","inverse_bind"):
+            x,y=a[prop],b[prop]
+            if x is None and y is None:continue
+            if x is None or y is None or len(x)!=len(y):raise RuntimeError(f"LOD joint {name}: mismatched {prop}")
+            err=max(abs(m-n) for m,n in zip(x,y))
+            if prop=="rotation":err=min(err,max(abs(m+n) for m,n in zip(x,y)))
+            max_error=max(max_error,err)
+            if err>0.0001:raise RuntimeError(f"LOD joint {name}: {prop} changed by {err:.8f}")
+    return {"joint_count":len(reference),"maximum_transform_inverse_bind_error":max_error,
+            "parent_and_socket_names_match":True}
+
+
+def copy_reference_animation_tracks(source_path,target_path):
+    # The geometry has already been independently produced by Blender from the
+    # same .blend source. Reuse exact authored animation accessor bytes rather
+    # than baking the same 95-joint constraints anew for every distance tier.
+    source,target=GLB(source_path),GLB(target_path)
+    sd,td=source.doc,target.doc
+    if td.get("animations"):raise RuntimeError("Animation reuse expects geometry-only target")
+    source_nodes=sd["nodes"];target_nodes=td["nodes"]
+    names={}
+    for i,n in enumerate(target_nodes):
+        name=n.get("name")
+        if name:names.setdefault(name,[]).append(i)
+    node_ids={}
+    animations=copy.deepcopy(sd.get("animations",[]))
+    if not animations:raise RuntimeError("Reference GLB has no animations")
+    for a in animations:
+        if a.get("extensions"):raise RuntimeError("Unknown animation extension requires Blender re-bake")
+        for c in a["channels"]:
+            target_info=c["target"]
+            if "extensions" in c or "extensions" in target_info or "node" not in target_info:raise RuntimeError("Animation pointer extension requires Blender re-bake")
+            old=target_info["node"];name=source_nodes[old].get("name")
+            candidates=names.get(name,[])
+            if len(candidates)!=1:raise RuntimeError(f"Cannot map animated node {name!r} uniquely")
+            new=candidates[0];node_ids[old]=new
+            if target_info["path"]=="weights":
+                sm=sd["meshes"][source_nodes[old]["mesh"]]
+                tm=td["meshes"][target_nodes[new]["mesh"]]
+                if sm.get("extras",{}).get("targetNames")!=tm.get("extras",{}).get("targetNames"):raise RuntimeError("Cannot copy morph curves across differing shape names")
+            target_info["node"]=new
+    binary=bytearray(target.binary[:td["buffers"][0]["byteLength"]])
+    views=td.setdefault("bufferViews",[]);accessors=td.setdefault("accessors",[])
+    view_map={};access_map={}
+    def import_view(ix):
+        if ix in view_map:return view_map[ix]
+        v=copy.deepcopy(sd["bufferViews"][ix])
+        if v["buffer"]!=0 or v.get("extensions"):raise RuntimeError("Unsupported animation buffer storage")
+        start=v.get("byteOffset",0);length=v["byteLength"]
+        while len(binary)%4:binary.append(0)
+        v["byteOffset"]=len(binary);binary.extend(source.binary[start:start+length])
+        view_map[ix]=len(views);views.append(v)
+        return view_map[ix]
+    def import_accessor(ix):
+        if ix in access_map:return access_map[ix]
+        a=copy.deepcopy(sd["accessors"][ix])
+        if a.get("extensions"):raise RuntimeError("Unknown animated accessor extension")
+        if "bufferView" in a:a["bufferView"]=import_view(a["bufferView"])
+        if "sparse" in a:
+            for k in ("indices","values"):a["sparse"][k]["bufferView"]=import_view(a["sparse"][k]["bufferView"])
+        access_map[ix]=len(accessors);accessors.append(a);return access_map[ix]
+    for a in animations:
+        for sm in a["samplers"]:
+            sm["input"]=import_accessor(sm["input"]);sm["output"]=import_accessor(sm["output"])
+    td["animations"]=animations
+    td["buffers"][0]["byteLength"]=len(binary)
+    while len(binary)%4:binary.append(0)
+    raw=json.dumps(td,separators=(",",":"),ensure_ascii=False).encode("utf-8")
+    raw+=b" "*((-len(raw))%4)
+    length=12+8+len(raw)+8+len(binary)
+    data=struct.pack("<4sII",b"glTF",2,length)+struct.pack("<I4s",len(raw),b"JSON")+raw
+    data+=struct.pack("<I4s",len(binary),b"BIN\x00")+binary
+    target_path.write_bytes(data)
+    # Numerical values, sparse indices and timing survive exactly, verified by
+    # decoding every copied accessor from the resulting GLB.
+    out=GLB(target_path)
+    for old,new in access_map.items():
+        if source.array(old)!=out.array(new):raise RuntimeError("Reference animation accessor changed")
+    return {"method":"Exact source glTF animation accessor bytes copied; target node IDs remapped by unique name",
+      "reference_sha256":source.sha256,"clip_count":len(animations),"accessor_count":len(access_map),
+      "mapped_animated_node_count":len(node_ids),"decoded_accessors_equal":True}
 
 
 def main(argv=None):
@@ -395,12 +508,20 @@ def main(argv=None):
     ap.add_argument("--animation-mode", choices=("ACTIONS","NLA_TRACKS"), default="NLA_TRACKS")
     ap.add_argument("--geometry-only", action="store_true", help="Mesh-only animations: test or shared animation library integration")
     ap.add_argument("--billboard-metadata", type=pathlib.Path)
+    ap.add_argument("--expected-billboard-source-sha256", help="Fail unless atlas source SHA matches designated art GLB")
     ap.add_argument("--min-clips", type=int, default=1)
+    ap.add_argument("--reference-glb",type=pathlib.Path,help="Compare joint hierarchy/binds, morph names and clip timing against existing LOD0")
+    ap.add_argument("--skip-lod0",action="store_true",help="Reduce only LOD1/2; requires existing --reference-glb")
+    ap.add_argument("--copy-reference-animations",action=argparse.BooleanOptionalAction,default=None,help="Reuse exact reference GLB action buffers instead of repeated Blender baking (default with --skip-lod0)")
     ap.add_argument("--billboard-only", action="store_true", help="Attach validated rendered sprites to existing LOD manifest")
     args = ap.parse_args(argv)
     source = args.source.resolve(strict=True)
     if source.suffix.lower() not in (".blend", ".glb"):
         ap.error("source must be .blend or .glb")
+    if args.copy_reference_animations is None:
+        args.copy_reference_animations=bool(args.skip_lod0 and args.reference_glb and not (args.geometry_only or args.drop_lod1_shapes or args.drop_lod2_shapes))
+    if args.skip_lod0 and not args.reference_glb:ap.error("--skip-lod0 requires --reference-glb")
+    if args.copy_reference_animations and (not args.reference_glb or args.geometry_only or args.drop_lod1_shapes or args.drop_lod2_shapes):ap.error("--copy-reference-animations requires reference GLB and retained morphs/animations")
     if not (0 < args.lod2_triangles < args.lod1_triangles):
         ap.error("LOD2 must be positive and smaller than LOD1")
     output = args.output.resolve()
@@ -413,7 +534,7 @@ def main(argv=None):
             ap.error("--billboard-only needs --billboard-metadata")
         dest=output/"lod_manifest.json"
         result=json.loads(dest.read_text()) if dest.exists() else {"schema":1,"tiers":[]}
-        result["billboard"]=billboard_metadata(args.billboard_metadata,output,name)
+        result["billboard"]=billboard_metadata(args.billboard_metadata,output,name,args.expected_billboard_source_sha256)
         dest.write_text(json.dumps(result,indent=2)+"\n")
         print(f"BILLBOARD_VALIDATION_PASS {dest}")
         return
@@ -424,7 +545,20 @@ def main(argv=None):
     base_clips = None
     base_durations = None
     base_morph_names = None
-    for tier, budget in ((0,None), (1,args.lod1_triangles), (2,args.lod2_triangles)):
+    baseline_rig = None
+    if args.reference_glb is not None:
+        ref=args.reference_glb.resolve(strict=True)
+        base=validate(ref,Policy(min_clips=0 if args.geometry_only else args.min_clips))
+        if not base.ok:raise RuntimeError("Reference GLB failed: "+str(base.issues))
+        base_clips=set(base.metrics["clip_durations_s"]) if not args.geometry_only else set()
+        base_durations=base.metrics["clip_durations_s"]
+        base_morph_names=base.metrics["morph_targets"]
+        baseline_rig=rig_signature(ref)
+        result["baseline_existing_glb"]={"name":ref.name,"sha256":base.metrics["sha256"],
+           "triangles":base.metrics["triangles"],"joint_counts":base.metrics["joint_counts"],"clips":len(base_clips),
+           "morph_targets":base.metrics["morph_target_count"],"not_duplicated":args.skip_lod0}
+    tiers=((1,args.lod1_triangles),(2,args.lod2_triangles)) if args.skip_lod0 else ((0,None),(1,args.lod1_triangles),(2,args.lod2_triangles))
+    for tier, budget in tiers:
         meshes, rigs = load_source(source)
         uv_log = {m.name:ensure_uv(m,args.generate_missing_uv) for m in meshes}
         original = sum(mesh_triangles(m) for m in meshes)
@@ -438,11 +572,18 @@ def main(argv=None):
                                                  args.drop_lod1_shapes if tier == 1 else args.drop_lod2_shapes)
         weight_log = {m.name:normalize_weights(m) for m in meshes}
         output_glb = output / f"{name}_lod{tier}.glb"
-        export(output_glb,meshes,rigs,include_animations=not args.geometry_only,animation_mode=args.animation_mode)
+        export(output_glb,meshes,rigs,include_animations=not args.geometry_only and not args.copy_reference_animations,animation_mode=args.animation_mode)
+        animation_transfer=None
+        if args.copy_reference_animations:
+            compare_rigs(baseline_rig,rig_signature(output_glb))
+            animation_transfer=copy_reference_animation_tracks(ref,output_glb)
         verdict = validate(output_glb, Policy(min_clips=0 if args.geometry_only else args.min_clips,
                                               max_triangles=budget or 0))
         if not verdict.ok:
             raise RuntimeError(f"LOD{tier} validation failed: {verdict.issues}")
+        candidate_rig=rig_signature(output_glb)
+        if baseline_rig is None:baseline_rig=candidate_rig
+        rig_check=compare_rigs(baseline_rig,candidate_rig)
         clip_set = set(verdict.metrics["clip_durations_s"])
         if base_clips is None:
             base_clips = clip_set
@@ -460,8 +601,8 @@ def main(argv=None):
         result["tiers"].append({"level":tier,"file":output_glb.name,"target_triangles":budget,
                                 "actual_triangles":verdict.metrics["triangles"],
                                 "file_bytes":verdict.metrics["file_bytes"],"uvs":uv_log,
-                                "weights":weight_log,"decimation":decimate_log,"validation":{**verdict.__dict__,"path":output_glb.name}})
-    result["billboard"] = billboard_metadata(args.billboard_metadata,output,name)
+                                "weights":weight_log,"decimation":decimate_log,"rig_comparison":rig_check,"animation_transfer":animation_transfer,"validation":{**verdict.__dict__,"path":output_glb.name}})
+    result["billboard"] = billboard_metadata(args.billboard_metadata,output,name,args.expected_billboard_source_sha256)
     result["source_triangles"] = base_triangles
     result["visual_status"] = "NOT_REVIEWED"
     dest = output / "lod_manifest.json"

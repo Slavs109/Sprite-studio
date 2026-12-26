@@ -199,13 +199,18 @@ def peasant_parts(spec):
         face.ell((s*.485,-.069,1.29),(.048,.020,.069),'head','e59767',seg=14,rings=8)
         # Expressive oval eyes integrated into cheek plane, subtle catchlights, curving brows.
         eye_x=s*.173
-        face.ell((eye_x,-.341,1.424),(.073,.031,.116),'eye_'+side,'2a1c19','gloss',22,14,power=.91)
-        face.ell((eye_x-.018,-.368,1.472),(.018,.006,.033),'eye_'+side,'fff0cf','gloss',12,8)
+        face.ell((eye_x,-.341,1.424),(.100 if spec.get('undead') else .073,.035 if spec.get('undead') else .031,.120 if spec.get('undead') else .116),'eye_'+side,'26262b' if spec.get('undead') else '2a1c19','gloss',22,14,power=.91)
+        if not spec.get('undead'):face.ell((eye_x-.018,-.368,1.472),(.018,.006,.033),'eye_'+side,'fff0cf','gloss',12,8)
         # slight asymmetric hair/brow to avoid generic symmetrical toy
         face.curve([(eye_x-.073,-.337,1.585),(eye_x-.03,-.365,1.620),(eye_x+.045,-.363,1.614),(eye_x+.075,-.334,1.584)], [.006,.029,.029,.006], 'brow_'+side,'593323',sides=12,flat=.53)
     # Tiny soft sculpted nose, smile curve, no button-nose blobs or artificial blush dots.
-    face.ell((0,-.362,1.318),(.046,.027,.041),'head',skin,seg=16,rings=10)
-    face.curve([(-.057,-.350,1.247),(-.023,-.372,1.235),(.027,-.372,1.234),(.061,-.350,1.250)],[.003,.006,.006,.003],'jaw','a45c3b',sides=8,flat=.8)
+    if spec.get('undead'):
+        face.curve([(-.038,-.362,1.32),(-.012,-.372,1.40),(.012,-.372,1.40),(.038,-.362,1.32)],[.027,.023,.023,.027],'head','222329',sides=12,flat=.45)
+        face.ell((0,-.352,1.181),(.126,.021,.048),'jaw','4c4847',seg=20,rings=10,power=.7)
+        for j in range(-3,4):
+            face.ell((j*.033,-.378,1.184),(.015,.010,.037),'jaw','e9e4cc',seg=10,rings=6,power=.42)
+    else:face.ell((0,-.362,1.318),(.046,.027,.041),'head',skin,seg=16,rings=10)
+    if not spec.get('undead'):face.curve([(-.057,-.350,1.247),(-.023,-.372,1.235),(.027,-.372,1.234),(.061,-.350,1.250)],[.003,.006,.006,.003],'jaw','a45c3b',sides=8,flat=.8)
     # Sculpted asymmetric layered hair with tapered broad locks and directional flow.
     custom_hair=style in ('bun','braids','curly','elder','royal')
     if style!='bald' and not custom_hair:hair_cap(hp,hair)
@@ -238,13 +243,7 @@ def peasant_parts(spec):
                          [.05,.12,.135,.08,.007],'hair_back',scaled_color(hair,.95+.035*j),sides=16,steps=15,flat=.85)
     if spec.get('beard'):
         bc=spec.get('beard_color',hair)
-        # Layered soft beard locks and split moustache, not a single sphere.
-        for j in range(7):
-            s=(j-3)/3
-            hp.curve([(s*.31,-.26,1.28),(s*.32,-.38,1.17),(s*.19,-.37,1.03),(s*.14,-.29,1.00- .07*(1-abs(s)))],
-                     [.035,.095,.085,.048,.009],'jaw',scaled_color(bc,.92+.03*j),sides=15,steps=13,flat=.72)
-        for s in (-1,1):
-            hp.curve([(s*.015,-.35,1.31),(s*.075,-.395,1.33),(s*.145,-.39,1.29),(s*.22,-.30,1.31)],[.018,.046,.035,.004],'jaw',bc,sides=14,steps=12,flat=.65)
+        hairstyles.apply_beard(spec.get('beard_style','full'),hp,spec,bc)
     if spec.get('gender')=='female':
         # Separate softly flared skirt with contrasting hem, adjustable via body-shape morphs.
         clothes.loft((0,0,0),[(.16,.38,.241,.0),(.195,.385,.235,0),(.30,.344,.221,0),(.43,.29,.207,0),(.53,.251,.189,0)],'skirt_front',spec.get('skirt_color',outf),sides=40,power=.90)
@@ -346,9 +345,9 @@ def role_spec(role,custom=None):
           'head_center':(0,.012,1.43),'head_radii':(.493,.365,.465),
           'chest_center':(0,0,.76),'chest_radii':(.30,.20,.25),'hand_right':(.438,-.058,.597),'hand_left':(-.438,-.058,.597)}
     if role in ('queen','healer','tailor','innkeeper'):spec.update(gender='female',hairstyle='long' if st['hat']=='none' else 'short',hair_color='8f482b')
-    if role in ('king','blacksmith','miner','lumberjack'):spec.update(beard=True,beard_color='c5c2b9' if role=='miner' else '5f3521')
+    if role in ('king','blacksmith','miner','lumberjack','noble'):spec.update(beard=True,beard_style=hairstyles.ROLE_BEARD.get(role,'full'),beard_color='c5c2b9' if role=='miner' else '5f3521')
     if role in ('guard','knight','undead'):spec.update(hairstyle='bald')
-    if role=='undead':spec.update(skin_color='bab5a8',hair_color='373a40')
+    if role=='undead':spec.update(skin_color='d4cfc0',hair_color='373a40',undead=True)
     if st['hat'] in ('straw','ranch','cap','miner','hardhat','beanie','chef','healer','wizard','alchemist','hood','bard'):spec['hairstyle']='compact' if role not in ('archer','mage') else 'short'
     if role=='peasant':spec.update(outfit_color=BROWN,shirt_color=CREAM,hairstyle='swept')
     if custom:spec.update(custom)
@@ -358,7 +357,7 @@ PRESETS={
 'female':{'gender':'female','hairstyle':'long','hair_color':'914c32','skin_color':'f2b67b'},
 'teen':{'hairstyle':'side_part','hair_color':'5b3427','skin_color':'e7a06f','scale':.90},
 'child':{'hairstyle':'curly','hair_color':'8c4d2a','skin_color':'edb179','scale':.74},
-'elder':{'hairstyle':'elder','hair_color':'c9c6bd','beard':True,'beard_color':'d7d4ca','skin_color':'dda77e','scale':.96},
+'elder':{'hairstyle':'elder','hair_color':'c9c6bd','beard':True,'beard_style':'elder','beard_color':'d7d4ca','skin_color':'dda77e','scale':.96},
 'slim':{'body_morph':'Body_Slim'},'stocky':{'body_morph':'Body_Stocky'},'heavy':{'body_morph':'Body_Heavy'},
 }
 def apply_preset(rig,objs,spec):

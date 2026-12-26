@@ -14,6 +14,8 @@ def pack(root:Path,manifest:dict,columns:int=8):
     size=manifest["size_px"]; models=manifest["models"]
     if not models:
         raise ValueError("No role renders to review")
+    if len({m["source"] for m in models}) != len(models):
+        raise ValueError("Duplicate source role models")
     if manifest["failures"]:
         raise ValueError("Incomplete review: "+str(list(manifest["failures"])))
     # Preserve deterministic role names; profile variants are grouped after professions.
@@ -28,6 +30,8 @@ def pack(root:Path,manifest:dict,columns:int=8):
         return Path(m["source"]).stem.replace("_sculpt","").replace("_"," ").title()
     views={}
     for m in models:
+        if {a["view"] for a in m["angles"]}!={"front_three_quarter","side","rear"} or len(m["angles"])!=3:
+            raise ValueError(f"Missing or duplicate views for {m['source']}")
         for a in m["angles"]:
             p=root/a["file"]
             if p.parent!=root or sha256(p)!=a["sha256"]:raise ValueError(f"Render digest mismatch {p.name}")
@@ -77,5 +81,11 @@ def main():
              "--ortho-scale",str(args.ortho_scale),"--target-height",str(args.target_height)]
         subprocess.run(cmd,check=True,env=env)
         manifest=json.loads((root/"review_frames.json").read_text())
+    if args.library:
+        library=args.library.resolve()
+        for item in manifest["models"]:
+            source=library/item["source"]
+            if source.parent!=library or not source.is_file() or sha256(source)!=item["source_sha256"]:
+                raise ValueError(f"Source missing or changed: {source}")
     pack(root,manifest,args.columns)
 if __name__=="__main__":main()

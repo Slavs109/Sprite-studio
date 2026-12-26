@@ -1,0 +1,137 @@
+{
+  "results": [
+    {
+      "baseline_rss_kib": -1,
+      "clip_count": 11,
+      "creation_ms": 351.459,
+      "engine": "4.8-stable (official)",
+      "frames_each": 24,
+      "headless": true,
+      "joints": 95,
+      "population": 25,
+      "reports": [
+        {
+          "mean_ms": 0.484,
+          "mode": "lod0",
+          "p50_ms": 0.47,
+          "p95_ms": 0.63,
+          "peak_ms": 0.633,
+          "rss_kib": -1
+        },
+        {
+          "mean_ms": 0.255416666666667,
+          "mode": "mixed_lod",
+          "p50_ms": 0.259,
+          "p95_ms": 0.313,
+          "peak_ms": 0.318,
+          "rss_kib": -1
+        }
+      ],
+      "scope": "CPU AnimationTree.advance only with shared PackedScene; no rendering, nav, or actual Android device",
+      "peak_process_rss_kib": 131148,
+      "cpu_user_s": 1.464182,
+      "cpu_system_s": 0.307803,
+      "model": "peasant_sculpt.glb"
+    },
+    {
+      "baseline_rss_kib": -1,
+      "clip_count": 11,
+      "creation_ms": 1484.952,
+      "engine": "4.8-stable (official)",
+      "frames_each": 24,
+      "headless": true,
+      "joints": 95,
+      "population": 100,
+      "reports": [
+        {
+          "mean_ms": 3.74070833333333,
+          "mode": "lod0",
+          "p50_ms": 3.72,
+          "p95_ms": 4.053,
+          "peak_ms": 4.126,
+          "rss_kib": -1
+        },
+        {
+          "mean_ms": 1.69420833333333,
+          "mode": "mixed_lod",
+          "p50_ms": 1.65,
+          "p95_ms": 2.135,
+          "peak_ms": 2.33,
+          "rss_kib": -1
+        }
+      ],
+      "scope": "CPU AnimationTree.advance only with shared PackedScene; no rendering, nav, or actual Android device",
+      "peak_process_rss_kib": 162856,
+      "cpu_user_s": 1.95276,
+      "cpu_system_s": 0.34968699999999997,
+      "model": "peasant_sculpt.glb"
+    },
+    {
+      "baseline_rss_kib": -1,
+      "clip_count": 11,
+      "creation_ms": 4503.623,
+      "engine": "4.8-stable (official)",
+      "frames_each": 24,
+      "headless": true,
+      "joints": 95,
+      "population": 250,
+      "reports": [
+        {
+          "mean_ms": 10.9280416666667,
+          "mode": "lod0",
+          "p50_ms": 10.685,
+          "p95_ms": 11.703,
+          "peak_ms": 14.734,
+          "rss_kib": -1
+        },
+        {
+          "mean_ms": 9.85166666666667,
+          "mode": "mixed_lod",
+          "p50_ms": 9.693,
+          "p95_ms": 14.97,
+          "peak_ms": 15.091,
+          "rss_kib": -1
+        }
+      ],
+      "scope": "CPU AnimationTree.advance only with shared PackedScene; no rendering, nav, or actual Android device",
+      "peak_process_rss_kib": 229564,
+      "cpu_user_s": 5.590702,
+      "cpu_system_s": 0.450862,
+      "model": "peasant_sculpt.glb"
+    },
+    {
+      "baseline_rss_kib": -1,
+      "clip_count": 11,
+      "creation_ms": 8463.257,
+      "engine": "4.8-stable (official)",
+      "frames_each": 24,
+      "headless": true,
+      "joints": 95,
+      "population": 500,
+      "reports": [
+        {
+          "mean_ms": 22.4560833333333,
+          "mode": "lod0",
+          "p50_ms": 22.341,
+          "p95_ms": 24.91,
+          "peak_ms": 26.419,
+          "rss_kib": -1
+        },
+        {
+          "mean_ms": 12.28275,
+          "mode": "mixed_lod",
+          "p50_ms": 12.17,
+          "p95_ms": 13.34,
+          "peak_ms": 13.761,
+          "rss_kib": -1
+        }
+      ],
+      "scope": "CPU AnimationTree.advance only with shared PackedScene; no rendering, nav, or actual Android device",
+      "peak_process_rss_kib": 344232,
+      "cpu_user_s": 10.081812,
+      "cpu_system_s": 0.397788,
+      "model": "peasant_sculpt.glb"
+    }
+  ],
+  "notes": "Host CPU-only, Godot headless, no rendering/Android claims. RSS from POSIX getrusage on Linux."
+}

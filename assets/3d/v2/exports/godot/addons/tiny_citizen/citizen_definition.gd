@@ -5,6 +5,8 @@ extends Resource
 ## Optional compatible base character containing the complete reusable clip library.
 @export var animation_source_scene: PackedScene
 @export_file("*.glb") var animation_source_glb: String = ""
+@export var animation_source_scenes: Array[PackedScene] = []
+@export var animation_source_glbs: PackedStringArray = PackedStringArray()
 @export var lod1_scene: PackedScene
 @export var lod2_scene: PackedScene
 @export var billboard_texture: Texture2D

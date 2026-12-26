@@ -1,0 +1,209 @@
+{
+  "godot_version": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "lod_glbs": {
+    "lod1": true,
+    "lod2": true
+  },
+  "logical_cpus": 9,
+  "measured_frames": 80,
+  "measurements": [
+    {
+      "bones_total": 1805,
+      "count": 25,
+      "engine_static_bytes_after": 74215426.0,
+      "engine_static_bytes_before": 70992161.0,
+      "instantiation_ms_including_one_process_tick": 16.595,
+      "lod_instance_counts": [
+        7,
+        6,
+        6,
+        6
+      ],
+      "max_update_ms": 0.462,
+      "mean_update_ms": 0.300725,
+      "median_update_ms": 0.304,
+      "min_update_ms": 0.2,
+      "mode": "staggered_1_2_4_billboard_8",
+      "number_of_updates": 980,
+      "p95_update_ms": 0.339,
+      "p99_update_ms": 0.462,
+      "rss_kib_after_instances": -1,
+      "rss_kib_after_workload": -1,
+      "rss_kib_before_instances": -1,
+      "rss_kib_high_water_mark_process": -1,
+      "sampled_pose_checksum": 51823.7424185354,
+      "unique_clip_names": {
+        "attack": 3,
+        "dig": 2,
+        "harvest": 3,
+        "idle": 3,
+        "run": 3,
+        "talk": 2,
+        "walk": 3
+      },
+      "updates_per_step": 12.25
+    },
+    {
+      "bones_total": 7125,
+      "count": 100,
+      "engine_static_bytes_after": 83530594.0,
+      "engine_static_bytes_before": 71179781.0,
+      "instantiation_ms_including_one_process_tick": 46.769,
+      "lod_instance_counts": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "max_update_ms": 2.274,
+      "mean_update_ms": 1.428975,
+      "median_update_ms": 1.429,
+      "min_update_ms": 1.046,
+      "mode": "staggered_1_2_4_billboard_8",
+      "number_of_updates": 3750,
+      "p95_update_ms": 1.681,
+      "p99_update_ms": 2.274,
+      "rss_kib_after_instances": -1,
+      "rss_kib_after_workload": -1,
+      "rss_kib_before_instances": -1,
+      "rss_kib_high_water_mark_process": -1,
+      "sampled_pose_checksum": 215340.087009794,
+      "unique_clip_names": {
+        "attack": 10,
+        "dig": 10,
+        "harvest": 11,
+        "idle": 11,
+        "run": 11,
+        "talk": 11,
+        "walk": 11
+      },
+      "updates_per_step": 46.875
+    },
+    {
+      "bones_total": 17860,
+      "count": 250,
+      "engine_static_bytes_after": 102242861.0,
+      "engine_static_bytes_before": 71553485.0,
+      "instantiation_ms_including_one_process_tick": 147.827,
+      "lod_instance_counts": [
+        63,
+        63,
+        62,
+        62
+      ],
+      "max_update_ms": 233.268,
+      "mean_update_ms": 9.748525,
+      "median_update_ms": 5.632,
+      "min_update_ms": 3.829,
+      "mode": "staggered_1_2_4_billboard_8",
+      "number_of_updates": 9420,
+      "p95_update_ms": 14.14,
+      "p99_update_ms": 233.268,
+      "rss_kib_after_instances": -1,
+      "rss_kib_after_workload": -1,
+      "rss_kib_before_instances": -1,
+      "rss_kib_high_water_mark_process": -1,
+      "sampled_pose_checksum": 533536.525100023,
+      "unique_clip_names": {
+        "attack": 27,
+        "dig": 27,
+        "harvest": 27,
+        "idle": 27,
+        "run": 27,
+        "talk": 26,
+        "walk": 27
+      },
+      "updates_per_step": 117.75
+    },
+    {
+      "bones_total": 35625,
+      "count": 500,
+      "engine_static_bytes_after": 133198190.0,
+      "engine_static_bytes_before": 72233361.0,
+      "instantiation_ms_including_one_process_tick": 286.974,
+      "lod_instance_counts": [
+        125,
+        125,
+        125,
+        125
+      ],
+      "max_update_ms": 29.668,
+      "mean_update_ms": 9.942525,
+      "median_update_ms": 9.263,
+      "min_update_ms": 8.578,
+      "mode": "staggered_1_2_4_billboard_8",
+      "number_of_updates": 18750,
+      "p95_update_ms": 12.622,
+      "p99_update_ms": 29.668,
+      "rss_kib_after_instances": -1,
+      "rss_kib_after_workload": -1,
+      "rss_kib_before_instances": -1,
+      "rss_kib_high_water_mark_process": -1,
+      "sampled_pose_checksum": 1075915.62525544,
+      "unique_clip_names": {
+        "attack": 53,
+        "dig": 53,
+        "harvest": 54,
+        "idle": 54,
+        "run": 54,
+        "talk": 53,
+        "walk": 54
+      },
+      "updates_per_step": 234.375
+    }
+  ],
+  "os": "Linux",
+  "processor_name": "AMD EPYC 9V74 80-Core Processor",
+  "rendering_driver": "headless",
+  "schema": 1,
+  "scope": "headless CPU animation update + skeleton transform computation, not rendered FPS",
+  "simulated_step_s": 0.0166666666666667,
+  "warmup_frames": 16,
+  "warning": "No GPU render, no Android/mobile inference, no physics/AI/navigation/game logic. Memory is whole-process resident usage on Linux, not Android RSS. Animation sampling explicitly forced.",
+  "whole_process_resources": {
+    "child_wall_seconds": 2.98287,
+    "source": "POSIX getrusage of one separately launched headless Godot benchmark process; peak RSS overlaps all populations and imported assets.",
+    "peak_resident_memory_kib": 171476,
+    "cpu_user_seconds": 2.76759,
+    "cpu_system_seconds": 0.12001
+  },
+  "input_assets": [
+    {
+      "name": "peasant_sculpt_lod0.glb",
+      "sha256": "1ffd86ca10e18ab1632e6a7286918368563ec04583deac7b952a2c92fba6950e"
+    },
+    {
+      "name": "peasant_sculpt_lod1.glb",
+      "sha256": "75b7989bd9d0f3835b9de38832a21245929984bd08db6f79946220c80052743f"
+    },
+    {
+      "name": "peasant_sculpt_lod2.glb",
+      "sha256": "7e6c1f4fe84876f81c3451aff1b94fe1e1b3b1b9106baaf5222c0549f82ee92d"
+    }
+  ],
+  "billboard_inputs": [
+    {
+      "name": "peasant_sculpt_lod3.json",
+      "sha256": "a563f7385bdbe2e7f7b4837921012964fb6abdebaaf8b4849a8d87fb65bf5711"
+    },
+    {
+      "name": "peasant_sculpt_lod3_00.png",
+      "sha256": "6c79060c4369c3b871ca05c96b114da47109f9e3ee5f2c268a1f2e9f26a20b66"
+    },
+    {
+      "name": "peasant_sculpt_lod3_01.png",
+      "sha256": "1254f0598c6a32d68c3164955517e7fc1ed8c77b67d00d44f6b6aeeff7bd7092"
+    }
+  ],
+  "source_workload_note": "Shared Linux compute host under other ongoing production work; 25% of population use actual Sprite3D atlas frame updates at 1/8 cadence, not skinned meshes. No GPU render. Atlas metadata source SHA field added after benchmark; exact geometry/animation page PNG bytes and frame rect/duration data are unchanged."
+}

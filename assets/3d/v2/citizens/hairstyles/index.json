@@ -1,0 +1,24 @@
+{
+  "hairstyles": [
+    "compact",
+    "side_part",
+    "long",
+    "swept",
+    "royal",
+    "bun",
+    "braids",
+    "curly",
+    "elder",
+    "bald"
+  ],
+  "beards": [
+    "clean",
+    "stubble",
+    "short",
+    "goatee",
+    "full",
+    "elder",
+    "royal"
+  ],
+  "editable_library": "../professions/refinement_v2/wardrobe_library.blend"
+}

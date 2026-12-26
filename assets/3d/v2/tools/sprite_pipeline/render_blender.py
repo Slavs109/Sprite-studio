@@ -163,7 +163,9 @@ def configure_stage(scene, args):
             scene.eevee.taa_render_samples = args.samples
         if args.engine == "cycles":
             scene.cycles.samples = args.samples
-            scene.cycles.use_denoising = True
+            # Some packaged Blender CPU builds omit OpenImageDenoise. Keep the
+            # renderer portable rather than making an optional feature a hard dependency.
+            scene.cycles.use_denoising = False
             scene.cycles.device = "CPU"
         world = bpy.data.worlds.new("AtlasWorld")
         world.use_nodes = True

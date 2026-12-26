@@ -5,7 +5,7 @@ config/name="Tiny Kingdom Citizen Workshop"
 run/main_scene="res://preview/workshop.tscn"
 [display]
 window/size/viewport_width=1100
-window/size/viewport_height=720
+window/size/viewport_height=900
 window/stretch/mode="canvas_items"
 [rendering]
 renderer/rendering_method="gl_compatibility"

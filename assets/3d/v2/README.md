@@ -11,3 +11,9 @@ The owner rejected the earlier 3D atlas's primitive, segmented styling. The exis
 - [Godot preview and runtime](exports/godot/), [configurable 3D sprite generation](tools/sprite_pipeline/README.md).
 
 This is an asset project, not a Tiny Kingdom APK. Final reference quality, clothing/tool clipping under all animation combinations and physical device performance remain conditional on review and validation.
+
+## Full catalogue checkpoint
+
+[32 role/body GLBs](exports/glb/) · [265 actual shared runtime clips in seven category GLBs](animations/glb/) · [Complete model and clip manifest](citizens/asset_manifest.json) · [Three-angle review](previews/role_review/review_summary.json) · [Actual PBR models](previews/actual_pbr_material_study.png).
+
+The same canonical 95-joint runtime skeleton supports all model variants. Use the shared Godot runtime and isolated preview prep script, not a separate model per wardrobe change.

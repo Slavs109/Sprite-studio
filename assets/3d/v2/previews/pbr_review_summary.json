@@ -1,0 +1,43 @@
+{
+  "schema": "tinykingdom-final-pbr-contact-1",
+  "renderer": "cycles",
+  "samples": 32,
+  "denoiser": false,
+  "camera": {
+    "ortho_scale": 2.75,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "actual_roles": [
+    {
+      "source": "knight_sculpt.glb",
+      "source_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+      "actual_render_sha256": "939157aa087d8ea7f77efa8e766ad0a792364cb01f9fbb258537137b0b374fb8"
+    },
+    {
+      "source": "mage_sculpt.glb",
+      "source_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+      "actual_render_sha256": "de18aaef1e929703644027afcb7a3d5b3854303dfd6b7d8da7267a237bd0c25d"
+    },
+    {
+      "source": "peasant_sculpt.glb",
+      "source_sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300",
+      "actual_render_sha256": "d5f07616e7edd7200d4af0e7d978d008b376b9dd917f0ff5c96a9916b50cad29"
+    },
+    {
+      "source": "scholar_sculpt.glb",
+      "source_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+      "actual_render_sha256": "65f94de1d477ecba87709f77da3142b9fa95fdb1cd7ed57565a92cd146e2a284"
+    }
+  ],
+  "exact_final_branch_sources_verified": true,
+  "contact_page": {
+    "file": "contact_pbr_front.png",
+    "sha256": "95d806fe5e08fd3827f024e2b75f738a4a381f49e1b97db3c6731d8552275558",
+    "size_px": [
+      2148,
+      622
+    ]
+  },
+  "visual_approval": false
+}

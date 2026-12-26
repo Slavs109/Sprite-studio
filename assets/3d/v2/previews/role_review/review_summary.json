@@ -1,0 +1,246 @@
+{
+  "schema": "tinykingdom-role-contact-evidence-1",
+  "renderer": "workbench",
+  "camera": {
+    "ortho_scale": 3.0,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "model_count": 32,
+  "actual_render_count": 96,
+  "rendered_angles_per_model": 3,
+  "render_failures": {},
+  "source_roles": [
+    {
+      "filename": "alchemist_sculpt.glb",
+      "sha256": "387727e53195d51368b913518896042eb4f1bd8632d37944482ef79a662c53b7",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "archer_sculpt.glb",
+      "sha256": "d46d371fd0131135d1131d88d127837b16bf1be4397e02b52a1651a8a06d676a",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "bard_sculpt.glb",
+      "sha256": "e9a3e95dbe70fab35836c5c7fa1c907d6e1ce7ab6ddf47fd2bcd9e05ffdc6cc3",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "blacksmith_sculpt.glb",
+      "sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "builder_sculpt.glb",
+      "sha256": "fc623808f0ada34e0f6025d1974d6df3947b1608988ffc97e61fe64454a2b86d",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "carpenter_sculpt.glb",
+      "sha256": "f32c102ab7507c693a985329a05837ecab85ca084a314dfd32607d2e1982ed26",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "chef_sculpt.glb",
+      "sha256": "8d0dbfb23a7abd5d692e3ab51919a7b9b157046367b9ba0d2ed96d29a48c0ce9",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_child_sculpt.glb",
+      "sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_elder_sculpt.glb",
+      "sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_female_sculpt.glb",
+      "sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_heavy_sculpt.glb",
+      "sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_slim_sculpt.glb",
+      "sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_stocky_sculpt.glb",
+      "sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "citizen_teen_sculpt.glb",
+      "sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "farmer_sculpt.glb",
+      "sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "fisher_sculpt.glb",
+      "sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "guard_sculpt.glb",
+      "sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "healer_sculpt.glb",
+      "sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "innkeeper_sculpt.glb",
+      "sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "king_sculpt.glb",
+      "sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "knight_sculpt.glb",
+      "sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "lumberjack_sculpt.glb",
+      "sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "mage_sculpt.glb",
+      "sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "merchant_sculpt.glb",
+      "sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "miner_sculpt.glb",
+      "sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "noble_sculpt.glb",
+      "sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "peasant_sculpt.glb",
+      "sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "queen_sculpt.glb",
+      "sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "rancher_sculpt.glb",
+      "sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "scholar_sculpt.glb",
+      "sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "tailor_sculpt.glb",
+      "sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+      "idle_frame": 1.0
+    },
+    {
+      "filename": "undead_sculpt.glb",
+      "sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa",
+      "idle_frame": 1.0
+    }
+  ],
+  "contacts": [
+    {
+      "file": "contact_front_three_quarter.png",
+      "dimensions_px": [
+        2192,
+        1274
+      ],
+      "sha256": "ebd84ae8b33e251f3cd5457c0b79568ddada4be377ebeb372516ff3a9bb5ae1f"
+    },
+    {
+      "file": "contact_rear.png",
+      "dimensions_px": [
+        2192,
+        1274
+      ],
+      "sha256": "44b1a4a0ee8f52fa803fb79fa68aae7d6189c0be3b13a839e2e5bb9a48adddc2"
+    },
+    {
+      "file": "contact_side.png",
+      "dimensions_px": [
+        2192,
+        1274
+      ],
+      "sha256": "5d32629eb1b8fc2208653bc92231d5ec06e75b2deb2f28f2d60963660ec8cf01"
+    }
+  ],
+  "revision": {
+    "original_roles": 32,
+    "refined_roles": [
+      "blacksmith_sculpt.glb",
+      "king_sculpt.glb",
+      "knight_sculpt.glb",
+      "lumberjack_sculpt.glb",
+      "miner_sculpt.glb",
+      "noble_sculpt.glb",
+      "scholar_sculpt.glb",
+      "undead_sculpt.glb"
+    ],
+    "core_peasant_replaced": true,
+    "unchanged_original_roles": 23,
+    "exact_hash_verified": true,
+    "all_branch_glb_names_and_hashes_verified": true
+  },
+  "visual_qa": {
+    "status": "development review, not art approved",
+    "verified": [
+      "32 exact final GLB input digests",
+      "96 RGBA image checksums",
+      "each view nonempty with clear cell margins",
+      "three shared-scale visual contact sheets",
+      "eight refined roles re-rendered from final mesh bytes",
+      "Final branch GLB paths checked for all 32 exact source names/hashes, including b4b6a4\u20269300 core peasant"
+    ],
+    "observed_strengths": [
+      "recognizable differentiated profession hats and equipment",
+      "rounded chibi head and sculpted hair",
+      "age and gender profile differences",
+      "consistent shared character styling",
+      "refined scholar now has round glasses",
+      "refined knight crest more rounded",
+      "refined undead clear skull features",
+      "refined beards and noble facial hair more distinguishable"
+    ],
+    "observed_remaining_gaps": [
+      "darker workbench shading than reference",
+      "repeated shared facial proportions and subtle heavy/stocky/slim differences",
+      "pale rear clothing overlap patches in several models",
+      "armor and royal garments do not exactly match reference",
+      "refined crest still smaller than reference and beard sculpting remains stylized/simple"
+    ]
+  }
+}

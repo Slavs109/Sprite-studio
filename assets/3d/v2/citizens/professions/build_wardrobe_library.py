@@ -24,7 +24,8 @@ def build(path):
         parts={p:sc.SculptPart() for p in ('outfit','headwear','gear','hair','body','face')}
         w.apply_profession(role,parts,SPEC)
         row={'role':role,'selection':cfg,'modules':[]}
-        for slot in ('outfit','headwear','gear'):
+        for slot in ('outfit','headwear','gear','accessory_face'):
+            if slot not in parts:continue
             ob=parts[slot].mesh(slot,rig,collection)
             if ob:
                 ob.name=role+'_'+slot;ob['slot']=slot;ob['profession']=role;ob.asset_mark()

@@ -71,7 +71,8 @@ func run() -> void:
 	# Runtime wardrobe edits invalidate pre-baked lower meshes (they would show wrong clothing).
 	var profile := TinyCitizenAppearance.new()
 	profile.profession = &"farmer"
-	profile.tints = {&"outfit": Color(0.8, 0.4, 0.3)}
+	var garment := &"outfit" if citizen.modules.has(&"outfit") else &"vest"
+	profile.tints = {garment: Color(0.8, 0.4, 0.3)}
 	profile.module_visibility = {&"hair": false}
 	var result := citizen.apply_appearance(profile)
 	check(result.rejected.is_empty() and result.updated.size() == 2, "resource appearance applied")

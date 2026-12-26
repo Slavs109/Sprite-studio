@@ -30,6 +30,7 @@ def parse():
     p.add_argument("--target-height",type=float,default=1.1)
     p.add_argument("--ortho-scale",type=float,default=3.0)
     p.add_argument("--elevation",type=float,default=10.)
+    p.add_argument("--views",nargs="+",choices=tuple(name for name,_ in VIEWS),default=[name for name,_ in VIEWS])
     return p.parse_args(sys.argv[sys.argv.index("--")+1:])
 
 def complete_glb(path):
@@ -63,11 +64,13 @@ def main():
     manifest_path=args.output/"review_frames.json"
     records={}
     failures={}
+    attempts={}
     started=time.monotonic()
     while True:
         candidates=sorted(args.library.glob("*.glb"))
         for path in candidates:
-            if path.name in records or not complete_glb(path):continue
+            if path.name in records or attempts.get(path.name,0)>=2 or not complete_glb(path):continue
+            attempts[path.name]=attempts.get(path.name,0)+1
             source_digest=digest(path)
             # One model in scene at a time; preserve shared lighting/camera.
             try:
@@ -80,6 +83,7 @@ def main():
                 item={"source":path.name,"source_sha256":source_digest,"clip":clip,
                       "source_frame":start,"angles":[]}
                 for view,angle in VIEWS:
+                    if view not in args.views: continue
                     set_camera(camera,args,angle)
                     fn=f"{path.stem}.{view}.png"
                     scene.render.filepath=str((args.output/fn).resolve())
@@ -104,6 +108,8 @@ def main():
                   "size_px":args.size,"camera":{"ortho_scale":args.ortho_scale,"target_height":args.target_height,
                   "elevation":args.elevation},"models":list(records.values()),"failures":failures},indent=2)+"\n")
         if args.expected<=0 or len(records)>=args.expected:break
+        if len(records)+sum(attempts.get(p.name,0)>=2 and p.name in failures for p in candidates)>=args.expected:
+            raise RuntimeError(f"Repeated render errors; no unchanged retry: {list(failures)}")
         if time.monotonic()-started>args.timeout_sec:
             raise RuntimeError(f"Timed out after {len(records)}/{args.expected} model renders; failures: {list(failures)}")
         time.sleep(1.0)

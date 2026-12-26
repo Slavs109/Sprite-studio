@@ -95,3 +95,14 @@ python role_review.py --library /path/to/exports/glb --output /tmp/role-review-l
 ```
 
 The role-review worker waits for complete GLB headers/files, loads each actual model, selects its named `idle` clip, and renders the same initial animation phase from front three-quarter (+35°), right profile (+90°), and rear (+180°) at a shared camera target/framing. It removes only the temporary scene's character objects between renders, preserving the stage. Each role's source SHA-256 and rendered PNG checksums are retained in `review_frames.json`; the packer validates alpha, framing and checksums before making three labeled contact sheets. `--pack-only` repacks existing verified frames without running Blender. It does not score visual fidelity: a reviewer must actually inspect and compare against the reference and note remaining differences. Use Cycles/EEVEE review shots for final material presentation, Workbench for inexpensive silhouette checks.
+
+For a role-library refinement, re-render only the changed models using the same Workbench camera settings; merge the independently checked results into a new staged union:
+
+```bash
+python merge_role_review.py --original-library /tmp/original-glbs \
+  --refined-library /tmp/refined-glbs --original-review /tmp/role-review \
+  --refined-review /tmp/refined-role-review --staged-library /tmp/merged-glbs \
+  --output /tmp/merged-role-review
+```
+
+The merger refuses overwrites, validates every source GLB and source-render hash before merging, and verifies a common camera/render setup. By default the new staged source library links to exact originals/refinements; add `--copy-models` for a physically copied staging tree. The model-only final contact sheets can be committed without the private concept comparison. The optional Cycles path does not require OpenImageDenoise; this CPU Blender package had no denoiser, so expect grain at lower sample counts.

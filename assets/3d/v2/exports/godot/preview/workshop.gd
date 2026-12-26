@@ -7,6 +7,8 @@ extends Node3D
 @onready var role_picker: OptionButton = $CanvasLayer/Workshop/Controls/Roles
 @onready var module_picker: OptionButton = $CanvasLayer/Workshop/Controls/Module
 var model_paths: Array[String] = []
+var library_paths := PackedStringArray()
+var manifest_path := ""
 var angle := 0.2
 var elevation := 0.25
 var distance := 4.7
@@ -20,24 +22,52 @@ func _ready() -> void:
 	# The preview can load a single GLB passed after -- or a folder of exported GLBs.
 	var args := OS.get_cmdline_user_args()
 	var directory := ProjectSettings.globalize_path("res://models")
-	if args.size() == 0:
-		var repo_default := ProjectSettings.globalize_path("res://../../../exports-glb")
-		if DirAccess.dir_exists_absolute(repo_default):
-			directory = repo_default
+	if FileAccess.file_exists("res://preview_config.json"):
+		var config: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://preview_config.json"))
+		if config is Dictionary:
+			directory = ProjectSettings.globalize_path(String(config.get("models", "res://models/tiny_citizens")))
+			for path in config.get("shared", []):
+				library_paths.append(String(path))
+			manifest_path = String(config.get("manifest", ""))
+	if args.size() == 0 and not DirAccess.dir_exists_absolute(directory):
+		var v2_dir := ProjectSettings.globalize_path("res://../glb")
+		var v1_dir := ProjectSettings.globalize_path("res://../../../exports-glb")
+		if DirAccess.dir_exists_absolute(v2_dir) and DirAccess.get_files_at(v2_dir).size() > 0:
+			directory = v2_dir
+		elif DirAccess.dir_exists_absolute(v1_dir):
+			directory = v1_dir
+	var default_manifest := ProjectSettings.globalize_path("res://../../animations/motion_manifest.json")
+	if manifest_path.is_empty() and FileAccess.file_exists(default_manifest):
+		manifest_path = default_manifest
 	for index in args.size():
 		if args[index] == "--model" and index + 1 < args.size():
 			model_paths.append(args[index + 1])
 		elif args[index] == "--models" and index + 1 < args.size():
 			directory = args[index + 1]
+		elif args[index] == "--library" and index + 1 < args.size():
+			library_paths.append(args[index + 1])
+		elif args[index] == "--library-dir" and index + 1 < args.size():
+			var path := args[index + 1]
+			for file in DirAccess.get_files_at(path):
+				if file.ends_with(".glb"):
+					library_paths.append(path.path_join(file))
+		elif args[index] == "--motion-manifest" and index + 1 < args.size():
+			manifest_path = args[index + 1]
 	if model_paths.is_empty():
 		for file in DirAccess.get_files_at(directory):
 			if file.ends_with(".glb"):
-				model_paths.append(directory.path_join(file))
+				if file.contains("motion_library") or file.ends_with("_motion.glb"):
+					library_paths.append(directory.path_join(file))
+				else:
+					model_paths.append(directory.path_join(file))
 	if model_paths.is_empty():
 		status.text = "No GLB found. Start with -- --model /path/to/character.glb"
 		return
+	citizen.definition.animation_source_glbs = library_paths
+	citizen.definition.motion_manifest_path = manifest_path
 	for path in model_paths:
 		role_picker.add_item(path.get_file().get_basename())
+		$CanvasLayer/Workshop/Controls/Donor.add_item(path.get_file().get_basename())
 	var default := 0
 	for index in model_paths.size():
 		if model_paths[index].get_file().begins_with("peasant"):
@@ -53,13 +83,30 @@ func _ready() -> void:
 	$CanvasLayer/Workshop/Controls/Walk.toggled.connect(func(value): moving = value; if not value: citizen.stop_move())
 	$CanvasLayer/Workshop/Controls/Spin.toggled.connect(func(value): rotating = value)
 	$CanvasLayer/Workshop/Controls/Tint.color_changed.connect(func(color): if module_picker.selected >= 0: citizen.set_tint(StringName(module_picker.get_item_text(module_picker.selected)), color))
+	$CanvasLayer/Workshop/Controls/Swap.pressed.connect(_swap_module)
+	$CanvasLayer/Workshop/Controls/Body.value_changed.connect(func(value): citizen.set_morph(&"Body_Stocky", value))
+	$CanvasLayer/Workshop/Controls/ToggleModule.pressed.connect(_toggle_module)
 	$CanvasLayer/Workshop/Controls/LOD.item_selected.connect(func(level): citizen.set_lod(level))
 	$CanvasLayer/Workshop/Controls/Speed.value_changed.connect(func(value): citizen.animation_speed = value)
 	_load_character(default)
 	_setup_camera()
 
 func _load_character(index: int) -> void:
-	if not citizen.set_model_from_glb(model_paths[index]):
+	var model_id := model_paths[index].get_file().get_basename().trim_suffix("_sculpt")
+	var definition_path := "res://citizens/definitions/" + model_id + ".tres"
+	var loaded := false
+	if ResourceLoader.exists(definition_path, "Resource"):
+		var prepared := load(definition_path) as TinyCitizenDefinition
+		if prepared != null and prepared.character_scene != null:
+			citizen.definition = prepared
+			loaded = citizen.set_model(prepared.character_scene)
+	else:
+		var adhoc := TinyCitizenDefinition.new()
+		adhoc.animation_source_glbs = library_paths
+		adhoc.motion_manifest_path = manifest_path
+		citizen.definition = adhoc
+		loaded = citizen.set_model_from_glb(model_paths[index])
+	if not loaded:
 		status.text = "Import failed: " + model_paths[index]
 		return
 	clip_picker.clear()
@@ -72,7 +119,24 @@ func _load_character(index: int) -> void:
 	module_picker.clear()
 	for key in citizen.modules:
 		module_picker.add_item(String(key))
+	citizen.change_profession(StringName(model_paths[index].get_file().get_basename().trim_suffix("_sculpt")))
 	status.text = "%s | %s joints | %s clips" % [model_paths[index].get_file(), citizen.rig.get_bone_count(), citizen.available_clips().size()]
+
+func _toggle_module() -> void:
+	if module_picker.selected >= 0:
+		var slot := StringName(module_picker.get_item_text(module_picker.selected))
+		citizen.set_module_visible(slot, not citizen.modules[slot].visible)
+
+func _swap_module() -> void:
+	if module_picker.selected < 0 or $CanvasLayer/Workshop/Controls/Donor.selected < 0:
+		return
+	var chosen := StringName(module_picker.get_item_text(module_picker.selected))
+	var donor_path: String = model_paths[$CanvasLayer/Workshop/Controls/Donor.selected]
+	var donor := citizen._packed_source(donor_path)
+	if citizen.replace_module(chosen, donor):
+		status.text = "Swapped " + String(chosen) + " without replacing rig"
+	else:
+		status.text = "Module missing or incompatible bind pose"
 
 func _play(upper: bool, expression: bool) -> void:
 	if clip_picker.selected < 0:

@@ -44,24 +44,25 @@ def actual_render(path, roles):
     for i,role in enumerate(roles):
         opts=w.role_style(role);c=bpy.data.collections.new(role);scene.collection.children.link(c)
         rig=sc.create_rig(c,role,controls=False)
-        ps=sc.peasant_parts(sc.role_spec(role))
+        root_spec=sc.role_spec(role); root_spec['beard']=False
+        ps=sc.peasant_parts(root_spec)
         ps['hair']=legacy.Part()
         hairstyle='long' if role=='queen' else ('bald' if opts['hat'] in ('knight','guard','hood','undead_hood') else ('compact' if opts['hat'] not in ('none','crown','tiara') else opts['hairstyle']))
         hh.apply_hairstyle(hairstyle if hairstyle in hh.HAIRSTYLES else 'compact',ps['hair'],SPEC,color='783825' if role=='queen' else '57321f')
-        if role in hh.ROLE_BEARD:hh.apply_beard(hh.ROLE_BEARD[role],ps['hair'],SPEC)
+        if role in hh.ROLE_BEARD:hh.apply_beard(hh.ROLE_BEARD[role],ps['hair'],SPEC,color='c9c2b9' if role=='miner' else '57321f')
         w.apply_profession(role,ps,SPEC)
         for name,p in ps.items():
             # bypass per-object unwrap for contact sheet speed, geometry unchanged
             ob=legacy.Part.mesh(p,name,rig,c)
             if ob:ob['module']=name
-        row=i//4;col=i%4;rig.location=((col-1.5)*1.63,0, (1-row)*2.95)
+        row=i//4;col=i%4;rig.location=((col-1.5)*1.63,0, (1-row)*2.95 if len(roles)>4 else 0)
         rig.rotation_euler.z=math.radians(-12)
     bpy.context.view_layer.update()
     d=bpy.data.cameras.new('WardrobePreview');cam=bpy.data.objects.new('WardrobePreview',d);scene.collection.objects.link(cam)
-    cam.location=(1.6,-16,6.2);target=Vector((0,0,2.68));cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();d.type='ORTHO';d.ortho_scale=7.8;scene.camera=cam
+    cam.location=(1.6,-16,6.2 if len(roles)>4 else 4.4);target=Vector((0,0,2.68 if len(roles)>4 else 1.11));cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();d.type='ORTHO';d.ortho_scale=7.8;scene.camera=cam
     scene.render.engine='BLENDER_WORKBENCH'
     sh=scene.display.shading;sh.light='STUDIO';sh.color_type='VERTEX';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH';sh.studiolight_rotate_z=.65;sh.background_type='WORLD'
-    scene.world.color=(.055,.062,.081);scene.view_settings.view_transform='Standard';scene.render.resolution_x=1280;scene.render.resolution_y=1024;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='PNG';scene.render.filepath=str(path)
+    scene.world.color=(.055,.062,.081);scene.view_settings.view_transform='Standard';scene.render.resolution_x=1280;scene.render.resolution_y=1024 if len(roles)>4 else 545;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='PNG';scene.render.filepath=str(path)
     bpy.ops.render.render(write_still=True)
 
 if __name__=='__main__':

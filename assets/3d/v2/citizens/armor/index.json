@@ -1,0 +1,39 @@
+{
+  "roles": [
+    {
+      "role": "guard",
+      "selection": {
+        "palette": "566e77",
+        "shirt": "5e594f",
+        "trim": "b9c7cb",
+        "hat": "guard",
+        "gear": "spear",
+        "garment": "guard_armor",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "guard_outfit",
+        "guard_headwear",
+        "guard_gear"
+      ]
+    },
+    {
+      "role": "knight",
+      "selection": {
+        "palette": "98a5b2",
+        "shirt": "5d6777",
+        "trim": "e7e8df",
+        "hat": "knight",
+        "gear": "sword_shield",
+        "garment": "knight_armor",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "knight_outfit",
+        "knight_headwear",
+        "knight_gear"
+      ]
+    }
+  ],
+  "editable_library": "../professions/refinement_v2/wardrobe_library.blend"
+}

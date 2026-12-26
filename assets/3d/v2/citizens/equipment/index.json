@@ -1,0 +1,375 @@
+{
+  "roles": [
+    {
+      "role": "farmer",
+      "selection": {
+        "palette": "867036",
+        "shirt": "f5deb5",
+        "trim": "bf9352",
+        "hat": "straw",
+        "gear": "pitchfork",
+        "garment": "overalls",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "farmer_outfit",
+        "farmer_headwear",
+        "farmer_gear"
+      ]
+    },
+    {
+      "role": "rancher",
+      "selection": {
+        "palette": "845132",
+        "shirt": "efcfa4",
+        "trim": "ac784a",
+        "hat": "ranch",
+        "gear": "rope",
+        "garment": "workvest",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "rancher_outfit",
+        "rancher_headwear",
+        "rancher_gear"
+      ]
+    },
+    {
+      "role": "fisher",
+      "selection": {
+        "palette": "3a6d9d",
+        "shirt": "93acc0",
+        "trim": "bf8a46",
+        "hat": "cap",
+        "gear": "fishing_rod",
+        "garment": "workvest",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "fisher_outfit",
+        "fisher_headwear",
+        "fisher_gear"
+      ]
+    },
+    {
+      "role": "miner",
+      "selection": {
+        "palette": "70513a",
+        "shirt": "b08d61",
+        "trim": "cb8b34",
+        "hat": "miner",
+        "gear": "pickaxe",
+        "garment": "apron",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "miner_outfit",
+        "miner_headwear",
+        "miner_gear"
+      ]
+    },
+    {
+      "role": "lumberjack",
+      "selection": {
+        "palette": "a83b3a",
+        "shirt": "b44b42",
+        "trim": "61442d",
+        "hat": "beanie",
+        "gear": "axe",
+        "garment": "suspenders",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "lumberjack_outfit",
+        "lumberjack_headwear",
+        "lumberjack_gear"
+      ]
+    },
+    {
+      "role": "builder",
+      "selection": {
+        "palette": "c18b35",
+        "shirt": "6694af",
+        "trim": "d6a64b",
+        "hat": "hardhat",
+        "gear": "hammer",
+        "garment": "toolbelt",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "builder_outfit",
+        "builder_headwear",
+        "builder_gear"
+      ]
+    },
+    {
+      "role": "blacksmith",
+      "selection": {
+        "palette": "59382b",
+        "shirt": "936442",
+        "trim": "a47849",
+        "hat": "none",
+        "gear": "smith_hammer",
+        "garment": "smith_apron",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "blacksmith_outfit",
+        "blacksmith_gear"
+      ]
+    },
+    {
+      "role": "carpenter",
+      "selection": {
+        "palette": "967144",
+        "shirt": "f5deb5",
+        "trim": "c09260",
+        "hat": "none",
+        "gear": "plank",
+        "garment": "apron",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "carpenter_outfit",
+        "carpenter_gear"
+      ]
+    },
+    {
+      "role": "tailor",
+      "selection": {
+        "palette": "76517e",
+        "shirt": "f5deb5",
+        "trim": "ae81aa",
+        "hat": "none",
+        "gear": "shears",
+        "garment": "sewing_apron",
+        "hairstyle": "side_part"
+      },
+      "modules": [
+        "tailor_outfit",
+        "tailor_gear"
+      ]
+    },
+    {
+      "role": "chef",
+      "selection": {
+        "palette": "e6d6bb",
+        "shirt": "fff3dc",
+        "trim": "7b4836",
+        "hat": "chef",
+        "gear": "pan",
+        "garment": "chef_apron",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "chef_outfit",
+        "chef_headwear",
+        "chef_gear"
+      ]
+    },
+    {
+      "role": "innkeeper",
+      "selection": {
+        "palette": "9f503b",
+        "shirt": "f3dfbd",
+        "trim": "8d603a",
+        "hat": "none",
+        "gear": "mug",
+        "garment": "apron",
+        "hairstyle": "side_part"
+      },
+      "modules": [
+        "innkeeper_outfit",
+        "innkeeper_gear"
+      ]
+    },
+    {
+      "role": "healer",
+      "selection": {
+        "palette": "edf1df",
+        "shirt": "fff3dc",
+        "trim": "8ab1ac",
+        "hat": "healer",
+        "gear": "medical_bag",
+        "garment": "healer_apron",
+        "hairstyle": "side_part"
+      },
+      "modules": [
+        "healer_outfit",
+        "healer_headwear",
+        "healer_gear"
+      ]
+    },
+    {
+      "role": "alchemist",
+      "selection": {
+        "palette": "58784d",
+        "shirt": "b084cf",
+        "trim": "cbb178",
+        "hat": "alchemist",
+        "gear": "potion",
+        "garment": "alchemist_robe",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "alchemist_outfit",
+        "alchemist_headwear",
+        "alchemist_gear"
+      ]
+    },
+    {
+      "role": "mage",
+      "selection": {
+        "palette": "614696",
+        "shirt": "9679c5",
+        "trim": "dba84e",
+        "hat": "wizard",
+        "gear": "staff",
+        "garment": "mage_robe",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "mage_outfit",
+        "mage_headwear",
+        "mage_gear"
+      ]
+    },
+    {
+      "role": "scholar",
+      "selection": {
+        "palette": "435f92",
+        "shirt": "b9c6d0",
+        "trim": "ceb080",
+        "hat": "none",
+        "gear": "book",
+        "garment": "scholar_robe",
+        "hairstyle": "side_part"
+      },
+      "modules": [
+        "scholar_outfit",
+        "scholar_gear",
+        "scholar_accessory_face"
+      ]
+    },
+    {
+      "role": "guard",
+      "selection": {
+        "palette": "566e77",
+        "shirt": "5e594f",
+        "trim": "b9c7cb",
+        "hat": "guard",
+        "gear": "spear",
+        "garment": "guard_armor",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "guard_outfit",
+        "guard_headwear",
+        "guard_gear"
+      ]
+    },
+    {
+      "role": "knight",
+      "selection": {
+        "palette": "98a5b2",
+        "shirt": "5d6777",
+        "trim": "e7e8df",
+        "hat": "knight",
+        "gear": "sword_shield",
+        "garment": "knight_armor",
+        "hairstyle": "short"
+      },
+      "modules": [
+        "knight_outfit",
+        "knight_headwear",
+        "knight_gear"
+      ]
+    },
+    {
+      "role": "archer",
+      "selection": {
+        "palette": "507643",
+        "shirt": "7b9054",
+        "trim": "a9a85e",
+        "hat": "hood",
+        "gear": "bow",
+        "garment": "archer_tunic",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "archer_outfit",
+        "archer_headwear",
+        "archer_gear"
+      ]
+    },
+    {
+      "role": "bard",
+      "selection": {
+        "palette": "a74446",
+        "shirt": "d5b78c",
+        "trim": "dba84e",
+        "hat": "bard",
+        "gear": "lute",
+        "garment": "bard_tunic",
+        "hairstyle": "swept"
+      },
+      "modules": [
+        "bard_outfit",
+        "bard_headwear",
+        "bard_gear"
+      ]
+    },
+    {
+      "role": "king",
+      "selection": {
+        "palette": "ae2636",
+        "shirt": "f5deb5",
+        "trim": "dba84e",
+        "hat": "crown",
+        "gear": "scepter",
+        "garment": "royal_cape",
+        "hairstyle": "royal"
+      },
+      "modules": [
+        "king_outfit",
+        "king_headwear",
+        "king_gear"
+      ]
+    },
+    {
+      "role": "noble",
+      "selection": {
+        "palette": "815a9d",
+        "shirt": "e9c9a7",
+        "trim": "dba84e",
+        "hat": "noble",
+        "gear": "scroll",
+        "garment": "noble_cape",
+        "hairstyle": "side_part"
+      },
+      "modules": [
+        "noble_outfit",
+        "noble_headwear",
+        "noble_gear"
+      ]
+    },
+    {
+      "role": "undead",
+      "selection": {
+        "palette": "373a45",
+        "shirt": "636575",
+        "trim": "a9a89e",
+        "hat": "undead_hood",
+        "gear": "lantern",
+        "garment": "undead_robe",
+        "hairstyle": "bald"
+      },
+      "modules": [
+        "undead_outfit",
+        "undead_headwear",
+        "undead_gear"
+      ]
+    }
+  ],
+  "editable_library": "../professions/refinement_v2/wardrobe_library.blend"
+}
