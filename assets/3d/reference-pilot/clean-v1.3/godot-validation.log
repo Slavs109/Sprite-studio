@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS imported PBR base color, tangent normal, roughness, metallic and occlusion
+PASS animation attack
+PASS animation dig
+PASS animation harvest
+PASS animation idle
+PASS animation run
+PASS animation sit
+PASS animation sleep
+PASS animation talk
+PASS animation walk
+PASS animation work

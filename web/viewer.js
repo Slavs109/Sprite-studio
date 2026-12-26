@@ -14,22 +14,35 @@ let orbit=0, elevation=.08, distance=4.7, previousView=null;
 const root=new THREE.Group(); scene.add(root);
 // The imported atlas colors already carry lighting; the extra ambient light is
 // intentionally diffuse, so the rear and face remain visible.
-const hemi=new THREE.HemisphereLight(0xfaf2df,0xb3aaa0,.50);scene.add(hemi);
-const key=new THREE.DirectionalLight(0xffedcf,1.15);key.position.set(3,5,4);scene.add(key);
+const hemi=new THREE.HemisphereLight(0xfffaf4,0xbcbcc8,.65);scene.add(hemi);
+const key=new THREE.DirectionalLight(0xfff9ed,1.45);key.position.set(3,5,4);scene.add(key);
 const rim=new THREE.DirectionalLight(0xc2d9ff,.48);rim.position.set(-3,4,-4);scene.add(rim);
-let lightIndex=0, faceView=false, facePrevious=null;
+let lightIndex=0, faceView=false, facePrevious=null, compareDistance=null;
 const lightPresets=[
- {name:'Studio',pos:[3,5,4],color:0xffedcf,intensity:1.15,rim:0xc2d9ff,env:.60},
+ {name:'Studio',pos:[-3,5,4],color:0xfff9ed,intensity:1.68,rim:0xc2d9ff,env:.73},
  {name:'Warm',pos:[-4,3,3],color:0xffb96e,intensity:1.45,rim:0xffe4b7,env:.50},
  {name:'Cool',pos:[4,4,-2],color:0xafcfff,intensity:1.65,rim:0xffe5c4,env:.52}
 ];
-function applyLight(){dirty=true;const p=lightPresets[lightIndex];key.position.set(...p.pos);key.color.setHex(p.color);key.intensity=p.intensity*(lowGPU?1.24:1);rim.color.setHex(p.rim);scene.environmentIntensity=p.env*(lowGPU?2.25:1);$('lighting').textContent=p.name+' light';$('lighting').setAttribute('aria-label','Lighting: '+p.name);stage.dataset.lighting=p.name;}
+function applyLight(){dirty=true;const p=lightPresets[lightIndex];key.position.set(...p.pos);key.color.setHex(p.color);key.intensity=p.intensity*(lowGPU?1.12:1);rim.color.setHex(p.rim);scene.environmentIntensity=p.env*(lowGPU?2.0:1);$('lighting').textContent=p.name+' light';$('lighting').setAttribute('aria-label','Lighting: '+p.name);stage.dataset.lighting=p.name;}
 $('lighting').addEventListener('click',()=>{lightIndex=(lightIndex+1)%lightPresets.length;applyLight();});
-const plinth=new THREE.Mesh(new THREE.CylinderGeometry(1.06,1.14,.09,64),new THREE.MeshStandardMaterial({color:0x817558,roughness:1}));
+$('reference').addEventListener('click',()=>{
+ const shown=$('reference-panel').hidden;$('reference-panel').hidden=!shown;stage.classList.toggle('compare-mode',shown);
+ $('reference').setAttribute('aria-pressed',String(shown));$('reference').textContent=shown?'Hide ref':'Reference';
+ if(shown){compareDistance=distance;distance=Math.max(distance,5.25);}else if(compareDistance!==null){distance=compareDistance;compareDistance=null;}
+ resize();updateCamera();
+});
+
+const plinth=new THREE.Mesh(new THREE.CylinderGeometry(1.06,1.14,.09,64),new THREE.MeshStandardMaterial({color:0x6f675c,roughness:1}));
 plinth.position.y=-.055;scene.add(plinth);plinth.receiveShadow=true;
-const ring=new THREE.Mesh(new THREE.TorusGeometry(.99,.010,8,64),new THREE.MeshBasicMaterial({color:0xd2bc8b}));ring.rotation.x=-Math.PI/2;ring.position.y=-.003;scene.add(ring);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(.99,.010,8,64),new THREE.MeshBasicMaterial({color:0xc9b47e}));ring.rotation.x=-Math.PI/2;ring.position.y=-.003;scene.add(ring);
+// Cheap, only-on-ground soft contact shadow, especially helpful on a
+// slower GPU using baked AO instead of the dynamic shadow pass.
+const shadowCanvas=document.createElement('canvas');shadowCanvas.width=64;shadowCanvas.height=64;
+const shadowCtx=shadowCanvas.getContext('2d');const grad=shadowCtx.createRadialGradient(32,32,3,32,32,31);grad.addColorStop(0,'rgba(0,0,0,.43)');grad.addColorStop(.4,'rgba(0,0,0,.25)');grad.addColorStop(1,'rgba(0,0,0,0)');shadowCtx.fillStyle=grad;shadowCtx.fillRect(0,0,64,64);
+const contact=new THREE.Mesh(new THREE.PlaneGeometry(1.52,1.05),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false}));contact.rotation.x=-Math.PI/2;contact.position.set(0,.002,.02);scene.add(contact);
+
 const updateCamera=()=>{dirty=true;camera.position.set(center.x+distance*Math.sin(orbit)*Math.cos(elevation),center.y+distance*Math.sin(elevation),center.z+distance*Math.cos(orbit)*Math.cos(elevation));camera.lookAt(center);};
-function resize(){if(!renderer)return;const w=stage.clientWidth,h=stage.clientHeight;if(w<1||h<1)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();updateCamera();}
+function resize(){if(!renderer)return;const w=canvas.clientWidth,h=stage.clientHeight;if(w<1||h<1)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();updateCamera();}
 // Rigid handheld tools parented to the actual fitted hand joints. Geometry is
 // original, lightweight, and kept separate from character skinning.
 function buildTools(){
@@ -135,7 +148,7 @@ try{
  const gpu=debug?String(gl.getParameter(debug.UNMASKED_RENDERER_WEBGL)):'';
  lowGPU=/SwiftShader|llvmpipe|Software Renderer/i.test(gpu)||navigator.hardwareConcurrency<=4;
  renderer.setPixelRatio(Math.min(devicePixelRatio,lowGPU?1.0:1.4));
- stage.dataset.renderTier=lowGPU?'efficient':'studio';renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=lowGPU?1.06:.92;
+ stage.dataset.renderTier=lowGPU?'efficient':'studio';renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=lowGPU?1.24:1.04;
  renderer.shadowMap.enabled=!lowGPU;renderer.shadowMap.type=THREE.PCFSoftShadowMap;key.castShadow=!lowGPU;key.shadow.mapSize.set(256,256);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=2;key.shadow.camera.bottom=-2;key.shadow.normalBias=.025;key.shadow.bias=-.0004;
  if(!lowGPU){
    const pmrem=new THREE.PMREMGenerator(renderer);const envScene=new RoomEnvironment();scene.environment=pmrem.fromScene(envScene,.06).texture;envScene.dispose();pmrem.dispose();
@@ -143,7 +156,7 @@ try{
    // The direct BRDF lighting and every UV map remain active. Use a modest
    // direct-light rig instead of costly cube-convolution/shadow passes on
    // software GPUs. No unlit material fallback.
-   hemi.intensity=.85;rim.intensity=.65;
+   hemi.intensity=.74;rim.intensity=.60;
    // Tiny procedural studio equirectangular map (64x32) creates a very
    // inexpensive 16px PMREM cubemap; unlike RoomEnvironment's default
    // cube render it avoids repeated high-res software rendering.
@@ -168,7 +181,7 @@ try{
        pbrMaterial=o.material;
        // Imported PBR material remains active. A tiny warm albedo emission
        // preserves the reference's hand-painted miniature color.
-       o.material.emissiveMap=o.material.map;o.material.emissive.setHex(0x4d3828);o.material.emissiveIntensity=.10;
+       o.material.emissiveMap=o.material.map;o.material.emissive.setHex(0x4d3828);o.material.emissiveIntensity=.055;
      }
    });
    if(!pbrMaterial)throw new Error('Missing imported PBR material slots');

@@ -5,6 +5,11 @@ appId: com.slavs109.peasantmotion
     visible: "3D ready · 10 motions"
     timeout: 60000
 - assertVisible: "PBR · 5 maps loaded"
+- tapOn: "Reference"
+- assertVisible: "REFERENCE · 2D"
+- takeScreenshot: reference-comparison
+- tapOn: "Hide ref"
+
 - tapOn: "Pause animation"
 - tapOn: "Inspect face"
 - takeScreenshot: pbr-studio

@@ -5,3 +5,13 @@
 
 .scrub{display:flex;align-items:center;gap:8px;margin-top:5px}.scrub label,.scrub span{font-size:10px;color:var(--muted)}.scrub input{flex:1;min-width:30px;accent-color:var(--gold);margin:0}.scrub span{min-width:28px;text-align:right}
 @media (max-height:620px){.scrub{margin-top:3px}}
+
+#stage{background:radial-gradient(ellipse at 50% 40%,#45464c,#24252b 68%)}
+.action-buttons{display:flex;gap:5px}.action-buttons button{padding:0 8px;min-height:35px;font-size:11px}
+#reference-panel{position:absolute;right:10px;top:84px;width:30%;max-width:128px;border-radius:10px;background:#25232ae8;border:1px solid #b5a27a;padding:5px;text-align:center;pointer-events:none}
+#reference-panel span{display:block;color:#edc986;font-size:8px;font-weight:800;letter-spacing:.4px}
+#reference-panel img{width:100%;height:auto;display:block}
+#reference-panel[hidden]{display:none}
+
+#stage.compare-mode canvas{width:66%}
+#stage.compare-mode #reference-panel{right:5px;top:50%;transform:translateY(-40%);width:31%;max-width:150px}

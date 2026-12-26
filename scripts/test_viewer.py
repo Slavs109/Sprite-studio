@@ -10,6 +10,14 @@ with sync_playwright() as p:
     page.get_by_text("3D ready · 10 motions",exact=True).wait_for(timeout=40000)
     page.get_by_text("PBR · 5 maps loaded",exact=True).wait_for(timeout=10000)
     assert page.locator("#stage").get_attribute("data-pbr-ready")=="true"
+    page.get_by_role('button',name='Reference',exact=True).click()
+    assert page.locator('#reference-panel').is_visible()
+    page.locator('#reference-panel img').wait_for(state='visible')
+    assert page.locator('#reference-panel img').evaluate('(img)=>img.complete && img.naturalWidth>0')
+    page.screenshot(path=str(base/'reference-viewer.png'))
+    page.get_by_role('button',name='Hide ref',exact=True).click()
+    assert not page.locator('#reference-panel').is_visible()
+
     page.wait_for_timeout(1000)
     page.screenshot(path=str(base/'demo-phone.png'))
     page.get_by_role('button',name='Pause animation').click()

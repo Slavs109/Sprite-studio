@@ -11,7 +11,7 @@ class AssetTests(unittest.TestCase):
         self.assertEqual(kind,0x4e4f534a)
         self.data=json.loads(self.glb[20:20+n])
     def test_model_source_checksum(self):
-        self.assertEqual(hashlib.sha256(self.glb).hexdigest(),'5d7fe84b395c0fc44a17544ec70c6115a33fbb206dc91c6006f1d73e0dd57f62')
+        self.assertEqual(hashlib.sha256(self.glb).hexdigest(),'15a0ba0fe4cbbad9ab45d8f58d9032cee0abd10ad7cc237192b52144bd7cebce')
     def test_skin_clips(self):
         self.assertEqual(len(self.data['skins'][0]['joints']),95)
         self.assertEqual({a['name'] for a in self.data['animations']},set('idle walk run sleep sit talk work dig harvest attack'.split()))
@@ -39,6 +39,8 @@ class AssetTests(unittest.TestCase):
         self.assertIn('Eye lens eye_l',names)
         self.assertIn('Eye lens eye_r',names)
         self.assertIn('Brass buckle frame',names)
+        self.assertIn('Left brass vest pin',names)
+        self.assertIn('Right brass vest pin',names)
         for animation in self.data['animations']:
             channels=[c for c in animation['channels'] if c['target']['path']=='scale' and self.data['nodes'][c['target']['node']]['name'] in ('eye_l','eye_r')]
             self.assertEqual(len(channels),2,animation['name'])
