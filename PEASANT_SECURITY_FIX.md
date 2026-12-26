@@ -1,0 +1,1 @@
+Initial CI run 51965607726 failed because the repository desktop tooling pinned Pillow 12.0.0, flagged for 42 high/critical CVEs by shared Trivy gate. PyPI confirms 13.0.0 exists; scanner identified it as fixed. Upgrade only the demo branch and rerun security and desktop/Android tests. Do not waive the gate. The Android runtime does not use Pillow.
