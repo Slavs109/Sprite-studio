@@ -7,7 +7,7 @@ const actions = [
   ['talk','Talk','⋯'], ['work','Work','⚒'], ['dig','Dig','⛏'], ['harvest','Harvest','♧'], ['attack','Attack','⚔']
 ];
 const stage = $('stage'), canvas = $('view');
-let renderer, mixer, active, model, toolGroups = new Map(), dirtParticles=[], lastDigPhase=-1, clock = new THREE.Clock(), clips = new Map(), actionName = 'idle', paused=false, auto=false, elapsed=0, speedIndex=1;
+let renderer, mixer, active, model, toolGroups = new Map(), dirtParticles=[], lastDigPhase=-1, lowGPU=false, frameBudget=0, dirty=true, clock = new THREE.Clock(), clips = new Map(), actionName = 'idle', paused=false, auto=false, elapsed=0, speedIndex=1;
 const speeds=[0.5,1,1.5,2], scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(35,1,.05,100);
 const center = new THREE.Vector3(0,1,0);
 let orbit=0, elevation=.08, distance=4.7, previousView=null;
@@ -23,12 +23,12 @@ const lightPresets=[
  {name:'Warm',pos:[-4,3,3],color:0xffb96e,intensity:1.45,rim:0xffe4b7,env:.50},
  {name:'Cool',pos:[4,4,-2],color:0xafcfff,intensity:1.65,rim:0xffe5c4,env:.52}
 ];
-function applyLight(){const p=lightPresets[lightIndex];key.position.set(...p.pos);key.color.setHex(p.color);key.intensity=p.intensity;rim.color.setHex(p.rim);scene.environmentIntensity=p.env;$('lighting').textContent=p.name+' light';$('lighting').setAttribute('aria-label','Lighting: '+p.name);stage.dataset.lighting=p.name;}
+function applyLight(){dirty=true;const p=lightPresets[lightIndex];key.position.set(...p.pos);key.color.setHex(p.color);key.intensity=p.intensity*(lowGPU?1.24:1);rim.color.setHex(p.rim);scene.environmentIntensity=p.env*(lowGPU?2.25:1);$('lighting').textContent=p.name+' light';$('lighting').setAttribute('aria-label','Lighting: '+p.name);stage.dataset.lighting=p.name;}
 $('lighting').addEventListener('click',()=>{lightIndex=(lightIndex+1)%lightPresets.length;applyLight();});
 const plinth=new THREE.Mesh(new THREE.CylinderGeometry(1.06,1.14,.09,64),new THREE.MeshStandardMaterial({color:0x817558,roughness:1}));
 plinth.position.y=-.055;scene.add(plinth);plinth.receiveShadow=true;
 const ring=new THREE.Mesh(new THREE.TorusGeometry(.99,.010,8,64),new THREE.MeshBasicMaterial({color:0xd2bc8b}));ring.rotation.x=-Math.PI/2;ring.position.y=-.003;scene.add(ring);
-const updateCamera=()=>{camera.position.set(center.x+distance*Math.sin(orbit)*Math.cos(elevation),center.y+distance*Math.sin(elevation),center.z+distance*Math.cos(orbit)*Math.cos(elevation));camera.lookAt(center);};
+const updateCamera=()=>{dirty=true;camera.position.set(center.x+distance*Math.sin(orbit)*Math.cos(elevation),center.y+distance*Math.sin(elevation),center.z+distance*Math.cos(orbit)*Math.cos(elevation));camera.lookAt(center);};
 function resize(){if(!renderer)return;const w=stage.clientWidth,h=stage.clientHeight;if(w<1||h<1)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();updateCamera();}
 // Rigid handheld tools parented to the actual fitted hand joints. Geometry is
 // original, lightweight, and kept separate from character skinning.
@@ -103,18 +103,18 @@ function select(name, manual=true){
   const next=mixer.clipAction(clips.get(name));if(active!==next){next.reset().play();if(active)active.crossFadeTo(next,.18,false);active=next;}else next.reset().play();
   for(const [key,group] of toolGroups){group.visible=key===name;if(group.userData.parts)for(const part of group.userData.parts)part.visible=key===name;}
   stage.dataset.activeProp=toolGroups.has(name)?name:'none';
-  actionName=name;elapsed=0;lastDigPhase=-1;for(const p of dirtParticles)p.mesh.visible=false;paused=false;mixer.timeScale=speeds[speedIndex];$('play').textContent='Pause';$('play').setAttribute('aria-pressed','false');$('play').setAttribute('aria-label','Pause animation');
+  actionName=name;dirty=true;elapsed=0;lastDigPhase=-1;for(const p of dirtParticles)p.mesh.visible=false;paused=false;mixer.timeScale=speeds[speedIndex];$('play').textContent='Pause';$('play').setAttribute('aria-pressed','false');$('play').setAttribute('aria-label','Pause animation');
   $('current').textContent=actions.find(a=>a[0]===name)[1];
   document.querySelectorAll('.motions button').forEach(b=>{const s=b.dataset.action===name;b.classList.toggle('selected',s);b.setAttribute('aria-pressed',String(s));});
   return true;
 }
 for(const [name,label,icon] of actions){const b=document.createElement('button');b.dataset.action=name;b.id='motion-'+name;b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',label);b.innerHTML='<span class="icon" aria-hidden="true">'+icon+'</span><span class="label">'+label+'</span>';b.addEventListener('click',()=>select(name));$('motions').append(b);}
-$('play').addEventListener('click',()=>{if(!mixer)return;paused=!paused;mixer.timeScale=paused?0:speeds[speedIndex];$('play').textContent=paused?'Resume':'Pause';$('play').setAttribute('aria-label',paused?'Resume animation':'Pause animation');$('play').setAttribute('aria-pressed',String(paused));});
+$('play').addEventListener('click',()=>{if(!mixer)return;paused=!paused;dirty=true;mixer.timeScale=paused?0:speeds[speedIndex];$('play').textContent=paused?'Resume':'Pause';$('play').setAttribute('aria-label',paused?'Resume animation':'Pause animation');$('play').setAttribute('aria-pressed',String(paused));});
 $('pose').addEventListener('input',()=>{
  if(!active||!mixer)return;
  auto=false;$('auto').setAttribute('aria-pressed','false');paused=true;mixer.timeScale=0;
  const phase=Number($('pose').value)/100;active.time=Math.min(clips.get(actionName).duration-.00001,phase*clips.get(actionName).duration);
- active.setEffectiveWeight(1);mixer.update(0);$('pose-value').textContent=Math.round(phase*100)+'%';
+ active.setEffectiveWeight(1);mixer.update(0);dirty=true;$('pose-value').textContent=Math.round(phase*100)+'%';
  $('play').textContent='Resume';$('play').setAttribute('aria-label','Resume animation');$('play').setAttribute('aria-pressed','true');
 });
 $('speed').addEventListener('click',()=>{speedIndex=(speedIndex+1)%speeds.length;$('speed').textContent=speeds[speedIndex]+'× speed';$('speed').setAttribute('aria-label','Change playback speed: '+speeds[speedIndex]+'× speed');if(mixer&&!paused)mixer.timeScale=speeds[speedIndex]});
@@ -131,11 +131,33 @@ canvas.addEventListener('pointermove',e=>{const prev=pointers.get(e.pointerId);i
 const end=e=>{pointers.delete(e.pointerId);oldPinch=pinch();};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);canvas.addEventListener('lostpointercapture',end);
 canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.001));},{passive:false});
 try{
- renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=.92;
- renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;key.castShadow=true;key.shadow.mapSize.set(512,512);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=2;key.shadow.camera.bottom=-2;key.shadow.normalBias=.025;key.shadow.bias=-.0004;
- const pmrem=new THREE.PMREMGenerator(renderer);const envScene=new RoomEnvironment();scene.environment=pmrem.fromScene(envScene,.06).texture;envScene.dispose();pmrem.dispose();applyLight();
+ renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});const gl=renderer.getContext();const debug=gl.getExtension('WEBGL_debug_renderer_info');
+ const gpu=debug?String(gl.getParameter(debug.UNMASKED_RENDERER_WEBGL)):'';
+ lowGPU=/SwiftShader|llvmpipe|Software Renderer/i.test(gpu)||navigator.hardwareConcurrency<=4;
+ renderer.setPixelRatio(Math.min(devicePixelRatio,lowGPU?1.0:1.4));
+ stage.dataset.renderTier=lowGPU?'efficient':'studio';renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=lowGPU?1.06:.92;
+ renderer.shadowMap.enabled=!lowGPU;renderer.shadowMap.type=THREE.PCFSoftShadowMap;key.castShadow=!lowGPU;key.shadow.mapSize.set(256,256);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=2;key.shadow.camera.bottom=-2;key.shadow.normalBias=.025;key.shadow.bias=-.0004;
+ if(!lowGPU){
+   const pmrem=new THREE.PMREMGenerator(renderer);const envScene=new RoomEnvironment();scene.environment=pmrem.fromScene(envScene,.06).texture;envScene.dispose();pmrem.dispose();
+ }else{
+   // The direct BRDF lighting and every UV map remain active. Use a modest
+   // direct-light rig instead of costly cube-convolution/shadow passes on
+   // software GPUs. No unlit material fallback.
+   hemi.intensity=.85;rim.intensity=.65;
+   // Tiny procedural studio equirectangular map (64x32) creates a very
+   // inexpensive 16px PMREM cubemap; unlike RoomEnvironment's default
+   // cube render it avoids repeated high-res software rendering.
+   const w=64,h=32,pix=new Uint8Array(w*h*4);
+   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+     const theta=Math.PI*y/(h-1),phi=Math.PI*2*x/(w-1),dy=Math.cos(theta);
+     const dome=.54+.40*Math.max(0,dy),glow=Math.pow(Math.max(0,Math.cos(phi-.7)*Math.sin(theta)),8)*.18;
+     const i=(y*w+x)*4;pix[i]=Math.round(255*Math.min(1,dome+glow+.025));pix[i+1]=Math.round(255*Math.min(1,dome+glow));pix[i+2]=Math.round(255*Math.min(1,dome+glow-.015));pix[i+3]=255;
+   }
+   const tinyEnv=new THREE.DataTexture(pix,w,h,THREE.RGBAFormat);tinyEnv.colorSpace=THREE.SRGBColorSpace;tinyEnv.mapping=THREE.EquirectangularReflectionMapping;tinyEnv.needsUpdate=true;
+   const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromEquirectangular(tinyEnv).texture;pmrem.dispose();tinyEnv.dispose();
+ }applyLight();
  const bytes=Uint8Array.from(atob(window.PEASANT_GLB),c=>c.charCodeAt(0));
- new GLTFLoader().parse(bytes.buffer,'',gltf=>{
+ const onModel=gltf=>{
    model=gltf.scene;
    // Pilot uses baked vertex colors; preserving these directly is closest to
    // the reference comparison from Blender and avoids re-lighting baked AO.
@@ -161,7 +183,30 @@ try{
    mixer=new THREE.AnimationMixer(model);for(const clip of gltf.animations)clips.set(clip.name.toLowerCase(),clip);
    if(actions.some(([name])=>!clips.has(name)))throw new Error('Missing required animation');
    $('status').textContent='3D ready · 10 motions';document.body.dataset.ready='true';select('idle',false);resize();
- },e=>{$('status').textContent='Model failed to load';console.error(e);document.body.dataset.ready='false';});
+ };
+ function dataUriGLB(buffer){
+   const u=new Uint8Array(buffer),d=new DataView(buffer);
+   const n=d.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(u.subarray(20,20+n)));
+   const binStart=28+n;
+   for(const im of j.images||[]){
+     if(im.bufferView===undefined)continue;
+     const v=j.bufferViews[im.bufferView],start=binStart+(v.byteOffset||0);
+     const raw=u.subarray(start,start+v.byteLength);let str='';
+     for(let i=0;i<raw.length;i+=16384)str+=String.fromCharCode(...raw.subarray(i,i+16384));
+     im.uri='data:'+im.mimeType+';base64,'+btoa(str);delete im.bufferView;delete im.mimeType;
+   }
+   const json=new TextEncoder().encode(JSON.stringify(j));const padded=(json.length+3)&~3;
+   const bin=u.subarray(20+n),result=new Uint8Array(20+padded+bin.length),rv=new DataView(result.buffer);
+   result.set(u.subarray(0,12));rv.setUint32(8,result.length,true);rv.setUint32(12,padded,true);rv.setUint32(16,0x4e4f534a,true);
+   result.fill(0x20,20,20+padded);result.set(json,20);result.set(bin,20+padded);return result.buffer;
+ }
+ const fail=e=>{$('status').textContent='Model failed to load';console.error(e);document.body.dataset.ready='false';};
+ // Both sources are the identical embedded PNG bytes; local data URLs
+ // avoid WebView blob-image fetch issues on efficient/legacy software GPUs.
+ const loaded=gltf=>{try{onModel(gltf)}catch(e){fail(e)}};
+ new GLTFLoader().parse(lowGPU?dataUriGLB(bytes.buffer):bytes.buffer,'',loaded,e=>{
+   if(lowGPU){fail(e);return;}new GLTFLoader().parse(dataUriGLB(bytes.buffer),'',loaded,fail);
+ });
  new ResizeObserver(resize).observe(stage);
  renderer.setAnimationLoop(frame);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)renderer.setAnimationLoop(null);else{clock.getDelta();renderer.setAnimationLoop(frame);}});
@@ -176,6 +221,6 @@ try{
  if(paused)return;
  for(const p of dirtParticles){if(!p.mesh.visible)continue;p.age+=dt;p.v.y-=1.7*dt;p.mesh.position.addScaledVector(p.v,dt);if(p.age>.55||p.mesh.position.y<.035)p.mesh.visible=false;}
 }
-function frame(){const dt=Math.min(clock.getDelta(),.05);if(mixer){mixer.update(dt);if(active&&!paused){const percent=Math.round(100*active.time/Math.max(.001,clips.get(actionName).duration));$('pose').value=String(percent);$('pose-value').textContent=percent+'%';}if(auto&&!paused){elapsed+=dt*speeds[speedIndex];if(elapsed>=Math.max(2.8,clips.get(actionName).duration*1.6)){select(actions[(actions.findIndex(a=>a[0]===actionName)+1)%actions.length][0],false);}}}updateDirt(dt);renderer.render(scene,camera);}
+function frame(){frameBudget+=clock.getDelta();if(lowGPU&&frameBudget<1/24)return;const dt=Math.min(frameBudget,.12);frameBudget=0;if(paused&&!dirty)return;if(mixer){mixer.update(dt);if(active&&!paused){const percent=Math.round(100*active.time/Math.max(.001,clips.get(actionName).duration));$('pose').value=String(percent);$('pose-value').textContent=percent+'%';}if(auto&&!paused){elapsed+=dt*speeds[speedIndex];if(elapsed>=Math.max(2.8,clips.get(actionName).duration*1.6)){select(actions[(actions.findIndex(a=>a[0]===actionName)+1)%actions.length][0],false);}}}updateDirt(dt);renderer.render(scene,camera);dirty=false;}
  resize();
 }catch(e){$('status').textContent='3D unavailable on this device';console.error(e);document.body.dataset.ready='false';}

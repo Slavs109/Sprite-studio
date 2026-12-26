@@ -8,7 +8,7 @@ adb shell svc data disable
 adb shell am force-stop "$pkg"
 adb shell am start -W -n "$pkg/.MainActivity"
 for _ in $(seq 1 20); do
-  adb shell uiautomator dump /sdcard/peasant.xml >/dev/null || true
+  timeout 20 adb shell uiautomator dump /sdcard/peasant.xml >/dev/null || true
   adb shell cat /sdcard/peasant.xml > results/peasant-offline.xml || true
   if grep -q '3D ready · 10 motions' results/peasant-offline.xml && grep -q 'PBR · 5 maps loaded' results/peasant-offline.xml; then break; fi
   sleep 2

@@ -46,7 +46,7 @@ class AssetTests(unittest.TestCase):
         self.assertNotIn('uses-permission',(ROOT/'app/src/main/AndroidManifest.xml').read_text())
     def test_scripts_local(self):
         html=(ASSETS/'index.html').read_text()
-        self.assertIn("connect-src blob:",html)
+        self.assertIn("connect-src blob: data:",html)
         self.assertIn("default-src 'none'",html)
         self.assertNotIn('http:',html)
         self.assertNotIn('https:',html)
