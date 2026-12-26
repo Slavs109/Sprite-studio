@@ -46,7 +46,7 @@ jobs:
           set -euo pipefail
           cd dist
           sha256sum -c SHA256SUMS.txt
-          version="1.0.${GITHUB_RUN_NUMBER}"
+          version="1.1.${GITHUB_RUN_NUMBER}"
           tag="peasant-motion-v${version}-preview"
           gh release create "$tag" PeasantMotion-*.apk SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Peasant Motion ${version} Preview" --notes "Standalone offline preview of the reference-reconstructed 3D peasant. Includes all ten skeletal animations, camera orbit and playback controls. Signed with an ephemeral Android test key; not an upgrade to Tiny Kingdom."
           mkdir verified

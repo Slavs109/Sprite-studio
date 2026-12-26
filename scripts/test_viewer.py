@@ -20,7 +20,20 @@ with sync_playwright() as p:
     for name in ('Idle','Walk','Run','Sit','Sleep','Talk','Work','Dig','Harvest','Attack'):
         page.get_by_role('button',name=name,exact=True).click()
         assert page.locator('#current').inner_text()==name
-        page.wait_for_timeout(100)
+        page.wait_for_timeout(160)
+        if name in ('Dig','Work','Harvest','Attack','Sit','Sleep'):
+            assert page.locator('#stage').get_attribute('data-active-prop')==name.lower()
+    page.get_by_role('button',name='Dig',exact=True).click()
+    page.wait_for_timeout(650)
+    page.screenshot(path=str(base/'polished-dig-phone.png'))
+    page.locator('#orbit').fill('80')
+    page.wait_for_timeout(450)
+    page.screenshot(path=str(base/'polished-dig-side.png'))
+    page.get_by_role('button',name='Reset camera').click()
+    page.get_by_role('button',name='Sleep',exact=True).click()
+    page.wait_for_timeout(700)
+    page.screenshot(path=str(base/'polished-sleep-phone.png'))
+    page.get_by_role('button',name='Attack',exact=True).click()
     page.get_by_role('button',name='Pause animation').click()
     assert page.get_by_role('button',name='Resume animation').count()==1
     page.get_by_role('button',name='Resume animation').click()

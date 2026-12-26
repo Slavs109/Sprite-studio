@@ -6,13 +6,34 @@ appId: com.slavs109.peasantmotion
     timeout: 60000
 - tapOn: "Walk"
 - assertVisible: "Walk"
+- takeScreenshot: peasant-walk
 - tapOn: "Run"
 - assertVisible: "Run"
 - takeScreenshot: peasant-run
+- tapOn: "Sit"
+- assertVisible: "Sit"
 - tapOn: "Sleep"
 - assertVisible: "Sleep"
+- takeScreenshot: peasant-sleep
+- tapOn: "Talk"
+- assertVisible: "Talk"
+- tapOn: "Work"
+- assertVisible: "Work"
+- takeScreenshot: peasant-work
+- tapOn: "Dig"
+- assertVisible: "Dig"
+- takeScreenshot: peasant-dig-front
+- swipe:
+    start: 68%,40%
+    end: 29%,40%
+    duration: 750
+- takeScreenshot: peasant-dig-side
+- tapOn: "Reset camera"
 - tapOn: "Harvest"
 - assertVisible: "Harvest"
+- takeScreenshot: peasant-harvest
+- tapOn: "Attack"
+- assertVisible: "Attack"
 - tapOn: "Pause animation"
 - assertVisible: "Resume animation"
 - tapOn: "Resume animation"

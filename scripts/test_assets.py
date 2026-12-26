@@ -11,7 +11,7 @@ class AssetTests(unittest.TestCase):
         self.assertEqual(kind,0x4e4f534a)
         self.data=json.loads(self.glb[20:20+n])
     def test_model_source_checksum(self):
-        self.assertEqual(hashlib.sha256(self.glb).hexdigest(),'3206402a3230748137c426ec8a7d0335638ccbdee9251e88bc6bddc2459f44d9')
+        self.assertEqual(hashlib.sha256(self.glb).hexdigest(),'c715aa513d6202654983d00b9c1d46afc7cb7fe9c091da8927b96fff21fb7a89')
     def test_skin_clips(self):
         self.assertEqual(len(self.data['skins'][0]['joints']),95)
         self.assertEqual({a['name'] for a in self.data['animations']},set('idle walk run sleep sit talk work dig harvest attack'.split()))
@@ -19,7 +19,7 @@ class AssetTests(unittest.TestCase):
             self.assertTrue(any(c['target']['path']=='rotation' for c in a['channels']),a['name'])
     def test_model_triangle_count(self):
         p=self.data['meshes'][0]['primitives'][0]
-        self.assertEqual(self.data['accessors'][p['indices']]['count']//3,9000)
+        self.assertEqual(self.data['accessors'][p['indices']]['count']//3,30000)
     def test_manifest_no_permissions(self):
         self.assertNotIn('uses-permission',(ROOT/'app/src/main/AndroidManifest.xml').read_text())
     def test_scripts_local(self):
