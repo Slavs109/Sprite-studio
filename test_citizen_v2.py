@@ -42,6 +42,11 @@ class V2AssetTests(unittest.TestCase):
         files=set()
         for r in m['roles']:
             self.assertEqual(hashlib.sha256((ROOT/'exports/glb'/r['reference_glb']).read_bytes()).hexdigest(),r['reference_sha256'])
+            billboard=r['billboard'];self.assertTrue(billboard['available'])
+            self.assertEqual(billboard['source_sha256'],r['reference_sha256'])
+            self.assertEqual(hashlib.sha256((ROOT/'lod'/billboard['metadata']).read_bytes()).hexdigest(),billboard['metadata_sha256'])
+            for page in billboard['pages']:
+                self.assertEqual(hashlib.sha256((ROOT/'lod'/page['path']).read_bytes()).hexdigest(),page['sha256'])
             for t in r['tiers']:
                 data,d=read_glb(ROOT/'lod'/t['path'])
                 self.assertEqual(hashlib.sha256(data).hexdigest(),t['sha256'])

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "miner_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "8cf0231b63bbab754a4fdf70bbccc61b4c044327a6101962c1c912a820f7fa51"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "3973bd9f1538a9c13a8f6bfbaaaa4be58d107368f62310afe46c6a749ae256ae",
+      "pixel_sha256": "a3ab176818eb8886489235d31b184a0b64e737fcf7c752f953f2eafd33b1727a"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "d92e605667b46e64cb75d44d03d7ac938432f1650c99c5822ce1a9a1f933dc47",
+      "pixel_sha256": "ab242d987f899cb27f06494e5c510fe446ffcc57537d47d69839f351a8016f98"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "2eea0fc57137d0586a717691b5e381ce4d89987ae92d103e417aaba2b357ab42",
+      "pixel_sha256": "08c6605dd570fb12e6131608cad7088975137ef00d35d0dea795662d00c2576f"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "9ced10fd0dad99b516a9fc69440c311dd775457a8c47e596f02cf802de3152fa",
+      "pixel_sha256": "026f002f5c7b478e320e9e8f334c59d56af6ca4ccd7ed97819d9e33badd45a7d"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+  "source_role": "miner_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

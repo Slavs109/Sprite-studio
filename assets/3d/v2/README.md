@@ -21,3 +21,5 @@ The same canonical 95-joint runtime skeleton supports all model variants. Use th
 ### Standard/distant catalogue
 
 All 32 model revisions include verified LOD1/2 at approximately 7.5k/2.2k triangles. [Exact LOD manifest and source hashes](lod/final_lod_manifest.json) · [Actual standard LOD contact sheet](lod/standard_catalogue_review.png). See the [runtime tests](exports/godot/tests/runtime_verification.json) and [CPU population benchmark evidence](tests/evidence/peasant_headless_billboard_mix.json); this is not an Android render benchmark.
+
+**LOD3 coverage:** all 32 role/profile models have real 3D-rendered billboards, including a fully animated eight-direction peasant walk and 31 four-direction static role billboards. [Distant character overview](lod/static_billboard_overview.png). The configurable renderer creates animated replacements from any chosen role and clip; never substitute flat reference art.

@@ -106,3 +106,22 @@ python merge_role_review.py --original-library /tmp/original-glbs \
 ```
 
 The merger refuses overwrites, validates every source GLB and source-render hash before merging, and verifies a common camera/render setup. By default the new staged source library links to exact originals/refinements; add `--copy-models` for a physically copied staging tree. The model-only final contact sheets can be committed without the private concept comparison. The optional Cycles path does not require OpenImageDenoise; this CPU Blender package had no denoiser, so expect grain at lower sample counts.
+
+### Static LOD3 role billboards
+
+For distant NPCs requiring only a stationary directional silhouette (not a claimed animation), render actual final GLBs with the same production camera scale and the first authored idle pose. Render front, right, rear and left independently; no image mirror is used.
+
+```bash
+# Stage a library containing exact final role GLBs. Skip any role with an existing
+# quality-checked animated LOD3 (e.g. the peasant) to avoid replacing it.
+blender -b -t 2 --disable-autoexec --python-exit-code 1 \
+  --python render_review_blender.py -- \
+  --library /tmp/exact-role-glbs --output /tmp/static-role-renders \
+  --expected 31 --size 128 --engine workbench --ortho-scale 2.9 \
+  --target-height 1.1 --views front right rear left
+python pack_static_billboards.py --render-directory /tmp/static-role-renders \
+  --source-library /path/to/final/glb --output /tmp/static-role-billboards --expected 31
+bash test_static_billboard.sh /tmp/static-role-billboards/alchemist_sculpt_lod3.json
+```
+
+The packer verifies every actual render and source SHA-256 and outputs flat `<role>_lod3.json` and `<role>_lod3_00.png` files using the existing Godot billboard schema. Four 128px RGBA cells are packed with transparent 2px margins in a 264×264 page, one frame per cardinal direction with a fixed ground pivot and matching pixels/world unit. The `static:true`, `loop:false`, `clip:"idle"` metadata deliberately holds its one real pose and lets the citizen runtime choose nearest supported direction / idle fallback. It makes no claim of occupational or locomotion animation while in a static LOD. The animated peasant uses its separately verified 256px eight-direction walk atlas unchanged.

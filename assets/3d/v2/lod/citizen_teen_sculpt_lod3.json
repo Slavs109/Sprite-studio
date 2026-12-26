@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_teen_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "424a53040f26b6156d476bb08e8bf4a1ed8daaa8a521d0316fc237e464aaaa2f"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "1461e066aa39f7daa514aa2a3eaac685f729fc58998f07a852f3781bab742062",
+      "pixel_sha256": "4e6583084a643b91d78008f5b5362b5ec6af83d8c87dbacc14fb8de7bce9e171"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "2fb712252701e8b0ecdbbc755fd574f88615adf4b9a0cd77c8981c98cd0bdbc4",
+      "pixel_sha256": "b1432119f74cf0278d3d1d34b71f9b5c7dcc3afbafe60c761c96e49a5176e36f"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "84c02d77460c665108bf9cbf2cca1175dc4c6f0b53e9d753ef01f1f53bafb33f",
+      "pixel_sha256": "457bad7e7c1fef48300aa6a9721628bd268587249b9015a47d37ee7f0b10b043"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "444efe9ce547e75133378badadc9286355d782ee880b9c9cf8860090e5c5eab6",
+      "pixel_sha256": "f4edca958da6c631a390fe3602bf5baf9cab593d8803d374b52fcb20b318e707"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+  "source_role": "citizen_teen_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

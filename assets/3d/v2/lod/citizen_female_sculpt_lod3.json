@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_female_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "a446bbd021ce281e5b1b6b180b0ac21ff11ac3edb4aa38a7782943f8f81fbce1"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "0cbc5ba13828c16e44f2a2b896e0384793e1ef7bfff435821cb231354e04d1b7",
+      "pixel_sha256": "3be8e87ea134962a8edaf2c0d7f002495b2f677076ac5079a4b5e736c86d3f2a"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "fdb59459bf6e4b3fbdf8a353d6cc0d80d0b853091f64554dfac019097a3010aa",
+      "pixel_sha256": "097aaf30942ac8287d88e85d15d136e07f0e670749b42b798642f09a09afd7ca"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "4df24cf156ddab3b68f941493fa00520c408436f735f90826f29fec483275dfc",
+      "pixel_sha256": "4e37d93b6ac63fc7a5a48891f5bceb0ad5ad150680129eeb191dcfb8a47314bd"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "7f551a46f0f7477d57a3859f14d5adf0f1dd218eaad9954df88b9f6553b794b9",
+      "pixel_sha256": "17ba2fc7de7e80b4a1eb6654793620693e4ff65e15e618f9095af969a5c2a828"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+  "source_role": "citizen_female_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

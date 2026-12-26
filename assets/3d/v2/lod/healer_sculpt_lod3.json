@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "healer_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "7de043bdc2944c4db26f260d3dbb6157da126faa738a15fa0eca90370628edc0"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "457b419e0d05d88816a8f5d77e217167877476c04a1c427453a9edeb6cbebca3",
+      "pixel_sha256": "8497ac0eff898cf1b3dd44a7a13616639031b04298fc517bd9fe0cc1304e1b61"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "62e0326edc7c2e26811d0d04c74fbf71631bfaef4196487eaf7076e09497cb45",
+      "pixel_sha256": "4f6972e71347380c1cffefd1a80450cf01ed8460c862d178f2b630da4b19878e"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "3a114cfcdc0c7d13d738db883465d2a19a960923618b082f9208913e48c299dc",
+      "pixel_sha256": "8ef1b1dd0b01f311deb435cdde381d075266d1a44a35df0301f919726a0fe31c"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "debec908fa3c1b651df83fbcb4d7316313c07ce9c68224ce7ffdcbbfd499fd73",
+      "pixel_sha256": "75a79b05c0f872707def2a389ec4e395a5b876b6b985371b0ce436b65f4dcd88"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+  "source_role": "healer_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

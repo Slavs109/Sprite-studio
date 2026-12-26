@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "queen_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "f4b830cb7dc504dba0ecc2848e5bcf70cb3d23decac8ca7888b6982aab3e423f"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "9d57d3c678c0ec60bbc7bf0e180518ca69e86d935d4b444b7ce2b63b8b90d6a5",
+      "pixel_sha256": "226ab7cfb98cbc6053802ef6fa273163e867033c3ea93abdcca17b67ae8cb545"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "c82ebd3ce5bde6984ad601bd259adb665a7d48cf2956a393a03b812e14b93894",
+      "pixel_sha256": "267ad465de0ea7f176a013dae6c28e23ebda3fa570395ec57a19ee869436a2a8"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "6d2cd00965367aeeb0e84785f3f1a15606e4b6196372af51d0584ebc545bad6b",
+      "pixel_sha256": "f729c84ae36036ec36fb6a71734c16bbd2daa8aff1d4a3e905fdd3e668d34bbe"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "87b7f43cd13767e82041705e444ccda71072df989d977ca1d844fa562eda669b",
+      "pixel_sha256": "74d92aa1aafdea0a39c4e259b2f3d7733bd19e7fd6b1b91886a471867c6b86c6"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+  "source_role": "queen_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

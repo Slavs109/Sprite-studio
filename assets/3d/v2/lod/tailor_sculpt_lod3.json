@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "tailor_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "e6f5db8f4d89437a298b2acf1982257fa1f2c75c2f23375d2bbb6d1e21ed4133"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "6cd93f96ccc4d90c749c2dc72147438c7fcc9c12c9c1d415ca19f6a87cb378f3",
+      "pixel_sha256": "9866c0307d6ffb7c43a94f96563fb3cb2878e1cf401c29e0a50ea1c13ad456da"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "e43b0fdb08e541b00ff531638b61742a3872f6d118cbc54e12a908bb60ca922a",
+      "pixel_sha256": "25ef16b8d89e3105e6842c18ab4aca5477971e3da005250660e1d6b482e21674"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "524a41e86355578a68037d40f8599e8ee10178dd28e7f8e1538a95955432b2c1",
+      "pixel_sha256": "be69e24b8f2817fb72645e20d639cdbcdc07600ea87191e3c1f3586464e95b1d"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "b44c7c31eedf4e9561897233e9bde3a9d0e463f5ed2e6cdb160b14bb01a32c9b",
+      "pixel_sha256": "9c9fbe101fe7aa45507fb0aa5c9960ea29d675e2c16be11bb5b0bb1383796bd1"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+  "source_role": "tailor_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

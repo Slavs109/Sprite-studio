@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "mage_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "8158db848d969b045ac380a156724be5b65165d4ab9477dfe7d9666822a78c92"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "97bf754bed3bb9e31da81d1ab6ac2c4f8d4072276bb7ccb162a85f2452a429f4",
+      "pixel_sha256": "f76282b8651d89c8c03d7d5bc525ec51631d633d41bcf4bc00522138b92ed599"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "b8b3f53bccd2718974ad0ab58dfbe5ce928c77cf2374c81a3170eb0ec73f90d5",
+      "pixel_sha256": "939f29fe6d0fd90234398903dd8f61dff52a28942255f37acd55d9f1e222a615"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "feb019bc47fb653b888d085d067719367f0acefdc4e3db08a8d18c0c69b9e5db",
+      "pixel_sha256": "f65fc465fa5a02419aa04a57040a98d114fa52ee64c47e73f125ed21f8340f35"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "1923d6927610b0467ff4161bf88cc175a4a00477a5848f5f098fb314e0275123",
+      "pixel_sha256": "8a23badc1225da5df7231fe3fbc6c0281cbbbe5da4718607d6f267d489bdc3c8"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+  "source_role": "mage_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

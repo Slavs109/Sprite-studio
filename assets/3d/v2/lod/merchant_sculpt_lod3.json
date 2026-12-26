@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "merchant_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "ffab63d76e2e248774ed1eef2aaaedda5dad204d57d77ae3896fff374b1a216a"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "a4164f908c530a3bc088a1faaf3e9d90d5e541dbde961849173c868d99ba36c5",
+      "pixel_sha256": "939c4cab531367ba1f1bc1b981b19c248e6f03f8bbe8b032c27df52eab8c1ced"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "ed07832d1f3c29494b944306a019425a0428e95350be14b107485300aba6cf10",
+      "pixel_sha256": "1ece7837539c2107e5721cb255742ecd4ac34ca5fb6599296ff5d5e887fe0681"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "31eef0e079da54372b0ef2bc8468b29c3304c84318ca406ef3dc2691bf063b0a",
+      "pixel_sha256": "60987d140b42e0de1849b7140800ec190cfa5548182998f871547b17286271f9"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "d6344d698d26d2c08f6f3bb694a8bfbf2a95acc9a7f4d6b63515158ce285952f",
+      "pixel_sha256": "1666b6dede62413524ee31cccde2697f48c031a4fe38ada604396740e1491601"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+  "source_role": "merchant_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

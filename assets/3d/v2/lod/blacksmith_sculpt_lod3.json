@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "blacksmith_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "1b974bda6ee7794bbd116148a36f15418b5950f9c631f6c07c2d7bd538baf976"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "328a5afb151c3e379539eb973188d8c74f0bb51d0b1b3bfa7fe8d7fbfac69b1e",
+      "pixel_sha256": "b56911540b072dc826843793b8bd1138b7be74c636e35a9b2cd8a9682479d4b0"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "53d18f79f535adfb940c0d21e3cd749b02663c3fc672ea59b5a9ca3ee5c381a8",
+      "pixel_sha256": "e7addf296be4b9efa4732b43e6ef23a0223c70512a55d2659eaf25a8cdb79568"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "19d3fc98ea6d7c822a617e6995959efc1b79651f809ba4fdf189fc7c7a5fd8a6",
+      "pixel_sha256": "ad241fbc9b410b9dd29633aba284a3b182dfefe51cfd2da45b32ffc6c316197c"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "64d83f1f2696c4ba152118cc027115da127a79c03bd969ba00e081be4a09bbad",
+      "pixel_sha256": "0d8ab8c10713ddd3a917e3f0ecaece70030c419587b925fd667f46f97eeca69a"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+  "source_role": "blacksmith_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

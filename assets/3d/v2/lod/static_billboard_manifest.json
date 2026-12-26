@@ -1,0 +1,662 @@
+{
+  "schema": 1,
+  "expected_roles": 31,
+  "validated_roles": 31,
+  "actual_renders": 124,
+  "representation": "static real-model four-direction idle billboard, 128px tiles",
+  "source_library_final_hashes": true,
+  "complete": true,
+  "roles": [
+    {
+      "role": "alchemist_sculpt",
+      "source_glb": "alchemist_sculpt.glb",
+      "source_sha256": "387727e53195d51368b913518896042eb4f1bd8632d37944482ef79a662c53b7",
+      "metadata": "alchemist_sculpt_lod3.json",
+      "metadata_sha256": "5b4ea396080d5a701ca0bcb9839d389b150230ca02e01146d5fe1be06ed2120e",
+      "pages": [
+        {
+          "file": "alchemist_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "8f527ace56382ee7e02837cc72fc8e0b16af8b7a19c5866982fe5bfecb010622"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "archer_sculpt",
+      "source_glb": "archer_sculpt.glb",
+      "source_sha256": "d46d371fd0131135d1131d88d127837b16bf1be4397e02b52a1651a8a06d676a",
+      "metadata": "archer_sculpt_lod3.json",
+      "metadata_sha256": "941104631fbea7224b4fa92bc16eaf1bd8ecb398e11dbfafa6ea25f6f48b1174",
+      "pages": [
+        {
+          "file": "archer_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "60b0f10d39dbfd830bda83369a4a4c7f59093fbbc0be889d83fb23e22d1d5fa1"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "bard_sculpt",
+      "source_glb": "bard_sculpt.glb",
+      "source_sha256": "e9a3e95dbe70fab35836c5c7fa1c907d6e1ce7ab6ddf47fd2bcd9e05ffdc6cc3",
+      "metadata": "bard_sculpt_lod3.json",
+      "metadata_sha256": "710ec7f1fb2be50869a51e53abe6aa25e08ece29cf692ab15eae31e3e61e6f46",
+      "pages": [
+        {
+          "file": "bard_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "7025e7604fe506b95448cab041c2f468e5fbd4b8822daf4530448fc9211e0780"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "blacksmith_sculpt",
+      "source_glb": "blacksmith_sculpt.glb",
+      "source_sha256": "6cdf2ca16d88c0df39fba259e5b146c72be7caf7ca0be402ac405e046d659a94",
+      "metadata": "blacksmith_sculpt_lod3.json",
+      "metadata_sha256": "9a858b87b8ca7778326a356807d4e8a17b6fef17d5fa1844f6e054425336d9f0",
+      "pages": [
+        {
+          "file": "blacksmith_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "1b974bda6ee7794bbd116148a36f15418b5950f9c631f6c07c2d7bd538baf976"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "builder_sculpt",
+      "source_glb": "builder_sculpt.glb",
+      "source_sha256": "fc623808f0ada34e0f6025d1974d6df3947b1608988ffc97e61fe64454a2b86d",
+      "metadata": "builder_sculpt_lod3.json",
+      "metadata_sha256": "656c0fa8b6c18963e90edf7a856843dedff7bd39bcf36b70989b954a861d03e3",
+      "pages": [
+        {
+          "file": "builder_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "05cad52ac458b61cc03818f4c6fcf153a8ef0e5ecbca274860fde00a6ce43f3c"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "carpenter_sculpt",
+      "source_glb": "carpenter_sculpt.glb",
+      "source_sha256": "f32c102ab7507c693a985329a05837ecab85ca084a314dfd32607d2e1982ed26",
+      "metadata": "carpenter_sculpt_lod3.json",
+      "metadata_sha256": "6482dd7f8fd5e687d2b5aed82965b42edca97e0a3e0e7db042dca834aac0cd54",
+      "pages": [
+        {
+          "file": "carpenter_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "9c744f0e1de0ad9f5a4f34a873ff8eaf4cb8b319a72cd75176bc80a5f49239e3"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "chef_sculpt",
+      "source_glb": "chef_sculpt.glb",
+      "source_sha256": "8d0dbfb23a7abd5d692e3ab51919a7b9b157046367b9ba0d2ed96d29a48c0ce9",
+      "metadata": "chef_sculpt_lod3.json",
+      "metadata_sha256": "aa37eed076bb43d99ff5eec70f25d5b88c52fb5bd94f429d38f5eca23b602d4d",
+      "pages": [
+        {
+          "file": "chef_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "4e67b9237dc6f4d305c25426acba93633f4753becbbd9e854b3b692766180b8d"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_child_sculpt",
+      "source_glb": "citizen_child_sculpt.glb",
+      "source_sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+      "metadata": "citizen_child_sculpt_lod3.json",
+      "metadata_sha256": "d683223f532ed0e11cc60549e9f282d2dd64072c34ccfe1d9c4d017db7766ceb",
+      "pages": [
+        {
+          "file": "citizen_child_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "645992992adeb11046b1517b01ad00e774e33e06c2c04bad533be36d5a89dbea"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_elder_sculpt",
+      "source_glb": "citizen_elder_sculpt.glb",
+      "source_sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+      "metadata": "citizen_elder_sculpt_lod3.json",
+      "metadata_sha256": "295a65a60969de8739d84f655f3e754e014a895fecb14cdf575d3e0eba3f41c1",
+      "pages": [
+        {
+          "file": "citizen_elder_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "731d42b2289fa4bbc0455883e45c8162a57d0dee3cb9d6e3918d0ebac3865eb2"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_female_sculpt",
+      "source_glb": "citizen_female_sculpt.glb",
+      "source_sha256": "f68f030d5471b775ae819e5d7119b454041ffd33bb42083e09eb22dc43b1deb6",
+      "metadata": "citizen_female_sculpt_lod3.json",
+      "metadata_sha256": "3f1330be872c4be23bda983a92ab5203a2fd23956753c5fd0070fe01cd4f9e8a",
+      "pages": [
+        {
+          "file": "citizen_female_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "a446bbd021ce281e5b1b6b180b0ac21ff11ac3edb4aa38a7782943f8f81fbce1"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_heavy_sculpt",
+      "source_glb": "citizen_heavy_sculpt.glb",
+      "source_sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+      "metadata": "citizen_heavy_sculpt_lod3.json",
+      "metadata_sha256": "02b753beed6af9ce759462b84738943acafa90b86b7c8716a387fcd0a1d1f34f",
+      "pages": [
+        {
+          "file": "citizen_heavy_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "009fde414216a63307c6f87f2aa21d07dabee8ea39fffe89db2144172995d040"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_slim_sculpt",
+      "source_glb": "citizen_slim_sculpt.glb",
+      "source_sha256": "67087735f127a370cfc55ac962e3ff171131a3783f58000834f888bf67699c5f",
+      "metadata": "citizen_slim_sculpt_lod3.json",
+      "metadata_sha256": "5aa8f22faf7900ae23f26443c9f1b92665bad468fa4c52f379f63c1f4836a140",
+      "pages": [
+        {
+          "file": "citizen_slim_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "1ef5ed19731266c61d6b1403303bfd26f8d62febaea1e56dd5f7cf6c3643cc5c"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_stocky_sculpt",
+      "source_glb": "citizen_stocky_sculpt.glb",
+      "source_sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+      "metadata": "citizen_stocky_sculpt_lod3.json",
+      "metadata_sha256": "0ad7041c24680a31ef192df421854f02375abc5481dcef09ba771768bd32c8a2",
+      "pages": [
+        {
+          "file": "citizen_stocky_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "a874e959d43a04d2f8f16010e147e2055424c76d4abd073782d5b75038ae6b9b"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "citizen_teen_sculpt",
+      "source_glb": "citizen_teen_sculpt.glb",
+      "source_sha256": "008bdf47957455a664e044983c59d181e8c3b24627abe5a0e7a82d8c8648e4c0",
+      "metadata": "citizen_teen_sculpt_lod3.json",
+      "metadata_sha256": "e689e4ebd90ee7c260aa201f32deb1b9afc753f4617f35f811eb1761d8963303",
+      "pages": [
+        {
+          "file": "citizen_teen_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "424a53040f26b6156d476bb08e8bf4a1ed8daaa8a521d0316fc237e464aaaa2f"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "farmer_sculpt",
+      "source_glb": "farmer_sculpt.glb",
+      "source_sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+      "metadata": "farmer_sculpt_lod3.json",
+      "metadata_sha256": "1032255e88b85aa98a462ab8b07a3820c199fa843fb246860ca9a6bce0a1971a",
+      "pages": [
+        {
+          "file": "farmer_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "256daf59c682e91c9cc65f0df71a60b9c5477da84c2b80eb57afc9c2822885a5"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "fisher_sculpt",
+      "source_glb": "fisher_sculpt.glb",
+      "source_sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+      "metadata": "fisher_sculpt_lod3.json",
+      "metadata_sha256": "4eac2954fe15badc279fa293f1a0ccb7d5b613110b5ed930bef1b6fbf32ff33e",
+      "pages": [
+        {
+          "file": "fisher_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "e9d28b05e91891a4f64e98bd744fef725f52af6e7c6ef7498a5fe46e59d94647"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "guard_sculpt",
+      "source_glb": "guard_sculpt.glb",
+      "source_sha256": "3b187dd76e5c09896797106361705fdce45105bbcc847d079658e8aeb308d2fe",
+      "metadata": "guard_sculpt_lod3.json",
+      "metadata_sha256": "d1db4ab50fdc0dced2639c6ca3766dd30bc96e1c838e9fa77e46069c2ec4486c",
+      "pages": [
+        {
+          "file": "guard_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "840e4b6a85c9b3612a745759bf9e65d3606043fed4ce091538ed55622d65c12f"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "healer_sculpt",
+      "source_glb": "healer_sculpt.glb",
+      "source_sha256": "1f5bc9dd5dec6ece43f11d79ed6568078955f5cfda04b3c35335218414a24abe",
+      "metadata": "healer_sculpt_lod3.json",
+      "metadata_sha256": "f6fee07e17f847c94d7b1490ea82ad82581fa4634f04ac82a156f861fd1d0ebc",
+      "pages": [
+        {
+          "file": "healer_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "7de043bdc2944c4db26f260d3dbb6157da126faa738a15fa0eca90370628edc0"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "innkeeper_sculpt",
+      "source_glb": "innkeeper_sculpt.glb",
+      "source_sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+      "metadata": "innkeeper_sculpt_lod3.json",
+      "metadata_sha256": "430fd31ca8088175b990dea0851efd892a3f926ecfb08d9c269a8e6f87cf39be",
+      "pages": [
+        {
+          "file": "innkeeper_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "8a6ccf1ac7d988683150848487a1b0ed7950f29e7bd3538d37f8fdc439151e03"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "king_sculpt",
+      "source_glb": "king_sculpt.glb",
+      "source_sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+      "metadata": "king_sculpt_lod3.json",
+      "metadata_sha256": "42b06ec14562f6105ba0ff446de83fe9de1bd43e4aa3358f60ef5caad1895a38",
+      "pages": [
+        {
+          "file": "king_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "4a1869b2e46156129e489e9b1a9dfdc63fc6876e0f18188a4646cd0febee096d"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "knight_sculpt",
+      "source_glb": "knight_sculpt.glb",
+      "source_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+      "metadata": "knight_sculpt_lod3.json",
+      "metadata_sha256": "04c9623413d182264ec4a457d13f1c549be3dc4ce66fce93914f121f9c1cbdf5",
+      "pages": [
+        {
+          "file": "knight_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "746e92d4d0e1ebdc87bcf8131924df59319184c89a30b46599bbd6766a59a163"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "lumberjack_sculpt",
+      "source_glb": "lumberjack_sculpt.glb",
+      "source_sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+      "metadata": "lumberjack_sculpt_lod3.json",
+      "metadata_sha256": "66d4b91bb38628fa3054eb054145367ea55e024efd2c93bddfa96156fe3621e8",
+      "pages": [
+        {
+          "file": "lumberjack_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "98f9500c84413bfcbc4f6ffdfad597ff4571ecb26cca6b797a76a7d1a6595ad6"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "mage_sculpt",
+      "source_glb": "mage_sculpt.glb",
+      "source_sha256": "7d4c4b4352154ea579e30eddbf277af604966ec8a0fd71f363aa0d6f68522fcf",
+      "metadata": "mage_sculpt_lod3.json",
+      "metadata_sha256": "6aeca612a77cea3761320058320da4b0d17231c2525457c907446a8de7396495",
+      "pages": [
+        {
+          "file": "mage_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "8158db848d969b045ac380a156724be5b65165d4ab9477dfe7d9666822a78c92"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "merchant_sculpt",
+      "source_glb": "merchant_sculpt.glb",
+      "source_sha256": "97bced68d6f67a3eef791b8b7f7a8be88a910ef41729e890d51a8e1d3edbb40d",
+      "metadata": "merchant_sculpt_lod3.json",
+      "metadata_sha256": "b64f3259f94e480df252f14d6eb972d764f5504e4dc7919e5c612061e4365bc4",
+      "pages": [
+        {
+          "file": "merchant_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "ffab63d76e2e248774ed1eef2aaaedda5dad204d57d77ae3896fff374b1a216a"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "miner_sculpt",
+      "source_glb": "miner_sculpt.glb",
+      "source_sha256": "bd2a592f8a62db49d1202cc6ddf4f1bf6ec9fa691f36c90484af5169e618d40f",
+      "metadata": "miner_sculpt_lod3.json",
+      "metadata_sha256": "ba9eeece36e06a1da6deed82dc8d687741e2c88e3b41cf77313d4afe0ad4adc8",
+      "pages": [
+        {
+          "file": "miner_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "8cf0231b63bbab754a4fdf70bbccc61b4c044327a6101962c1c912a820f7fa51"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "noble_sculpt",
+      "source_glb": "noble_sculpt.glb",
+      "source_sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+      "metadata": "noble_sculpt_lod3.json",
+      "metadata_sha256": "0a52b76f5ce266a4a6af3a14ead98589ca9336f19e148df7f21e1729ba9d1722",
+      "pages": [
+        {
+          "file": "noble_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "263b4cea1c00656040b8ed5f39b3daecb39033d4b228fa9057c91e255859edc6"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "queen_sculpt",
+      "source_glb": "queen_sculpt.glb",
+      "source_sha256": "82e26dcc9991efb4bdbf824e336caf63baa0e9d3c34016c8591d61cc0eea5893",
+      "metadata": "queen_sculpt_lod3.json",
+      "metadata_sha256": "86b8eb3f3f48857dc42623693ba022efb411df0ae3d8e61d0c37da86f87e4aba",
+      "pages": [
+        {
+          "file": "queen_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "f4b830cb7dc504dba0ecc2848e5bcf70cb3d23decac8ca7888b6982aab3e423f"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "rancher_sculpt",
+      "source_glb": "rancher_sculpt.glb",
+      "source_sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+      "metadata": "rancher_sculpt_lod3.json",
+      "metadata_sha256": "fff0ac56b31ef1782d2ed1bf633f94c45fd28af5dc8b72c3b7f29381fef50d27",
+      "pages": [
+        {
+          "file": "rancher_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "06d69869656a006da74dd272490d87de16558807237dcc3cbb79096e8044edb6"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "scholar_sculpt",
+      "source_glb": "scholar_sculpt.glb",
+      "source_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+      "metadata": "scholar_sculpt_lod3.json",
+      "metadata_sha256": "444f24d564f8dd00049072fdd42456f49ef7664d46f1f77c7759e430c75bb8f4",
+      "pages": [
+        {
+          "file": "scholar_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "acf8dc68b902d0c1e61cbc0236187b133de191a17b9e7e9cf5660c7a25f5090f"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "tailor_sculpt",
+      "source_glb": "tailor_sculpt.glb",
+      "source_sha256": "e3df4c1c1c88e71efc5cf6e31aec0a6d892fec24f7cebbf4ebe7c7831e68f62c",
+      "metadata": "tailor_sculpt_lod3.json",
+      "metadata_sha256": "35f6aa9eb572824fccfcd310d3bbe3f74028b9ad168fd52e4d33246cbb9e245f",
+      "pages": [
+        {
+          "file": "tailor_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "e6f5db8f4d89437a298b2acf1982257fa1f2c75c2f23375d2bbb6d1e21ed4133"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    },
+    {
+      "role": "undead_sculpt",
+      "source_glb": "undead_sculpt.glb",
+      "source_sha256": "295c1cc4dcf0b13c75d257eca078145988d9b2cbfa1687f2391ea0cd1ab939aa",
+      "metadata": "undead_sculpt_lod3.json",
+      "metadata_sha256": "139a1692dc9841be044f623058f6cc713335a4992f2b0924272c01c4261aa2cc",
+      "pages": [
+        {
+          "file": "undead_sculpt_lod3_00.png",
+          "size": [
+            264,
+            264
+          ],
+          "sha256": "cadf060039f4327a814249fca233ce1c703f718f31f5423ecd6957c9f41ce7d3"
+        }
+      ],
+      "frame_count": 4,
+      "frames_per_direction": 1,
+      "static": true,
+      "clip": "idle"
+    }
+  ]
+}

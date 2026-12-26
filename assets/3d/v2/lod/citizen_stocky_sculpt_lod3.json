@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_stocky_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "a874e959d43a04d2f8f16010e147e2055424c76d4abd073782d5b75038ae6b9b"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "041d97a000df15c593cfd1f595c4b32daa2d12ff664d811bb60095491011f987",
+      "pixel_sha256": "44974a5aff84a48a9ef4a6551e1ad55b46d3677079b83a345f661f2404c4d928"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "c3d27df81e07c3ec62b02123c3ac2a92fc2110a28de280da3fa6b06f190eaa6b",
+      "pixel_sha256": "2fed9eb08311ce66b65dd9f2cf3a2e6e800dfb445b9f4f2564fd2a665f663a02"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "8cb68b80caa53bf3131d110e9b2dc4f80042dffa263e147629fb8f66d51c830d",
+      "pixel_sha256": "5dd8b90306e19b031d113deafda6041dae2934c106be09f176d2b4d5516f7ec8"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "9080ac940689385c5f841e5d92751df81be71753450607ef603141f543afac29",
+      "pixel_sha256": "7dd36ea3d6e2fc13759004f2dc4fb31c5733e3e99cfe6bbe934d79d023b3ba4d"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "451d3345677c5f805730beaf31ecd8d0f614b5ffb69ce07f60d868ffda0ee87e",
+  "source_role": "citizen_stocky_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

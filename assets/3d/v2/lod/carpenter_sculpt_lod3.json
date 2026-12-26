@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "carpenter_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "9c744f0e1de0ad9f5a4f34a873ff8eaf4cb8b319a72cd75176bc80a5f49239e3"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "595dec8f2a8149b3c6a2bad2959055dbe936de36046e8a771971fd56f11e3560",
+      "pixel_sha256": "b27b072f239e097e5ae69d57a9c497b1e16457642217067dc651b1bc0ca193b8"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "526e569e9dcfa46e0dcad4cf19440dc832001a8a596ef8eee42f9718ddca0af4",
+      "pixel_sha256": "509c33f570b41ed179022a5dd7dbd2b1fc2f2c699ad17f1728f80305ed2eb6b3"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "05a580905f07976dc73bb408dd56b143abde2954cdbc2df46541563b9450992a",
+      "pixel_sha256": "4412ce92a8b96cf8984b7063c4132bd6faa521dc7d4b1ccaba2fb7fd71cd949e"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "ef5e408dbb18e7d8569033f858ffbeb66a177d830665dadb25073420527587cf",
+      "pixel_sha256": "479950f80143e7b3addc9686c890b757436914d2e0907c603b2e43fab4fa2b3d"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "f32c102ab7507c693a985329a05837ecab85ca084a314dfd32607d2e1982ed26",
+  "source_role": "carpenter_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

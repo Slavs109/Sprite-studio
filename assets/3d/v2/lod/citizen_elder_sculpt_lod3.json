@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_elder_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "731d42b2289fa4bbc0455883e45c8162a57d0dee3cb9d6e3918d0ebac3865eb2"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "bc634e0ad4c0bb9a173e914fd034efc9ebff6ba77876f18a3d91bc35066e0d96",
+      "pixel_sha256": "0cb57ad551f6e6de42a2622e388b6c42eea041d7cfc807f40fc3e5da4b1116fb"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "0a9a690e82ab086705ef70e22dd02b4557da96cc6c3e9b991b90c3ac146e537b",
+      "pixel_sha256": "35e17d10f21141a9b67cc5eea7ec53364d8148cecdc320c7e972fcfdbf75badf"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "338a53da82eff53aef3248ba011eb05b9058ea8d373eaf945c0b34de374d1d25",
+      "pixel_sha256": "bc04da9f73046603f0703788fb186ecdeba5502647cb1a4cec7e4e90f1076128"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "218874e63f089412b70d746f2c1bc422c763fb4e464b90c733da65cfecf1b905",
+      "pixel_sha256": "a772f506199537a81163933a26f6ebf0c35ae6d3f63982782bf399eb2102dd1f"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "5ab1e3855b8af1ec2c0e324d8864fb81c5bae4a2b31a0c723c7fc70617b474f0",
+  "source_role": "citizen_elder_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

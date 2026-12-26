@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "rancher_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "06d69869656a006da74dd272490d87de16558807237dcc3cbb79096e8044edb6"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "cd6909bbef28e55d156ed94c5e2cfc9d2a8d229d8f275ef13a2a91a10ab6f71c",
+      "pixel_sha256": "ff8ea57736fd2e194c335df5c630be00b8c3129efd84bcf1e2afc9ca466bfd27"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "db67852ff1529d2f6792b7e8794593422ddea4f82bab1060a728b03ffaddf9bd",
+      "pixel_sha256": "0cf61054e1a9696c7d78a1d63aafa3573873b1b47fed20cdf5107f3146d91c92"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "0da38f2515ffda411bab3dbfa3750fb824d095c2c271051b61946f2b95011a9c",
+      "pixel_sha256": "1074d436c79dd26449286150a1b24cee346a85f2ec8bc067c363357b78db5629"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "4d9695e1bd3866f7650aae18949bb2fa0f90d55420c0919a55d0cccab9b8975b",
+      "pixel_sha256": "65aa1f117f344d954506656c8e391aa348a5af0c7a11b5996a210933a1049f7c"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "bc993629151580aed6d446d0ccddfe9d70615b70c6aa6c8d9e5a2fba6645645a",
+  "source_role": "rancher_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "innkeeper_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "8a6ccf1ac7d988683150848487a1b0ed7950f29e7bd3538d37f8fdc439151e03"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "65b921928651dc0e6288e26aba2582b2d90cd1e97b4801a1dd1be0855acf5f1b",
+      "pixel_sha256": "db817066b4d2f04685d0eb95c26e807c6e8d573f107cea00a021e87208640dba"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "933275f9b8dc87325d69374a692f761c176c93401efc7450a156254d4a55084c",
+      "pixel_sha256": "b04071210588eefe833cc803623b29139036e4fbb1a2f8f21ff564f7968a1ff1"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "0703b9a0dd5166d93c6087ba1995a864343435a4566350191c997d4185ee387a",
+      "pixel_sha256": "713e20c70df6711be84b209ca93129354dfe7515d85d94ef7d53a21938e751ea"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "9cdbf2271c026b546bcac9842aaef9a06f4a29c9ea5ac00a1f175bf3224f23be",
+      "pixel_sha256": "4064859a644209238d2002ebd27076867170c6f8e8c8c593a3d851c4036621b5"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "1ae31ea4de1d81b7b8e89b4999fb583a6e1ac812aeafedcf4769916082699936",
+  "source_role": "innkeeper_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

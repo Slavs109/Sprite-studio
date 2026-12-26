@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "alchemist_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "8f527ace56382ee7e02837cc72fc8e0b16af8b7a19c5866982fe5bfecb010622"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "6a96385e7b7f67ece20d22f1cdd5564b8016646832bead7d7aec0cb2477b7d9f",
+      "pixel_sha256": "9d9d4139430d3e11934b312430c2da2b4889d9a1b28fb52d212e2569f1a375c9"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "9f0b5d5427de1464fee132d32cb2de85451b0e642f04fe2e6c5c970905f9d9d1",
+      "pixel_sha256": "96123440b0a1f2426f9707592abbeb8b00d47f532e50fd683378fd56a153b8f7"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "baf0d102f53022ea855085c74fc52b452aa1c7ab74f87b5f646dbde9f593ead7",
+      "pixel_sha256": "fc31fd5982a90c7de0fed0164bf135e191e81e9d069fff58c834b8fda544e197"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "fb800788a4c95f406ab63d040a59a4e25341ffc6a347c66c652805fbb78cd6d9",
+      "pixel_sha256": "b5c069c82c15a491fe301be9a7cf5ed23828f59e7b635adc5038561640c63578"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "387727e53195d51368b913518896042eb4f1bd8632d37944482ef79a662c53b7",
+  "source_role": "alchemist_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

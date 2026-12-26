@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_child_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "645992992adeb11046b1517b01ad00e774e33e06c2c04bad533be36d5a89dbea"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "ed725ea5d631c2b35e6e93525616161eb54a495edb6b105c8487227ee9c19553",
+      "pixel_sha256": "ac4c493cd56f1093f7352cf8a11b54bc812e19b8486cfa9d3b6024cfd7cf2b24"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "cfca56042e420ce30b2887f6112a62be903bf6b3d9c01a949bc827a252df376f",
+      "pixel_sha256": "f3a878d068204ecb7af92d632a7825deaa3af11f50f0264ad1e06d0a5749ef8a"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "f51b1a291cb3a453f06292c338909d39810c734e40769ae817b8929b9456df58",
+      "pixel_sha256": "95cfa33329f2dbd3fd4cde8b563b7bf42f6c7455a62a8a0f3f4d0ae0aa49dadb"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "7cba06100568a646419320b72d68a807445d2f50a6814174bbc9e9b66bcd31da",
+      "pixel_sha256": "ce6e8615821c82b43ca4485bc841fafdfe3794334015c6cd267632da21f67984"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "28c42e639aa5e7026998069b9b78aef4d3ade87bf983c6db9178fdce92af1016",
+  "source_role": "citizen_child_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

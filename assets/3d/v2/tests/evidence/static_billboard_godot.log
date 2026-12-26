@@ -1,0 +1,34 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STATIC_BILLBOARD_RUNTIME_PASS alchemist_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS archer_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS bard_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS blacksmith_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS builder_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS carpenter_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS chef_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_child_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_elder_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_female_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_heavy_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_slim_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_stocky_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS citizen_teen_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS farmer_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS fisher_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS guard_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS healer_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS innkeeper_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS king_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS knight_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS lumberjack_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS mage_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS merchant_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS miner_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS noble_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS queen_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS rancher_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS scholar_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS tailor_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_BILLBOARD_RUNTIME_PASS undead_sculpt_lod3.json groups=4 pages=1 pixel_size=0.02265625074506
+STATIC_CATALOG_RUNTIME_PASS roles=31

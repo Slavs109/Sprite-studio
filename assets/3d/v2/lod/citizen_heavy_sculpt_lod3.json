@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "citizen_heavy_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "009fde414216a63307c6f87f2aa21d07dabee8ea39fffe89db2144172995d040"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "60453c9d50a3d49ebaeb3405882b5b335f22b777128bf6279623676aff1f962c",
+      "pixel_sha256": "9cb4992c322d814072cb4a77efa51275b9f3145748a46d5fd67a151b4993b190"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "ab6f5cf6e897319afb4d9c74aece95f4fa7fdd5b56950188a606a59729914fc5",
+      "pixel_sha256": "033a8f8281947b6b87b695d1dfc5633799a782be7152b3323bc079dd28faf647"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "fb9de2eed0ede323b19d4f7d78c5010ded6812d3fefa6318adf58d4e0dfdf8a5",
+      "pixel_sha256": "f085e5bc160a976fb748bcd314b70eb0e656b43dbe626cbfffe7b07121e0703f"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "bae596e43c7dab94aa86e71d64f32d264049e5a92c22a639ded7cbfda861c102",
+      "pixel_sha256": "a29faa69f16d6094226870a23ef108be7e71faebe6105c73aa177ba333c2d01b"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "ccedd941fe83d7d4cd43656ef429e57cf23e019a8dc1dfdbe92d2eee2addc239",
+  "source_role": "citizen_heavy_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

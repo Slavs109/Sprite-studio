@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "scholar_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "acf8dc68b902d0c1e61cbc0236187b133de191a17b9e7e9cf5660c7a25f5090f"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "af0e645940c84d95386cdf6c04ece838e3ca914828461d33bdf71bdf50544435",
+      "pixel_sha256": "9c9fb2bd183c4fce35cd4f93f377a902633caa929a751a781c075125ead2fad1"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "1ae825c29cc42c2ec0091cd2cb828b56edf82d6af20dc322d6cd11f53d16122f",
+      "pixel_sha256": "93447cf7224b706b1458f065477f8ba87cba66cb03fb5628734999c1c97f5830"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "684e9b040d934ac09d57c1c2a2bb4af0571b0d2c3197525d97df818fc9cefb00",
+      "pixel_sha256": "947dbadba224daeb67b1518a369bbc54a837554fadf4233b1dfe0c45da5c7d96"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "f51e6f6050e72226d60d374e02747f1710ce9ef5f0eec6e1db0f495b674c9321",
+      "pixel_sha256": "44445bc76bfcae1d65743014d2b37760d04dec60122188e063ca06d915e8f5d9"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "fc36fe5fe3eb33e8e10bb071d0cc978f0c4725732ccb0cd4c9e36b7c16bac018",
+  "source_role": "scholar_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

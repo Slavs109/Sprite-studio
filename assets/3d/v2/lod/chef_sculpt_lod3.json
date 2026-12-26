@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "chef_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "4e67b9237dc6f4d305c25426acba93633f4753becbbd9e854b3b692766180b8d"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "9fa2006ea886857e4435a9561293961a54c0f3dcdeab510ebcc426fb08243c21",
+      "pixel_sha256": "6600dde32554a77d5b7c09d9400d7905ea9b06f6cc76b965e09628690c853cd1"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "ca2dba040341166dbf78c73ea597b7eca89030b35013e1501d846b8bfc32b9e3",
+      "pixel_sha256": "d7a790cb8295f7f9f00d04b9bbc897b08c3e861d6b7007f7d1f4536100a1fb27"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "88b8f4768143abfbcea006978465ea7def2711d8b80ab24a0011c0fac998ac7b",
+      "pixel_sha256": "926f3d59480c86f51f2ad3ad6f5703c90b84f8c1cd5f410c595b5f594b84cb40"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "da58a1dc2b73f8fbea0e6b0bcd41930f2731b35e696c3924c23f57b3df493cd8",
+      "pixel_sha256": "979fe342a668efbc939d6852f0a44a3e39527cd0d6d9382ccdfbf3496ff02e67"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "8d0dbfb23a7abd5d692e3ab51919a7b9b157046367b9ba0d2ed96d29a48c0ce9",
+  "source_role": "chef_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

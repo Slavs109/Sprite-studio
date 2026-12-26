@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "lumberjack_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "98f9500c84413bfcbc4f6ffdfad597ff4571ecb26cca6b797a76a7d1a6595ad6"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "a576124dc08e530a34f55ea99ea6598d2472660d9c15eb827fe3ca41d5104664",
+      "pixel_sha256": "44f335fdb1029e69e17e76d8476672604a2986c3491bf07f0782ae1dfc2829e2"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "5a520ca2bbef01c2030b40cee1bb0b6a05ca776cd919ba9e44fd71840c67d297",
+      "pixel_sha256": "8c63a2fcf423c1bf1f1c13ed65af673d68f9f5b744d5510978cd8b2612fb1e48"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "d3b28d962d6ab0f421c223c78ebad47431f41293048b794454fd217c13616cf4",
+      "pixel_sha256": "8dde64f21415e41c3ae28c22ba440b59a8d604da14238504d474802a94e441c8"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "362529012487102d7a8b6b4db4f98021e58a2cb6964274db9e378d3cdc345510",
+      "pixel_sha256": "1041e63df02659bbc1397427d479c1eb5f3f46e6c1052531084004cb4ce4c7c5"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "22a265b55f86f0f0e92effa2cba905440c6e2da5122336b9f8585e63e29b7296",
+  "source_role": "lumberjack_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

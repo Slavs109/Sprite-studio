@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "archer_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "60b0f10d39dbfd830bda83369a4a4c7f59093fbbc0be889d83fb23e22d1d5fa1"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "7da1bae80ca2e2ca33a465502ca66b212433eb04f9c83897bb43be67abc054a5",
+      "pixel_sha256": "573c5657ccc8b70b535156c55a9ce006612ebe575c1d154b9b1c0ca3377c3b62"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "5ef2725f2a0278a540daf9389066346a28f869c9070c523aab3a6c8e401c6f10",
+      "pixel_sha256": "214f87928ff99918d1f42a3f6bbdce0be88aa7b508ea00ca4cbc3561316e8715"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "139733d55c18420682b48ae4be41d40311017e6005b4d0794b2c93a1c3a886b3",
+      "pixel_sha256": "b26a176c4d8fb5709b9432dcd35d7019730625df84ab7ddefe4b4437f1915206"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "8e36982c06ff9d7d0fd631bcdd70ba74f815af515e323c02a5f1fc67caf59fc7",
+      "pixel_sha256": "1dc7678b3971a5096e7d9ac5245a8ff07af87767eb396b83e1147dbcb96e2ea2"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "d46d371fd0131135d1131d88d127837b16bf1be4397e02b52a1651a8a06d676a",
+  "source_role": "archer_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

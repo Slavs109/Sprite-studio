@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "knight_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "746e92d4d0e1ebdc87bcf8131924df59319184c89a30b46599bbd6766a59a163"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "d480a6f3ea04f44b6ee9581d4bc5fc1eb44ae65a086f1b4444ae6f8bd047eb91",
+      "pixel_sha256": "2911a3b905540da306ccbb94fee378721bdf41f9a956d75dd8854a5474aaae8f"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "b5dd150e0390362b8b8eaacf2da77c34b103231ff9f2c1f464bbbbd967fd956b",
+      "pixel_sha256": "24b83916d7538333918f40068ecd1e9ad1400feb1e7d3498385b3ceaab0428d0"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "3f60e3605bd12149c21f3614aa9457e2757afa3f2ca0035b742c6f5abec0d38e",
+      "pixel_sha256": "9774a30917d006f13336d9d74d6ec21a3a3be9a3889afb514ad9a4f3cbf3db44"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "4b1260d6cb68122c70b784e417c77e8a1b81aa842c756daa09a2dc035e987423",
+      "pixel_sha256": "cfbd0fbf728367827e189e5f382f3689f912ae49d805e3926bae37b7974b86d0"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "9f122fcf82d3a71855890667432b39851522afb37b02f3541567b939478e5cd9",
+  "source_role": "knight_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

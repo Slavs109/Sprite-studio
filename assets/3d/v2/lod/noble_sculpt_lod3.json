@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "noble_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "263b4cea1c00656040b8ed5f39b3daecb39033d4b228fa9057c91e255859edc6"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "a8147cbf2abd320db1da9f4e1a11f60da9bd40eff65ae342c983ed5b552bb046",
+      "pixel_sha256": "b4dd587048d8cae8d450c9a572ed6e1e500df2b2dd9b1d5c39ad9cd8d6dc3354"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "6671d7a36c8266281851453181b5fff41d2f98a1f0baadff89e8a524a533b366",
+      "pixel_sha256": "78751c5cace736f9f2016025f2d2da0df3d85c671ae5df38f690110d012e9155"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "27c96a7b383f99b556e7ec7f9063152928964c549e2f7703efdc44b13eb97a55",
+      "pixel_sha256": "6621f823b6a32b06ad1821563857444cbbc456f11826717bcd352269900c3b43"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "5007e53a7906576e9bee884d759672cf1d00a4bbbd179887e7a1c3cf817a5151",
+      "pixel_sha256": "a2edeb8a2487580a47c52b313e18624ccb3e3c9efba7cf738bbc93d18d79814f"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "771421af73e282a1a4766522d52725b03b3bdc9660eb9cb5ee19d8f05d71da8a",
+  "source_role": "noble_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "bard_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "7025e7604fe506b95448cab041c2f468e5fbd4b8822daf4530448fc9211e0780"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "57e255aa3b646f49aee15325d91dc689791b37909f30e47478cab7a1845d477b",
+      "pixel_sha256": "b20331f5095f1196ec9a7fe6e3bbb31690ccd979290568a74310d7dcdc3770e5"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "b566b23173b6d7675125c5f4341d6e70f0413ec61611d87649134b80590738fb",
+      "pixel_sha256": "41f90d0be196bea453c5fa021cd74045ebdf04c7e7cc065defce49167a22e327"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "bdc6d2c98190fd9d022b2ad08735dc67da5a10f280530192a36896bf79b31155",
+      "pixel_sha256": "a7f2e81250901e71b52bdf09ad27f510c2b417981166f4c6f4b6ddc4735397b2"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "834e13c8e8230557f3d95d9d4efc358cba82a2fdb02e75f9219801e741c72744",
+      "pixel_sha256": "b56c0d8f0bb4a3d0a541fdcd55f1f054544074f0c83287feae295a57b46281b9"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "e9a3e95dbe70fab35836c5c7fa1c907d6e1ce7ab6ddf47fd2bcd9e05ffdc6cc3",
+  "source_role": "bard_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "farmer_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "256daf59c682e91c9cc65f0df71a60b9c5477da84c2b80eb57afc9c2822885a5"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "68c711e5d60f6b080b62bd4a747a174104f9d29691b03ee0708bdbdabcb035e3",
+      "pixel_sha256": "70b0efe10e4469597d32a15efadb1c93897c5107693783fc7eb34cf1bad0ef88"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "4a1e96d2cd18a3c58d0870dee8a2f430b6adacbbf58ea74136f9aaeeb17de84a",
+      "pixel_sha256": "8a3bdb1ecae71fa5568a396d1cb0153c6951962bf67ef90adc00c10c5c14ed6d"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "8e557cc4df83626ff2afe1a01de238ee76336f023c9591819c457005f5693df5",
+      "pixel_sha256": "5c53e86955b2ad17a4529fb67e8c4038d5cb058a1fc764b29a483dc3a00f6bf2"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "db483ecbbfd658562d692bd3909e6ed33668adaf8bf04480fa6a9ed8aa3e7c34",
+      "pixel_sha256": "9d020e39d8dd21d8100c1c946bf47deaea8c20af30cd97a370acb0e8732e3641"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "436c2c0efa4cd0d46c6c07ff21a414233c4b20a25d92c459724dbdeff2c93b4f",
+  "source_role": "farmer_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

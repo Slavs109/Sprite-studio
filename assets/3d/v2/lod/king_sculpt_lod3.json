@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "king_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "4a1869b2e46156129e489e9b1a9dfdc63fc6876e0f18188a4646cd0febee096d"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "109ef79e0157c7d210f0b89194ebff0f4694c7df044a8253a733e5852827635f",
+      "pixel_sha256": "4c086dbc417427949de7ea45009da6b88f0d4324a186bdd1e7ae9795d408d98f"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "3dc069b711ce5c9ba39b4d6ed5fe777da9c731d057eb3244d5a31db01dde2b6d",
+      "pixel_sha256": "96a69f42eb4d602237a8868645097f4c419877f771aead68b56321902f88a0f3"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "67b35df2c57fc2ec623397648d72b949eeb744190fd310a8e4f2c4baa94c9d22",
+      "pixel_sha256": "3d8cfa533b1fdb976f42b5567038e40fda0ba01ac8e13afa8c40cd14a813963c"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "fc331eb0d33493402c1f63be59d3a388efd0a3350892a3e69b8f0266f7004004",
+      "pixel_sha256": "61bbfafbeec8588f2a603f2da6f8c573c14d226111b1624f575de40b666d8fc2"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "f32719f93f517e565671c93e094c73154af125e882ca68e69e27a7884ca88956",
+  "source_role": "king_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}

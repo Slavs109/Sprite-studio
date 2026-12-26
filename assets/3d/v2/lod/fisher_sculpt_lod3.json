@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "file": "fisher_sculpt_lod3_00.png",
+      "size": [
+        264,
+        264
+      ],
+      "sha256": "e9d28b05e91891a4f64e98bd744fef725f52af6e7c6ef7498a5fe46e59d94647"
+    }
+  ],
+  "frames": [
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "front",
+      "source_png_sha256": "e86a77a8cd413d24c82ab6e934f08767e32e0f72401da69fd00f241828a604fc",
+      "pixel_sha256": "46ca6d818a2ad7a0ba5e1c24ac130ac3483414a1b822dbb397906043b1875166"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        2,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "right",
+      "source_png_sha256": "90e3c77126f43b73126e7c14093f8acec6987128550213da9732cb40987c21df",
+      "pixel_sha256": "1a5b5053b7cb7a091afe056369bb5f991e9ee19610d5e5660460023e2783f985"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        2,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "rear",
+      "source_png_sha256": "50b5254b042b630e18fba0f2ceb2d2df0e01fd0362ad997c8576532dc1f26304",
+      "pixel_sha256": "5564608baaaea7e7ffd387ac49da0eea5a6062c74a7d2314be08d401a02b371a"
+    },
+    {
+      "page": 0,
+      "index": 0,
+      "rect": [
+        134,
+        134,
+        128,
+        128
+      ],
+      "pivot": [
+        64.0,
+        111.8141
+      ],
+      "duration_s": 1.0,
+      "clip": "idle",
+      "direction": "left",
+      "source_png_sha256": "3513655d9409694c02d9613c9c3691eb984b4616c1403b8d872405b3847ac64c",
+      "pixel_sha256": "90dac95d3205ca734dfa689971381a148417b8b85229f37dd7d79b4aa561f3c4"
+    }
+  ],
+  "loop": false,
+  "static": true,
+  "pixels_per_world_unit": 44.13793103448276,
+  "source_sha256": "4a17515be7e605b03f87bdcbb8e0b40eec2e36fb3a72f73cb2ae1251b03da509",
+  "source_role": "fisher_sculpt.glb",
+  "source_clip": "idle",
+  "source_frame": 1.0,
+  "camera": {
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "elevation": 10.0
+  },
+  "renderer": "workbench"
+}
