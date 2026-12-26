@@ -1,0 +1,53 @@
+diff --git a/tsr/models/isosurface.py b/tsr/models/isosurface.py
+index 076321b..c80f959 100644
+--- a/tsr/models/isosurface.py
++++ b/tsr/models/isosurface.py
+@@ -3,7 +3,12 @@ from typing import Callable, Optional, Tuple
+ import numpy as np
+ import torch
+ import torch.nn as nn
+-from torchmcubes import marching_cubes
++from skimage.measure import marching_cubes as sk_marching_cubes
++
++def marching_cubes(level, threshold):
++    # skimage returns array-axis coordinates (x,y,z); upstream torchmcubes uses reversed order.
++    v,f,_,_ = sk_marching_cubes(level.detach().cpu().numpy(), level=threshold, gradient_direction="descent", allow_degenerate=False)
++    return torch.from_numpy(v[:, ::-1].copy()), torch.from_numpy(f.copy()).long()
+ 
+ 
+ class IsosurfaceHelper(nn.Module):
+diff --git a/tsr/models/tokenizers/image.py b/tsr/models/tokenizers/image.py
+index d4034b2..f971261 100644
+--- a/tsr/models/tokenizers/image.py
++++ b/tsr/models/tokenizers/image.py
+@@ -1,4 +1,5 @@
+ from dataclasses import dataclass
++import os
+ 
+ import torch
+ import torch.nn as nn
+@@ -20,7 +21,7 @@ class DINOSingleImageTokenizer(BaseModule):
+     def configure(self) -> None:
+         self.model: ViTModel = ViTModel(
+             ViTModel.config_class.from_pretrained(
+-                hf_hub_download(
++                os.environ.get("TRIPOSR_DINO_CONFIG") or hf_hub_download(
+                     repo_id=self.cfg.pretrained_model_name_or_path,
+                     filename="config.json",
+                 )
+diff --git a/tsr/utils.py b/tsr/utils.py
+index 9758f2e..75b7555 100644
+--- a/tsr/utils.py
++++ b/tsr/utils.py
+@@ -7,7 +7,10 @@ from typing import Any, Callable, Dict, List, Optional, Tuple, Union
+ import imageio
+ import numpy as np
+ import PIL.Image
+-import rembg
++try:
++    import rembg
++except ImportError:
++    rembg = None
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F

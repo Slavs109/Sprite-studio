@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS attack skeletal pose changes
+PASS dig skeletal pose changes
+PASS harvest skeletal pose changes
+PASS idle skeletal pose changes
+PASS run skeletal pose changes
+PASS sit skeletal pose changes
+PASS sleep skeletal pose changes
+PASS talk skeletal pose changes
+PASS walk skeletal pose changes
+PASS work skeletal pose changes
+PASS Godot imported skinned mesh, 95 bones, 10 clips
