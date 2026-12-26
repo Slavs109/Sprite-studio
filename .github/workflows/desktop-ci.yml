@@ -13,3 +13,18 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -v
       - run: python -m compileall studio.py
+  studio-review:
+    needs: [test]
+    if: ${{ always() && !cancelled() && (needs.test.result == 'success' || needs.test.result == 'failure') }}
+    permissions:
+      contents: read
+      actions: read
+    uses: Slavs109/android-build-tools/.github/workflows/studio-build-review.yml@a26aecbfd8e5e0eae6831cf31f122f2c8076ba2f
+    with:
+      source-results: '{"test":"${{ needs.test.result }}"}'
+      kind: asset
+      authorized-branch: 'peasant-motion-demo'
+      allow-hosted-ai: true
+    secrets:
+      STUDIO_CODEX_API_KEY: ${{ secrets.STUDIO_CODEX_API_KEY }}
+      STUDIO_CLAUDE_API_KEY: ${{ secrets.STUDIO_CLAUDE_API_KEY }}

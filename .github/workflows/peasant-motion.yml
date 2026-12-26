@@ -52,3 +52,18 @@ jobs:
           mkdir verified
           gh release download "$tag" --repo "$GITHUB_REPOSITORY" -p '*.apk' -D verified
           (cd verified && sha256sum -c ../SHA256SUMS.txt)
+  studio-review:
+    needs: [security, preview, publish-preview]
+    if: ${{ always() && !cancelled() && (needs.security.result == 'success' || needs.security.result == 'failure' || needs.preview.result == 'success' || needs.preview.result == 'failure' || needs.publish-preview.result == 'success' || needs.publish-preview.result == 'failure') }}
+    permissions:
+      contents: read
+      actions: read
+    uses: Slavs109/android-build-tools/.github/workflows/studio-build-review.yml@a26aecbfd8e5e0eae6831cf31f122f2c8076ba2f
+    with:
+      source-results: '{"security":"${{ needs.security.result }}","preview":"${{ needs.preview.result }}","publish-preview":"${{ needs.publish-preview.result }}"}'
+      kind: android
+      authorized-branch: 'peasant-motion-demo'
+      allow-hosted-ai: true
+    secrets:
+      STUDIO_CODEX_API_KEY: ${{ secrets.STUDIO_CODEX_API_KEY }}
+      STUDIO_CLAUDE_API_KEY: ${{ secrets.STUDIO_CLAUDE_API_KEY }}
