@@ -14,7 +14,7 @@ Working:
 
 Evidence: `tools/check.sh` (13 groups, no failures), `test_rigs.py` (10 tests), the workflow "Rig library" (rebuild gives the same files, demo pictures, APK on an Android 14 emulator). Pictures in `docs/evidence`; the emulator measurements in `docs/evidence/android/bench.txt`. The emulator screenshots are in the workflow artifact `android-evidence`; nobody has reviewed them yet.
 
-Performance: posing a figure costs about 0.07 ms on a desktop core at full detail and 0.015 ms at the lowest. On the emulator (four shared cores, graphics in software) 60 figures take 12 ms to pose at full detail and 1.8 ms at the lowest. Its frame rate says nothing about phones: one figure alone runs at 14 fps there.
+Performance: posing a figure costs about 0.07 ms on a desktop core at full detail and 0.015 ms at the lowest. On the emulator (four shared cores, graphics in software) 60 figures take 13.82 ms to pose at full detail and 1.44 ms at the lowest. Its frame rate says nothing about phones: one figure alone runs at 13.7 fps there.
 
 Known limits:
 - Not measured on a phone.
