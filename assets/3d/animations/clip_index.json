@@ -1,0 +1,291 @@
+{
+  "source": "rig-preview/addons/sprite_rigs/data/clips.json:humans",
+  "clips": {
+    "idle": {
+      "dur": 2.8,
+      "loop": true
+    },
+    "walk": {
+      "dur": 0.72,
+      "loop": true,
+      "stride": 50.0,
+      "move": true
+    },
+    "run": {
+      "dur": 0.46,
+      "loop": true,
+      "stride": 111.11,
+      "move": true
+    },
+    "carry": {
+      "dur": 0.86,
+      "loop": true,
+      "stride": 40.74,
+      "move": true,
+      "gear": "basket",
+      "two": true
+    },
+    "dig": {
+      "dur": 1.5,
+      "loop": true,
+      "gear": "shovel",
+      "two": true,
+      "target": [
+        108,
+        6
+      ],
+      "hit": 0.39,
+      "dust": "earth"
+    },
+    "hoe": {
+      "dur": 1.1,
+      "loop": true,
+      "gear": "hoe",
+      "two": true,
+      "target": [
+        118,
+        2
+      ],
+      "hit": 0.42,
+      "dust": "earth"
+    },
+    "hammer": {
+      "dur": 0.86,
+      "loop": true,
+      "gear": "hammer",
+      "target": [
+        116,
+        -58
+      ],
+      "hit": 0.46,
+      "dust": "spark"
+    },
+    "chop": {
+      "dur": 1.05,
+      "loop": true,
+      "gear": "axe",
+      "two": true,
+      "target": [
+        132,
+        -66
+      ],
+      "hit": 0.48,
+      "dust": "wood"
+    },
+    "mine": {
+      "dur": 1.1,
+      "loop": true,
+      "gear": "pickaxe",
+      "two": true,
+      "target": [
+        118,
+        -22
+      ],
+      "hit": 0.46,
+      "dust": "stone"
+    },
+    "saw": {
+      "dur": 0.8,
+      "loop": true,
+      "gear": "saw",
+      "hit": 0.25,
+      "dust": "wood"
+    },
+    "water": {
+      "dur": 2.2,
+      "loop": true,
+      "gear": "watering_can",
+      "emit": [
+        0.26,
+        0.8,
+        "water"
+      ]
+    },
+    "plant": {
+      "dur": 2.0,
+      "loop": true,
+      "gear": "seed_bag",
+      "hit": 0.4,
+      "dust": "seed"
+    },
+    "harvest": {
+      "dur": 1.3,
+      "loop": true,
+      "gear": "sickle",
+      "hit": 0.5,
+      "dust": "leaf"
+    },
+    "cook": {
+      "dur": 1.6,
+      "loop": true,
+      "gear": "ladle",
+      "emit": [
+        0,
+        1,
+        "steam"
+      ]
+    },
+    "fish": {
+      "dur": 4.0,
+      "loop": true,
+      "gear": "fishing_rod",
+      "two": true,
+      "line": [
+        0.14,
+        0.9
+      ]
+    },
+    "eat": {
+      "dur": 1.5,
+      "loop": true,
+      "gear": "bread"
+    },
+    "drink": {
+      "dur": 2.2,
+      "loop": true,
+      "gear": "mug"
+    },
+    "sleep": {
+      "dur": 3.6,
+      "loop": true,
+      "empty": true,
+      "still": true,
+      "emit": [
+        0,
+        1,
+        "zzz"
+      ]
+    },
+    "sit": {
+      "dur": 3.0,
+      "loop": true
+    },
+    "talk": {
+      "dur": 2.4,
+      "loop": true,
+      "empty": true
+    },
+    "wave": {
+      "dur": 1.2,
+      "loop": true,
+      "empty": true
+    },
+    "dance": {
+      "dur": 1.6,
+      "loop": true,
+      "empty": true
+    },
+    "cheer": {
+      "dur": 0.9,
+      "loop": true
+    },
+    "hurt": {
+      "dur": 0.5,
+      "loop": false
+    },
+    "attack": {
+      "dur": 0.52,
+      "loop": false,
+      "gear": "sword",
+      "hit": 0.48
+    },
+    "block": {
+      "dur": 1.6,
+      "loop": true,
+      "gear": "sword",
+      "off": "shield"
+    },
+    "shoot": {
+      "dur": 1.5,
+      "loop": true,
+      "gear": "bow",
+      "hit": 0.7
+    },
+    "cast": {
+      "dur": 1.3,
+      "loop": false,
+      "gear": "magic_staff",
+      "hit": 0.6
+    },
+    "climb": {
+      "dur": 1.0,
+      "loop": true,
+      "empty": true,
+      "still": true
+    },
+    "jump": {
+      "dur": 0.8,
+      "loop": false,
+      "air": true
+    },
+    "sweep": {
+      "dur": 1.2,
+      "loop": true,
+      "gear": "broom",
+      "two": true,
+      "hit": 0.25,
+      "dust": "earth"
+    },
+    "read": {
+      "dur": 4.0,
+      "loop": true,
+      "gear": "book"
+    },
+    "kneel": {
+      "dur": 2.6,
+      "loop": true
+    },
+    "sad": {
+      "dur": 3.4,
+      "loop": true
+    },
+    "hug": {
+      "dur": 2.8,
+      "loop": true,
+      "empty": true
+    },
+    "ready": {
+      "dur": 0.96,
+      "loop": true
+    },
+    "crouch": {
+      "dur": 0.9,
+      "loop": true
+    },
+    "die": {
+      "dur": 1.0,
+      "loop": false,
+      "hold": true,
+      "still": true
+    }
+  },
+  "aliases": {
+    "work": "per role",
+    "interact": "talk",
+    "emote": "cheer"
+  },
+  "work_by_role": {
+    "farmer": "harvest",
+    "rancher": "carry",
+    "fisher": "fish",
+    "miner": "mine",
+    "lumberjack": "chop",
+    "builder": "hammer",
+    "blacksmith": "hammer",
+    "carpenter": "saw",
+    "tailor": "sweep",
+    "chef": "cook",
+    "merchant": "carry",
+    "innkeeper": "drink",
+    "healer": "kneel",
+    "alchemist": "cast",
+    "mage": "cast",
+    "scholar": "read",
+    "guard": "ready",
+    "knight": "attack",
+    "archer": "shoot",
+    "bard": "dance",
+    "king": "talk",
+    "queen": "talk"
+  }
+}

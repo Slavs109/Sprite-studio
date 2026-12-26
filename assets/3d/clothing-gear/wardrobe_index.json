@@ -1,0 +1,186 @@
+{
+  "note": "Original garment, hat, hair, face and tool meshes are embedded as independently named skinned GLB nodes. Retarget to matching skeleton bind offsets when swapping builds.",
+  "roles": {
+    "peasant": {
+      "outfit_color": "795437",
+      "shirt": "cream",
+      "headwear": "none",
+      "gear": "none",
+      "model": "../exports-glb/peasant.glb"
+    },
+    "farmer": {
+      "outfit_color": "84612c",
+      "shirt": "cream",
+      "headwear": "straw",
+      "gear": "pitchfork",
+      "model": "../exports-glb/farmer.glb"
+    },
+    "rancher": {
+      "outfit_color": "80583b",
+      "shirt": "cream",
+      "headwear": "cowboy",
+      "gear": "rope",
+      "model": "../exports-glb/rancher.glb"
+    },
+    "fisher": {
+      "outfit_color": "345f8b",
+      "shirt": "blue",
+      "headwear": "cap",
+      "gear": "fishing_rod",
+      "model": "../exports-glb/fisher.glb"
+    },
+    "miner": {
+      "outfit_color": "855c36",
+      "shirt": "dark",
+      "headwear": "miner",
+      "gear": "pickaxe",
+      "model": "../exports-glb/miner.glb"
+    },
+    "lumberjack": {
+      "outfit_color": "9d362f",
+      "shirt": "red",
+      "headwear": "beanie",
+      "gear": "axe",
+      "model": "../exports-glb/lumberjack.glb"
+    },
+    "builder": {
+      "outfit_color": "c19732",
+      "shirt": "blue",
+      "headwear": "hardhat",
+      "gear": "hammer",
+      "model": "../exports-glb/builder.glb"
+    },
+    "blacksmith": {
+      "outfit_color": "674435",
+      "shirt": "dark",
+      "headwear": "none",
+      "gear": "hammer",
+      "model": "../exports-glb/blacksmith.glb"
+    },
+    "carpenter": {
+      "outfit_color": "927048",
+      "shirt": "cream",
+      "headwear": "none",
+      "gear": "plank",
+      "model": "../exports-glb/carpenter.glb"
+    },
+    "tailor": {
+      "outfit_color": "6e4c70",
+      "shirt": "cream",
+      "headwear": "none",
+      "gear": "scissors",
+      "model": "../exports-glb/tailor.glb"
+    },
+    "chef": {
+      "outfit_color": "f3e6ce",
+      "shirt": "cream",
+      "headwear": "chef",
+      "gear": "pan",
+      "model": "../exports-glb/chef.glb"
+    },
+    "merchant": {
+      "outfit_color": "527085",
+      "shirt": "cream",
+      "headwear": "none",
+      "gear": "pack",
+      "model": "../exports-glb/merchant.glb"
+    },
+    "innkeeper": {
+      "outfit_color": "964a32",
+      "shirt": "cream",
+      "headwear": "none",
+      "gear": "mug",
+      "model": "../exports-glb/innkeeper.glb"
+    },
+    "healer": {
+      "outfit_color": "467d7a",
+      "shirt": "white",
+      "headwear": "healer",
+      "gear": "satchel",
+      "model": "../exports-glb/healer.glb"
+    },
+    "alchemist": {
+      "outfit_color": "567748",
+      "shirt": "purple",
+      "headwear": "alchemist",
+      "gear": "flask",
+      "model": "../exports-glb/alchemist.glb"
+    },
+    "mage": {
+      "outfit_color": "6445a1",
+      "shirt": "purple",
+      "headwear": "wizard",
+      "gear": "staff",
+      "model": "../exports-glb/mage.glb"
+    },
+    "scholar": {
+      "outfit_color": "425d90",
+      "shirt": "blue",
+      "headwear": "none",
+      "gear": "book",
+      "model": "../exports-glb/scholar.glb"
+    },
+    "guard": {
+      "outfit_color": "536b79",
+      "shirt": "dark",
+      "headwear": "helmet",
+      "gear": "spear",
+      "model": "../exports-glb/guard.glb"
+    },
+    "knight": {
+      "outfit_color": "a3aeb5",
+      "shirt": "dark",
+      "headwear": "knight",
+      "gear": "shield_and_sword",
+      "model": "../exports-glb/knight.glb"
+    },
+    "archer": {
+      "outfit_color": "4b733c",
+      "shirt": "green",
+      "headwear": "hood",
+      "gear": "bow",
+      "model": "../exports-glb/archer.glb"
+    },
+    "bard": {
+      "outfit_color": "944d3e",
+      "shirt": "cream",
+      "headwear": "bard",
+      "gear": "lute",
+      "model": "../exports-glb/bard.glb"
+    },
+    "king": {
+      "outfit_color": "a52b38",
+      "shirt": "white",
+      "headwear": "crown",
+      "gear": "scepter",
+      "model": "../exports-glb/king.glb"
+    },
+    "queen": {
+      "outfit_color": "bf4c79",
+      "shirt": "pink",
+      "headwear": "tiara",
+      "gear": "none",
+      "model": "../exports-glb/queen.glb"
+    }
+  },
+  "palette_presets": {
+    "kingdom": "365caa",
+    "village": "517b41",
+    "merchant": "a97831",
+    "guild": "694c9d",
+    "royal": "b82d3d",
+    "undead": "525a68"
+  },
+  "expression_presets": [
+    "neutral",
+    "happy",
+    "excited",
+    "sad",
+    "angry",
+    "surprised",
+    "thinking",
+    "wink",
+    "tired",
+    "sleep"
+  ]
+}

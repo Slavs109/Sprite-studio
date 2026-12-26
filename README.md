@@ -16,3 +16,7 @@ The people and animals of `assets/medieval-paper-craft` as separate transparent 
 - `rig-preview/addons/sprite_rigs/`: the runtime. `node.gd` is a Node2D for a scene; `figure.gd` draws without nodes, for crowds. `bash tools/rigs/to_game.sh PATH/godot` copies it into a game.
 - `tools/rigs/`: cuts the layers. `pip install -r tools/rigs/requirements.txt`, then `python tools/rigs/build.py`. The original pictures are only read.
 - `bash tools/check.sh` runs the Godot checks, `python -m unittest test_rigs` those of the data.
+
+## 3D citizen library
+
+[45 modular skinned chibi models](assets/3d/README.md) with original editable Blender sources, 20 profession outfits, royalty and age/body presets, faction colors, expressions and 38 shared citizen clips (plus three aliases) per character. Browse the [rendered atlas](assets/3d/references/citizen_atlas_preview.png). The original 2D library is unchanged.

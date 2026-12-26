@@ -25,3 +25,10 @@ Decisions:
 - One mesh per figure from one atlas per kind (at most 2048 x 2152), so a figure is one draw call.
 - A paint only claims the parts it can be on (`paints` in build.py). Before that, the brown of boots took half the hair and dyes came out in patches.
 - `itsybit-agent/godot-paper-doll` has no license and is not used. The other candidates in assets/rigs/UPSTREAM_REUSE.md were not needed.
+
+## 3D citizen atlas (2026-12-26)
+
+- 45 original low-poly chibi GLB prefabs: 20 professions, three base/royal roles, age/body/gender variants, six factions and ten expression presets. Separate body, face, hair, clothes, helmets and gear meshes; Blender base and reproducible source under `assets/3d/source-blender`.
+- Retargeted the existing citizen 40-joint hierarchy and all 38 authored human animations directly from the shared `skeletons.json` and `clips.json`. Three socket joints and role-specific work/talk/cheer aliases result in 43 joints and 41 clips per model. Source duration and gameplay event/gear metadata are retained. No changes to the existing 2D sprite assets.
+- Local verification: Blender 4.3.2 exports; all 16 desktop/regression tests passed, 45 GLBs validated for geometry/weights/joint hierarchy/durations and aliases, 1,845 actual animation clips imported and exercised in Godot 4.8 headless, checksum list verified. Three Blender renders visually reviewed for the atlas, turnaround and motion. Approx. 94 MB standalone GLB total, 4,768–7,276 triangles per model.
+- Limitations: baked motion retargeting is not the original 2D live terrain/target IK solver. Dynamic tool switching, precise two-handed grips, mobile profiling and integration into Tiny Kingdom are not yet done. No APK claimed for this asset-only update.
