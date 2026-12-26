@@ -86,3 +86,18 @@ jobs:
           path: |
             evidence
             build/rig-preview.apk
+  studio-review:
+    needs: [checks, android]
+    if: ${{ always() && !cancelled() && (needs.checks.result == 'success' || needs.checks.result == 'failure' || needs.android.result == 'success' || needs.android.result == 'failure') }}
+    permissions:
+      contents: read
+      actions: read
+    uses: Slavs109/android-build-tools/.github/workflows/studio-build-review.yml@a26aecbfd8e5e0eae6831cf31f122f2c8076ba2f
+    with:
+      source-results: '{"checks":"${{ needs.checks.result }}","android":"${{ needs.android.result }}"}'
+      kind: android
+      authorized-branch: 'main'
+      allow-hosted-ai: true
+    secrets:
+      STUDIO_CODEX_API_KEY: ${{ secrets.STUDIO_CODEX_API_KEY }}
+      STUDIO_CLAUDE_API_KEY: ${{ secrets.STUDIO_CLAUDE_API_KEY }}
