@@ -32,7 +32,7 @@ function select(name, manual=true){
 }
 for(const [name,label,icon] of actions){const b=document.createElement('button');b.dataset.action=name;b.id='motion-'+name;b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',label);b.innerHTML='<span class="icon" aria-hidden="true">'+icon+'</span><span class="label">'+label+'</span>';b.addEventListener('click',()=>select(name));$('motions').append(b);}
 $('play').addEventListener('click',()=>{if(!mixer)return;paused=!paused;mixer.timeScale=paused?0:speeds[speedIndex];$('play').textContent=paused?'Resume':'Pause';$('play').setAttribute('aria-label',paused?'Resume animation':'Pause animation');$('play').setAttribute('aria-pressed',String(paused));});
-$('speed').addEventListener('click',()=>{speedIndex=(speedIndex+1)%speeds.length;$('speed').textContent=speeds[speedIndex]+'× speed';if(mixer&&!paused)mixer.timeScale=speeds[speedIndex]});
+$('speed').addEventListener('click',()=>{speedIndex=(speedIndex+1)%speeds.length;$('speed').textContent=speeds[speedIndex]+'× speed';$('speed').setAttribute('aria-label','Change playback speed: '+speeds[speedIndex]+'× speed');if(mixer&&!paused)mixer.timeScale=speeds[speedIndex]});
 $('auto').addEventListener('click',()=>{if(!mixer)return;auto=!auto;$('auto').setAttribute('aria-pressed',String(auto));elapsed=0;if(auto)select(actionName,false);});
 function zoom(factor){distance=THREE.MathUtils.clamp(distance*factor,2.15,7);updateCamera();}
 $('zoom-in').addEventListener('click',()=>zoom(.85));$('zoom-out').addEventListener('click',()=>zoom(1.18));

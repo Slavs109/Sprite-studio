@@ -24,8 +24,9 @@ with sync_playwright() as p:
     page.get_by_role('button',name='Pause animation').click()
     assert page.get_by_role('button',name='Resume animation').count()==1
     page.get_by_role('button',name='Resume animation').click()
-    page.get_by_role('button',name='Change playback speed').click()
+    page.get_by_role('button',name='Change playback speed: 1× speed').click()
     assert page.locator('#speed').inner_text()=='1.5× speed'
+    assert page.get_by_role('button',name='Change playback speed: 1.5× speed').count()==1
     page.get_by_role('button',name='Zoom in').click()
     page.get_by_role('button',name='Reset camera').click()
     page.get_by_role('button',name='Auto play').click()
