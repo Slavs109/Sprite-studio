@@ -1,0 +1,11 @@
+{
+  "blender": "4.3.2",
+  "rig_joints": 95,
+  "sample_fps": 24,
+  "unique_actions": 221,
+  "root_motion_alternatives": 41,
+  "actions_played_and_checked": 262,
+  "unique_evaluated_signatures": 221,
+  "size_bytes": 15419986,
+  "seconds": 54.75
+}

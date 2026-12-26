@@ -1,0 +1,89 @@
+{
+  "source": "peasant_sculpt.glb",
+  "runtime_joints": 95,
+  "mesh_weights": {
+    "belt": {
+      "valid": true,
+      "vertices": 850,
+      "invalid_vertices": [],
+      "max_influences": 1,
+      "max_sum_error": 0.0
+    },
+    "body": {
+      "valid": true,
+      "vertices": 2425,
+      "invalid_vertices": [],
+      "max_influences": 3,
+      "max_sum_error": 5.774199962615967e-08
+    },
+    "boots": {
+      "valid": true,
+      "vertices": 1834,
+      "invalid_vertices": [],
+      "max_influences": 2,
+      "max_sum_error": 2.9802322387695312e-08
+    },
+    "face": {
+      "valid": true,
+      "vertices": 2243,
+      "invalid_vertices": [],
+      "max_influences": 2,
+      "max_sum_error": 2.9802322387695312e-08
+    },
+    "hair": {
+      "valid": true,
+      "vertices": 6194,
+      "invalid_vertices": [],
+      "max_influences": 2,
+      "max_sum_error": 2.9802322387695312e-08
+    },
+    "pants": {
+      "valid": true,
+      "vertices": 293,
+      "invalid_vertices": [],
+      "max_influences": 2,
+      "max_sum_error": 2.9802322387695312e-08
+    },
+    "shirt": {
+      "valid": true,
+      "vertices": 959,
+      "invalid_vertices": [],
+      "max_influences": 3,
+      "max_sum_error": 6.705522537231445e-08
+    },
+    "vest": {
+      "valid": true,
+      "vertices": 1503,
+      "invalid_vertices": [],
+      "max_influences": 1,
+      "max_sum_error": 0.0
+    }
+  },
+  "motion": {
+    "left_forearm": {
+      "weighted_vertices": 190,
+      "max_motion_m": 0.1056488220618457,
+      "unaffected_group": "forearm_r",
+      "unaffected_max_motion_m": 0.0
+    },
+    "hair_front": {
+      "weighted_vertices": 2686,
+      "max_motion_m": 0.1281707745142904,
+      "unaffected_group": "hair_back",
+      "unaffected_max_motion_m": 0.0
+    },
+    "left_eye": {
+      "weighted_vertices": 516,
+      "max_motion_m": 0.04872000167136804,
+      "unaffected_group": "eye_r",
+      "unaffected_max_motion_m": 0.0
+    },
+    "jaw": {
+      "weighted_vertices": 103,
+      "max_motion_m": 0.03913822917270487,
+      "unaffected_group": "eye_l",
+      "unaffected_max_motion_m": 0.0
+    }
+  },
+  "scope": "Technical deformation only. No claim of clipping, artistic likeness, or device performance."
+}

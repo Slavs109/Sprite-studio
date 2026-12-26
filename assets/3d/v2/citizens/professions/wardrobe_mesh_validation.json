@@ -1,0 +1,927 @@
+{
+  "peasant": {
+    "selection": {
+      "palette": "77462a",
+      "shirt": "f5deb5",
+      "trim": "ae783e",
+      "hat": "none",
+      "gear": "none",
+      "garment": "none",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "farmer": {
+    "selection": {
+      "palette": "867036",
+      "shirt": "f5deb5",
+      "trim": "bf9352",
+      "hat": "straw",
+      "gear": "pitchfork",
+      "garment": "overalls",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 496,
+        "triangles": 960
+      },
+      "headwear": {
+        "vertices": 2610,
+        "triangles": 5180
+      },
+      "gear": {
+        "vertices": 331,
+        "triangles": 638
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "rancher": {
+    "selection": {
+      "palette": "845132",
+      "shirt": "efcfa4",
+      "trim": "ac784a",
+      "hat": "ranch",
+      "gear": "rope",
+      "garment": "workvest",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 264,
+        "triangles": 496
+      },
+      "headwear": {
+        "vertices": 688,
+        "triangles": 1364
+      },
+      "gear": {
+        "vertices": 1076,
+        "triangles": 2136
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "fisher": {
+    "selection": {
+      "palette": "3a6d9d",
+      "shirt": "93acc0",
+      "trim": "bf8a46",
+      "hat": "cap",
+      "gear": "fishing_rod",
+      "garment": "workvest",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 264,
+        "triangles": 496
+      },
+      "headwear": {
+        "vertices": 572,
+        "triangles": 1116
+      },
+      "gear": {
+        "vertices": 907,
+        "triangles": 1774
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "miner": {
+    "selection": {
+      "palette": "70513a",
+      "shirt": "b08d61",
+      "trim": "cb8b34",
+      "hat": "miner",
+      "gear": "pickaxe",
+      "garment": "apron",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 639,
+        "triangles": 1234
+      },
+      "headwear": {
+        "vertices": 1200,
+        "triangles": 2368
+      },
+      "gear": {
+        "vertices": 212,
+        "triangles": 412
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "lumberjack": {
+    "selection": {
+      "palette": "a83b3a",
+      "shirt": "b44b42",
+      "trim": "61442d",
+      "hat": "beanie",
+      "gear": "axe",
+      "garment": "suspenders",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 546,
+        "triangles": 1056
+      },
+      "headwear": {
+        "vertices": 756,
+        "triangles": 1432
+      },
+      "gear": {
+        "vertices": 135,
+        "triangles": 258
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "builder": {
+    "selection": {
+      "palette": "c18b35",
+      "shirt": "6694af",
+      "trim": "d6a64b",
+      "hat": "hardhat",
+      "gear": "hammer",
+      "garment": "toolbelt",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 846,
+        "triangles": 1632
+      },
+      "headwear": {
+        "vertices": 600,
+        "triangles": 1180
+      },
+      "gear": {
+        "vertices": 286,
+        "triangles": 556
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "blacksmith": {
+    "selection": {
+      "palette": "59382b",
+      "shirt": "936442",
+      "trim": "a47849",
+      "hat": "none",
+      "gear": "smith_hammer",
+      "garment": "smith_apron",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 639,
+        "triangles": 1234
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 286,
+        "triangles": 556
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "carpenter": {
+    "selection": {
+      "palette": "967144",
+      "shirt": "f5deb5",
+      "trim": "c09260",
+      "hat": "none",
+      "gear": "plank",
+      "garment": "apron",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 639,
+        "triangles": 1234
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 128,
+        "triangles": 232
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "tailor": {
+    "selection": {
+      "palette": "76517e",
+      "shirt": "f5deb5",
+      "trim": "ae81aa",
+      "hat": "none",
+      "gear": "shears",
+      "garment": "sewing_apron",
+      "hairstyle": "side_part"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 795,
+        "triangles": 1534
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 433,
+        "triangles": 846
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "chef": {
+    "selection": {
+      "palette": "e6d6bb",
+      "shirt": "fff3dc",
+      "trim": "7b4836",
+      "hat": "chef",
+      "gear": "pan",
+      "garment": "chef_apron",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 639,
+        "triangles": 1234
+      },
+      "headwear": {
+        "vertices": 416,
+        "triangles": 824
+      },
+      "gear": {
+        "vertices": 567,
+        "triangles": 1110
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "merchant": {
+    "selection": {
+      "palette": "557b93",
+      "shirt": "dec4a6",
+      "trim": "dba84e",
+      "hat": "none",
+      "gear": "pack",
+      "garment": "merchant_vest",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 1282,
+        "triangles": 2484
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "innkeeper": {
+    "selection": {
+      "palette": "9f503b",
+      "shirt": "f3dfbd",
+      "trim": "8d603a",
+      "hat": "none",
+      "gear": "mug",
+      "garment": "apron",
+      "hairstyle": "side_part"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 639,
+        "triangles": 1234
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 613,
+        "triangles": 1206
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "healer": {
+    "selection": {
+      "palette": "edf1df",
+      "shirt": "fff3dc",
+      "trim": "8ab1ac",
+      "hat": "healer",
+      "gear": "medical_bag",
+      "garment": "healer_apron",
+      "hairstyle": "side_part"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 671,
+        "triangles": 1290
+      },
+      "headwear": {
+        "vertices": 240,
+        "triangles": 464
+      },
+      "gear": {
+        "vertices": 116,
+        "triangles": 212
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "alchemist": {
+    "selection": {
+      "palette": "58784d",
+      "shirt": "b084cf",
+      "trim": "cbb178",
+      "hat": "alchemist",
+      "gear": "potion",
+      "garment": "alchemist_robe",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 740,
+        "triangles": 1448
+      },
+      "headwear": {
+        "vertices": 1444,
+        "triangles": 2852
+      },
+      "gear": {
+        "vertices": 480,
+        "triangles": 948
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "mage": {
+    "selection": {
+      "palette": "614696",
+      "shirt": "9679c5",
+      "trim": "dba84e",
+      "hat": "wizard",
+      "gear": "staff",
+      "garment": "mage_robe",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 740,
+        "triangles": 1448
+      },
+      "headwear": {
+        "vertices": 592,
+        "triangles": 1168
+      },
+      "gear": {
+        "vertices": 614,
+        "triangles": 1200
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "scholar": {
+    "selection": {
+      "palette": "435f92",
+      "shirt": "b9c6d0",
+      "trim": "ceb080",
+      "hat": "none",
+      "gear": "book",
+      "garment": "scholar_robe",
+      "hairstyle": "side_part"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 668,
+        "triangles": 1312
+      },
+      "headwear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "gear": {
+        "vertices": 209,
+        "triangles": 390
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "guard": {
+    "selection": {
+      "palette": "566e77",
+      "shirt": "5e594f",
+      "trim": "b9c7cb",
+      "hat": "guard",
+      "gear": "spear",
+      "garment": "guard_armor",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 1096,
+        "triangles": 2132
+      },
+      "headwear": {
+        "vertices": 1366,
+        "triangles": 2672
+      },
+      "gear": {
+        "vertices": 124,
+        "triangles": 236
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "knight": {
+    "selection": {
+      "palette": "98a5b2",
+      "shirt": "5d6777",
+      "trim": "e7e8df",
+      "hat": "knight",
+      "gear": "sword_shield",
+      "garment": "knight_armor",
+      "hairstyle": "short"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 2340,
+        "triangles": 4600
+      },
+      "headwear": {
+        "vertices": 1706,
+        "triangles": 3328
+      },
+      "gear": {
+        "vertices": 596,
+        "triangles": 1136
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "archer": {
+    "selection": {
+      "palette": "507643",
+      "shirt": "7b9054",
+      "trim": "a9a85e",
+      "hat": "hood",
+      "gear": "bow",
+      "garment": "archer_tunic",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 2224,
+        "triangles": 4352
+      },
+      "headwear": {
+        "vertices": 1402,
+        "triangles": 2792
+      },
+      "gear": {
+        "vertices": 84,
+        "triangles": 160
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "bard": {
+    "selection": {
+      "palette": "a74446",
+      "shirt": "d5b78c",
+      "trim": "dba84e",
+      "hat": "bard",
+      "gear": "lute",
+      "garment": "bard_tunic",
+      "hairstyle": "swept"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 722,
+        "triangles": 1412
+      },
+      "headwear": {
+        "vertices": 772,
+        "triangles": 1520
+      },
+      "gear": {
+        "vertices": 1362,
+        "triangles": 2672
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "king": {
+    "selection": {
+      "palette": "ae2636",
+      "shirt": "f5deb5",
+      "trim": "dba84e",
+      "hat": "crown",
+      "gear": "scepter",
+      "garment": "royal_cape",
+      "hairstyle": "royal"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 1820,
+        "triangles": 3576
+      },
+      "headwear": {
+        "vertices": 1618,
+        "triangles": 3160
+      },
+      "gear": {
+        "vertices": 614,
+        "triangles": 1200
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "queen": {
+    "selection": {
+      "palette": "ba517d",
+      "shirt": "f4b3c3",
+      "trim": "dba84e",
+      "hat": "tiara",
+      "gear": "none",
+      "garment": "queen_gown",
+      "hairstyle": "long"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 2446,
+        "triangles": 4820
+      },
+      "headwear": {
+        "vertices": 1482,
+        "triangles": 2896
+      },
+      "gear": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "noble": {
+    "selection": {
+      "palette": "815a9d",
+      "shirt": "e9c9a7",
+      "trim": "dba84e",
+      "hat": "noble",
+      "gear": "scroll",
+      "garment": "noble_cape",
+      "hairstyle": "side_part"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 1350,
+        "triangles": 2668
+      },
+      "headwear": {
+        "vertices": 852,
+        "triangles": 1680
+      },
+      "gear": {
+        "vertices": 274,
+        "triangles": 536
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  },
+  "undead": {
+    "selection": {
+      "palette": "373a45",
+      "shirt": "636575",
+      "trim": "a9a89e",
+      "hat": "undead_hood",
+      "gear": "lantern",
+      "garment": "undead_robe",
+      "hairstyle": "bald"
+    },
+    "stats": {
+      "outfit": {
+        "vertices": 668,
+        "triangles": 1312
+      },
+      "headwear": {
+        "vertices": 1402,
+        "triangles": 2792
+      },
+      "gear": {
+        "vertices": 502,
+        "triangles": 972
+      },
+      "hair": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "body": {
+        "vertices": 0,
+        "triangles": 0
+      },
+      "face": {
+        "vertices": 0,
+        "triangles": 0
+      }
+    }
+  }
+}

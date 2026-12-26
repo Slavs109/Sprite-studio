@@ -1,0 +1,52 @@
+{
+  "blender_version": "4.3.2",
+  "runtime_joints": 95,
+  "skin_bones": 82,
+  "authoring_bones": 103,
+  "weight_validation": {
+    "valid": true,
+    "vertices": 6,
+    "invalid_vertices": [],
+    "max_influences": 2,
+    "max_sum_error": 0.0
+  },
+  "fk_vertex_displacement_m": 0.030599374381113813,
+  "ik_target_error_m": {
+    "arm_l": 1.1577741970943549e-05,
+    "arm_r": 1.156642107619882e-05,
+    "leg_l": 1.0239841181722894e-05,
+    "leg_r": 1.0239841181722894e-05
+  },
+  "ik_fk_switch_error_m": {
+    "arm_l": 9.721508883461273e-08,
+    "arm_r": 1.862645149230957e-08,
+    "leg_l": 1.666000468656264e-08,
+    "leg_r": 1.666000468656264e-08
+  },
+  "corrective_driver_value": 0.6500000953674316,
+  "baked_pose_error_m": 4.6051858998638285e-07,
+  "attach_controls_vertex_error_m": 0.0,
+  "lod_joint_counts": {
+    "1": 53,
+    "2": 33
+  },
+  "glb_joint_count": 95,
+  "baked_glb_animations": 1,
+  "scope": "technical fixture only; no character art quality or Android frame-rate claim",
+  "godot_import": {
+    "version": "4.8.stable.official.6b1d9928d",
+    "joint_count": 95,
+    "animated_forearm_motion_rad": 0.02378141134977,
+    "verified_sockets": [
+      "socket_hand_l",
+      "socket_head",
+      "socket_back",
+      "socket_shoulder_r",
+      "tool",
+      "jaw",
+      "eyelid_upper_l",
+      "index_tip_r"
+    ]
+  },
+  "compression_note": "Blender installation reports optional Draco library missing; GLB export performed uncompressed and Godot imported/playback verified."
+}

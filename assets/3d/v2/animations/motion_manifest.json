@@ -1,0 +1,5996 @@
+{
+ "clip_count": 221,
+ "clips": {
+  "attack": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.52,
+   "gear": "sword",
+   "hit": 0.48,
+   "loop": false,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "axe_swing": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.04,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "blacksmith_forge": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.36,
+   "dust": "spark",
+   "events": [
+    [
+     "forge_strike",
+     0.51
+    ]
+   ],
+   "gear": "blacksmith_hammer",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from hammer with authored pose changes",
+   "root_motion": false,
+   "target": [
+    116,
+    -58
+   ]
+  },
+  "block": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "gear": "sword",
+   "loop": true,
+   "off": "shield",
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "block_high": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "gear": "sword",
+   "loop": true,
+   "off": "shield",
+   "provenance": "derived from block with authored pose changes",
+   "root_motion": false
+  },
+  "block_low": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "gear": "sword",
+   "loop": true,
+   "off": "shield",
+   "provenance": "derived from block with authored pose changes",
+   "root_motion": false
+  },
+  "bow_aimed": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "draw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "nock",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.35,
+   "gear": "bow",
+   "hit": 0.71,
+   "loop": false,
+   "provenance": "derived from shoot with authored pose changes",
+   "root_motion": false
+  },
+  "bow_quick": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "draw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "nock",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.08,
+   "gear": "bow",
+   "hit": 0.5,
+   "loop": false,
+   "provenance": "derived from shoot with authored pose changes",
+   "root_motion": false
+  },
+  "brew_potion": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head"
+   ],
+   "dur": 1.8,
+   "events": [
+    [
+     "pour",
+     0.5
+    ]
+   ],
+   "gear": "potion_vial",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "build_bricklay": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.66,
+   "events": [
+    [
+     "place_brick",
+     0.65
+    ]
+   ],
+   "gear": "brick",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "build_wall_hammer": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.05,
+   "dust": "spark",
+   "gear": "hammer",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from hammer with authored pose changes",
+   "root_motion": false,
+   "target": [
+    116,
+    -58
+   ]
+  },
+  "carry": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.86,
+   "gear": "basket",
+   "loop": true,
+   "move": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": true,
+   "stride": 40.74,
+   "two": true
+  },
+  "carry_heavy": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.05,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 5,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.41,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.2976190476190476,
+   "stride": 25,
+   "trajectory": [
+    0.3125,
+    0.0
+   ]
+  },
+  "carry_injured": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.23,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.45,
+    0
+   ]
+  },
+  "carry_light": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.83,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 9,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.79,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.6475903614457832,
+   "stride": 43,
+   "trajectory": [
+    0.5375,
+    0.0
+   ]
+  },
+  "carry_produce": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.91,
+   "gear": "produce_basket",
+   "loop": true,
+   "move": true,
+   "provenance": "derived from carry with authored pose changes",
+   "root_motion": true,
+   "stride": 40.74,
+   "trajectory": [
+    0.52,
+    0
+   ],
+   "two": true
+  },
+  "carry_shoulder": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.94,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.64,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.5053191489361702,
+   "stride": 38,
+   "trajectory": [
+    0.475,
+    0.0
+   ]
+  },
+  "cast": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.3,
+   "gear": "magic_staff",
+   "hit": 0.6,
+   "loop": false,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "celebrate_jump": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.25,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "cheer": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_y",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.9,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "chop": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.05,
+   "dust": "wood",
+   "gear": "axe",
+   "hit": 0.48,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "target": [
+    132,
+    -66
+   ],
+   "two": true
+  },
+  "chop_heavy_trunk": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.65,
+   "dust": "wood",
+   "gear": "axe",
+   "hit": 0.48,
+   "loop": true,
+   "provenance": "derived from chop with authored pose changes",
+   "root_motion": false,
+   "target": [
+    132,
+    -66
+   ],
+   "two": true
+  },
+  "climb": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.0,
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "still": true
+  },
+  "close_door": {
+   "category": "daily_life",
+   "channels": [
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "fore_r",
+    "hand_r"
+   ],
+   "dur": 1.08,
+   "events": [
+    [
+     "door_close",
+     0.44
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "collect_eggs": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fingers_r_curl",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.7,
+   "events": [
+    [
+     "egg_pickup",
+     0.32
+    ]
+   ],
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "cook": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "emit": [
+    0,
+    1,
+    "steam"
+   ],
+   "gear": "ladle",
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "cook_knead": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_l",
+    "hand_r",
+    "head",
+    "spine"
+   ],
+   "dur": 1.2,
+   "events": [
+    [
+     "press",
+     0.5
+    ]
+   ],
+   "gear": "dough",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "cook_slice": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "spine"
+   ],
+   "dur": 0.88,
+   "events": [
+    [
+     "slice",
+     0.5
+    ]
+   ],
+   "gear": "kitchen_knife",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "cook_stir": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.3,
+   "emit": [
+    0,
+    1,
+    "steam"
+   ],
+   "gear": "ladle",
+   "loop": true,
+   "provenance": "derived from cook with authored pose changes",
+   "root_motion": false
+  },
+  "crawl": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "root",
+    "spine"
+   ],
+   "dur": 1.24,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.42,
+    0
+   ]
+  },
+  "crouch": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.9,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "crouch_walk": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.88,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 6,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.54,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.4261363636363636,
+   "stride": 30,
+   "trajectory": [
+    0.37499999999999994,
+    0.0
+   ]
+  },
+  "cut_grass": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.35,
+   "dust": "leaf",
+   "gear": "scythe",
+   "hit": 0.5,
+   "loop": true,
+   "provenance": "derived from harvest with authored pose changes",
+   "root_motion": false
+  },
+  "dance": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "dance_clap": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.3,
+   "empty": true,
+   "events": [
+    [
+     "clap",
+     0.3
+    ],
+    [
+     "clap",
+     0.72
+    ]
+   ],
+   "loop": true,
+   "provenance": "derived from dance with authored pose changes",
+   "root_motion": false
+  },
+  "dance_spin": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_y",
+    "foot_r_y",
+    "pelvis_y",
+    "root_yaw"
+   ],
+   "dur": 1.8,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": 360
+  },
+  "die": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "foot_l_y",
+    "head",
+    "jaw",
+    "root",
+    "root_x",
+    "root_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.0,
+   "hold": true,
+   "loop": false,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "still": true
+  },
+  "dig": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.5,
+   "dust": "earth",
+   "gear": "shovel",
+   "hit": 0.39,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "target": [
+    108,
+    6
+   ],
+   "two": true
+  },
+  "dig_hard": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.9,
+   "dust": "earth",
+   "gear": "shovel",
+   "hit": 0.39,
+   "loop": true,
+   "provenance": "derived from dig with authored pose changes",
+   "root_motion": false,
+   "target": [
+    108,
+    6
+   ],
+   "two": true
+  },
+  "dodge_back": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "foot_l_x",
+    "foot_l_z",
+    "foot_r_x",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.68,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    -0.55,
+    0.0
+   ]
+  },
+  "dodge_left": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "foot_l_x",
+    "foot_l_z",
+    "foot_r_x",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.68,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0,
+    -0.55
+   ]
+  },
+  "dodge_right": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "foot_l_x",
+    "foot_l_z",
+    "foot_r_x",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.68,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0,
+    0.55
+   ]
+  },
+  "drink": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "feed",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.2,
+   "gear": "mug",
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "drink_long": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "feed",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.2,
+   "gear": "mug",
+   "loop": true,
+   "provenance": "derived from drink with authored pose changes",
+   "root_motion": false
+  },
+  "eat": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "feed",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.5,
+   "gear": "bread",
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "eat_hungry": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "feed",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.05,
+   "gear": "bread",
+   "loop": true,
+   "provenance": "derived from eat with authored pose changes",
+   "root_motion": false
+  },
+  "emotion_afraid": {
+   "category": "emotions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "brow",
+    "eye_wide",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "jaw",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.8,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "emotion_cry": {
+   "category": "emotions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "brow_inner",
+    "fore_l",
+    "fore_r",
+    "frown",
+    "head",
+    "jaw",
+    "spine"
+   ],
+   "dur": 2.5,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "emotion_frustrated": {
+   "category": "emotions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "brow",
+    "fore_l",
+    "fore_r",
+    "frown",
+    "head",
+    "jaw",
+    "spine"
+   ],
+   "dur": 1.8,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "emotion_laugh": {
+   "category": "emotions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "smile",
+    "spine"
+   ],
+   "dur": 1.9,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "emotion_shy": {
+   "category": "emotions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "blink",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "smile"
+   ],
+   "dur": 2.8,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "emotion_think": {
+   "category": "emotions",
+   "channels": [
+    "arm_r",
+    "brow_l",
+    "brow_r",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw"
+   ],
+   "dur": 3.3,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_afraid": {
+   "category": "emotions",
+   "channels": [
+    "brow",
+    "frown",
+    "gaze",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_angry": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow",
+    "frown",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_blink": {
+   "category": "emotions",
+   "channels": [
+    "blink"
+   ],
+   "dur": 0.24,
+   "layer": "face",
+   "loop": false,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_confused": {
+   "category": "emotions",
+   "channels": [
+    "body_roll",
+    "brow_l",
+    "brow_r",
+    "head_yaw",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_crying": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow_inner",
+    "frown",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_determined": {
+   "category": "emotions",
+   "channels": [
+    "brow",
+    "eye_wide",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_disgusted": {
+   "category": "emotions",
+   "channels": [
+    "brow_l",
+    "brow_r",
+    "frown",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_embarrassed": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "cheek",
+    "gaze",
+    "head",
+    "smile"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_excited": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow",
+    "head",
+    "jaw",
+    "smile"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_happy": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "cheek",
+    "head",
+    "jaw",
+    "smile"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_laughing": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "cheek",
+    "head",
+    "jaw",
+    "smile"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_look_down": {
+   "category": "emotions",
+   "channels": [
+    "brow",
+    "gaze_vertical",
+    "head"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_look_left": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "gaze",
+    "head_yaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_look_right": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "gaze",
+    "head_yaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_look_up": {
+   "category": "emotions",
+   "channels": [
+    "brow",
+    "gaze_vertical",
+    "head"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_neutral": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "gaze",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_sad": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow_inner",
+    "frown",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_sigh": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_sleeping": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "cheek",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_smirk": {
+   "category": "emotions",
+   "channels": [
+    "brow_l",
+    "head_yaw",
+    "smile_l",
+    "smile_r"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_surprised": {
+   "category": "emotions",
+   "channels": [
+    "brow",
+    "eye_wide",
+    "head",
+    "jaw"
+   ],
+   "dur": 1.25,
+   "layer": "face",
+   "loop": false,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_thinking": {
+   "category": "emotions",
+   "channels": [
+    "brow_l",
+    "brow_r",
+    "gaze",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_tired": {
+   "category": "emotions",
+   "channels": [
+    "blink",
+    "brow",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.6,
+   "layer": "face",
+   "loop": true,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "face_winking": {
+   "category": "emotions",
+   "channels": [
+    "blink_l",
+    "blink_r",
+    "cheek",
+    "head_yaw",
+    "smile"
+   ],
+   "dur": 1.25,
+   "layer": "face",
+   "loop": false,
+   "mask": [
+    "jaw",
+    "eye",
+    "brow",
+    "lip",
+    "cheek",
+    "mouth",
+    "lid",
+    "neck",
+    "head",
+    "eye"
+   ],
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "falling": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_y",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "root"
+   ],
+   "dur": 0.9,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "feed_animals": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fingers_r_curl",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "spine"
+   ],
+   "dur": 1.78,
+   "events": [
+    [
+     "feed",
+     0.61
+    ]
+   ],
+   "gear": "feed_bag",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "fish": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 4.0,
+   "gear": "fishing_rod",
+   "line": [
+    0.14,
+    0.9
+   ],
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "two": true
+  },
+  "fish_cast": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "events": [
+    [
+     "cast_line",
+     0.47
+    ]
+   ],
+   "gear": "fishing_rod",
+   "line": [
+    0.14,
+    0.9
+   ],
+   "loop": false,
+   "provenance": "derived from fish with authored pose changes",
+   "root_motion": false,
+   "two": true
+  },
+  "fish_reel": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.2,
+   "events": [
+    [
+     "reel",
+     0.25
+    ],
+    [
+     "reel",
+     0.75
+    ]
+   ],
+   "gear": "fishing_rod",
+   "line": [
+    0.14,
+    0.9
+   ],
+   "loop": true,
+   "provenance": "derived from fish with authored pose changes",
+   "root_motion": false,
+   "two": true
+  },
+  "forge_tongs": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_l",
+    "head",
+    "spine"
+   ],
+   "dur": 1.54,
+   "gear": "tongs",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "get_up": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "blink",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "root",
+    "spine"
+   ],
+   "dur": 1.68,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "guard_alert": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.45,
+   "loop": true,
+   "provenance": "derived from ready with authored pose changes",
+   "root_motion": false
+  },
+  "guard_salute": {
+   "category": "professions",
+   "channels": [
+    "arm_r",
+    "arm_r_roll",
+    "fore_r",
+    "hand_r",
+    "head"
+   ],
+   "dur": 1.65,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "guard_watch": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.3,
+   "loop": true,
+   "provenance": "derived from ready with authored pose changes",
+   "root_motion": false
+  },
+  "hammer": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 0.86,
+   "dust": "spark",
+   "gear": "hammer",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "target": [
+    116,
+    -58
+   ]
+  },
+  "hammer_slam": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.18,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "hammer_small": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 0.64,
+   "dust": "spark",
+   "gear": "hammer",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from hammer with authored pose changes",
+   "root_motion": false,
+   "target": [
+    116,
+    -58
+   ]
+  },
+  "harvest": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.3,
+   "dust": "leaf",
+   "gear": "sickle",
+   "hit": 0.5,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "harvest_overhead": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fingers_r_curl",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.6,
+   "dust": "leaf",
+   "events": [
+    [
+     "collect",
+     0.52
+    ]
+   ],
+   "gear": "sickle",
+   "hit": 0.5,
+   "loop": true,
+   "provenance": "derived from harvest with authored pose changes",
+   "root_motion": false
+  },
+  "heal_bandage": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 2.2,
+   "events": [
+    [
+     "wrap",
+     0.52
+    ]
+   ],
+   "gear": "bandage",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "heal_spell": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw"
+   ],
+   "dur": 1.92,
+   "events": [
+    [
+     "heal",
+     0.62
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "hoe": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.1,
+   "dust": "earth",
+   "gear": "hoe",
+   "hit": 0.42,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "target": [
+    118,
+    2
+   ],
+   "two": true
+  },
+  "hug": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 2.8,
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "hurt": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.5,
+   "loop": false,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "hurt_heavy": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "blink",
+    "body_roll",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.95,
+   "loop": false,
+   "provenance": "derived from hurt with authored pose changes",
+   "root_motion": false
+  },
+  "idle": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.8,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "idle_look_around": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 5.1,
+   "loop": true,
+   "provenance": "derived from idle with authored pose changes",
+   "root_motion": false
+  },
+  "idle_stretch": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.3,
+   "loop": true,
+   "provenance": "derived from idle with authored pose changes",
+   "root_motion": false
+  },
+  "idle_weight_left": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.9,
+   "loop": true,
+   "provenance": "derived from idle with authored pose changes",
+   "root_motion": false
+  },
+  "idle_weight_right": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 4.2,
+   "loop": true,
+   "provenance": "derived from idle with authored pose changes",
+   "root_motion": false
+  },
+  "innkeeper_polish": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head"
+   ],
+   "dur": 1.3,
+   "gear": "cup",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "jog": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.56,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 16,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.43
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.65,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 1.9476744186046513,
+   "stride": 67,
+   "trajectory": [
+    1.0906976744186048,
+    0.0
+   ]
+  },
+  "jog_backward": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.55,
+   "foot_lock": {
+    "forward": -1,
+    "lateral": 0,
+    "lift_px": 12,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.4,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 1.25,
+   "stride": 55,
+   "trajectory": [
+    -0.6875,
+    0.0
+   ]
+  },
+  "jump": {
+   "air": true,
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_a",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.8,
+   "loop": false,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "jump_forward": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.87,
+   "events": [
+    [
+     "takeoff",
+     0.28
+    ],
+    [
+     "land",
+     0.76
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.85,
+    0
+   ]
+  },
+  "jump_high": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.08,
+   "events": [
+    [
+     "takeoff",
+     0.26
+    ],
+    [
+     "land",
+     0.8
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "kick_front": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "foot_l_x",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "pelvis_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.72,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "kneel": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_a",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.6,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "kneel_down": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.92,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "knockdown": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "blink",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "root",
+    "spine"
+   ],
+   "dur": 1.03,
+   "events": [
+    [
+     "ground_contact",
+     0.73
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "landing_hard": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.88,
+   "events": [
+    [
+     "ground_contact",
+     0.28
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "landing_soft": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.55,
+   "events": [
+    [
+     "ground_contact",
+     0.35
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "limp_left": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.08,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_l_px": 2,
+    "lift_px": 5,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.4,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.26620370370370366,
+   "stride": 23,
+   "trajectory": [
+    0.2875,
+    0.0
+   ]
+  },
+  "listen": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.15,
+   "loop": true,
+   "provenance": "derived from idle with authored pose changes",
+   "root_motion": false
+  },
+  "listen_nod": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "neck",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.4,
+   "loop": true,
+   "provenance": "derived from listen with authored pose changes",
+   "root_motion": false
+  },
+  "load_produce_cart": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.95,
+   "events": [
+    [
+     "collect",
+     0.24
+    ],
+    [
+     "load",
+     0.73
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "magic_cast_aoe": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.02,
+   "events": [
+    [
+     "spell",
+     0.6
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "magic_cast_projectile": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.18,
+   "events": [
+    [
+     "spell",
+     0.64
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "merchant_count_coins": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fingers_r_curl",
+    "fore_l",
+    "fore_r",
+    "head"
+   ],
+   "dur": 1.7,
+   "gear": "coins",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "milk_cow": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fingers_l_curl",
+    "fingers_r_curl",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.02,
+   "events": [
+    [
+     "milk",
+     0.25
+    ],
+    [
+     "milk",
+     0.75
+    ]
+   ],
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "mine": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.1,
+   "dust": "stone",
+   "gear": "pickaxe",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "target": [
+    118,
+    -22
+   ],
+   "two": true
+  },
+  "mine_low_vein": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.23,
+   "dust": "stone",
+   "gear": "pickaxe",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from mine with authored pose changes",
+   "root_motion": false,
+   "target": [
+    118,
+    -22
+   ],
+   "two": true
+  },
+  "mine_overhead": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.45,
+   "dust": "stone",
+   "gear": "pickaxe",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from mine with authored pose changes",
+   "root_motion": false,
+   "target": [
+    118,
+    -22
+   ],
+   "two": true
+  },
+  "open_door": {
+   "category": "daily_life",
+   "channels": [
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "fore_r",
+    "hand_r",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 1.05,
+   "events": [
+    [
+     "door_open",
+     0.55
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "parry": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.55,
+   "events": [
+    [
+     "parry",
+     0.62
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "patrol": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.92,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.68,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.4619565217391304,
+   "stride": 34,
+   "trajectory": [
+    0.425,
+    0.0
+   ]
+  },
+  "pet_animal": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.8,
+   "events": [
+    [
+     "pet",
+     0.45
+    ]
+   ],
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "pickup_ground": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.5,
+   "events": [
+    [
+     "grab",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "pickup_table": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "head",
+    "spine"
+   ],
+   "dur": 1.0,
+   "events": [
+    [
+     "grab",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "plant": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.0,
+   "dust": "seed",
+   "gear": "seed_bag",
+   "hit": 0.4,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "play_flute": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "fingers_l_curl",
+    "fingers_r_curl",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw"
+   ],
+   "dur": 1.8,
+   "gear": "flute",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "play_lute": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head"
+   ],
+   "dur": 0.95,
+   "gear": "lute",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "prune_branch": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fingers_r_curl",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head"
+   ],
+   "dur": 1.22,
+   "events": [
+    [
+     "snip",
+     0.43
+    ]
+   ],
+   "gear": "shears",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "pull_weeds": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.4,
+   "events": [
+    [
+     "pull",
+     0.5
+    ]
+   ],
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "punch_cross": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.54,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "punch_jab": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.46,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "putdown_ground": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.35,
+   "events": [
+    [
+     "release",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "putdown_table": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "head",
+    "spine"
+   ],
+   "dur": 0.95,
+   "events": [
+    [
+     "release",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "rake_garden": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.55,
+   "dust": "earth",
+   "gear": "rake",
+   "hit": 0.25,
+   "loop": true,
+   "provenance": "derived from sweep with authored pose changes",
+   "root_motion": false,
+   "two": true
+  },
+  "read": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 4.0,
+   "gear": "book",
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "read_page_turn": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "gaze",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.8,
+   "events": [
+    [
+     "page_turn",
+     0.55
+    ]
+   ],
+   "gear": "book",
+   "loop": true,
+   "provenance": "derived from read with authored pose changes",
+   "root_motion": false
+  },
+  "ready": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.96,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "repair_low": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.18,
+   "dust": "spark",
+   "gear": "hammer",
+   "hit": 0.46,
+   "loop": true,
+   "provenance": "derived from hammer with authored pose changes",
+   "root_motion": false,
+   "target": [
+    116,
+    -58
+   ]
+  },
+  "rest_bench": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 3.8,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "rise_from_kneel": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.94,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "run": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.46,
+   "loop": true,
+   "move": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": true,
+   "stride": 111.11
+  },
+  "run_armed": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.5,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 16,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.43
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.9,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 2.3767441860465115,
+   "stride": 73,
+   "trajectory": [
+    1.1883720930232557,
+    0.0
+   ]
+  },
+  "run_start": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.65,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.65,
+    0
+   ]
+  },
+  "run_stop": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.72,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.58,
+    0
+   ]
+  },
+  "run_strafe_left": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.5,
+   "foot_lock": {
+    "forward": 0,
+    "lateral": -1,
+    "lift_px": 15,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.43
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.7,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 2.116279069767442,
+   "stride": 65,
+   "trajectory": [
+    0.0,
+    -1.058139534883721
+   ]
+  },
+  "run_strafe_right": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.5,
+   "foot_lock": {
+    "forward": 0,
+    "lateral": 1,
+    "lift_px": 15,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.43
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.7,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 2.116279069767442,
+   "stride": 65,
+   "trajectory": [
+    0.0,
+    1.058139534883721
+   ]
+  },
+  "sad": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.4,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "saw": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.8,
+   "dust": "wood",
+   "gear": "saw",
+   "hit": 0.25,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "saw_high": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.72,
+   "dust": "wood",
+   "gear": "saw",
+   "hit": 0.25,
+   "loop": true,
+   "provenance": "derived from saw with authored pose changes",
+   "root_motion": false
+  },
+  "sew": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.0,
+   "events": [
+    [
+     "stitch",
+     0.35
+    ]
+   ],
+   "gear": "needle",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "shepherd_call": {
+   "category": "professions",
+   "channels": [
+    "arm_r",
+    "fore_r",
+    "hand_r",
+    "head",
+    "jaw"
+   ],
+   "dur": 1.15,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "shield_bash": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.65,
+   "events": [
+    [
+     "hit",
+     0.55
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "shoot": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "draw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "nock",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.5,
+   "gear": "bow",
+   "hit": 0.7,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "shop_browse": {
+   "category": "daily_life",
+   "channels": [
+    "arm_r",
+    "fore_r",
+    "gaze",
+    "head",
+    "head_yaw",
+    "jaw"
+   ],
+   "dur": 2.8,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "signal_point": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "fingers_r_curl",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "head_yaw",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.45,
+   "empty": true,
+   "loop": false,
+   "provenance": "derived from talk with authored pose changes",
+   "root_motion": false
+  },
+  "sit": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.0,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "sit_down": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.95,
+   "events": [
+    [
+     "seat",
+     0.83
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "sleep": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "root",
+    "root_x",
+    "root_y",
+    "scale_x",
+    "tool"
+   ],
+   "dur": 3.6,
+   "emit": [
+    0,
+    1,
+    "zzz"
+   ],
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "still": true
+  },
+  "sleep_restless": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "root",
+    "root_x",
+    "root_y",
+    "root_yaw",
+    "scale_x",
+    "tool"
+   ],
+   "dur": 4.2,
+   "emit": [
+    0,
+    1,
+    "zzz"
+   ],
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from sleep with authored pose changes",
+   "root_motion": false,
+   "still": true
+  },
+  "sneak": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.15,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 6,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.48,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.2826086956521739,
+   "stride": 26,
+   "trajectory": [
+    0.32499999999999996,
+    0.0
+   ]
+  },
+  "sow_seeds": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "fingers_r_curl",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.7,
+   "dust": "seed",
+   "events": [
+    [
+     "seed_release",
+     0.52
+    ]
+   ],
+   "gear": "seed_bag",
+   "hit": 0.4,
+   "loop": true,
+   "provenance": "derived from plant with authored pose changes",
+   "root_motion": false
+  },
+  "spear_thrust": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.78,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "sprint": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.38,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 22,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.43
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 3.25,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 3.8555691554467564,
+   "stride": 90,
+   "trajectory": [
+    1.4651162790697674,
+    0.0
+   ]
+  },
+  "staff_sweep": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.92,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "stagger": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.2,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    -0.35,
+    0
+   ]
+  },
+  "stand_up": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.08,
+   "events": [
+    [
+     "stand",
+     1
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "stir_cauldron": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.3,
+   "emit": [
+    0,
+    1,
+    "steam"
+   ],
+   "gear": "wooden_stirrer",
+   "loop": true,
+   "provenance": "derived from cook with authored pose changes",
+   "root_motion": false
+  },
+  "strafe_left": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.74,
+   "foot_lock": {
+    "forward": 0,
+    "lateral": -1,
+    "lift_px": 10,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.85,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.608108108108108,
+   "stride": 36,
+   "trajectory": [
+    0.0,
+    -0.44999999999999996
+   ]
+  },
+  "strafe_right": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.74,
+   "foot_lock": {
+    "forward": 0,
+    "lateral": 1,
+    "lift_px": 10,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.85,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.608108108108108,
+   "stride": 36,
+   "trajectory": [
+    0.0,
+    0.44999999999999996
+   ]
+  },
+  "sweep": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.2,
+   "dust": "earth",
+   "gear": "broom",
+   "hit": 0.25,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false,
+   "two": true
+  },
+  "swim_front": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_roll",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "root"
+   ],
+   "dur": 1.14,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.65,
+    0
+   ]
+  },
+  "swim_tread": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_x",
+    "foot_r_x",
+    "pelvis_y"
+   ],
+   "dur": 1.55,
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "sword_horizontal": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.69,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "sword_overhead": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.81,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "sword_thrust": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.62,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "tailor_measure": {
+   "category": "professions",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "fore_l",
+    "fore_r",
+    "head"
+   ],
+   "dur": 1.7,
+   "gear": "measure_tape",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "talk": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.4,
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "talk_calm": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "head_yaw",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.2,
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from talk with authored pose changes",
+   "root_motion": false
+  },
+  "talk_excited": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.9,
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from talk with authored pose changes",
+   "root_motion": false
+  },
+  "talk_explain": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "head_yaw",
+    "jaw",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 3.5,
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from talk with authored pose changes",
+   "root_motion": false
+  },
+  "till_soil_wide": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "chest",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_x",
+    "pelvis_y",
+    "spine",
+    "strike",
+    "tool"
+   ],
+   "dur": 1.3,
+   "dust": "earth",
+   "gear": "hoe",
+   "hit": 0.42,
+   "loop": true,
+   "provenance": "derived from hoe with authored pose changes",
+   "root_motion": false,
+   "target": [
+    118,
+    2
+   ],
+   "two": true
+  },
+  "trade_offer": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "head"
+   ],
+   "dur": 1.65,
+   "events": [
+    [
+     "offer",
+     0.62
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "trade_receive": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "head"
+   ],
+   "dur": 1.6,
+   "events": [
+    [
+     "receive",
+     0.51
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "turn_left_180": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 1.0655,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": -180
+  },
+  "turn_left_45": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 0.6564,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": -45
+  },
+  "turn_left_90": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 0.7927,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": -90
+  },
+  "turn_right_180": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 1.0655,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": 180
+  },
+  "turn_right_45": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 0.6564,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": 45
+  },
+  "turn_right_90": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "body_yaw",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_y",
+    "foot_r_z",
+    "head_yaw",
+    "root_yaw"
+   ],
+   "dur": 0.7927,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false,
+   "turn_degrees": 90
+  },
+  "unarmed_hook": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "arm_r_roll",
+    "body_yaw",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.62,
+   "events": [
+    [
+     "hit",
+     0.5
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "unload_produce_cart": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 1.7,
+   "events": [
+    [
+     "grab",
+     0.35
+    ],
+    [
+     "unload",
+     0.9
+    ]
+   ],
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "victory_pose": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.9,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "victory_salute": {
+   "category": "combat",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.5,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "wake_up": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "chest",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "root",
+    "spine"
+   ],
+   "dur": 2.25,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "walk": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis",
+    "pelvis_y",
+    "scale_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 0.72,
+   "loop": true,
+   "move": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": true,
+   "stride": 50.0
+  },
+  "walk_back_left": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.82,
+   "foot_lock": {
+    "forward": -0.707,
+    "lateral": -0.707,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.75,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.5640243902439024,
+   "stride": 37,
+   "trajectory": [
+    -0.3269875,
+    -0.3269875
+   ]
+  },
+  "walk_back_right": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.82,
+   "foot_lock": {
+    "forward": -0.707,
+    "lateral": 0.707,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.75,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.5640243902439024,
+   "stride": 37,
+   "trajectory": [
+    -0.3269875,
+    0.3269875
+   ]
+  },
+  "walk_backward": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.8,
+   "foot_lock": {
+    "forward": -1,
+    "lateral": 0,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.7,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.5937499999999999,
+   "stride": 38,
+   "trajectory": [
+    -0.475,
+    0.0
+   ]
+  },
+  "walk_brisk": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.6,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 10,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 1.18,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 1.2499999999999998,
+   "stride": 60,
+   "trajectory": [
+    0.7499999999999999,
+    0.0
+   ]
+  },
+  "walk_downhill": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.78,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 6,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": -1,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.86,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.8012820512820512,
+   "stride": 50,
+   "trajectory": [
+    0.625,
+    0.0
+   ]
+  },
+  "walk_forward_left": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.72,
+   "foot_lock": {
+    "forward": 0.707,
+    "lateral": -0.707,
+    "lift_px": 9,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.93,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.798611111111111,
+   "stride": 46,
+   "trajectory": [
+    0.40652499999999997,
+    -0.40652499999999997
+   ]
+  },
+  "walk_forward_right": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.72,
+   "foot_lock": {
+    "forward": 0.707,
+    "lateral": 0.707,
+    "lift_px": 9,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.93,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.798611111111111,
+   "stride": 46,
+   "trajectory": [
+    0.40652499999999997,
+    0.40652499999999997
+   ]
+  },
+  "walk_slow": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.95,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 7,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.58,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.4605263157894737,
+   "stride": 35,
+   "trajectory": [
+    0.43749999999999994,
+    0.0
+   ]
+  },
+  "walk_start": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "foot_r_y",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.55,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.31,
+    0
+   ]
+  },
+  "walk_stop": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "foot_l_x",
+    "foot_r_x",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.55,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "trajectory": [
+    0.19,
+    0
+   ]
+  },
+  "walk_torch": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.8,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 8,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 0,
+    "stance": 0.56
+   },
+   "holding": true,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.87,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.6718749999999999,
+   "stride": 43,
+   "trajectory": [
+    0.5375,
+    0.0
+   ]
+  },
+  "walk_uphill": {
+   "category": "locomotion",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "blink",
+    "body_roll",
+    "body_yaw",
+    "chest",
+    "foot_l_a",
+    "foot_l_x",
+    "foot_l_y",
+    "foot_l_z",
+    "foot_r_a",
+    "foot_r_x",
+    "foot_r_y",
+    "foot_r_z",
+    "fore_l",
+    "fore_r",
+    "head",
+    "head_yaw",
+    "pelvis",
+    "pelvis_y",
+    "spine"
+   ],
+   "dur": 0.9,
+   "foot_lock": {
+    "forward": 1,
+    "lateral": 0,
+    "lift_px": 13,
+    "phase_l": 0,
+    "phase_r": 0.5,
+    "slope": 1,
+    "stance": 0.56
+   },
+   "holding": false,
+   "loop": true,
+   "move": true,
+   "nominal_speed": 0.72,
+   "provenance": "original authored / procedural motion",
+   "root_motion": true,
+   "speed": 0.5138888888888888,
+   "stride": 37,
+   "trajectory": [
+    0.46249999999999997,
+    0.0
+   ]
+  },
+  "water": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.2,
+   "emit": [
+    0.26,
+    0.8,
+    "water"
+   ],
+   "gear": "watering_can",
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "water_large_can": {
+   "category": "farming",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "foot_l_x",
+    "fore_l",
+    "fore_r",
+    "head",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 2.8,
+   "emit": [
+    0.26,
+    0.8,
+    "water"
+   ],
+   "gear": "watering_can",
+   "loop": true,
+   "provenance": "derived from water with authored pose changes",
+   "root_motion": false
+  },
+  "wave": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_r",
+    "hand_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.2,
+   "empty": true,
+   "loop": true,
+   "provenance": "canonical Sprite Studio source",
+   "root_motion": false
+  },
+  "wave_both": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_l_roll",
+    "arm_r",
+    "arm_r_roll",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.5,
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from wave with authored pose changes",
+   "root_motion": false
+  },
+  "wave_left": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "chest",
+    "fore_l",
+    "fore_r",
+    "hand_l",
+    "hand_r",
+    "head",
+    "head_yaw",
+    "jaw",
+    "pelvis_y",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.28,
+   "empty": true,
+   "loop": true,
+   "provenance": "derived from wave with authored pose changes",
+   "root_motion": false
+  },
+  "write": {
+   "category": "daily_life",
+   "channels": [
+    "arm_l",
+    "arm_r",
+    "fore_l",
+    "fore_r",
+    "hand_r",
+    "head",
+    "spine",
+    "tool"
+   ],
+   "dur": 1.25,
+   "gear": "quill",
+   "loop": true,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  },
+  "yawn": {
+   "category": "daily_life",
+   "channels": [
+    "arm_r",
+    "blink",
+    "fore_r",
+    "head",
+    "jaw"
+   ],
+   "dur": 2.4,
+   "loop": false,
+   "provenance": "original authored / procedural motion",
+   "root_motion": false
+  }
+ },
+ "coordinate_system": "Blender Z-up, character faces -Y; source 2D pixels .007m; normalized t. Trajectories [forward_m, left_to_right_m].",
+ "masks": {
+  "face": [
+   "jaw",
+   "eye",
+   "brow",
+   "lip",
+   "cheek",
+   "mouth",
+   "lid"
+  ],
+  "hands_equipment": [
+   "hand",
+   "thumb",
+   "fingers",
+   "finger",
+   "tool",
+   "offhand",
+   "nock",
+   "socket"
+  ],
+  "look": [
+   "neck",
+   "head",
+   "eye"
+  ],
+  "lower_body": [
+   "root",
+   "pelvis",
+   "thigh",
+   "shin",
+   "foot",
+   "toe"
+  ],
+  "secondary": [
+   "hair",
+   "cape",
+   "skirt",
+   "coat",
+   "hat",
+   "belt",
+   "pendant"
+  ],
+  "upper_body": [
+   "spine",
+   "chest",
+   "neck",
+   "clavicle",
+   "upper_arm",
+   "forearm",
+   "hand",
+   "arm_twist"
+  ]
+ },
+ "schema": 2,
+ "source": "rig-preview/addons/sprite_rigs/data/clips.json:humans"
+}

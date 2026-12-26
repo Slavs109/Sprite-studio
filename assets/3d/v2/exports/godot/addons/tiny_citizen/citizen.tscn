@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://addons/tiny_citizen/citizen.gd" id="1"]
+[sub_resource type="CapsuleShape3D" id="Capsule"]
+radius = 0.35
+height = 1.7
+[node name="TinyCitizen" type="CharacterBody3D"]
+script = ExtResource("1")
+collision_layer = 2
+collision_mask = 1
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("Capsule")
+[node name="Visual" type="Node3D" parent="."]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+radius = 0.35
+height = 1.7
+path_desired_distance = 0.25
+target_desired_distance = 0.35

@@ -1,0 +1,9 @@
+{
+  "blender": "4.3.2",
+  "rig_joint_count": 95,
+  "definitions_pose_sampled": 221,
+  "finite_pose_samples": 1547,
+  "baked_actions_played": 18,
+  "root_motion_delta_m": 0.75,
+  "seconds": 7.283
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "defaults": {
+    "sizes": [128],
+    "directions": ["4", "iso4"],
+    "frames": [8],
+    "engine": "workbench",
+    "ortho_scale": 2.9,
+    "target_height": 1.1,
+    "gif": true,
+    "samples": 32,
+    "max_page": 2048,
+    "padding": 2
+  },
+  "characters": [
+    {
+      "id": "peasant_v1_pipeline_test",
+      "model": "../../../exports-glb/peasant.glb",
+      "clips": ["walk", "jump"],
+      "once": ["jump"]
+    }
+  ]
+}

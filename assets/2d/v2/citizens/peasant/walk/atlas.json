@@ -1,0 +1,2059 @@
+{
+  "schema": "tinykingdom-sprite-atlas-1",
+  "model_name": "peasant_sculpt",
+  "clip": "walk",
+  "source_clip": "walk",
+  "related_tracks": [],
+  "source_fps": 24.0,
+  "source_start_frame": 1.0,
+  "source_end_frame": 18.0,
+  "source_duration_seconds": 0.7083333333333334,
+  "loop": true,
+  "frame_duration_seconds": 0.08854166666666667,
+  "size_px": 256,
+  "frame_count": 8,
+  "directions": "8",
+  "camera": {
+    "ortho_scale_world": 2.9,
+    "target_height_world": 1.1,
+    "elevation_degrees": 10.0,
+    "pivot_world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "forward_axis": "-Y"
+  },
+  "renderer": "workbench",
+  "render_samples": null,
+  "blender_version": "4.3.2",
+  "frames": [
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        46,
+        180,
+        228
+      ],
+      "frame_sha256": "c55c196170c94215af0314da398f56ff60ca0e10b426b0838d7086b40e51d4c6",
+      "frame_pixel_sha256": "73c29517bae302c24227b454e09d079d55f13e94828e9b82297287cf4e5f7e6b",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        44,
+        180,
+        228
+      ],
+      "frame_sha256": "d3e2950c74585dc0c50703da89f230a399b8afb36185ebbc5e2f3c3cdb48ef58",
+      "frame_pixel_sha256": "28293ba7a687d9c21cbb6405f01be1232cfa567a66b7a242f1194df8a8d2a5bf",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        45,
+        180,
+        227
+      ],
+      "frame_sha256": "7652a5a7514dde2b203f0798704cfb86e8784ca968770c98fcde42f2ef9144e5",
+      "frame_pixel_sha256": "eec8cc1b7a625962fe08958bd586326632fdd5418b563ce4847ed3ddda243cb7",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        47,
+        180,
+        227
+      ],
+      "frame_sha256": "54ae6c8e69c2b488f2fb05d8d76045f276c2b9cba98666e4703aebeb0e335322",
+      "frame_pixel_sha256": "501b974948757a5229653cc2a41a23ea3fea39ef04582e1dbb9f7b8aa4774a17",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        46,
+        180,
+        227
+      ],
+      "frame_sha256": "515237cbf7e6e8967d1282e5b49a3f17ec012e22661c16fe8d288e3cba28e191",
+      "frame_pixel_sha256": "ac3ec0826d397374459c5a8bd5eda90c36acfa383f5f6f9b70bb7d354e3a8543",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        44,
+        180,
+        227
+      ],
+      "frame_sha256": "c32da8eda5795783749ef1892d03dc75c0f6ce9f189a7f4aba40335732b9ab51",
+      "frame_pixel_sha256": "158ffc35c799207a092121ecb39ee1af45cabe89b91fd83f304b59041cb94191",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        45,
+        180,
+        225
+      ],
+      "frame_sha256": "3055802accec2c496ecd098b6f04d10a135b39391cbddca9e32aa96ecb139bee",
+      "frame_pixel_sha256": "f93c27ee11081cf68b5cf54a35e7e6588b4b0ac917ea284b9404870fe4ba5ab2",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front",
+      "azimuth_degrees": 0,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        75,
+        47,
+        180,
+        224
+      ],
+      "frame_sha256": "ab6f9904e10304923b0a1c532d1d394353cedd8a215ebf3a232fed75f11491c9",
+      "frame_pixel_sha256": "8d4b80617a0445d8623ee7e368e62270bae293cdec69c9edf265f2e388d9a041",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        69,
+        44,
+        175,
+        225
+      ],
+      "frame_sha256": "ab1b516d25a962db7e3d1d7020c352b053f40b23468c726ed74839ed6d616441",
+      "frame_pixel_sha256": "d329fff0af6276d17021f90dc3503769e27ce1b4fc6d92f3b048289ec9127c9b",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        72,
+        43,
+        177,
+        226
+      ],
+      "frame_sha256": "f1929296b74e95ac6bf78efd63774090fda6d52c59d3b64a20cba1028cf51f14",
+      "frame_pixel_sha256": "eac4cbd4d14c4803625ec5748edb746053192769feefff649c41054fd1085d7e",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        44,
+        177,
+        224
+      ],
+      "frame_sha256": "024c65e8fca660834cc42ae06fb200ba716057d38f9ad024aa0523f0ccb908ec",
+      "frame_pixel_sha256": "0fcfc791e0b801ff8ee706d566034ae9e1baf788057d1a2aa5fdd69bf161335a",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        45,
+        176,
+        225
+      ],
+      "frame_sha256": "8101c6acda084e46fc0de956224ce7ff4b923207de010d8ea83c61293b8fc851",
+      "frame_pixel_sha256": "236f331f93ef2f7a016aabfd4fa4978a31f9852bbf2f0ced345c9a9b001a9e27",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        44,
+        176,
+        227
+      ],
+      "frame_sha256": "5b867864d0a62031682d49fb0e0877efc7d7fb44f9a40154e9bd0c6cfececcb1",
+      "frame_pixel_sha256": "dd441062eb7fa6b65675982cdc4ce8439900fbbc71525e8ce4b2dea19eceeb51",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        43,
+        177,
+        228
+      ],
+      "frame_sha256": "2d128edb7b63fae90da68e5c75ec0e6b9d6e96951772b865d0455417827a3cf1",
+      "frame_pixel_sha256": "064dd588c772d3038539706a85a1635e23e83a1876c03ca6a273dbb5dc11788e",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        81,
+        44,
+        177,
+        226
+      ],
+      "frame_sha256": "a027016a23f08ded39df62af25d07302908f31fb513c944cc5f6ed475a3f6b92",
+      "frame_pixel_sha256": "e8ee5488af5ee2cc4c5a0c267df6bf0628e49d8676f46b9f9161e3c52fd0fde1",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_right",
+      "azimuth_degrees": 45,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        73,
+        45,
+        176,
+        226
+      ],
+      "frame_sha256": "f2ce743f9fa8be0ce74812e0a310e17423e461f96035ed70decd920c24012cea",
+      "frame_pixel_sha256": "5855dcb92ebc5ca5996e2739e09ddbe0a8ba18dc69c767c297459c0117ace314",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        86,
+        43,
+        167,
+        226
+      ],
+      "frame_sha256": "494d659b4dfb2413687117a6355a04785b9de7b794457196d8eb516ef6ce7664",
+      "frame_pixel_sha256": "abfb8ed15a0b073134433af7a8ea2508b0e6013b534080d0235c47c8739be00e",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        88,
+        41,
+        169,
+        226
+      ],
+      "frame_sha256": "e5e7cf764083fb343b1b64b17348d5dc37a93b7949004ba8faf8dcc8a1e91750",
+      "frame_pixel_sha256": "9b2dd7786f93d065d4483cfe9c83939df981210e13b848f039009b56ffd2ece8",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        89,
+        43,
+        170,
+        223
+      ],
+      "frame_sha256": "bc4f56348ceb8695a3bab11d608566cb12cb660fea626bdb2ab0198d1d21922a",
+      "frame_pixel_sha256": "fead18361c4a3156292459fbeff7bbfb05a950d6c96ec012f6447122605ca082",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        88,
+        44,
+        169,
+        224
+      ],
+      "frame_sha256": "55691f529fd8f0030ac88d5d5e11aae0f4bd4dfa85111efb316cab71059c35c6",
+      "frame_pixel_sha256": "21f5466d4268a0d5b714384c154af8390fc284249fafa59732effb1dc7af53e3",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        43,
+        169,
+        227
+      ],
+      "frame_sha256": "87ff2cb034553c68f28d1bdc873df48c9a7728be2f0e527a95d7e4af355f9845",
+      "frame_pixel_sha256": "b9f2fabba4705d49dad83caa32ec1b6b8bb75ddba043c0cd4d0701aeb1006a9f",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        88,
+        42,
+        170,
+        228
+      ],
+      "frame_sha256": "576c2154f0d3cfb0d86f530c9f0db2a1008892883fc8142899b55a3b263935f3",
+      "frame_pixel_sha256": "9bf8f900cc00ea7a6a353160b57b034a48a8417691806401892a42af9b71c5c1",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        89,
+        42,
+        170,
+        226
+      ],
+      "frame_sha256": "fcf7195bed9dd5c491f3a5ae13209eab1fa4f4cb0366874791458d0b6d6fe6be",
+      "frame_pixel_sha256": "8c52f1078cf406e6acc6531c1ce812f6c60a823641b45f6624a25975201b57a7",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "right",
+      "azimuth_degrees": 90,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        44,
+        169,
+        226
+      ],
+      "frame_sha256": "463acf51d8fcf36d501839d32bd1a654d4fec4a8fc112e2d3bdeb92dce403017",
+      "frame_pixel_sha256": "1e84c9273f60e175215c7952780f20e9eeff67385fcbd37f7fcab37db44668f1",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        42,
+        177,
+        227
+      ],
+      "frame_sha256": "088d7a03d33c22223055b2be92c175e20bbcda6ebc8c3ed7027b49331ad41aff",
+      "frame_pixel_sha256": "cbeaeb47ce285dc71485693d1cbfa86be727050db5f938d8456f5e480bf6cad2",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        81,
+        41,
+        179,
+        225
+      ],
+      "frame_sha256": "0b5b44a8410e9f503065cc63a8f27bc24eabceb684c2b1e71a060160fc19d8dc",
+      "frame_pixel_sha256": "1e0422515142c4274efb5e7f381ee434163a5c6c7ec5a2264733732beb1d0532",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        82,
+        43,
+        180,
+        222
+      ],
+      "frame_sha256": "f252201552b2eb17f881d5910ceea610addd10cd26c9cc544c4b75d9b8f32013",
+      "frame_pixel_sha256": "7bd12a549ffe840d178796ff8ce3109e9ae9661a5c06a2db88844290b7300e91",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        782,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        44,
+        179,
+        223
+      ],
+      "frame_sha256": "4218e7cac7fe1bd726e53e2ef00febc4697043f7243ef7efdd0f01d308fdca93",
+      "frame_pixel_sha256": "6f2287e0868c754154f308b58abb846bef364978ea62e00a97e43bdcb7949d91",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        43,
+        178,
+        226
+      ],
+      "frame_sha256": "9d444db829fba103b02855cc6cd8a3ebbee32eb197855f5de88315e1eb7d6b54",
+      "frame_pixel_sha256": "1ed284914d7cb8710ca36736fa0d1546aa96bb76be90ec8954e3d110df6a212b",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        78,
+        41,
+        179,
+        227
+      ],
+      "frame_sha256": "fa7b117545d5a045c5ec0b394f7694089eb9dc1e6608496deec9a7e0fdc61c1f",
+      "frame_pixel_sha256": "8fce009366457c1f79b36bc28e6fed067486cba3c66b7f09369b2c50f362d92c",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        82,
+        42,
+        180,
+        226
+      ],
+      "frame_sha256": "e2b0e31ff0ed5cc74eb33651874e574ebb7c780069be9c5b82814e693d229ce1",
+      "frame_pixel_sha256": "4c8f79b4b7dd44c4f23f7090bc87209f1857256beb55ffecbe8039cb9812a742",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_right",
+      "azimuth_degrees": 135,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0001,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.500000390625,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        81,
+        44,
+        178,
+        226
+      ],
+      "frame_sha256": "1692f7a125d94030f6a15bd284aa5ca8511cec6954fca00384d66d2a776a6e90",
+      "frame_pixel_sha256": "9e7f7fc6aff27c950a4dce2596cab663dd059324eb10408ac1aaa6d1e92a27ba",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        43,
+        181,
+        226
+      ],
+      "frame_sha256": "b2b5e0572fd15b9e5f0d3b1f5be1243bf35b868c9ee97c413416d960828d9c6d",
+      "frame_pixel_sha256": "53579897fe13c57fa130645ae42349bb2cb4218b49355fab5a6fe3a07e182da0",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        42,
+        181,
+        223
+      ],
+      "frame_sha256": "45ce9e809b84d99bf8a6cdbfd786322112d2ee173db1481e66fad243cc5927e5",
+      "frame_pixel_sha256": "bbf795f3c1013615e2564054c0f6a3aa05d6d262d53affc5edc5e7bffc1088da",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        1042,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        44,
+        181,
+        223
+      ],
+      "frame_sha256": "f6d886ae04e4b6da6fb3c12b3a49226932c8a7efc0b12bb602dda48982a75851",
+      "frame_pixel_sha256": "b4512b0dcd9d0022cc01c2e0116fc122e1a336c346a07de846b603cce0cc4885",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        45,
+        181,
+        224
+      ],
+      "frame_sha256": "269ec30eee69da9a25c4e93d44491a25ec5c093c493083ec1f1c13675cce7375",
+      "frame_pixel_sha256": "f3ef9e18cf58226292bb1753dae7a733a51ad5c15a3804005baeaf9581c3145a",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        44,
+        181,
+        225
+      ],
+      "frame_sha256": "e70266bde7dcad8ccd929ad83be5e99bb02ee8f8b929d53aa89f24932c5c2495",
+      "frame_pixel_sha256": "c3a75b9dd5db21beb2d8fe705027179b07a5bf912b8f4fb9a4e2614f40bd9088",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        42,
+        181,
+        225
+      ],
+      "frame_sha256": "03eb8669e71f6ae73a47ed8e11854317aa8cd4197ca3daabc18694d4439eb594",
+      "frame_pixel_sha256": "41ad855b79d3cc2b42473a50f7065e97b517b671c643ae39d6e02c5b7250dff5",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        44,
+        181,
+        225
+      ],
+      "frame_sha256": "82c43c4b26a415ba6ed9e80aec4b6f8cc2d2be5f93248581776a36f50e1451ed",
+      "frame_pixel_sha256": "4292e34330390e0574edcd63699208f1ad561c363c1bfdc0845a44361795ae67",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear",
+      "azimuth_degrees": 180,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        45,
+        181,
+        225
+      ],
+      "frame_sha256": "c4a6109279ed4b8db52a2dc8235eec3c0628eca9954db2842bec7b29552019fb",
+      "frame_pixel_sha256": "4ac804eb8b37b9c92e16e5ad88de8308c1048bd62826f1ff7526c7ab188019f1",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        81,
+        43,
+        187,
+        225
+      ],
+      "frame_sha256": "0f548edd358cc75debdfdc26f45e0496b4939cc0ff2d808b00984af05c3d83a5",
+      "frame_pixel_sha256": "dcc09df4f224fe211f276c0ccb583f0ce2c9de08d3c6b8d9dea056d434cff2e2",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        1302,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        42,
+        184,
+        225
+      ],
+      "frame_sha256": "442869ccce3582c5c28fd22ac6139ae4a1138741b55c29fafb2b6f3c6e87e4f0",
+      "frame_pixel_sha256": "5ca26ed91d0ea8272601bd7a840bdaa27a251d31b2642bc8a4ef7b6332edc995",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        2,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        43,
+        176,
+        225
+      ],
+      "frame_sha256": "dfa8c06dfc87df31344221ff36dbb1383de3ed0b8c0fcac486d7d6802afbe97b",
+      "frame_pixel_sha256": "221fe0245d1ead0ece720b7780e2064dea8aab607dddb3c763a761a4d5ea6f07",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        262,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        44,
+        176,
+        226
+      ],
+      "frame_sha256": "8e5201f380413b7921f784904d0228371486b7dec42b42e21d5d9a84bd5f3ee5",
+      "frame_pixel_sha256": "6654610d3dd103857092965ad74cba84205f2ecc6b47c12c40be09b0a645f899",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        522,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        43,
+        177,
+        227
+      ],
+      "frame_sha256": "88917664ba834fd8e71015bf9d1e67d5239d50ac11b4b871faf005236f1a02d5",
+      "frame_pixel_sha256": "8baa93e34e4de6e582087bdd3d153b91c24e7be84990976c442b4d5150e0563b",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        782,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        42,
+        176,
+        223
+      ],
+      "frame_sha256": "dc55b7551b6fc5bd231d1cca27ef9a64363d2731c8564da0be6413ecc39d8c06",
+      "frame_pixel_sha256": "fdd623f6856278699784c9bc5840f922e760e65e7a332bcc7f43e3853d53bbef",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1042,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        43,
+        175,
+        223
+      ],
+      "frame_sha256": "c4bd3330f7af0ac4788670e9ae338dc2222f6f2c389c1de735d37d318accf3af",
+      "frame_pixel_sha256": "3eaffddc1208ec889c5288a205171ee7d7e536a0a072a81a6277db9860ddea7d",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "rear_left",
+      "azimuth_degrees": 225,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        127.9999,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1302,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.499999609375,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        80,
+        44,
+        183,
+        223
+      ],
+      "frame_sha256": "f52782c1d79cceab9e8663295ced5827eef5a07ab2df664c5ac085a4239575c2",
+      "frame_pixel_sha256": "50dfaf288eb1bebf78eeaf50d5904d6000dd2369152891cceff1cc2f22d46ed9",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_00.png",
+      "rect_px": [
+        1562,
+        1562,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        89,
+        44,
+        170,
+        227
+      ],
+      "frame_sha256": "003596bb344676633785ee4e7e8dfe65d0f32d982231e40f702e6ccf27a49411",
+      "frame_pixel_sha256": "f616fae7f3c44f8f9cac0e0a7e6beae7807cba36203b81c770aa22c31063ba24",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        2,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        42,
+        168,
+        227
+      ],
+      "frame_sha256": "49d20144a2223869eba8a89ead58765eab0f172d6eb8984f4b81708ce3605baf",
+      "frame_pixel_sha256": "aadb4f3f74e0e4c36c7a94b02ddab1804712f0530f3ad654bc57b16e7286fafa",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        262,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        86,
+        44,
+        167,
+        226
+      ],
+      "frame_sha256": "de76cb69e311e1a3756fd3d23716c15a571e65aa94f4fd4ae43d970aef71302e",
+      "frame_pixel_sha256": "901c72038fcbd3f3148c35929c5f0227cd893c9381cbd941eedff8952315c748",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        522,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        45,
+        168,
+        227
+      ],
+      "frame_sha256": "3a20dcf50f574a3522ac12a0cec05590732fec702d883e389cd617a0e27e6253",
+      "frame_pixel_sha256": "9ea27ac9eab5ca207bf6db652905ab3fbb07e3e103f60573b0ccb64b8af4fba5",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        782,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        44,
+        169,
+        228
+      ],
+      "frame_sha256": "d0842a7015b269fc171056faf454bd963ecdbfee66d999b212a2e15989c84bd8",
+      "frame_pixel_sha256": "cbf45b13b67ca76c1c1af38a5cbd2f8cdc403104ed341fa50dc0ad2bfc92e551",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1042,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        86,
+        42,
+        168,
+        227
+      ],
+      "frame_sha256": "d814b959947983a7838fe91a559bb70514c12f21d247efcc8878fb047eb321a9",
+      "frame_pixel_sha256": "c005aa3270c8e785312519449555aad2eb0a6bca06341b290163e40d002e8ca7",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1302,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        85,
+        43,
+        167,
+        224
+      ],
+      "frame_sha256": "24a227c6cedf8067543915ad83af89eca09efa1e099303dbf744c8c9ae54bc45",
+      "frame_pixel_sha256": "eaab9acd380c255b9cade53b0654982d0758b6e3888a491b567fdb01288d6110",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "left",
+      "azimuth_degrees": 270,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1562,
+        2,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        87,
+        45,
+        169,
+        224
+      ],
+      "frame_sha256": "2d3152b8847e75a5199da73ba0f6f3d257c51ebdadf57209083a8af06bcb96fd",
+      "frame_pixel_sha256": "6a949a9557a493aef00c018c75ac71530069902b6c4844e3d395ece0d1d75d83",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 0,
+      "source_frame": 1.0,
+      "source_time_seconds": 0.0,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        2,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        79,
+        46,
+        176,
+        229
+      ],
+      "frame_sha256": "6ec434f649b2b9edb941b0faed669f79887e8e394b5debf376d874e04fd0eaab",
+      "frame_pixel_sha256": "3052cd3b87a640af77577e9f995035bcea3337a79b315c3535c170182430e188",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 1,
+      "source_frame": 3.125,
+      "source_time_seconds": 0.08854167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        262,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        77,
+        44,
+        175,
+        229
+      ],
+      "frame_sha256": "b71715dd9e8696f8c93a954a4993bef9f3a8ca5d5d4e5cfe5a82eef012e568ba",
+      "frame_pixel_sha256": "51f7aa4929006639630bd1b6ccaede1eb7d4ed8b81ea88d542ba61f4b100ea4e",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 2,
+      "source_frame": 5.25,
+      "source_time_seconds": 0.17708333,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        522,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        77,
+        45,
+        174,
+        228
+      ],
+      "frame_sha256": "a3a97a79eca9c4eb97ac1b90c7172e904b36e4e1311c8d757a360975a023cd5a",
+      "frame_pixel_sha256": "9320b8351de9bc9ef839800c17bc71c1680db855563b4977fd9b6ad22677de0b",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 3,
+      "source_frame": 7.375,
+      "source_time_seconds": 0.265625,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        782,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        77,
+        47,
+        177,
+        228
+      ],
+      "frame_sha256": "d9456a057949d5ed4f94ab8531d4cd8b63cf6ae1c309cf076a2e69881ae9c366",
+      "frame_pixel_sha256": "1d9955cd9434f7500518713782cf9a0b5df1234afa2a2b8cb72ddaf17a4f4e52",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 4,
+      "source_frame": 9.5,
+      "source_time_seconds": 0.35416667,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1042,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        78,
+        46,
+        180,
+        228
+      ],
+      "frame_sha256": "0e25218fcd0b0b4f554b5438cbefe72abae5769ae6881acc9365c5ad17ca7da2",
+      "frame_pixel_sha256": "cdcfe83b9c4ff885a19e9042deea824ee10a832d9c278dc484a51dea6518a751",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 5,
+      "source_frame": 11.625,
+      "source_time_seconds": 0.44270833,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1302,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        77,
+        44,
+        178,
+        228
+      ],
+      "frame_sha256": "bb6cbc9df2bca316bcf5361b5aa4ec2b4a86775a368ce1ffb6fe21650da4c1a4",
+      "frame_pixel_sha256": "1cc229f02b8a2705d72ae98e8e15579e24f304a55da7d626544de8a457f2960d",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 6,
+      "source_frame": 13.75,
+      "source_time_seconds": 0.53125,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        1562,
+        262,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        76,
+        45,
+        174,
+        225
+      ],
+      "frame_sha256": "52b745c5e75b2a981030e2f4376ba7ee479dddec82b828fbf78ff0cab6992abe",
+      "frame_pixel_sha256": "6a1991001e0ac80072aa66ee19d04165dc483508bf3395172246a575c055a659",
+      "display_duration_seconds": 0.08854166666666667
+    },
+    {
+      "direction": "front_left",
+      "azimuth_degrees": 315,
+      "index": 7,
+      "source_frame": 15.875,
+      "source_time_seconds": 0.61979167,
+      "pivot_px": [
+        128.0,
+        223.6283
+      ],
+      "page": "atlas_01.png",
+      "rect_px": [
+        2,
+        522,
+        256,
+        256
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.873548046875
+      ],
+      "content_bbox_px": [
+        78,
+        47,
+        175,
+        224
+      ],
+      "frame_sha256": "9b8b29b8faf976f5988f969521fd7b0ec55934e40455b65e663adafad73bfce3",
+      "frame_pixel_sha256": "667f8e45c4a8c461d82489bfa305d86352b5dda6f45ae2cb489ea08ea4efdf78",
+      "display_duration_seconds": 0.08854166666666667
+    }
+  ],
+  "source_sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300",
+  "padding_px": 2,
+  "page_limit_px": 2048,
+  "pages": [
+    {
+      "file": "atlas_00.png",
+      "width": 1820,
+      "height": 1820,
+      "sha256": "6c79060c4369c3b871ca05c96b114da47109f9e3ee5f2c268a1f2e9f26a20b66"
+    },
+    {
+      "file": "atlas_01.png",
+      "width": 1820,
+      "height": 780,
+      "sha256": "1254f0598c6a32d68c3164955517e7fc1ed8c77b67d00d44f6b6aeeff7bd7092"
+    }
+  ],
+  "unique_pixel_frames_by_direction": {
+    "front": 8,
+    "front_right": 8,
+    "right": 8,
+    "rear_right": 8,
+    "rear": 8,
+    "rear_left": 8,
+    "left": 8,
+    "front_left": 8
+  },
+  "gif_preview": {
+    "file": "preview.gif",
+    "direction": "front",
+    "frame_count": 8,
+    "frame_durations_ms": [
+      90,
+      90,
+      90,
+      80,
+      90,
+      90,
+      90,
+      90
+    ],
+    "transparency": "binary_alpha_128"
+  }
+}

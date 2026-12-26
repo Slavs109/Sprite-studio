@@ -1,0 +1,13 @@
+# Tiny Kingdom Citizen Library v2 (isolated production revision)
+
+The owner rejected the earlier 3D atlas's primitive, segmented styling. The existing 2D library and previous tested 3D pack remain unchanged. This new branch develops a shared sculpted chibi pipeline, with a more faithful reference silhouette and actual Blender/Godot assets.
+
+![Actual sculpted peasant art iteration](previews/peasant_art_review.png)
+
+- [Art bible](documentation/ART_BIBLE.md), [acceptance tracker](documentation/ACCEPTANCE.md), [provenance](documentation/PROVENANCE.md).
+- [Editable skinned base with animator control rig](citizens/base_models/peasant_authoring.blend), [refined GLB](exports/glb/peasant_sculpt.glb).
+- [25-role reusable wardrobe library](citizens/professions/README.md), [advanced 95-joint rig](rigs/humanoid/README.md), [221 motion definitions and 262 reusable Blender actions](animations/README.md).
+- [LOD and actual CPU benchmark evidence](lod/benchmark_population.json). Standard and distant LOD preserve skins/morphs; full-detail 500 animated NPCs exceeded a 60FPS CPU budget in headless shared Linux host tests, no Android FPS claim.
+- [Godot preview and runtime](exports/godot/), [configurable 3D sprite generation](tools/sprite_pipeline/README.md).
+
+This is an asset project, not a Tiny Kingdom APK. Final reference quality, clothing/tool clipping under all animation combinations and physical device performance remain conditional on review and validation.

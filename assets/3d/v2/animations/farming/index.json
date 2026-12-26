@@ -1,0 +1,27 @@
+{
+  "curve_source": "../motion_catalog.json",
+  "category": "farming",
+  "count": 20,
+  "clips": [
+    "carry_produce",
+    "collect_eggs",
+    "cut_grass",
+    "dig",
+    "dig_hard",
+    "feed_animals",
+    "harvest",
+    "harvest_overhead",
+    "hoe",
+    "load_produce_cart",
+    "milk_cow",
+    "plant",
+    "prune_branch",
+    "pull_weeds",
+    "rake_garden",
+    "sow_seeds",
+    "till_soil_wide",
+    "unload_produce_cart",
+    "water",
+    "water_large_can"
+  ]
+}

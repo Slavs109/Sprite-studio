@@ -1,0 +1,179 @@
+{
+  "source_glb": "peasant_sculpt.glb",
+  "source_authoring_blend": "peasant_authoring.blend",
+  "runtime_joints": 95,
+  "authoring_joints": 103,
+  "authoring_saved_actions": 10,
+  "auxiliary_articulation": {
+    "upper_arm_twist_l": {
+      "module": "shirt",
+      "weighted_vertices": 149,
+      "max_displacement_m": 0.016427423752289592,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "forearm_twist_l": {
+      "module": "body",
+      "weighted_vertices": 91,
+      "max_displacement_m": 0.00858209750023648,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "thigh_twist_l": {
+      "module": "pants",
+      "weighted_vertices": 73,
+      "max_displacement_m": 0.007358322311413879,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "shin_twist_l": {
+      "module": "boots",
+      "weighted_vertices": 127,
+      "max_displacement_m": 0.008301038345832826,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "hair_front_tip": {
+      "module": "hair",
+      "weighted_vertices": 890,
+      "max_displacement_m": 0.036139824225583456,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "lip_corner_l": {
+      "module": "face",
+      "weighted_vertices": 56,
+      "max_displacement_m": 0.002424105658130344,
+      "unchanged_opposite_max_m": 0.0
+    },
+    "index_base_l": {
+      "module": "body",
+      "weighted_vertices": 2,
+      "max_displacement_m": 0.002451807560278956,
+      "unchanged_opposite_max_m": 0.0
+    }
+  },
+  "morph_deformation": {
+    "belt": {
+      "Body_Slim": {
+        "moving_vertices": 850,
+        "max_displacement_m": 0.01665027480632758
+      },
+      "Body_Stocky": {
+        "moving_vertices": 850,
+        "max_displacement_m": 0.01585739875095725
+      },
+      "Body_Heavy": {
+        "moving_vertices": 850,
+        "max_displacement_m": 0.03012907501431239
+      }
+    },
+    "body": {
+      "Body_Slim": {
+        "moving_vertices": 608,
+        "max_displacement_m": 0.00840676840774946
+      },
+      "Body_Stocky": {
+        "moving_vertices": 608,
+        "max_displacement_m": 0.008006485580717896
+      },
+      "Body_Heavy": {
+        "moving_vertices": 608,
+        "max_displacement_m": 0.015212287378573134
+      }
+    },
+    "boots": {
+      "Body_Slim": {
+        "moving_vertices": 0,
+        "max_displacement_m": 0.0
+      },
+      "Body_Stocky": {
+        "moving_vertices": 0,
+        "max_displacement_m": 0.0
+      },
+      "Body_Heavy": {
+        "moving_vertices": 0,
+        "max_displacement_m": 0.0
+      }
+    },
+    "face": {
+      "Smile": {
+        "moving_vertices": 181,
+        "max_displacement_m": 0.034512408430620714
+      },
+      "Frown": {
+        "moving_vertices": 181,
+        "max_displacement_m": 0.029238700726722886
+      },
+      "Wink": {
+        "moving_vertices": 490,
+        "max_displacement_m": 0.10324001509148574
+      },
+      "Surprised": {
+        "moving_vertices": 980,
+        "max_displacement_m": 0.015079975000012062
+      }
+    },
+    "pants": {
+      "Body_Slim": {
+        "moving_vertices": 121,
+        "max_displacement_m": 0.007226201036488282
+      },
+      "Body_Stocky": {
+        "moving_vertices": 121,
+        "max_displacement_m": 0.006882101418626918
+      },
+      "Body_Heavy": {
+        "moving_vertices": 121,
+        "max_displacement_m": 0.013075988007066304
+      }
+    },
+    "shirt": {
+      "Body_Slim": {
+        "moving_vertices": 791,
+        "max_displacement_m": 0.01701392271719433
+      },
+      "Body_Stocky": {
+        "moving_vertices": 791,
+        "max_displacement_m": 0.016203746471803112
+      },
+      "Body_Heavy": {
+        "moving_vertices": 791,
+        "max_displacement_m": 0.030787110256436333
+      }
+    },
+    "vest": {
+      "Body_Slim": {
+        "moving_vertices": 1503,
+        "max_displacement_m": 0.01847546383535761
+      },
+      "Body_Stocky": {
+        "moving_vertices": 1503,
+        "max_displacement_m": 0.017595661787455585
+      },
+      "Body_Heavy": {
+        "moving_vertices": 1503,
+        "max_displacement_m": 0.03343177748920935
+      }
+    }
+  },
+  "authoring_ik": {
+    "arm_l": {
+      "target_error_m": 6.44076729242091e-07,
+      "ik_to_fk_match_error_m": 4.2146848510894035e-08
+    },
+    "arm_r": {
+      "target_error_m": 6.455832428465625e-07,
+      "ik_to_fk_match_error_m": 1.1944189326376765e-07
+    },
+    "leg_l": {
+      "target_error_m": 8.517014959253117e-06,
+      "ik_to_fk_match_error_m": 1.862645149230957e-09
+    },
+    "leg_r": {
+      "target_error_m": 8.517014959253117e-06,
+      "ik_to_fk_match_error_m": 1.862645149230957e-09
+    }
+  },
+  "notes": [
+    "Body morphs only affect torso-height region. Boots intentionally stay fixed; no-op boot keys are not counted as active morph deformation.",
+    "Independent technical checks only; no guarantee of global clipping-free art or final device performance."
+  ],
+  "glb_sha256": "b4b6a4cee4d5921166e8af7233b5912d39baecb7fd1f64061c8da8ada4349300",
+  "blend_sha256": "12e7191ea8acbc52103a933a20af8ff9ad8d6781bbbe59e819c9e28b5c45222f"
+}

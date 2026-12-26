@@ -1,0 +1,13 @@
+{
+  "objects": 79,
+  "triangles": 194750,
+  "deform_bones": 95,
+  "bones": 95,
+  "checks": [
+    "marked Blender Asset objects",
+    "matching armature",
+    "UV coordinates",
+    "joint names",
+    "normalized weights"
+  ]
+}

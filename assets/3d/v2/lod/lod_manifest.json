@@ -1,0 +1,970 @@
+{
+  "schema": 1,
+  "source": "peasant_sculpt.blend",
+  "source_sha256": "55a1c4ccdadf5b74ed5a3f535afec55a14d60c913afe86b087ad3e6b4a6f7efd",
+  "tiers": [
+    {
+      "level": 0,
+      "file": "peasant_sculpt_lod0.glb",
+      "target_triangles": null,
+      "actual_triangles": 21818,
+      "file_bytes": 2639472,
+      "uvs": {
+        "belt": "preserved",
+        "body": "preserved",
+        "boots": "preserved",
+        "face": "preserved",
+        "hair": "preserved",
+        "pants": "preserved",
+        "shirt": "preserved",
+        "vest": "preserved"
+      },
+      "weights": {
+        "belt": {
+          "vertices": 566,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "body": {
+          "vertices": 1708,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "boots": {
+          "vertices": 1094,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "face": {
+          "vertices": 1510,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "hair": {
+          "vertices": 4441,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "pants": {
+          "vertices": 176,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "shirt": {
+          "vertices": 608,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "vest": {
+          "vertices": 930,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        }
+      },
+      "decimation": {},
+      "validation": {
+        "path": "/tmp/sculpt-final-lods/peasant_sculpt_lod0.glb",
+        "ok": true,
+        "issues": [],
+        "warnings": [],
+        "metrics": {
+          "sha256": "1ffd86ca10e18ab1632e6a7286918368563ec04583deac7b952a2c92fba6950e",
+          "file_bytes": 2639472,
+          "triangles": 21818,
+          "vertices": 16301,
+          "mesh_instances": 8,
+          "primitives": 11,
+          "joint_counts": [
+            95
+          ],
+          "joint_names": [
+            "brow_l",
+            "brow_r",
+            "cape_edge_l",
+            "cape_edge_r",
+            "cape_lower",
+            "cape_upper",
+            "cheek_l",
+            "cheek_r",
+            "chest",
+            "clavicle_l",
+            "clavicle_r",
+            "coat_l",
+            "coat_r",
+            "eye_l",
+            "eye_r",
+            "eyelid_lower_l",
+            "eyelid_lower_r",
+            "eyelid_upper_l",
+            "eyelid_upper_r",
+            "fingers_l",
+            "fingers_r",
+            "foot_l",
+            "foot_r",
+            "forearm_l",
+            "forearm_r",
+            "forearm_twist_l",
+            "forearm_twist_r",
+            "hair_back",
+            "hair_back_tip",
+            "hair_front",
+            "hair_front_tip",
+            "hair_side_l",
+            "hair_side_r",
+            "hand_l",
+            "hand_r",
+            "head",
+            "index_base_l",
+            "index_base_r",
+            "index_tip_l",
+            "index_tip_r",
+            "jaw",
+            "lip_corner_l",
+            "lip_corner_r",
+            "lip_lower",
+            "lip_upper",
+            "little_base_l",
+            "little_base_r",
+            "little_tip_l",
+            "little_tip_r",
+            "middle_base_l",
+            "middle_base_r",
+            "middle_tip_l",
+            "middle_tip_r",
+            "neck",
+            "nock",
+            "offhand",
+            "pelvis",
+            "ring_base_l",
+            "ring_base_r",
+            "ring_tip_l",
+            "ring_tip_r",
+            "root",
+            "shin_l",
+            "shin_r",
+            "shin_twist_l",
+            "shin_twist_r",
+            "skirt_back",
+            "skirt_front",
+            "socket_back",
+            "socket_chest",
+            "socket_hand_l",
+            "socket_hand_r",
+            "socket_head",
+            "socket_hip_l",
+            "socket_hip_r",
+            "socket_shoulder_l",
+            "socket_shoulder_r",
+            "socket_waist",
+            "spine_lower",
+            "spine_upper",
+            "thigh_l",
+            "thigh_r",
+            "thigh_twist_l",
+            "thigh_twist_r",
+            "thumb_l",
+            "thumb_r",
+            "thumb_tip_l",
+            "thumb_tip_r",
+            "toe_l",
+            "toe_r",
+            "tool",
+            "upper_arm_l",
+            "upper_arm_r",
+            "upper_arm_twist_l",
+            "upper_arm_twist_r"
+          ],
+          "normalized_skinned_vertices": 16301,
+          "materials": 3,
+          "embedded_images": 1,
+          "missing_uv_primitive_count": 0,
+          "bad_uv_primitive_count": 0,
+          "clip_count": 10,
+          "clip_durations_s": {
+            "idle": 2.83333,
+            "walk": 0.75,
+            "run": 0.5,
+            "talk": 2.41667,
+            "dig": 1.54167,
+            "harvest": 1.33333,
+            "attack": 0.54167,
+            "sit": 3.04167,
+            "sleep": 3.625,
+            "work": 1.125
+          },
+          "morph_targets": {
+            "belt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "body_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "boots_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "face_mesh": [
+              "Smile",
+              "Frown",
+              "Wink",
+              "Surprised"
+            ],
+            "pants_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "shirt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "vest_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ]
+          },
+          "morph_target_count": 22
+        }
+      }
+    },
+    {
+      "level": 1,
+      "file": "peasant_sculpt_lod1.glb",
+      "target_triangles": 7500,
+      "actual_triangles": 7494,
+      "file_bytes": 1676548,
+      "uvs": {
+        "belt": "preserved",
+        "body": "preserved",
+        "boots": "preserved",
+        "face": "preserved",
+        "hair": "preserved",
+        "pants": "preserved",
+        "shirt": "preserved",
+        "vest": "preserved"
+      },
+      "weights": {
+        "belt": {
+          "vertices": 147,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "body": {
+          "vertices": 423,
+          "renormalized": 2,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "boots": {
+          "vertices": 281,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "face": {
+          "vertices": 660,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "hair": {
+          "vertices": 1905,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "pants": {
+          "vertices": 52,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "shirt": {
+          "vertices": 158,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "vest": {
+          "vertices": 245,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        }
+      },
+      "decimation": {
+        "belt": {
+          "before": 1116,
+          "after": 278,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0029387,
+            "mean_projection_distance": 0.001176,
+            "projection_fraction_of_source_extent": 0.0039393,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "body": {
+          "before": 3384,
+          "after": 814,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0056753,
+            "mean_projection_distance": 0.0025511,
+            "projection_fraction_of_source_extent": 0.0029019,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "boots": {
+          "before": 2148,
+          "after": 522,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0063584,
+            "mean_projection_distance": 0.0028814,
+            "projection_fraction_of_source_extent": 0.007345,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "face": {
+          "before": 2980,
+          "after": 1280,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Smile",
+              "Frown",
+              "Wink",
+              "Surprised"
+            ],
+            "max_projection_distance": 0.0014137,
+            "mean_projection_distance": 0.0005402,
+            "projection_fraction_of_source_extent": 0.0011887,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "hair": {
+          "before": 8838,
+          "after": 3766,
+          "morph_targets_removed": [],
+          "morph_transfer": null,
+          "mesh_validate_repaired": false
+        },
+        "pants": {
+          "before": 344,
+          "after": 96,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0071396,
+            "mean_projection_distance": 0.0038636,
+            "projection_fraction_of_source_extent": 0.0102662,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "shirt": {
+          "before": 1196,
+          "after": 296,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0087141,
+            "mean_projection_distance": 0.003637,
+            "projection_fraction_of_source_extent": 0.007525,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "vest": {
+          "before": 1812,
+          "after": 442,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.005631,
+            "mean_projection_distance": 0.000965,
+            "projection_fraction_of_source_extent": 0.0062605,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        }
+      },
+      "validation": {
+        "path": "/tmp/sculpt-final-lods/peasant_sculpt_lod1.glb",
+        "ok": true,
+        "issues": [],
+        "warnings": [],
+        "metrics": {
+          "sha256": "75b7989bd9d0f3835b9de38832a21245929984bd08db6f79946220c80052743f",
+          "file_bytes": 1676548,
+          "triangles": 7494,
+          "vertices": 6636,
+          "mesh_instances": 8,
+          "primitives": 11,
+          "joint_counts": [
+            95
+          ],
+          "joint_names": [
+            "brow_l",
+            "brow_r",
+            "cape_edge_l",
+            "cape_edge_r",
+            "cape_lower",
+            "cape_upper",
+            "cheek_l",
+            "cheek_r",
+            "chest",
+            "clavicle_l",
+            "clavicle_r",
+            "coat_l",
+            "coat_r",
+            "eye_l",
+            "eye_r",
+            "eyelid_lower_l",
+            "eyelid_lower_r",
+            "eyelid_upper_l",
+            "eyelid_upper_r",
+            "fingers_l",
+            "fingers_r",
+            "foot_l",
+            "foot_r",
+            "forearm_l",
+            "forearm_r",
+            "forearm_twist_l",
+            "forearm_twist_r",
+            "hair_back",
+            "hair_back_tip",
+            "hair_front",
+            "hair_front_tip",
+            "hair_side_l",
+            "hair_side_r",
+            "hand_l",
+            "hand_r",
+            "head",
+            "index_base_l",
+            "index_base_r",
+            "index_tip_l",
+            "index_tip_r",
+            "jaw",
+            "lip_corner_l",
+            "lip_corner_r",
+            "lip_lower",
+            "lip_upper",
+            "little_base_l",
+            "little_base_r",
+            "little_tip_l",
+            "little_tip_r",
+            "middle_base_l",
+            "middle_base_r",
+            "middle_tip_l",
+            "middle_tip_r",
+            "neck",
+            "nock",
+            "offhand",
+            "pelvis",
+            "ring_base_l",
+            "ring_base_r",
+            "ring_tip_l",
+            "ring_tip_r",
+            "root",
+            "shin_l",
+            "shin_r",
+            "shin_twist_l",
+            "shin_twist_r",
+            "skirt_back",
+            "skirt_front",
+            "socket_back",
+            "socket_chest",
+            "socket_hand_l",
+            "socket_hand_r",
+            "socket_head",
+            "socket_hip_l",
+            "socket_hip_r",
+            "socket_shoulder_l",
+            "socket_shoulder_r",
+            "socket_waist",
+            "spine_lower",
+            "spine_upper",
+            "thigh_l",
+            "thigh_r",
+            "thigh_twist_l",
+            "thigh_twist_r",
+            "thumb_l",
+            "thumb_r",
+            "thumb_tip_l",
+            "thumb_tip_r",
+            "toe_l",
+            "toe_r",
+            "tool",
+            "upper_arm_l",
+            "upper_arm_r",
+            "upper_arm_twist_l",
+            "upper_arm_twist_r"
+          ],
+          "normalized_skinned_vertices": 6636,
+          "materials": 3,
+          "embedded_images": 1,
+          "missing_uv_primitive_count": 0,
+          "bad_uv_primitive_count": 0,
+          "clip_count": 10,
+          "clip_durations_s": {
+            "idle": 2.83333,
+            "walk": 0.75,
+            "run": 0.5,
+            "talk": 2.41667,
+            "dig": 1.54167,
+            "harvest": 1.33333,
+            "attack": 0.54167,
+            "sit": 3.04167,
+            "sleep": 3.625,
+            "work": 1.125
+          },
+          "morph_targets": {
+            "belt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "body_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "boots_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "face_mesh": [
+              "Smile",
+              "Frown",
+              "Wink",
+              "Surprised"
+            ],
+            "pants_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "shirt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "vest_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ]
+          },
+          "morph_target_count": 22
+        }
+      }
+    },
+    {
+      "level": 2,
+      "file": "peasant_sculpt_lod2.glb",
+      "target_triangles": 2200,
+      "actual_triangles": 2194,
+      "file_bytes": 1309876,
+      "uvs": {
+        "belt": "preserved",
+        "body": "preserved",
+        "boots": "preserved",
+        "face": "preserved",
+        "hair": "preserved",
+        "pants": "preserved",
+        "shirt": "preserved",
+        "vest": "preserved"
+      },
+      "weights": {
+        "belt": {
+          "vertices": 52,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        },
+        "body": {
+          "vertices": 136,
+          "renormalized": 4,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "boots": {
+          "vertices": 99,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "face": {
+          "vertices": 206,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "hair": {
+          "vertices": 557,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "pants": {
+          "vertices": 23,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "shirt": {
+          "vertices": 57,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 1e-07
+        },
+        "vest": {
+          "vertices": 92,
+          "renormalized": 0,
+          "max_weight_sum_error_before": 0.0
+        }
+      },
+      "decimation": {
+        "belt": {
+          "before": 1116,
+          "after": 88,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0082088,
+            "mean_projection_distance": 0.0043027,
+            "projection_fraction_of_source_extent": 0.0110039,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "body": {
+          "before": 3384,
+          "after": 240,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0210985,
+            "mean_projection_distance": 0.0097732,
+            "projection_fraction_of_source_extent": 0.0107882,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "boots": {
+          "before": 2148,
+          "after": 156,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0197522,
+            "mean_projection_distance": 0.0081521,
+            "projection_fraction_of_source_extent": 0.022817,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": true
+        },
+        "face": {
+          "before": 2980,
+          "after": 372,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Smile",
+              "Frown",
+              "Wink",
+              "Surprised"
+            ],
+            "max_projection_distance": 0.0044699,
+            "mean_projection_distance": 0.0020294,
+            "projection_fraction_of_source_extent": 0.0037587,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "hair": {
+          "before": 8838,
+          "after": 1070,
+          "morph_targets_removed": [],
+          "morph_transfer": null,
+          "mesh_validate_repaired": false
+        },
+        "pants": {
+          "before": 344,
+          "after": 38,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0192875,
+            "mean_projection_distance": 0.0109933,
+            "projection_fraction_of_source_extent": 0.0277338,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "shirt": {
+          "before": 1196,
+          "after": 94,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0231399,
+            "mean_projection_distance": 0.0102875,
+            "projection_fraction_of_source_extent": 0.0199825,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        },
+        "vest": {
+          "before": 1812,
+          "after": 136,
+          "morph_targets_removed": [],
+          "morph_transfer": {
+            "transferred": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "max_projection_distance": 0.0204839,
+            "mean_projection_distance": 0.0046922,
+            "projection_fraction_of_source_extent": 0.0227738,
+            "method": "Nearest original basis triangle + barycentric interpolation of shape displacement; visual/morph range review still required."
+          },
+          "mesh_validate_repaired": false
+        }
+      },
+      "validation": {
+        "path": "/tmp/sculpt-final-lods/peasant_sculpt_lod2.glb",
+        "ok": true,
+        "issues": [],
+        "warnings": [],
+        "metrics": {
+          "sha256": "7e6c1f4fe84876f81c3451aff1b94fe1e1b3b1b9106baaf5222c0549f82ee92d",
+          "file_bytes": 1309876,
+          "triangles": 2194,
+          "vertices": 2710,
+          "mesh_instances": 8,
+          "primitives": 11,
+          "joint_counts": [
+            95
+          ],
+          "joint_names": [
+            "brow_l",
+            "brow_r",
+            "cape_edge_l",
+            "cape_edge_r",
+            "cape_lower",
+            "cape_upper",
+            "cheek_l",
+            "cheek_r",
+            "chest",
+            "clavicle_l",
+            "clavicle_r",
+            "coat_l",
+            "coat_r",
+            "eye_l",
+            "eye_r",
+            "eyelid_lower_l",
+            "eyelid_lower_r",
+            "eyelid_upper_l",
+            "eyelid_upper_r",
+            "fingers_l",
+            "fingers_r",
+            "foot_l",
+            "foot_r",
+            "forearm_l",
+            "forearm_r",
+            "forearm_twist_l",
+            "forearm_twist_r",
+            "hair_back",
+            "hair_back_tip",
+            "hair_front",
+            "hair_front_tip",
+            "hair_side_l",
+            "hair_side_r",
+            "hand_l",
+            "hand_r",
+            "head",
+            "index_base_l",
+            "index_base_r",
+            "index_tip_l",
+            "index_tip_r",
+            "jaw",
+            "lip_corner_l",
+            "lip_corner_r",
+            "lip_lower",
+            "lip_upper",
+            "little_base_l",
+            "little_base_r",
+            "little_tip_l",
+            "little_tip_r",
+            "middle_base_l",
+            "middle_base_r",
+            "middle_tip_l",
+            "middle_tip_r",
+            "neck",
+            "nock",
+            "offhand",
+            "pelvis",
+            "ring_base_l",
+            "ring_base_r",
+            "ring_tip_l",
+            "ring_tip_r",
+            "root",
+            "shin_l",
+            "shin_r",
+            "shin_twist_l",
+            "shin_twist_r",
+            "skirt_back",
+            "skirt_front",
+            "socket_back",
+            "socket_chest",
+            "socket_hand_l",
+            "socket_hand_r",
+            "socket_head",
+            "socket_hip_l",
+            "socket_hip_r",
+            "socket_shoulder_l",
+            "socket_shoulder_r",
+            "socket_waist",
+            "spine_lower",
+            "spine_upper",
+            "thigh_l",
+            "thigh_r",
+            "thigh_twist_l",
+            "thigh_twist_r",
+            "thumb_l",
+            "thumb_r",
+            "thumb_tip_l",
+            "thumb_tip_r",
+            "toe_l",
+            "toe_r",
+            "tool",
+            "upper_arm_l",
+            "upper_arm_r",
+            "upper_arm_twist_l",
+            "upper_arm_twist_r"
+          ],
+          "normalized_skinned_vertices": 2710,
+          "materials": 3,
+          "embedded_images": 1,
+          "missing_uv_primitive_count": 0,
+          "bad_uv_primitive_count": 0,
+          "clip_count": 10,
+          "clip_durations_s": {
+            "idle": 2.83333,
+            "walk": 0.75,
+            "run": 0.5,
+            "talk": 2.41667,
+            "dig": 1.54167,
+            "harvest": 1.33333,
+            "attack": 0.54167,
+            "sit": 3.04167,
+            "sleep": 3.625,
+            "work": 1.125
+          },
+          "morph_targets": {
+            "belt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "body_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "boots_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "face_mesh": [
+              "Smile",
+              "Frown",
+              "Wink",
+              "Surprised"
+            ],
+            "pants_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "shirt_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ],
+            "vest_mesh": [
+              "Body_Slim",
+              "Body_Stocky",
+              "Body_Heavy"
+            ]
+          },
+          "morph_target_count": 22
+        }
+      }
+    }
+  ],
+  "source_note": "Source geometry unchanged; output LODs require visual review.",
+  "blender_version": "4.3.2",
+  "rig_animations_embedded": true,
+  "billboard": {
+    "available": false,
+    "reason": "No validated 2D atlas supplied",
+    "contract": {
+      "texture": "PNG with transparency",
+      "metadata": "direction/clip/frame timing + pixel pivot",
+      "runtime": "Sprite3D billboard with atlas sub-rect; replace distant skinned mesh"
+    }
+  },
+  "source_triangles": 21818,
+  "visual_status": "NOT_REVIEWED"
+}
