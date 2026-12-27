@@ -1,0 +1,3 @@
+# Owner review
+
+The user reviewed the actual four-angle farmer render and rejected it: “That looks terrifying.” This is a specific rejection of the shown farmer visual candidate, not rejection of the reconstruction pipeline. Do not promote or use this mesh as game art. It is retained solely for silhouette, pose and proportion guide; face, topology, lighting and materials require a different final art strategy.
