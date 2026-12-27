@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "Slavs109/Sprite-studio",
+  "target_branch": "main",
+  "inspected_commit": "5ed17515fcf0354876bc31cddf546cadf0146ed8",
+  "mode": "asset_authoring",
+  "markers": [
+    "studio.py",
+    "test_rigs.py",
+    "rig-preview/project.godot"
+  ],
+  "tasks": [
+    "assets",
+    "animation",
+    "visual",
+    "performance",
+    "playtest"
+  ],
+  "default_task": "animation",
+  "resource_allowlist": [
+    "Arminando/GameRig",
+    "canitcode/video2rig",
+    "st-tech/ppf-contact-solver",
+    "gamedev-skills/awesome-gamedev-agent-skills",
+    "godotengine/godot",
+    "RodZill4/material-maker",
+    "ahujasid/mcp-for-blender",
+    "VAST-AI-Research/TripoSR",
+    "TencentARC/InstantMesh",
+    "microsoft/TRELLIS",
+    "htdt/godogen"
+  ],
+  "scenario": "Rebuild existing original rig library, test two motions and layered outfits, import and compare fixed-view preview.",
+  "acceptance": "Hashes of original pictures unchanged; pivots/contact/weights/LOD intact; output only accepted licensed assets.",
+  "native_test": "Existing python test_rigs.py, tools/check.sh and native rig preview tests.",
+  "art_boundary": "Do not replace approved 2D paper-craft or promote unapproved 3D art."
+}
