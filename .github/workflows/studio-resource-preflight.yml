@@ -1,0 +1,24 @@
+name: Studio resource preflight
+on:
+  push:
+    paths:
+      - '.studio/**'
+      - '.agents/skills/studio-resource-router/**'
+      - '.claude/skills/studio-resource-router/**'
+      - '.github/workflows/studio-resource-preflight.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  resource-routing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify project markers, candidate pins and provider parity
+        run: python3 .studio/resource-router.py --check
+      - name: Emit deterministic project task plan (advisory)
+        run: python3 .studio/resource-router.py --task all

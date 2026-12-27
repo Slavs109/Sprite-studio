@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "Slavs109/Sprite-studio",
+  "target_branch": "peasant-motion-demo",
+  "inspected_commit": "9cccc1c4bbde8ec091c9f02c4555e9ed6412e490",
+  "mode": "asset_authoring",
+  "markers": [
+    "studio.py",
+    "assets/3d/v2/exports/godot/project.godot",
+    "app/build.gradle"
+  ],
+  "tasks": [
+    "assets",
+    "animation",
+    "visual",
+    "performance",
+    "playtest"
+  ],
+  "default_task": "animation",
+  "resource_allowlist": [
+    "Arminando/GameRig",
+    "canitcode/video2rig",
+    "st-tech/ppf-contact-solver",
+    "gamedev-skills/awesome-gamedev-agent-skills",
+    "godotengine/godot",
+    "RodZill4/material-maker",
+    "ahujasid/mcp-for-blender",
+    "VAST-AI-Research/TripoSR",
+    "TencentARC/InstantMesh",
+    "microsoft/TRELLIS",
+    "htdt/godogen"
+  ],
+  "scenario": "Use same peasant motion clip and camera, compare foot/root motion, rig LOD and playback UI.",
+  "acceptance": "Clip timing and contact, deterministic import, mesh budget; no public preview publication from routing-only update.",
+  "native_test": "Existing Blender/Godot v2 export/runtime/clip tests and preview Android checks.",
+  "art_boundary": "No source model/style change or uncontrolled GPU authoring."
+}
