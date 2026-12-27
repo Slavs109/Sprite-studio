@@ -1,0 +1,15 @@
+{
+  "removed_island_vertices": 32,
+  "bones": 7,
+  "clips": [
+    "Idle",
+    "Happy_Tail_Wag",
+    "Look_Around"
+  ],
+  "vertices_moved_over_1mm": 21930,
+  "max_displacement": 0.07612210887601104,
+  "lods": {
+    "close": 9500,
+    "standard": 3400
+  }
+}

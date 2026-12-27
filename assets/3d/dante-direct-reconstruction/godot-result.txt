@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+close: ["Happy_Tail_Wag", "Idle", "Look_Around"] tail actual quaternion angle 0.2487370967865
+standard: ["Happy_Tail_Wag", "Idle", "Look_Around"] tail actual quaternion angle 0.2487370967865

@@ -1,0 +1,3 @@
+1315554c7fcf8f569b318f9e619fa06b4cb5c698c13212a06e9308fb23b8377e  Dante-Direct-close.glb
+ef027f2bba0739cde660f6313cfc7bbc7b0a8b45f7b2d82ffb89e400ea7366c5  Dante-Direct-standard.glb
+4036ec728293259170c329b3963f7a07ee7cc01afe7da4facfa4b2cc67bedc66  Dante-Direct.blend

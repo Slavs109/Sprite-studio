@@ -1,0 +1,10 @@
+{
+  "silhouette_iou_estimate": 0.9156599751287973,
+  "yaw": -10,
+  "pitch": 0,
+  "vertex_count": 27860,
+  "triangles": 55700,
+  "foreground_texture_weight_mean": 0.35302722966559713,
+  "rear_surface": "inferred vertex colors",
+  "status": "unrigged_candidate"
+}
