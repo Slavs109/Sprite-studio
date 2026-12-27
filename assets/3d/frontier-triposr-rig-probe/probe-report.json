@@ -1,0 +1,29 @@
+{
+  "source_islands": [
+    11164,
+    14,
+    10,
+    6,
+    6,
+    6,
+    6
+  ],
+  "removed_disconnected_vertices": 48,
+  "remaining_vertices": 7364,
+  "remaining_triangles": 14748,
+  "bone_count": 2,
+  "clip": "HeadTilt_Probe_ONLY",
+  "frames": [
+    1,
+    31,
+    61
+  ],
+  "head_turn_deg": 7,
+  "vertices_moved_over_1mm": 2811,
+  "max_displacement_m": 0.05523889778796977,
+  "fixed_weight_vertices": 4346,
+  "fixed_max_displacement_m": 1.1631156350631355e-06,
+  "blended_transition_vertices": 1521,
+  "result": "LIMITED_RIG_PROBE_NOT_APPROVED",
+  "limitation": "One main fused component contains fork, gripping hand, boot, basket and body; no independent accessory or limb animation; no production retopology."
+}
