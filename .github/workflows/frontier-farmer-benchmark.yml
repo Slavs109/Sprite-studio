@@ -23,6 +23,9 @@ jobs:
           ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load' "$D/import.log"
           "$G" --headless --path "$D" --script validate.gd 2>&1 | tee "$D/validate-ci.log"
           test "$(grep -c '^PASS ' "$D/validate-ci.log")" -eq 3
+      - name: Assert preserved thin tool and solid close shells
+        run: |
+          python assets/3d/frontier-farmer-benchmark/tests/check_lod_structure.py
       - name: Actual posed viewport, not artwork approval
         run: |
           set -euo pipefail
