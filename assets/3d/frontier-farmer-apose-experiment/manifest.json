@@ -1,0 +1,37 @@
+{
+  "source_sha256": "7b19a0ffcadecba04337582faf0ad2f1ab227168096b236a59b572da1ac02408",
+  "crop": [
+    0,
+    0,
+    1024,
+    1536
+  ],
+  "subject": "body",
+  "alpha_bbox": [
+    71,
+    21,
+    954,
+    1504
+  ],
+  "model_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+  "code_revision": "107cefdc244c39106fa830359024f6a2f1c78871",
+  "license": "MIT upstream and model weights",
+  "device": "CPU",
+  "resolution": 192,
+  "vertices": 15211,
+  "triangles": 30410,
+  "bounds": [
+    [
+      -0.1498410701751709,
+      -0.2864342927932739,
+      -0.4741155505180359
+    ],
+    [
+      0.19463205337524414,
+      0.2854958772659302,
+      0.48708224296569824
+    ]
+  ],
+  "rigged": false,
+  "status": "candidate_not_approved"
+}
