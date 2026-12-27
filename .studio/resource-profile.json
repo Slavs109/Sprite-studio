@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "repository": "Slavs109/Sprite-studio",
+  "target_branch": "frontier-lookdev-viewer-apk",
+  "inspected_commit": "25c193e1a072f86e2740683ffadbd0865b721ec0",
+  "mode": "android_web",
+  "markers": [
+    "app/build.gradle",
+    "app/src/main/assets/index.html",
+    "scripts/frontier-device-check.sh"
+  ],
+  "tasks": [
+    "animation",
+    "visual",
+    "ui",
+    "performance",
+    "playtest"
+  ],
+  "default_task": "playtest",
+  "resource_allowlist": [
+    "gamedev-skills/awesome-gamedev-agent-skills"
+  ],
+  "scenario": "Open existing viewer, select all approved comparison models, orbit/zoom and replay animation.",
+  "acceptance": "No asset distortion, input regression, or falsely approved final models; capture actual viewer frames.",
+  "native_test": "Use scripts/frontier-device-check.sh and existing Android viewer checks; no new preview release automatically.",
+  "art_boundary": "Viewer displays candidate assets, not proof of production art acceptance."
+}
