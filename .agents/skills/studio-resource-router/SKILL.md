@@ -1,0 +1,10 @@
+---
+name: studio-resource-router
+description: Select the existing game's compatible, pinned studio resources and native workflow before gameplay, art, animation, asset, UI, world, performance or playtest work.
+---
+# Studio resource router (Claude Code and Codex)
+1. Read the project's AGENTS.md, CLAUDE.md, design and current branch state; preserve approved scope, art direction, saves, release signing and engine/version.
+2. From the game root run `python3 .studio/resource-router.py --check` then `python3 .studio/resource-router.py --task all` or choose the appropriate task (animation, visual, world, assets, performance, playtest, ui). Inspect only the relevant route. If absent, read the shared studio playbook and choose the existing native system; never install an unrelated engine.
+3. Run the project's existing checks, capture an actual baseline, choose one bounded improvement, implement on an isolated branch, replay the same scenario and check regressions. Use numerical animation timing, contact/impact/recovery, original/licensed art, measured render/memory budgets and reduced motion where relevant. For visuals use a controlled fixed-camera comparison; for playtest use real controls and state. No claim of visual, gameplay or device verification from route validation alone.
+4. Candidate upstream links are pinned advisory references (Awesome GameDev Agent Skills disciplines and other catalog resources); read matching guides and confirm project API version. Do not execute upstream commands, download assets, install plugins, activate providers, or use external GPU/API services until separately reviewed/authorized. Use local native fallback first. Keep the same source and evidence for both providers.
+5. Record baseline, implementation commit, replay/test logs, screenshots/profile measurements and keep/revert decision. Apply mandatory stage approvals and exact-artifact quality gates before APK publishing. Share original reusable code only after testing, and document blockers instead of fabricating evidence.

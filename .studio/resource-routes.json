@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "policy": "Advisory resource selection and executable local checks only. No installation, network, model calls, engine migration, release, or production approval. Native fallback first.",
+  "resources": {
+    "canitcode/video2rig": {
+      "url": "https://github.com/canitcode/video2rig",
+      "revision": "2b94937fb532942ad8c54958d4263fcbf87d44da",
+      "license": "AGPL-3.0 tool; separate model/dependency terms",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "Arminando/GameRig": {
+      "url": "https://github.com/Arminando/GameRig",
+      "revision": "f5529583aae75c304f70cc258a341fa1e51cea6b",
+      "license": "GPL-2.0 (GitHub metadata); separate Rigify and asset terms",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "st-tech/ppf-contact-solver": {
+      "url": "https://github.com/st-tech/ppf-contact-solver",
+      "revision": "b015a3936bc493aa2b8669d573ef27a701476ffb",
+      "license": "Apache-2.0 code; verify dependencies/assets separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "idlerunner00/cartoon-terrain-studio": {
+      "url": "https://github.com/idlerunner00/cartoon-terrain-studio",
+      "revision": "7aa76ad58d4a31c4a9441f5718e8c3a31d6349a1",
+      "license": "MIT code; review THIRD_PARTY_NOTICES.md",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "gamedev-skills/awesome-gamedev-agent-skills": {
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "revision": "2edd54a2af7234030770e862b155057df79988be",
+      "license": "Apache-2.0 code/skills; review bundled materials and references separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "jrouwe/JoltPhysics": {
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "revision": "71ce8f55cefc1abcbbf12b14cba87492583fcc2c",
+      "license": "MIT code; verify dependencies",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "dimforge/rapier": {
+      "url": "https://github.com/dimforge/rapier",
+      "revision": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+      "license": "Apache-2.0 code; verify dependencies",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "KenneyNL/Starter-Kit-3D-Platformer": {
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "revision": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "license": "MIT code; README identifies bundled sprites/models/SFX as CC0; verify file provenance",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "godotengine/godot": {
+      "url": "https://github.com/godotengine/godot",
+      "revision": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+      "license": "MIT code; retain third-party notices",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "TokisanGames/Terrain3D": {
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "revision": "ea9067bfcecf8f91d2db0cf96697b4ff7010f5a7",
+      "license": "MIT code; review assets/dependencies",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "HungryProton/scatter": {
+      "url": "https://github.com/HungryProton/scatter",
+      "revision": "7198cc00078ebde61307578137c3f35223c6e438",
+      "license": "MIT addon; bundled textures may carry separate Textures.com terms",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "RodZill4/material-maker": {
+      "url": "https://github.com/RodZill4/material-maker",
+      "revision": "bc8ed144edba4229d50913ad485664b7bc40b6af",
+      "license": "MIT unless otherwise specified; verify per-file materials/assets",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "KenneyNL/Starter-Kit-City-Builder": {
+      "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+      "revision": "4535092b740b378b700efd9df9e27a631815b84a",
+      "license": "MIT code; README identifies bundled assets as CC0; verify file provenance",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "nerfstudio-project/gsplat": {
+      "url": "https://github.com/nerfstudio-project/gsplat",
+      "revision": "512d366b67073d77ca099ede742683c165dfc23b",
+      "license": "Apache-2.0 code; separately verify captures, data and dependencies",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "nerfstudio-project/nerfstudio": {
+      "url": "https://github.com/nerfstudio-project/nerfstudio",
+      "revision": "50e0e3c70c775e89333256213363badbf074f29d",
+      "license": "Apache-2.0 code; verify models/data/dependencies",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "isl-org/Open3D-ML": {
+      "url": "https://github.com/isl-org/Open3D-ML",
+      "revision": "a3d0f7a51d4eef0b94b9000a7d74af05e2d54c4f",
+      "license": "MIT license file; GitHub metadata NOASSERTION; verify all files/models/data",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "mrdoob/three.js": {
+      "url": "https://github.com/mrdoob/three.js",
+      "revision": "66e8c9b1d96946332886b8d14f13aff911b8efc1",
+      "license": "MIT code; verify examples/assets",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "VAST-AI-Research/TripoSR": {
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "revision": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "license": "MIT per upstream code/model statement; verify weights, dependencies and inputs",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "TencentARC/InstantMesh": {
+      "url": "https://github.com/TencentARC/InstantMesh",
+      "revision": "08822c52fdc399b93ea00e4fa9e596344ed52ccc",
+      "license": "Apache-2.0 code metadata; verify pretrained weights and dependencies separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "microsoft/TRELLIS": {
+      "url": "https://github.com/microsoft/TRELLIS",
+      "revision": "193e0502b5cb3eb5997ec457d5340e95d09b158e",
+      "license": "MIT code; verify weights, submodules, dependencies and outputs separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "ahujasid/mcp-for-blender": {
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "license": "GPL-3.0 (GitHub metadata); separate privacy/service terms",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "CoplayDev/unity-mcp": {
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "revision": "0572c1f659fbebbb2712f71bc5ce29ad39d2f244",
+      "license": "MIT code metadata; verify plugins/services separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "BabylonJS/Babylon.js": {
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "revision": "7a9e88ed79c0498225f288a0d314a6b382a84fed",
+      "license": "Apache-2.0 code; verify dependencies/examples/assets",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "htdt/godogen": {
+      "url": "https://github.com/htdt/godogen",
+      "revision": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "license": "MIT code; verify separate asset generation dependencies, models and outputs",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "KenneyNL/Starter-Kit-Racing": {
+      "url": "https://github.com/KenneyNL/Starter-Kit-Racing",
+      "revision": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+      "license": "MIT code; README identifies bundled models/SFX as CC0; verify file provenance",
+      "status": "candidate",
+      "android_verified": false
+    }
+  },
+  "guides": {
+    "feel": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-feel/SKILL.md",
+    "visual": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-visuals/SKILL.md",
+    "ui": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-ui-ux/SKILL.md",
+    "performance": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/performance-optimization/SKILL.md",
+    "assets": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/create-game-assets/SKILL.md",
+    "animation": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-animation/SKILL.md",
+    "godot_tests": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/godot/godot-gdscript-headless-testing/SKILL.md",
+    "web_tests": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/web-engines/web-game-playtest/SKILL.md",
+    "loop": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/workflows/game-loop/SKILL.md"
+  },
+  "engine_markers": {
+    "godot": [
+      "project.godot"
+    ],
+    "android_native": [
+      "build.gradle",
+      "build.gradle.kts"
+    ],
+    "android_web": [
+      "build.gradle",
+      "build.gradle.kts"
+    ],
+    "web": [
+      "index.html",
+      "package.json"
+    ],
+    "asset_authoring": [
+      "studio.py",
+      "project.godot"
+    ],
+    "design_only": [
+      "GAME_DESIGN.md",
+      "game-workflow.json"
+    ]
+  },
+  "modes": {
+    "godot": {
+      "animation": {
+        "guides": [
+          "animation",
+          "feel"
+        ],
+        "resources": [
+          "Arminando/GameRig",
+          "canitcode/video2rig",
+          "st-tech/ppf-contact-solver"
+        ],
+        "fallback": "Existing AnimationPlayer/AnimationTree, Sprite-studio rig and native tweens. For 2D preserve atlas/rig format; evaluate 3D authoring only for compatible original assets."
+      },
+      "visual": {
+        "guides": [
+          "visual",
+          "performance"
+        ],
+        "resources": [
+          "RodZill4/material-maker",
+          "ahujasid/mcp-for-blender"
+        ],
+        "fallback": "Existing native materials, atlases, lighting and bounded effects. Compare identical scene and hardware."
+      },
+      "world": {
+        "guides": [
+          "visual",
+          "performance"
+        ],
+        "resources": [
+          "TokisanGames/Terrain3D",
+          "HungryProton/scatter",
+          "KenneyNL/Starter-Kit-City-Builder",
+          "idlerunner00/cartoon-terrain-studio",
+          "jrouwe/JoltPhysics",
+          "KenneyNL/Starter-Kit-3D-Platformer",
+          "KenneyNL/Starter-Kit-Racing"
+        ],
+        "fallback": "Existing terrain/grid/scenes/physics. Only profile matching terrain/placement/physics authoring in isolation; no wholesale demo import."
+      },
+      "assets": {
+        "guides": [
+          "assets",
+          "animation"
+        ],
+        "resources": [
+          "ahujasid/mcp-for-blender",
+          "Arminando/GameRig",
+          "canitcode/video2rig",
+          "VAST-AI-Research/TripoSR",
+          "TencentARC/InstantMesh",
+          "microsoft/TRELLIS"
+        ],
+        "fallback": "Original or approved shared assets; Blender/rig export, topology/LOD/import check."
+      },
+      "performance": {
+        "guides": [
+          "performance",
+          "godot_tests"
+        ],
+        "resources": [
+          "godotengine/godot",
+          "jrouwe/JoltPhysics"
+        ],
+        "fallback": "Native profiler, existing renderer, exact baseline frame time and memory; avoid unnecessary plugins."
+      },
+      "playtest": {
+        "guides": [
+          "godot_tests",
+          "loop"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills",
+          "godotengine/godot"
+        ],
+        "fallback": "Existing headless checks, ordinary input and repeatable device scenario; signed APK gates remain."
+      },
+      "ui": {
+        "guides": [
+          "ui",
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Native controls; touch and reduced motion; preserve rules and saves."
+      }
+    },
+    "android_web": {
+      "animation": {
+        "guides": [
+          "feel",
+          "ui"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing CSS/Canvas/JS animation; honor reduced motion, use elapsed seconds and cancel safely."
+      },
+      "visual": {
+        "guides": [
+          "ui",
+          "visual"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Current art, contrast and feedback; no WebGL dependency or 3D migration."
+      },
+      "ui": {
+        "guides": [
+          "ui",
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Use native WebView and existing responsive UI; keyboard/touch, focus, reduced motion and save checks."
+      },
+      "performance": {
+        "guides": [
+          "performance",
+          "web_tests"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Measure web frame time, memory and startup; existing engines first."
+      },
+      "playtest": {
+        "guides": [
+          "web_tests",
+          "loop"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing Node/JS tests, actual device/WebView controls and Android gates."
+      }
+    },
+    "android_native": {
+      "ui": {
+        "guides": [
+          "ui",
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing Compose/Canvas native controls and accessibility; no foreign engine."
+      },
+      "animation": {
+        "guides": [
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing frame/time based native animation with reduced motion."
+      },
+      "performance": {
+        "guides": [
+          "performance"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Android profiler, existing JVM/Gradle tests, frame time and APK size."
+      },
+      "playtest": {
+        "guides": [
+          "loop",
+          "ui"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing JVM and Android/Maestro tests and real touch scenario."
+      }
+    },
+    "web": {
+      "ui": {
+        "guides": [
+          "ui",
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Existing HTML/CSS/JS; keyboard/touch and accessibility."
+      },
+      "animation": {
+        "guides": [
+          "feel"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Use current Canvas/DOM, elapsed seconds and cancellation."
+      },
+      "performance": {
+        "guides": [
+          "performance",
+          "web_tests"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Use local capture and existing browser performance tooling."
+      },
+      "playtest": {
+        "guides": [
+          "web_tests",
+          "loop"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Run existing Node checks and real browser interactions; do not imply Android release."
+      }
+    },
+    "asset_authoring": {
+      "assets": {
+        "guides": [
+          "assets",
+          "visual"
+        ],
+        "resources": [
+          "ahujasid/mcp-for-blender",
+          "RodZill4/material-maker",
+          "VAST-AI-Research/TripoSR",
+          "TencentARC/InstantMesh",
+          "microsoft/TRELLIS",
+          "nerfstudio-project/gsplat",
+          "nerfstudio-project/nerfstudio",
+          "isl-org/Open3D-ML",
+          "htdt/godogen"
+        ],
+        "fallback": "Approved original local Blender workflows and licensed captures, validate meshes/weights/materials/LOD; GPU services and downloads remain gated."
+      },
+      "animation": {
+        "guides": [
+          "animation",
+          "feel"
+        ],
+        "resources": [
+          "Arminando/GameRig",
+          "canitcode/video2rig",
+          "st-tech/ppf-contact-solver"
+        ],
+        "fallback": "Local original Blender Actions/rigs and Godot reference playback; validate contact, loops and export."
+      },
+      "visual": {
+        "guides": [
+          "visual",
+          "assets"
+        ],
+        "resources": [
+          "RodZill4/material-maker",
+          "ahujasid/mcp-for-blender"
+        ],
+        "fallback": "Compare actual model captures against approved references; independent visual acceptance before promotion."
+      },
+      "performance": {
+        "guides": [
+          "performance",
+          "godot_tests"
+        ],
+        "resources": [
+          "godotengine/godot",
+          "ahujasid/mcp-for-blender"
+        ],
+        "fallback": "Measure triangles, skin influences, textures, draw and render cost, LOD transitions."
+      },
+      "playtest": {
+        "guides": [
+          "godot_tests",
+          "loop"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Validate existing desktop tools, imported meshes and running preview; not Android proof."
+      }
+    },
+    "design_only": {
+      "visual": {
+        "guides": [
+          "visual",
+          "assets"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Use approved art direction and reference review, no production asset adoption."
+      },
+      "assets": {
+        "guides": [
+          "assets"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Maintain art bible, immutable target, provenance and owner acceptance; no implementation until active code branch."
+      },
+      "playtest": {
+        "guides": [
+          "loop"
+        ],
+        "resources": [
+          "gamedev-skills/awesome-gamedev-agent-skills"
+        ],
+        "fallback": "Use existing design-stage evidence, route to active playable branch; no playable proof on design-only branch."
+      }
+    }
+  },
+  "conditional_resources": {
+    "dimforge/rapier": "Rust/WASM or proven compatible GDExtension only.",
+    "TokisanGames/Terrain3D": "3D terrain only; validate renderer and exact engine.",
+    "HungryProton/scatter": "Godot procedural placement; separate texture terms.",
+    "nerfstudio-project/gsplat": "Desktop CUDA splatting research only.",
+    "nerfstudio-project/nerfstudio": "Desktop CUDA capture reconstruction only.",
+    "isl-org/Open3D-ML": "Offline point-cloud research only.",
+    "mrdoob/three.js": "Existing or approved browser 3D preview only; not native engine replacement.",
+    "VAST-AI-Research/TripoSR": "Local original image-to-mesh pilot; validate topology/weights.",
+    "TencentARC/InstantMesh": "Local supported GPU; confirm weights/dependency terms.",
+    "microsoft/TRELLIS": "Local supported GPU, upstream VRAM requirement; confirm weights/dependencies.",
+    "CoplayDev/unity-mcp": "Existing Unity only; do not migrate.",
+    "BabylonJS/Babylon.js": "Approved standalone browser 3D only.",
+    "htdt/godogen": "Read only or reviewed local authoring; external API costs need authorization.",
+    "KenneyNL/Starter-Kit-Racing": "Approved vehicle/racing feature only."
+  }
+}
