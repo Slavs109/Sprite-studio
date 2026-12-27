@@ -1,0 +1,6 @@
+Godot 4.8.stable.official.6b1d9928d
+Headless --editor --import --quit, isolated authoring source with .gdignore: no ERROR or SCRIPT ERROR in import log.
+Headless --script validate.gd result:
+GLB imported and instantiated; root=frontier-alt
+Skeleton bones=16
+Initial import reported Blender path not set due to .blend in project root; solved by excluding authoring directory. No graphical Godot capture, animation, skin deformation or physical device performance test performed.
