@@ -40,11 +40,11 @@ from matplotlib.collections import PolyCollection
 src = Path(sys.argv[1])
 out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 sha = hashlib.sha256(src.read_bytes()).hexdigest()
-assert sha == "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf"
-im = Image.open(src).convert("RGBA")
-assert im.size == (1536,1024)
 subject=sys.argv[3] if len(sys.argv)>3 else "farmer"
-box={"farmer":(0,0,512,490),"merchant":(1024,490,1536,1024)}[subject]
+assert sha == ("1ce47ce6c2c28e7c8c338b9c27a6285134717eab64b15e5c6191485170f26f28" if subject=="head" else "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf")
+im = Image.open(src).convert("RGBA")
+assert im.size == ((1312,1199) if subject=="head" else (1536,1024))
+box={"farmer":(0,0,512,490),"merchant":(1024,490,1536,1024),"head":(0,0,1312,1199)}[subject]
 crop=im.crop(box)
 # First quadrant contains one complete farmer and pitchfork, not the lower row.
 # Use original alpha, fit the subject inside a square gray image.
@@ -70,7 +70,7 @@ model.renderer.set_chunk_size(8192)
 with torch.no_grad():
     codes=model([canvas], device="cpu")
     print("INFERENCE COMPLETE",flush=True)
-    mesh=model.extract_mesh(codes,has_vertex_color=True,resolution=128)[0]
+    mesh=model.extract_mesh(codes,has_vertex_color=True,resolution=192 if subject=="head" else 128)[0]
 assert len(mesh.vertices)>100 and len(mesh.faces)>100 and np.all(mesh.extents>0.01)
 mesh.fix_normals()
 mesh.export(out/(subject+".glb"))
@@ -94,4 +94,4 @@ for ax,angle in zip(axes[1:], [0,90,180]):
     ax.add_collection(PolyCollection(poly[order],facecolors=col[f].mean(axis=1)[order],edgecolors="none"))
     ax.set_xlim(-.8,.8);ax.set_ylim(-.8,.8);ax.set_aspect("equal");ax.axis("off");ax.set_title(f"Geometry {angle}°")
 fig.savefig(out/"mesh-views.png",dpi=160,bbox_inches="tight");plt.close(fig)
-(out/"manifest.json").write_text(json.dumps({"source_sha256":sha,"crop":box,"subject":subject,"alpha_bbox":bbox,"model_revision":rev,"code_revision":"107cefdc244c39106fa830359024f6a2f1c78871","license":"MIT upstream and model weights","device":"CPU","resolution":128,"vertices":len(mesh.vertices),"triangles":len(mesh.faces),"bounds":mesh.bounds.tolist(),"rigged":False,"status":"candidate_not_approved"},indent=2))
+(out/"manifest.json").write_text(json.dumps({"source_sha256":sha,"crop":box,"subject":subject,"alpha_bbox":bbox,"model_revision":rev,"code_revision":"107cefdc244c39106fa830359024f6a2f1c78871","license":"MIT upstream and model weights","device":"CPU","resolution":192 if subject=="head" else 128,"vertices":len(mesh.vertices),"triangles":len(mesh.faces),"bounds":mesh.bounds.tolist(),"rigged":False,"status":"candidate_not_approved"},indent=2))

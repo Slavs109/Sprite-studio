@@ -1,0 +1,3 @@
+# Technical head source
+
+Exact separately generated transparent technical head concept derived from the approved Frontier farmer design. SHA256 1ce47ce6c2c28e7c8c338b9c27a6285134717eab64b15e5c6191485170f26f28, 1312x1199 RGBA. Source artwork only, not approved gameplay art or approved model. One bounded CPU experiment at 192³ extraction resolution, preserve original alpha; compare actual geometry around all sides before any discussion of retopology/rigging.
