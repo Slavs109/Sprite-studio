@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS farmer-apose-benchmark.glb bones=16 colored_skinned_surfaces=6 head_rotation_delta=0.02443419396877 spine_rotation_delta=0.00768947973847 normal_maps=11 roughness_maps=4
+PASS farmer-apose-benchmark-close.glb bones=16 colored_skinned_surfaces=6 head_rotation_delta=0.02443419396877 spine_rotation_delta=0.00768947973847 normal_maps=11 roughness_maps=4
+PASS farmer-apose-benchmark-standard.glb bones=16 colored_skinned_surfaces=6 head_rotation_delta=0.02443419396877 spine_rotation_delta=0.00768947973847 normal_maps=11 roughness_maps=4

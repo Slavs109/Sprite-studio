@@ -1,0 +1,39 @@
+name: Frontier one farmer benchmark
+on:
+  push:
+    branches: [frontier-farmer-benchmark]
+    paths: ['assets/3d/frontier-farmer-benchmark/**', '.github/workflows/frontier-farmer-benchmark.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/engine.sh
+      - run: sudo apt-get update -q && sudo apt-get install -yq xvfb libgl1-mesa-dri
+      - name: Import and exercise all real benchmark LODs
+        run: |
+          set -euo pipefail
+          D=assets/3d/frontier-farmer-benchmark
+          G="$RUNNER_TEMP/godot-engine/godot"
+          "$G" --headless --path "$D" --editor --import --quit 2>&1 | tee "$D/import.log"
+          ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load' "$D/import.log"
+          "$G" --headless --path "$D" --script validate.gd 2>&1 | tee "$D/validate-ci.log"
+          test "$(grep -c '^PASS ' "$D/validate-ci.log")" -eq 3
+      - name: Actual posed viewport, not artwork approval
+        run: |
+          set -euo pipefail
+          D=assets/3d/frontier-farmer-benchmark
+          G="$RUNNER_TEMP/godot-engine/godot"
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 90 xvfb-run -a -s "-screen 0 960x960x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility --resolution 960x960 --script capture.gd 2>&1 | tee "$D/capture.log"
+          test -s "$D/capture-apose.png" && test -s "$D/capture-face.png"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontier-farmer-benchmark-evidence
+          path: |
+            assets/3d/frontier-farmer-benchmark/capture-*.png
+            assets/3d/frontier-farmer-benchmark/*.log
