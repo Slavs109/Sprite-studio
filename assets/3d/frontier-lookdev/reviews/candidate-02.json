@@ -1,0 +1,70 @@
+{
+  "style_id": "semi-realistic-3d-chibi-fantasy",
+  "style_version": 1,
+  "asset_id": "frontier-citizen-candidate-02",
+  "category": "humanoid",
+  "source": {
+    "repository": "Slavs109/Sprite-studio",
+    "commit": "9697538918a82a56b88c556cf1314ab14723950c",
+    "path": "assets/3d/frontier-lookdev/frontier-citizen-close.glb",
+    "sha256": "f16c3e8aab4d35cadd813b8630d79d978aa2396fe0740ee970b0b225b2ecb81f",
+    "license": "Owner-provided reference and original Sprite-studio rig/asset; TripoSR MIT code and model provenance at assets/3d/reference-pilot/README.md. No new third-party asset or external redistribution approval claimed."
+  },
+  "metrics": {
+    "head_ratio": null,
+    "standard_triangles": 4412,
+    "close_triangles": 14156
+  },
+  "evidence": {
+    "engine_import": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034719230/artifacts/17946106498 (import.log and validation.log)",
+    "game_camera_capture": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034719230/artifacts/17946106498 (capture-0.png)",
+    "capture_sha256": "13b8b48d17f84bcd590807360258667e4c848dc1dd4559df1afd4807903bf04b",
+    "rig_deformation": "30 clip skeletal movement tests and 95 bone assertions passed. Contact, clipping and visual deformation not measured.",
+    "material_check": "Five PBR channels verified on all three imports; material appearance independently reviewed below.",
+    "mobile_profile": ""
+  },
+  "builder": "Sprite Studio look-development builder",
+  "reviewer": "Independent visual QA",
+  "scores": {
+    "anatomy": {
+      "score": 2,
+      "evidence": "capture-0: jagged tan iris rings, indistinct eyelid, nose/lips, mitten hands, unified garments."
+    },
+    "material": {
+      "score": 2,
+      "evidence": "capture-0/2: darkened lighting improved but uniformly noisy surfaces and clay hair."
+    },
+    "silhouette": {
+      "score": 3,
+      "evidence": "capture-0/1: taller citizen and readable timber silhouette; repeated tree balls."
+    },
+    "deformation": {
+      "score": null,
+      "evidence": "Static captures only, no independent rendered motion/contact assessment."
+    },
+    "environment_coherence": {
+      "score": 2,
+      "evidence": "capture-2/3: uniform tree crowns, sparse repeated blades, flat horizon and grey veil."
+    },
+    "readability": {
+      "score": 3,
+      "evidence": "Day less washed, path flush, preserved cottage/person visibility; Hush still uniform."
+    },
+    "polish": {
+      "score": 2,
+      "evidence": "capture-0–4: stronger night lighting but proportions, hair, cloth and foliage need substantial work."
+    }
+  },
+  "blocking_findings": [
+    "Anatomical crown-to-chin height unverified; do not substitute hair-inclusive estimate.",
+    "Desktop software render 431515–443223 triangle passes exceed 350000; draw calls 95–114 pass.",
+    "Two GL texture leak errors on shutdown; root cause unknown.",
+    "Anatomy, face, apparel, hands, boots and hair still legacy stylized; new sculpt/retopology required.",
+    "Visual rig deformation/equipment/IK and actual physical phone profile untested.",
+    "No user approval; not eligible for promotion."
+  ],
+  "owner_approval": {
+    "decision": "pending",
+    "evidence": ""
+  }
+}
