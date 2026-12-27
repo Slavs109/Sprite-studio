@@ -41,8 +41,8 @@ jobs:
       - name: Reconstruct approved source crop on CPU
         run: |
           mkdir -p experiment-output
-          PYTHONPATH="${RUNNER_TEMP}/TripoSR" timeout 540s /usr/bin/time -v python tools/frontier_triposr_cpu.py assets/3d/frontier-visual-reference/Frontier-characters-reference.png experiment-output 2>&1 | tee experiment-output/inference.log
-          test -s experiment-output/farmer.glb
+          PYTHONPATH="${RUNNER_TEMP}/TripoSR" timeout 540s /usr/bin/time -v python tools/frontier_triposr_cpu.py assets/3d/frontier-visual-reference/Frontier-characters-reference.png experiment-output merchant 2>&1 | tee experiment-output/inference.log
+          test -s experiment-output/merchant.glb
           test -s experiment-output/mesh-views.png
       - uses: actions/upload-artifact@v4
         if: always()
