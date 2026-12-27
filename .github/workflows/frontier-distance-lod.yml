@@ -1,0 +1,49 @@
+name: Frontier distance LOD pilot
+on:
+  pull_request:
+    branches: [frontier-chibi-fantasy]
+    paths:
+      - 'assets/3d/frontier-environment-refined/**'
+      - '.github/workflows/frontier-distance-lod.yml'
+  push:
+    branches: [frontier-chibi-fantasy]
+    paths:
+      - 'assets/3d/frontier-environment-refined/**'
+      - '.github/workflows/frontier-distance-lod.yml'
+permissions:
+  contents: read
+jobs:
+  test-and-capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: bash tools/engine.sh
+      - name: Import and test actual standalone building and oak
+        run: |
+          set -euo pipefail
+          D=assets/3d/frontier-environment-refined
+          G="$RUNNER_TEMP/godot-engine/godot"
+          "$G" --headless --path "$D" --editor --import --quit 2>&1 | tee "$D/lod-switch-import.log"
+          timeout 60 "$G" --headless --path "$D" -s lod_switch_test.gd 2>&1 | tee "$D/lod-switch-validation.log"
+          grep -Fq 'LOD actual Farmhouse' "$D/lod-switch-validation.log"
+          grep -Fq 'LOD actual Mature-Oak' "$D/lod-switch-validation.log"
+          grep -Fq 'LOD tests total failures=0' "$D/lod-switch-validation.log"
+          ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load|FAIL LOD' "$D/lod-switch-import.log" "$D/lod-switch-validation.log"
+      - name: Capture four real camera-driven transitions
+        run: |
+          set -euo pipefail
+          sudo apt-get update -q && sudo apt-get install -yq xvfb libgl1-mesa-dri
+          D=assets/3d/frontier-environment-refined
+          G="$RUNNER_TEMP/godot-engine/godot"
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 120 xvfb-run -a -s "-screen 0 1280x800x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility --resolution 1280x800 -s lod_switch_preview.gd 2>&1 | tee "$D/lod-switch-capture.log"
+          test "$(grep -c 'LOD CAPTURE' "$D/lod-switch-capture.log")" -eq 4
+          test "$(find "$D" -maxdepth 1 -name 'lod-switch-*.png' | wc -l)" -eq 4
+          ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load|Texture with GL ID.*leaked' "$D/lod-switch-capture.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontier-distance-lod-evidence
+          path: |
+            assets/3d/frontier-environment-refined/lod-switch-*.log
+            assets/3d/frontier-environment-refined/lod-switch-*.png
