@@ -43,7 +43,9 @@ sha = hashlib.sha256(src.read_bytes()).hexdigest()
 assert sha == "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf"
 im = Image.open(src).convert("RGBA")
 assert im.size == (1536,1024)
-crop = im.crop((0,0,512,490))
+subject=sys.argv[3] if len(sys.argv)>3 else "farmer"
+box={"farmer":(0,0,512,490),"merchant":(1024,490,1536,1024)}[subject]
+crop=im.crop(box)
 # First quadrant contains one complete farmer and pitchfork, not the lower row.
 # Use original alpha, fit the subject inside a square gray image.
 alpha = crop.getchannel("A")
@@ -71,8 +73,8 @@ with torch.no_grad():
     mesh=model.extract_mesh(codes,has_vertex_color=True,resolution=128)[0]
 assert len(mesh.vertices)>100 and len(mesh.faces)>100 and np.all(mesh.extents>0.01)
 mesh.fix_normals()
-mesh.export(out/"farmer.glb")
-mesh.export(out/"farmer.obj")
+mesh.export(out/(subject+".glb"))
+mesh.export(out/(subject+".obj"))
 print("MESH EXTRACTED",len(mesh.vertices),len(mesh.faces),mesh.extents.tolist(),flush=True)
 
 # Render actual mesh geometry (not NeRF images or reference projections) using
@@ -92,4 +94,4 @@ for ax,angle in zip(axes[1:], [0,90,180]):
     ax.add_collection(PolyCollection(poly[order],facecolors=col[f].mean(axis=1)[order],edgecolors="none"))
     ax.set_xlim(-.8,.8);ax.set_ylim(-.8,.8);ax.set_aspect("equal");ax.axis("off");ax.set_title(f"Geometry {angle}°")
 fig.savefig(out/"mesh-views.png",dpi=160,bbox_inches="tight");plt.close(fig)
-(out/"manifest.json").write_text(json.dumps({"source_sha256":sha,"crop":[0,0,512,490],"alpha_bbox":bbox,"model_revision":rev,"code_revision":"107cefdc244c39106fa830359024f6a2f1c78871","license":"MIT upstream and model weights","device":"CPU","resolution":128,"vertices":len(mesh.vertices),"triangles":len(mesh.faces),"bounds":mesh.bounds.tolist(),"rigged":False,"status":"candidate_not_approved"},indent=2))
+(out/"manifest.json").write_text(json.dumps({"source_sha256":sha,"crop":box,"subject":subject,"alpha_bbox":bbox,"model_revision":rev,"code_revision":"107cefdc244c39106fa830359024f6a2f1c78871","license":"MIT upstream and model weights","device":"CPU","resolution":128,"vertices":len(mesh.vertices),"triangles":len(mesh.faces),"bounds":mesh.bounds.tolist(),"rigged":False,"status":"candidate_not_approved"},indent=2))
