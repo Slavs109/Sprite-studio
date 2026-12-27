@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS hybrid-farmer.glb bones=16 head_colored_skinned_surfaces=1 head_rotation_delta=0.02593025378883 body_PBR_surfaces=15
+PASS hybrid-farmer-close.glb bones=16 head_colored_skinned_surfaces=1 head_rotation_delta=0.02593025378883 body_PBR_surfaces=15
+PASS hybrid-farmer-standard.glb bones=16 head_colored_skinned_surfaces=1 head_rotation_delta=0.02593025378883 body_PBR_surfaces=15
