@@ -2,6 +2,8 @@ extends Node3D
 # Original procedural set: editable scene composition, not a finalized production asset.
 var rng := RandomNumberGenerator.new()
 var env := Environment.new()
+var shared_sky := Sky.new()
+var shared_sky_material := ProceduralSkyMaterial.new()
 var sun := DirectionalLight3D.new()
 var camera := Camera3D.new()
 var hero: Node3D
@@ -88,15 +90,14 @@ func set_view(i):
 	var night=i==4
 	var hush=i==3
 	hearth.light_energy=.75 if night else .0
-	var sky=Sky.new()
-	var sm=ProceduralSkyMaterial.new()
+	var sm=shared_sky_material
 	sm.sky_top_color=Color("2a425b") if night else (Color("758894") if hush else Color("6b9bbb"))
 	sm.sky_horizon_color=Color("5a6175") if night else (Color("aab1af") if hush else Color("9cb4bf"))
 	sm.ground_bottom_color=Color("111926")
 	sm.ground_horizon_color=sm.sky_horizon_color
-	sky.sky_material=sm
+	if shared_sky.sky_material != sm: shared_sky.sky_material=sm
 	env.background_mode=Environment.BG_SKY
-	env.sky=sky
+	if env.sky != shared_sky: env.sky=shared_sky
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color=Color("9faabf") if night or hush else Color("c5d7e3")
 	env.ambient_light_energy=.36 if night else .43

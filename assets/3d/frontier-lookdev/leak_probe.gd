@@ -28,6 +28,7 @@ func run():
 			var im=root.get_texture().get_image()
 			print("Read pixel ",im.get_pixel(0,0))
 		if "--swap-sky" in flags: e.sky=create_sky(Color(.2+i*.08,.3,.5))
+		if "--mutate-sky" in flags: e.sky.sky_material.sky_top_color=Color(.2+i*.08,.3,.5)
 	n.queue_free()
 	e=null
 	for j in range(8): await process_frame
