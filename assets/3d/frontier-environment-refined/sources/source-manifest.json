@@ -260,5 +260,61 @@
         "md5": "49c08fb74ed781e9632b543b8e19c8cb"
       }
     }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Ground037",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Ground037",
+    "download": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+    "zip_sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e",
+    "derived": {
+      "forest_color.jpg": {
+        "source": "Ground037_1K-JPG_Color.jpg",
+        "sha256": "5ff0cfbaaf9d653eac862bbfa879cfa361cad51a48adb1fe9a22b903d24d775a"
+      },
+      "forest_normal.jpg": {
+        "source": "Ground037_1K-JPG_NormalGL.jpg",
+        "sha256": "9c0835948922f63590bfb23e947ed63a1a7890de5ff1547d23c5a98aae112946"
+      },
+      "forest_rough.jpg": {
+        "source": "Ground037_1K-JPG_Roughness.jpg",
+        "sha256": "7ccf1e440dedddb65b35792617e0f65d2d34845010a7c7a08695ed23cc601636"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Bark006",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Bark006",
+    "download": "https://ambientcg.com/get?file=Bark006_1K-JPG.zip",
+    "zip_sha256": "2eba78074c48f3c718d11b355e02b702ded71c2e2d191d34960f178ad917d3ab",
+    "derived": {
+      "bark_color.jpg": {
+        "source": "Bark006_1K-JPG_Color.jpg",
+        "sha256": "f08641ff953ea3f3f4b749ba9ab40a381c5fc2a05e1be37023e3343975ed8a4f"
+      },
+      "bark_normal.jpg": {
+        "source": "Bark006_1K-JPG_NormalGL.jpg",
+        "sha256": "8f6e917f275babfa2ff12f5f214c7bd5fbe1ae55b57d6fb2d7856b2b0406c4e5"
+      },
+      "bark_rough.jpg": {
+        "source": "Bark006_1K-JPG_Roughness.jpg",
+        "sha256": "681cefa5ae23692765c261de379edf8289b6356d31c641a09bb03c2f9a25fcb6"
+      }
+    }
+  },
+  {
+    "derivations": "Reference candidate v2: Wood001 maps for hewn timber (toned), real tile crop from RoofingTiles015C, darker clay/wood/stone/plaster and forest/bark photo tones; source assets remain CC0",
+    "derived_after_tone": {
+      "timber_color.jpg": "db5cfa0a80afd3b5094c9d45bc6111431fa581feaf146ff7db638d29705cb8d9",
+      "forest_color.jpg": "15de3ba9150c4284d5599f11370d7ea45d98f96c61895fb137ce54ce89721ea3",
+      "plaster_color.jpg": "4a7ec399e315fa74d31308e02f7e64839c21a02ed06878b4b937836e72676f49",
+      "roof_color.jpg": "a35481e7acb67b30c013e171172d7692bb899316ecb97bd370321695ce01917c",
+      "stone_color.jpg": "fa20d24e553f1f744eff4209ddace3a31658082bfb16cf3ea0f6fe1f17012d38",
+      "wood_color.jpg": "b5d3ce1a3ef7e302d5a45b1f349eccf31736048a48bc28529bfb3a83076f837d",
+      "bark_color.jpg": "d3dabeb05502aa6c7bafc6042ae20f9749e34c2d9594372b32a7e3116328817f"
+    }
   }
 ]

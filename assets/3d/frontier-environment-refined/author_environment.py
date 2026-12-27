@@ -26,7 +26,7 @@ def material(name,key=None,tint=(1,1,1),rough=.8,metal=0,alpha=False,emission=No
    if noncolor: im.colorspace_settings.name='Non-Color'
    tex=nodes.new('ShaderNodeTexImage');tex.image=im;tex.interpolation='Linear'
    if suffix=='normal':
-    nm=nodes.new('ShaderNodeNormalMap');nm.inputs['Strength'].default_value=.8
+    nm=nodes.new('ShaderNodeNormalMap');nm.inputs['Strength'].default_value=.48 if key in ['timber','wood','stone','plaster'] else (.52 if key=='bark' else .65)
     links.new(tex.outputs['Color'],nm.inputs['Color']);links.new(nm.outputs[0],bs.inputs['Normal'])
    elif suffix=='color':
     multiply=nodes.new('ShaderNodeMixRGB');multiply.blend_type='MULTIPLY';multiply.inputs[0].default_value=1; multiply.inputs[2].default_value=(*tint,1)
@@ -44,7 +44,7 @@ roof=material('Fired weathered clay roof','roof',(.85,.59,.43))
 earth=material('Forest moss and earth','forest',(.78,.78,.68))
 bark=material('Mature oak bark','bark',(.74,.68,.56))
 leaf=material('Textured leaf clusters','oak_leaf',(.76,.84,.59),.95,alpha=True)
-water=material('Deep river',None,(.09,.25,.26),.20,.32)
+water=material('Deep river','river',(1,1,1),.21,.05)
 waterline=material('Water crests',None,(.31,.50,.53),.32)
 dark=material('Shadowed opening',None,(.045,.032,.022),.95)
 metal=material('Hand forged iron',None,(.13,.11,.09),.62,.75)
@@ -112,23 +112,25 @@ def cube(name,center,size,mat,zone,rot=None,bevel=.0,tile=1,irreg=0):
 def beam(a,b,w,d,mat,zone,bevel=.025,irreg=.005):
  a,b=Vector(a),Vector(b);q=(b-a).to_track_quat('Z','Y')
  return cube('Hewn timber', (a+b)/2,(w,d,(b-a).length),mat,zone,q,bevel,1.15,irreg)
-def tube(name,points,radii,mat,zone,seg=9,twist=.2,smooth=True):
+def tube(name,points,radii,mat,zone,seg=9,twist=.2,smooth=True,caps=True):
  pp=[Vector(p) for p in points];verts=[];uv=[]
  acc=[0]
  for i in range(1,len(pp)):acc.append(acc[-1]+(pp[i]-pp[i-1]).length)
  for i,p in enumerate(pp):
   tang=pp[min(i+1,len(pp)-1)]-pp[max(0,i-1)]
-  q=tang.normalized().to_track_quat('Z','Y')
+  tang=tang.normalized(); ref=Vector((0,1,0)) if abs(tang.y)<.94 else Vector((1,0,0))
+  vx=ref.cross(tang).normalized();vy=tang.cross(vx).normalized()
   for j in range(seg):
    a=j*2*pi/seg+i*twist
    r=radii[i]*(1+.12*sin(j*2.39+i*1.7))
-   verts.append(p+q@Vector((r*cos(a),r*sin(a),0)))
+   verts.append(p+vx*(r*cos(a))+vy*(r*sin(a)))
  faces=[]
  for i in range(len(pp)-1):
   for j in range(seg):
    k=(j+1)%seg;faces.append((i*seg+j,i*seg+k,(i+1)*seg+k,(i+1)*seg+j));uv.append([(j/seg,acc[i]*.55),((j+1)/seg,acc[i]*.55),((j+1)/seg,acc[i+1]*.55),(j/seg,acc[i+1]*.55)])
- faces.append(tuple(reversed(range(seg))));uv.append([(cos(j*2*pi/seg)*.5+.5,sin(j*2*pi/seg)*.5+.5) for j in reversed(range(seg))])
- faces.append(tuple(range((len(pp)-1)*seg,len(pp)*seg)));uv.append([(cos(j*2*pi/seg)*.5+.5,sin(j*2*pi/seg)*.5+.5) for j in range(seg)])
+ if caps:
+  faces.append(tuple(reversed(range(seg))));uv.append([(cos(j*2*pi/seg)*.5+.5,sin(j*2*pi/seg)*.5+.5) for j in reversed(range(seg))])
+  faces.append(tuple(range((len(pp)-1)*seg,len(pp)*seg)));uv.append([(cos(j*2*pi/seg)*.5+.5,sin(j*2*pi/seg)*.5+.5) for j in range(seg)])
  return mesh(name,verts,faces,mat,zone,uv,smooth)
 def rock(p,r,zone):
  x,y,z=p;v=[]
@@ -147,8 +149,8 @@ def terrain_h(x,y):
  base=.16*sin(x*.29)*cos(y*.28)+.20*sin(y*.15)+.095*sin(x*.9+y*.4)
  if -7<x<3 and -6<y<4:base*=.12
  river=6.7+sin(y*.17)*1.2
- cut=max(0,1-abs(x-river)/2.6)
- base-=.85*cut*cut
+ cut=max(0,1-abs(x-river)/3.05)
+ base-=.80*cut*cut
  base+=max(0,y-11)*.035
  return base
 def terrain():
@@ -219,7 +221,7 @@ def barrel(p,zone,r=.25,h=.63):
  p=Vector(p);points=[p+Vector((0,0,z)) for z in [0,.09,h*.5,h-.09,h]]
  tube('Oak barrel staves',points,[r*.82,r*.95,r,r*.95,r*.82],plank,zone,12,.0)
  for z in [.12,h-.12]:
-  tube('Barrel iron hoop',[p+Vector((0,0,z-.035)),p+Vector((0,0,z+.035))],[r,r],metal,zone,12,.0)
+  tube('Barrel iron hoop',[p+Vector((0,0,z-.035)),p+Vector((0,0,z+.035))],[r,r],metal,zone,12,.0,caps=False)
 def small_petal(p,r,zone,mat=petal):
  p=Vector(p);verts=[p+Vector((0,0,.04))]
  for j in range(8):
@@ -338,8 +340,8 @@ def main_house():
    p=(x+sin(j*.9)*.15,yy,zz);q=(x+sin((j+1)*.9)*.15,yy-.01,zz+.24)
    tube('Ivy climbing stem',[p,q],[.025,.012],green,z,6)
    for dx in [-1,1]:
-    c=Vector(q)+Vector((dx*.12,0,0));v=[c+Vector((0,-.03,-.12)),c+Vector((.10,-.04,.045)),c+Vector((0,-.03,.17)),c+Vector((-.10,-.04,.045))]
-    mesh('Ivy leaf',v,[(0,1,2),(0,2,3)],green,z,[[(.5,0),(1,.4),(.5,1)],[(.5,0),(.5,1),(0,.4)]])
+    c=Vector(q)+Vector((dx*.12,0,0));v=[c+Vector((0,-.03,-.12)),c+Vector((.075,-.045,-.04)),c+Vector((.13,-.03,.045)),c+Vector((.064,-.035,.115)),c+Vector((0,-.025,.17)),c+Vector((-.064,-.035,.115)),c+Vector((-.13,-.03,.045)),c+Vector((-.075,-.045,-.04)),c+Vector((0,-.075,.02))]
+    mesh('Folded ivy leaf',v,[(8,i,(i+1)%8) for i in range(8)],green,z,None,True)
  for xx in [-7.3,-6.0,-4.7,-3.4,-2.1]:
   yy=-4.1;beam((xx,yy,.01),(xx+.025,yy,.9),.125,.125,timber,z,.027)
  for zz in [.31,.66]:
@@ -374,28 +376,29 @@ def old_oak(x,y,h,zone):
    b=a+(k-1.5)*.55;v2=Vector((cos(b),sin(b),0))
    twig=end+v2*h*.13+Vector((0,0,random.uniform(-.06,.12)*h))
    tube('Leaf-bearing twigs',[mid.lerp(end,.62),end,twig],[r*.07,r*.05,.014],bark,zone,5)
-   # Organic crown clusters, orient leaf cards in 3D around twig.
-   for i in range(22 if h>5.2 else 15):
-    theta=random.random()*2*pi;vv=Vector((cos(theta),sin(theta),random.uniform(-.40,.65))).normalized()
-    c=twig+vv*h*random.uniform(.045,.15)+Vector((0,0,random.uniform(-.12,.12)*h))
-    u=Vector((cos(theta),sin(theta),random.uniform(-.38,.38))).normalized()
-    wv=Vector((-u.y,u.x,random.uniform(-.43,.43))).normalized()
-    d=h*random.uniform(.075,.115)
-    verts=[c-u*d-wv*d,c+u*d-wv*d,c+u*d+wv*d,c-u*d+wv*d]
-    mesh('Textured branch leaf spray',verts,[(0,1,2,3)],leaf,zone,[[(0,0),(1,0),(1,1),(0,1)]])
+   # Real photo-derived leaf sprays anchored at twig, arranged as 3D fans rather than stacked horizontal sheets.
+   for i in range(8 if h>5.2 else 6):
+    theta=b+(i-3.5)*.48+random.uniform(-.12,.12)
+    direction=Vector((cos(theta),sin(theta),random.uniform(.10,.85))).normalized()
+    side=Vector((-direction.y,direction.x,random.uniform(-.18,.18))).normalized()
+    side=(side-direction*side.dot(direction)).normalized()
+    d=h*random.uniform(.10,.16);w=d*.61
+    base=twig+direction*h*.015
+    verts=[base-side*w,base+side*w,base+direction*d*1.70+side*w,base+direction*d*1.70-side*w]
+    mesh('Anchored clipped-foliage fan',verts,[(0,1,2,3)],leaf,zone,[[(0,0),(1,0),(1,1),(0,1)]])
 def river():
  p=[];f=[];uv=[]
  for j in range(90):
   y=-17+j*.52;xc=6.7+sin(y*.17)*1.2
   for i in range(5):
-   x=xc+(i-2)*.54;p.append((x,y,-.48+.025*sin(j*.4+i*2)))
+   x=xc+(i-2)*.68;p.append((x,y,-.39+.018*sin(j*.4+i*2)))
  for j in range(89):
   for i in range(4):
    q=(j*5+i,j*5+i+1,(j+1)*5+i+1,(j+1)*5+i);f.append(q);uv.append([(p[k][0]*.5,p[k][1]*.26) for k in q])
  mesh('Winding river channel',p,f,water,'river',uv,True)
  for j in range(58):
-  y=random.uniform(-12,17);xc=6.7+sin(y*.17)*1.2;x=xc+random.uniform(-.65,.65);d=random.uniform(.06,.30)
-  v=[(x-d,y,-.44),(x+d,y+.04,-.44),(x+d*.72,y+.08,-.44),(x-d*.75,y+.05,-.44)]
+  y=random.uniform(-12,17);xc=6.7+sin(y*.17)*1.2;x=xc+random.uniform(-1.12,1.12);d=random.uniform(.08,.46)
+  v=[(x-d,y,-.365),(x+d,y+.04,-.365),(x+d*.72,y+.08,-.365),(x-d*.75,y+.05,-.365)]
   mesh('Water flow shimmer',v,[(0,1,2,3)],waterline,'river',[[(0,0),(1,0),(1,1),(0,1)]])
  for j in range(38):
   y=random.uniform(-13,18);xc=6.7+sin(y*.17)*1.2;x=xc+random.choice([-1,1])*random.uniform(.9,1.8);rock((x,y,terrain_h(x,y)),random.uniform(.25,.72),'river_rocks')
@@ -407,7 +410,7 @@ def path():
    xx=x+(k-1.5)*.36+random.uniform(-.025,.025);zz=terrain_h(xx,y)+.05
    cube('Rounded paving stone',(xx,y,zz),(.337,.372,.105),stone,'walkway',Quaternion((0,0,1),random.uniform(-.13,.13)),.032,1.7,.014)
 def ruin():
- cx=11;cy=8;z='Hushed_ruins'
+ cx=15.0;cy=10.7;z='Hushed_ruins'
  # Real stepped foundation and arch voids. Moss on edges; no painted arch facade.
  for j in range(6):
   cube('Broken stair',(cx,cy-3+j*.32,.10+j*.14),(3.8-j*.08,.55,.25),stone,z,bevel=.036,irreg=.022,tile=1.7)
@@ -432,7 +435,7 @@ def distant_mountains():
   mt=material(f'Distant ridge {n}',None,[(.37,.45,.43),(.37,.43,.49),(.42,.48,.53)][n],1)
   y=21+n*6;v=[]
   for j in range(30):
-   x=-28+j*2.0;peak=3.2+n*1.8+abs(sin(j*.54+n))*3.1+random.uniform(-.5,.75)
+   x=-28+j*2.0;peak=4.5+n*2.4+abs(sin(j*.54+n))*4.1+random.uniform(-.5,.75)
    v.extend([(x,y,-1),(x,y,peak)])
   f=[(i*2,i*2+2,i*2+3,i*2+1) for i in range(29)]
   mesh('Distant rolling ridge',v,f,mt,f'ridge_{n}',None,True)
@@ -470,14 +473,16 @@ def assets():
  for key,arr in scans.items():
   print('SCANS',key,[o.name for o in arr],flush=True)
   if not arr:continue
-  n=32 if key=='fern_02' else (20 if key=='rock_moss_set_01' else 80)
+  n=55 if key=='fern_02' else (24 if key=='rock_moss_set_01' else 145)
   for j in range(n):
    if key=='rock_moss_set_01':y=random.uniform(-12,17);x=6.7+sin(y*.17)*1.2+random.choice([-1,1])*random.uniform(1.25,2.05);size=random.uniform(.50,1.40)
    else:
-    x=random.uniform(-9,14);y=random.uniform(-9,14)
+    x=random.uniform(-9,16);y=random.uniform(-9,14)
+    if key=='fern_02' and j<23:
+     y=random.uniform(-7,10);x=6.7+sin(y*.17)*1.2+random.choice([-1,1])*random.uniform(1.85,2.7)
     if -7<x<1 and -3.5<y<3:continue
     if abs(x-(6.7+sin(y*.17)*1.2))<1.3:continue
-    size=random.uniform(.34,.83) if key=='fern_02' else random.uniform(.28,.56)
+    size=random.uniform(.52,1.10) if key=='fern_02' else random.uniform(.28,.56)
    normalized_instance(random.choice(arr),(x,y,terrain_h(x,y)),size,f'scans_{int(x//8)}_{int(y//8)}')
   for ob in arr:bpy.data.objects.remove(ob,do_unlink=True)
 def join_all():
@@ -493,7 +498,7 @@ def join_all():
 terrain();path();main_house();river();ruin();distant_mountains()
 print("BASE BUILD COMPLETE",flush=True)
 # Aged oak hero framing and smaller woodland groups, spatially batched.
-for idx,(x,y,h) in enumerate([(-8.5,-4.5,6.8),(2.5,-3.4,5.4),(3.25,6.0,6.7),(-7.5,7.1,6.3),(-11,2,5.8),(1.0,10,5.2),(10,-4,6.5),(13,1,5.8),(12,11,7.1),(17,7,6.0),(-1,16,5.7),(-9,15,6.8),(4,19,5.0),(15,18,6.2)]):
+for idx,(x,y,h) in enumerate([(-9.2,-5.0,6.8),(3.7,4.8,5.4),(2.6,6.6,6.7),(-7.5,7.1,6.3),(-11,2,5.8),(1.0,10,5.2),(10,-4,6.5),(13,1,5.8),(10.3,12.3,7.1),(18.8,8.5,6.0),(-1,16,5.7),(-9,15,6.8),(4,19,5.0),(15,18,6.2)]):
  old_oak(x,y,h,f'oak_{idx}')
 print("TREES COMPLETE",flush=True)
 flush_buffers()

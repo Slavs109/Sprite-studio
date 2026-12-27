@@ -87,24 +87,24 @@ func set_view(i):
 	var night=i==4
 	var hush=i==3
 	sky_material.sky_top_color=Color("485c82") if night else (Color("7c8794") if hush else Color("375b88"))
-	sky_material.sky_horizon_color=Color("b57868") if night else (Color("aeb7bf") if hush else Color("c4d2d6"))
+	sky_material.sky_horizon_color=Color("b57868") if night else (Color("aeb7bf") if hush else Color("96adbf"))
 	sky_material.ground_bottom_color=Color("303b37")
 	sky_material.ground_horizon_color=sky_material.sky_horizon_color
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color=Color("9dafca") if night or hush else Color("b9cfda")
-	env.ambient_light_energy=.36 if night else (.47 if hush else .49)
+	env.ambient_light_energy=.29 if night else (.34 if hush else .36)
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
 	env.fog_enabled=true
-	env.fog_light_color=Color("a1afb9") if hush else (Color("6b768e") if night else Color("b6c4bf"))
-	env.fog_density=.052 if hush else (.018 if night else .007)
+	env.fog_light_color=Color("6d8393") if hush else (Color("6b768e") if night else Color("b6c4bf"))
+	env.fog_density=.033 if hush else (.011 if night else .004)
 	env.adjustment_enabled=true
-	env.adjustment_saturation=.51 if hush else .94
+	env.adjustment_saturation=.62 if hush else 1.15
 	sun.light_color=Color("f9a96a") if night else (Color("b6c9d5") if hush else Color("ffe0ae"))
-	sun.light_energy=.54 if night else (.46 if hush else .90)
+	sun.light_energy=.65 if night else (.38 if hush else 1.02)
 	sun.rotation_degrees=Vector3(-17,-58,0) if night else Vector3(-39,-46,0)
 	hearth.light_energy=2.2 if night else .10
 	porch.light_energy=1.45 if night else .05
 	hero.visible=i in [0,1,4]
-	camera.position=[Vector3(1.7,2.3,6.3),Vector3(3.7,3.7,10.4),Vector3(3.2,2.25,7.8),Vector3(10.0,2.65,-2.0),Vector3(3.7,3.7,10.4)][i]
-	camera.look_at([Vector3(-1.05,1.25,2.1),Vector3(-3.1,2.8,-.4),Vector3(6.3,1.55,-8.5),Vector3(11.0,2.15,-8.2),Vector3(-3.1,2.8,-.4)][i])
-	camera.fov=29 if i==0 else (42 if i==2 else 45)
+	camera.position=[Vector3(1.7,2.3,6.3),Vector3(1.15,3.4,10.1),Vector3(4.5,2.25,7.3),Vector3(13.0,2.6,-3.2),Vector3(1.15,3.4,10.1)][i]
+	camera.look_at([Vector3(-1.05,1.25,2.1),Vector3(-3.15,2.84,-.45),Vector3(6.6,1.60,-8.5),Vector3(15.0,2.35,-10.7),Vector3(-3.15,2.84,-.45)][i])
+	camera.fov=29 if i==0 else (46 if i==2 else 47)
