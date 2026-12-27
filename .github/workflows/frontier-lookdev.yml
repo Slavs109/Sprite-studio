@@ -48,6 +48,28 @@ jobs:
               assert float(t)<=350000, (i,t)
               assert float(c)<=350, (i,c)
           PY
+      - name: Diagnose shutdown textures with minimal controlled reproduction
+        if: always()
+        run: |
+          set -euo pipefail
+          D=assets/3d/frontier-lookdev
+          G="$RUNNER_TEMP/godot-engine/godot"
+          for scenario in blank sky sky_capture sky_swap scene_no_capture; do
+            args=()
+            case "$scenario" in
+              sky) args=(--sky);;
+              sky_capture) args=(--sky --capture);;
+              sky_swap) args=(--sky --swap-sky --capture);;
+            esac
+            if [ "$scenario" = scene_no_capture ]; then
+              LIBGL_ALWAYS_SOFTWARE=1 timeout 90 xvfb-run -a -s "-screen 0 1280x800x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility --quit-after 60 2>&1 | tee "$D/leak-$scenario.log"
+            else
+              LIBGL_ALWAYS_SOFTWARE=1 timeout 90 xvfb-run -a -s "-screen 0 1280x800x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility -s leak_probe.gd -- "${args[@]}" 2>&1 | tee "$D/leak-$scenario.log"
+              grep -F 'MINIMAL PROBE FINISHED' "$D/leak-$scenario.log"
+            fi
+            ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load' "$D/leak-$scenario.log"
+            echo "$scenario leak count: $(grep -c 'Texture with GL ID.*leaked' "$D/leak-$scenario.log" || true)"
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
