@@ -21,7 +21,8 @@
     "capture_sha256": "c8c49be196498ac40bbe6530fa3815c3b99e614caada0d0902e59d8765afb12d",
     "rig_deformation": "",
     "material_check": "156 mesh surfaces, 12 imported textured PBR materials; 146 textured surfaces runtime, actual texture-driven colors and tangent normals, no projected reference.",
-    "mobile_profile": ""
+    "mobile_profile": "",
+    "lod_shell_repair": "https://github.com/Slavs109/Sprite-studio/actions/runs/52039042380/artifacts/17947557992 exact source 10bfdce81b11db3f4dbc3df437c11675bb41bc9d; independent confirmation all 3 angles opaque; residual standard trim loss."
   },
   "builder": "Sprite Studio environment modeling",
   "reviewer": "Independent visual QA",
@@ -57,9 +58,9 @@
   },
   "blocking_findings": [
     "Independent visual verdict REVISE versus exact owner-approved PNG. No owner approval.",
-    "V2 standard farmhouse visible open holes due aggressive decimation despite triangle count pass; shell-preservation fix tested separately before promotion.",
     "Physical phone performance, LOD distance switching, complete material atlas/compression and broader environment variants untested.",
-    "Candidate actual desktop GL 90731–217695 render triangles/110–232 calls; not phone performance."
+    "Candidate actual desktop GL 90731–217695 render triangles/110–232 calls; not phone performance.",
+    "Prior standard farmhouse shell defect resolved in later exact fix; remaining low-detail arch/trim degradation must be evaluated at distance."
   ],
   "owner_approval": {
     "decision": "pending",
