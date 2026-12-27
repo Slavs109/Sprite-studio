@@ -1,7 +1,7 @@
-name: Frontier CPU image-to-mesh experiment
+name: Frontier clean farmer A-pose reconstruction
 on:
   push:
-    branches: [frontier-image-to-mesh-experiment]
+    branches: [frontier-farmer-apose-experiment]
     paths:
       - '.github/workflows/frontier-image-to-mesh-experiment.yml'
       - 'tools/frontier_triposr_cpu.py'
@@ -41,8 +41,8 @@ jobs:
       - name: Reconstruct approved source crop on CPU
         run: |
           mkdir -p experiment-output
-          PYTHONPATH="${RUNNER_TEMP}/TripoSR" timeout 540s /usr/bin/time -v python tools/frontier_triposr_cpu.py assets/3d/frontier-image-to-mesh-experiment/head/technical-head-reference.png experiment-output head 2>&1 | tee experiment-output/inference.log
-          test -s experiment-output/head.glb
+          PYTHONPATH="${RUNNER_TEMP}/TripoSR" timeout 540s /usr/bin/time -v python tools/frontier_triposr_cpu.py assets/3d/frontier-farmer-apose-experiment/technical-apose-reference.png experiment-output body 2>&1 | tee experiment-output/inference.log
+          test -s experiment-output/body.glb
           test -s experiment-output/mesh-views.png
       - uses: actions/upload-artifact@v4
         if: always()

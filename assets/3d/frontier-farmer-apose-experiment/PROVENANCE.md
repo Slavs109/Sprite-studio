@@ -1,0 +1,3 @@
+# Technical A-pose farmer derivative
+
+Separate generated transparent farmer A-pose reference for the same one-farmer benchmark. No held equipment. SHA256 7b19a0ffcadecba04337582faf0ad2f1ab227168096b236a59b572da1ac02408, 1024×1536 RGBA. Original alpha; one bounded pinned free CPU TripoSR attempt at 192³ extraction. Concept derivative only, no rig or production approval; assess actual mesh as proportion and retopology reference.
