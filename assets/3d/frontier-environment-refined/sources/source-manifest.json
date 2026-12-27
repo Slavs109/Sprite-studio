@@ -1,0 +1,264 @@
+[
+  {
+    "provider": "ambientCG",
+    "asset_id": "WoodSiding008",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=WoodSiding008",
+    "download": "https://ambientcg.com/get?file=WoodSiding008_1K-JPG.zip",
+    "zip_sha256": "d8bd0c00724eadc5eba0f738b382500d154ed67ba240f7567f6df74887e790b4",
+    "derived": {
+      "timber_color.jpg": {
+        "source": "WoodSiding008_1K-JPG_Color.jpg",
+        "sha256": "b352c5306a27129be3d3e3b2f2ec33aa31637ddef8cfcfa74721cbbd6fc1f7b2"
+      },
+      "timber_normal.jpg": {
+        "source": "WoodSiding008_1K-JPG_NormalGL.jpg",
+        "sha256": "0f6bb5925ce3083c7f04c15bdef22573b92cb7b6bc7dc2c8ab0141cbb8e7c566"
+      },
+      "timber_rough.jpg": {
+        "source": "WoodSiding008_1K-JPG_Roughness.jpg",
+        "sha256": "b3d65ec21e01c2a8e0889d541a3b5269052d887f505721ebe42808eace57b992"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Wood001",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Wood001",
+    "download": "https://ambientcg.com/get?file=Wood001_1K-JPG.zip",
+    "zip_sha256": "3b8687ccd50252ff7ce5e2be5ecd0b684010708fda1a8941fd1473d8043159b4",
+    "derived": {
+      "wood_color.jpg": {
+        "source": "Wood001_1K-JPG_Color.jpg",
+        "sha256": "41aff8412377420e9c4e65d5e1959ea95202d77c560f52fa74c0676486f58423"
+      },
+      "wood_normal.jpg": {
+        "source": "Wood001_1K-JPG_NormalGL.jpg",
+        "sha256": "8a834811764f7c1b76cd614cb9fbcff3d06a54942d69f42603c963d6d69157e6"
+      },
+      "wood_rough.jpg": {
+        "source": "Wood001_1K-JPG_Roughness.jpg",
+        "sha256": "ad9e636f88a7eefa1762618b6ee94a37e0ef8a0f30ae9a34af1843f5639bd9dc"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Rocks025",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Rocks025",
+    "download": "https://ambientcg.com/get?file=Rocks025_1K-JPG.zip",
+    "zip_sha256": "b92da13c054134309c03ca4cac8ac38ae93b2866267013b2ce53bdc942ce1d86",
+    "derived": {
+      "stone_color.jpg": {
+        "source": "Rocks025_1K-JPG_Color.jpg",
+        "sha256": "9acb7eb3df1b9ba4962cdabca7cf62dc4d83a8b0fb2c7acb7989da81e737e8a7"
+      },
+      "stone_normal.jpg": {
+        "source": "Rocks025_1K-JPG_NormalGL.jpg",
+        "sha256": "48439351981b5640707c5b106c82ec3ebdf7d4f923d36f093305b426cd792169"
+      },
+      "stone_rough.jpg": {
+        "source": "Rocks025_1K-JPG_Roughness.jpg",
+        "sha256": "edc21a0534791d15066dd64c968e599a63728390a39ee3bd333633cf304adc32"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Plaster002",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Plaster002",
+    "download": "https://ambientcg.com/get?file=Plaster002_1K-JPG.zip",
+    "zip_sha256": "99d88bd74b8b764eb376f5bb52b5c4a432ff13b989e72882be517c9b2fa13a03",
+    "derived": {
+      "plaster_color.jpg": {
+        "source": "Plaster002_1K-JPG_Color.jpg",
+        "sha256": "39a9779d321f386c509376b2590fa7d74ece905c13ecd7bbd790fad0bf3bbefa"
+      },
+      "plaster_normal.jpg": {
+        "source": "Plaster002_1K-JPG_NormalGL.jpg",
+        "sha256": "d8e721030277e9d2b7f6195ffcd3e2710da7594955b7f84ff14adfce4f2ee5d6"
+      },
+      "plaster_rough.jpg": {
+        "source": "Plaster002_1K-JPG_Roughness.jpg",
+        "sha256": "9ecff430ad1aa5fbf54b2ea20444a313d8593391045465394200622f8dc7ff64"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "RoofingTiles015C",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=RoofingTiles015C",
+    "download": "https://ambientcg.com/get?file=RoofingTiles015C_1K-JPG.zip",
+    "zip_sha256": "60074e5a622da2e2f7f10a29c7808de8baad894808fa296ff3f4467333bb3b31",
+    "derived": {
+      "roof_color.jpg": {
+        "source": "RoofingTiles015C_1K-JPG_Color.jpg",
+        "sha256": "aab8a8f75e846feaeed707bdb97c7030f1175a1f0df2c9d76e1d1c1ff2a3432e"
+      },
+      "roof_normal.jpg": {
+        "source": "RoofingTiles015C_1K-JPG_NormalGL.jpg",
+        "sha256": "cd504804f3706b5f85e78ed52b8042d7f4754591ad438bbb44428b20873aa2ea"
+      },
+      "roof_rough.jpg": {
+        "source": "RoofingTiles015C_1K-JPG_Roughness.jpg",
+        "sha256": "cbef944be4848706e97af772136f5a6d8974110cdefd033bade2aa7c18a36ce4"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Ground024",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Ground024",
+    "download": "https://ambientcg.com/get?file=Ground024_1K-JPG.zip",
+    "zip_sha256": "3ba55fb6fd9628bf215307c482fb53799435d135e5e08bda28bfa25291e97ca0",
+    "derived": {
+      "forest_color.jpg": {
+        "source": "Ground024_1K-JPG_Color.jpg",
+        "sha256": "ac08d3327e198eca200e9c2f936dc3bf9b0df41295a5d8cd8fa45d7a6e511ada"
+      },
+      "forest_normal.jpg": {
+        "source": "Ground024_1K-JPG_NormalGL.jpg",
+        "sha256": "2d4b44c8f167991a703b1e57f564e58bfad549451fb8984627f221f94e9f20c1"
+      },
+      "forest_rough.jpg": {
+        "source": "Ground024_1K-JPG_Roughness.jpg",
+        "sha256": "6026bb6691eb24213fd4aa18b858417123774b2d325f8f314a805b8099627aca"
+      }
+    }
+  },
+  {
+    "provider": "ambientCG",
+    "asset_id": "Bark001",
+    "license": "CC0 1.0",
+    "source": "https://ambientcg.com/view?id=Bark001",
+    "download": "https://ambientcg.com/get?file=Bark001_1K-JPG.zip",
+    "zip_sha256": "a1dbd08cb545b27f42e7208caca06488460de42e27fe34860619d32556e10f60",
+    "derived": {
+      "bark_color.jpg": {
+        "source": "Bark001_1K-JPG_Color.jpg",
+        "sha256": "3240aaa0b67fee024ecda1bcbca7e79d70ae17e233d667ff5ccf3703dbb1d17e"
+      },
+      "bark_normal.jpg": {
+        "source": "Bark001_1K-JPG_NormalGL.jpg",
+        "sha256": "35f94ed1dbd1ee3ea687772bfd845ac9ead9ec1d0ef9c51c85285575222f49e3"
+      },
+      "bark_rough.jpg": {
+        "source": "Bark001_1K-JPG_Roughness.jpg",
+        "sha256": "cebb52dadeaed260a8f95e2f86bceac31856e0d5bc3854902648fbc2e4682110"
+      }
+    }
+  },
+  {
+    "provider": "Poly Haven",
+    "asset_id": "fern_02",
+    "source": "https://polyhaven.com/a/fern_02",
+    "license": "CC0 1.0",
+    "files": {
+      "fern_02_1k.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf",
+        "md5": "cf276874d37bfb73c299504a6b355b77"
+      },
+      "textures/fern_02_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_arm_1k.jpg",
+        "md5": "1bbb2b22951f450720d28e17d93a2987"
+      },
+      "textures/fern_02_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_diff_1k.jpg",
+        "md5": "82c18a6cfd5ae91c37c0e078f591181c"
+      },
+      "textures/fern_02_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_nor_gl_1k.jpg",
+        "md5": "43aed63dff79554f6064627515afd9d7"
+      },
+      "fern_02.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+        "md5": "c061e9255f7d36ae9ce0e92ef3e100b2"
+      }
+    }
+  },
+  {
+    "provider": "Poly Haven",
+    "asset_id": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0 1.0",
+    "files": {
+      "rock_moss_set_01_1k.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+        "md5": "75113cc1c21806cca5d8badad4737af7"
+      },
+      "textures/rock_moss_set_01_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_nor_gl_1k.jpg",
+        "md5": "eb7ebd31ad08e78d0497900652ff1568"
+      },
+      "rock_moss_set_01.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+        "md5": "207a51c9f56d34732e9814bbf9cc07b1"
+      },
+      "textures/rock_moss_set_01_rough_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_rough_1k.jpg",
+        "md5": "ed9d8a2c863262f76f881346e8047c6a"
+      },
+      "textures/rock_moss_set_01_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg",
+        "md5": "b8742301e6b4bc5683d2de712e83f772"
+      }
+    }
+  },
+  {
+    "provider": "Poly Haven",
+    "asset_id": "grass_medium_01",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "license": "CC0 1.0",
+    "files": {
+      "grass_medium_01_1k.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf",
+        "md5": "28dd8247f3faa749bf87a0b84be01e7e"
+      },
+      "textures/grass_medium_01_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_nor_gl_1k.jpg",
+        "md5": "fcf43dd1253f56e4c361079f34155c37"
+      },
+      "textures/grass_medium_01_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_diff_1k.jpg",
+        "md5": "6b18ed50d776fd20c1304d9994bd764e"
+      },
+      "textures/grass_medium_01_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_arm_1k.jpg",
+        "md5": "37ed2730a507b681af2e9f9f7ef3ae5e"
+      },
+      "grass_medium_01.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_medium_01/grass_medium_01.bin",
+        "md5": "e0527a0561c2dae5b7b5c1b478d8c6bf"
+      }
+    }
+  },
+  {
+    "provider": "Poly Haven",
+    "asset_id": "tree_small_02 leaves only",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0 1.0",
+    "files": {
+      "leaves_alpha": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+        "md5": "63199ba87a9e8928424bd8c3b8017bd0"
+      },
+      "leaves_diff": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_diff_1k.png",
+        "md5": "2c667193084725e8553062ddbdc73c7d"
+      },
+      "leaves_nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_nor_gl_1k.png",
+        "md5": "e81c5d7e7fc09af321e8c5ac5b4948f2"
+      },
+      "leaves_rough": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_rough_1k.png",
+        "md5": "49c08fb74ed781e9632b543b8e19c8cb"
+      }
+    }
+  }
+]
