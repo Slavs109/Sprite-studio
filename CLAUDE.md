@@ -1,1 +1,4 @@
 Follow AGENTS.md and shared Slavs109/android-build-tools CLAUDE.md. Preserve standalone package, no network runtime, and verified preview checks.
+
+## Operational studio resource selection
+Before game/asset work, load the `studio-resource-router` portable skill and run `python3 .studio/resource-router.py --check` then `python3 .studio/resource-router.py --task all` (or the task being worked on). The project-specific route uses its current engine/layout, reviewed resource pins, native-first fallback and acceptance scenario. Follow [shared operational guidance](https://github.com/Slavs109/android-build-tools/blob/145d901d0116c23ede7e56bd82e0cae8f0fa5dc9/docs/studio-operational-resource-router.md). No automated installation, migration, model call, visual approval, gameplay/device verification or publishing is implied. Preserve existing mandatory stage, build, signing, test and art approval gates.
