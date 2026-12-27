@@ -18,7 +18,7 @@ jobs:
       contents: write
     with:
       node-version: '22'
-      pre-build: 'python3 scripts/prepare_frontier.py && npm install --prefix web --ignore-scripts --no-audit --no-fund && web/node_modules/.bin/esbuild web/viewer.js --bundle --minify --outfile=app/src/main/assets/viewer.js && cp web/node_modules/three/LICENSE app/src/main/assets/THREE-LICENSE.txt && gradle wrapper --gradle-version 8.9'
+      pre-build: 'python3 scripts/prepare_frontier.py && npm ci --prefix web --ignore-scripts --no-audit --no-fund && web/node_modules/.bin/esbuild web/viewer.js --bundle --minify --outfile=app/src/main/assets/viewer.js && cp web/node_modules/three/LICENSE app/src/main/assets/THREE-LICENSE.txt && gradle wrapper --gradle-version 8.9'
       test-task: testDebugUnitTest
       quality-tasks: lintDebug
       gradle-task: assembleDebug

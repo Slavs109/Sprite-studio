@@ -1,1 +1,0 @@
-Draft asset pack: 42 extracted sprites, original atlas (including equipment and effects), and 9-frame knight scene GIF. Crops and alpha edges need manual review. GIF is a scene preview, not isolated animation. No game integration verified.
