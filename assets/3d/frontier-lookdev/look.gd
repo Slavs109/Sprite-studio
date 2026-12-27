@@ -6,6 +6,7 @@ var sun := DirectionalLight3D.new()
 var camera := Camera3D.new()
 var hero: Node3D
 var player: AnimationPlayer
+var hearth: OmniLight3D
 var mode = 0
 var stone: StandardMaterial3D
 var wood: StandardMaterial3D
@@ -28,6 +29,11 @@ func _ready():
 		leafy.append(mat(Color(c),.97,14))
 	land()
 	cottage(Vector3(-2.7,0,-1.8))
+	hearth=OmniLight3D.new()
+	add_child(hearth)
+	hearth.position=Vector3(-2.7,1.3,-.1)
+	hearth.light_color=Color("f6bd6b")
+	hearth.omni_range=3.4
 	for i in range(22):
 		var p=Vector3(rng.randf_range(-10,10),0,rng.randf_range(-11,-3))
 		if p.distance_to(Vector3(-2.7,0,-1.8))>4: tree(p,rng.randf_range(2.8,5.8))
@@ -36,7 +42,8 @@ func _ready():
 	for i in range(65):
 		var p=Vector3(rng.randf_range(-10,10),.025,rng.randf_range(-8,7))
 		if abs(p.x)>3.8 or p.z < -4: rock(p,rng.randf_range(.06,.28))
-	hero=load("res://frontier-citizen.glb").instantiate()
+	batch_static()
+	hero=load("res://frontier-citizen-close.glb").instantiate()
 	add_child(hero)
 	hero.position=Vector3(1.4,0,1.1)
 	hero.rotation.y=deg_to_rad(-12)
@@ -51,6 +58,7 @@ func _ready():
 	sun.shadow_enabled=true
 	sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
 	sun.directional_shadow_max_distance=40
+	sun.shadow_blur=2.2
 	add_child(camera)
 	camera.current=true
 	camera.fov=39
@@ -65,6 +73,7 @@ func _ready():
 			var im=get_viewport().get_texture().get_image()
 			im.save_png("res://capture-%s.png"%i)
 			print("CAPTURE ",i," ",im.get_size()," tris=",Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME)," calls=",Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME))
+		await get_tree().process_frame
 		get_tree().quit()
 func _unhandled_key_input(event):
 	if event.pressed and event.keycode>=KEY_1 and event.keycode<=KEY_5:
@@ -73,10 +82,11 @@ func set_view(i):
 	mode=i
 	var night=i==4
 	var hush=i==3
+	hearth.light_energy=.75 if night else .0
 	var sky=Sky.new()
 	var sm=ProceduralSkyMaterial.new()
 	sm.sky_top_color=Color("2a425b") if night else (Color("758894") if hush else Color("6b9bbb"))
-	sm.sky_horizon_color=Color("5a6175") if night else (Color("aab1af") if hush else Color("e4c8a5"))
+	sm.sky_horizon_color=Color("5a6175") if night else (Color("aab1af") if hush else Color("9cb4bf"))
 	sm.ground_bottom_color=Color("111926")
 	sm.ground_horizon_color=sm.sky_horizon_color
 	sky.sky_material=sm
@@ -84,15 +94,15 @@ func set_view(i):
 	env.sky=sky
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color=Color("9faabf") if night or hush else Color("c5d7e3")
-	env.ambient_light_energy=.65 if night else .9
+	env.ambient_light_energy=.36 if night else .43
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
 	env.fog_enabled=true
-	env.fog_light_color=Color("8796a4") if hush else (Color("42536f") if night else Color("ded1b5"))
-	env.fog_density=.115 if hush else .013
+	env.fog_light_color=Color("8796a4") if hush else (Color("42536f") if night else Color("b6c4c2"))
+	env.fog_density=.075 if hush else .004
 	env.adjustment_enabled=true
-	env.adjustment_saturation=.45 if hush else .9
+	env.adjustment_saturation=.48 if hush else 1.05
 	sun.light_color=Color("b8c7ff") if night else (Color("ced9dd") if hush else Color("ffe0b7"))
-	sun.light_energy=.65 if night else (1.05 if hush else 1.7)
+	sun.light_energy=.28 if night else (.55 if hush else .83)
 	sun.rotation_degrees=Vector3(-39,-42,0)
 	camera.position=[Vector3(4.2,2.35,6.4),Vector3(5.3,3.7,8.7),Vector3(9.0,4.2,7.9),Vector3(9.0,4.2,7.9),Vector3(9.0,4.2,7.9)][i]
 	camera.look_at([Vector3(1.4,1.0,1.1),Vector3(-2.7,1.6,-1.8),Vector3(-1.2,1.4,-3),Vector3(-1.2,1.4,-3),Vector3(-1.2,1.4,-3)][i])
@@ -172,14 +182,42 @@ func land():
 				st.add_vertex(v)
 	st.generate_normals()
 	mesh(st.commit(),Vector3.ZERO,turf)
-	for j in range(10):
-		var q=SphereMesh.new()
-		q.radius=.82
-		q.height=.035
-		q.radial_segments=12
-		q.rings=4
-		var n=mesh(q,Vector3(1.15+sin(j*.34)*.6,.02,5-j*.73),pathmat)
-		n.scale.x=1.3
+	var road=SurfaceTool.new()
+	road.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for j in range(42):
+		var z=5.7-j*.19
+		var z2=z-.19
+		var x=1.15+sin(j*.10)*.6
+		var x2=1.15+sin((j+1)*.10)*.6
+		var w=.76+sin(j*.49)*.10
+		var w2=.76+sin((j+1)*.49)*.10
+		var a=Vector3(x-w,.003,z)
+		var b=Vector3(x+w,.003,z)
+		var c=Vector3(x2+w2,.003,z2)
+		var d=Vector3(x2-w2,.003,z2)
+		for v in [a,d,c,a,c,b]:
+			road.set_uv(Vector2(v.x*.5,v.z*.5))
+			road.add_vertex(v)
+	road.generate_normals()
+	mesh(road.commit(),Vector3.ZERO,pathmat)
+	var grassmat=mat(Color("4b6035"),.99,11)
+	grassmat.cull_mode=BaseMaterial3D.CULL_DISABLED
+	var g=SurfaceTool.new()
+	g.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for i in range(2100):
+		var p=Vector3(rng.randf_range(-10,10),0,rng.randf_range(-10,7))
+		if abs(p.x-1.4)<1.13 and p.z>-.8:continue
+		if p.distance_to(Vector3(-2.7,0,-1.8))<2.5:continue
+		p.y=ground(p.x,p.z)+.02
+		for j in range(3):
+			var h=rng.randf_range(.11,.27)
+			var dr=Vector3(cos(j*2.1),0,sin(j*2.1))
+			var side=Vector3(-dr.z,0,dr.x)*.018
+			for v in [p-side,p+side,p+dr*h*.35+Vector3.UP*h]:
+				g.set_uv(Vector2(0,0) if v.y< p.y+.04 else Vector2(.5,1))
+				g.add_vertex(v)
+	g.generate_normals()
+	mesh(g.commit(),Vector3.ZERO,grassmat)
 func ground(x,z):
 	if abs(x)<6 and z>-4:return -.03
 	return -.03+sin(x*.34)*sin(z*.25)*.45
@@ -223,8 +261,8 @@ func cottage(p:Vector3):
 		for row in range(9):
 			for k in range(12):
 				var zz=s*(.10+row*.185)
-				var yy=3.42-row*.145+rng.randf_range(-.016,.016)
-				var tile=box(Vector3(-1.95+k*.35+(row%2)*.055,yy,zz),Vector3(.36,.075,.30),roof,n)
+				var yy=3.43-row*.145+rng.randf_range(-.004,.004)+(row%2)*.012
+				var tile=box(Vector3(-1.95+k*.35+(row%2)*.055,yy,zz),Vector3(.348,.085,.24),roof,n)
 				tile.rotation.x=s*.66
 		beam(Vector3(-2.05,2.24,s*1.7),Vector3(2.05,2.24,s*1.7),.16,wood,n)
 		for x in [-2.04,2.04]:beam(Vector3(x,3.47,0),Vector3(x,2.25,s*1.72),.16,wood,n)
@@ -247,11 +285,53 @@ func tree(p:Vector3,h:float):
 		var from=b.lerp(c,rng.randf_range(.1,.9))
 		var tip=Vector3(cos(ang)*h*.25,h*rng.randf_range(.7,.96),sin(ang)*h*.24)
 		tapered(from,tip,.075,.02,wood,n)
-		for j in range(3):
-			var q=SphereMesh.new()
-			q.radius=h*rng.randf_range(.13,.23)
-			q.height=q.radius*1.3
-			q.radial_segments=9
-			q.rings=5
-			var v=mesh(q,tip+Vector3(rng.randf_range(-.4,.4),rng.randf_range(-.2,.6),rng.randf_range(-.4,.4)),leafy[(k+j)%leafy.size()],n)
-			v.scale=Vector3(1.2,.9,1.15)
+		# Hundreds of angled, folded leaf meshes wrap a branching crown. Compact
+		# core removes holes from distant views while the actual leaf edges break silhouettes.
+		var q=SphereMesh.new()
+		q.radius=h*.12
+		q.height=q.radius*1.5
+		q.radial_segments=12
+		q.rings=7
+		mesh(q,tip,leafy[k%leafy.size()],n)
+		var st=SurfaceTool.new()
+		st.begin(Mesh.PRIMITIVE_TRIANGLES)
+		var leafmat=leafy[(k+1)%leafy.size()]
+		leafmat.cull_mode=BaseMaterial3D.CULL_DISABLED
+		for j in range(85):
+			var theta=rng.randf_range(0,TAU)
+			var zz=rng.randf_range(-1,1)
+			var rr=sqrt(1-zz*zz)
+			var radial=Vector3(cos(theta)*rr,zz*.70,sin(theta)*rr)
+			var center=tip+radial*h*rng.randf_range(.10,.22)
+			var axis=Vector3(cos(j*2.4),rng.randf_range(-.6,.6),sin(j*2.4)).normalized()*h*rng.randf_range(.025,.049)
+			var side=Vector3(-axis.z,rng.randf_range(-.12,.12),axis.x).normalized()*axis.length()*.56
+			var crest=center+Vector3.UP*axis.length()*.15
+			var left=center-side
+			var right=center+side
+			var end=center+axis
+			var start=center-axis
+			for v in [start,crest,left,left,crest,end,start,right,crest,crest,right,end]:
+				st.set_uv(Vector2(v.x,v.z))
+				st.add_vertex(v)
+		st.generate_normals()
+		mesh(st.commit(),Vector3.ZERO,leafmat,n)
+
+func batch_static():
+	var batches={}
+	for obj in find_children("*","MeshInstance3D",true,false):
+		var material=obj.material_override
+		if material==null:continue
+		if not batches.has(material):
+			var st=SurfaceTool.new()
+			st.begin(Mesh.PRIMITIVE_TRIANGLES)
+			batches[material]=st
+		var st:SurfaceTool=batches[material]
+		for surf in obj.mesh.get_surface_count():
+			st.append_from(obj.mesh,surf,obj.global_transform)
+		obj.get_parent().remove_child(obj)
+		obj.free()
+	for m in batches:
+		var st:SurfaceTool=batches[m]
+		var merged=st.commit()
+		mesh(merged,Vector3.ZERO,m)
+	print("Static environment batches ",batches.size())
