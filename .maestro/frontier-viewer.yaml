@@ -1,0 +1,34 @@
+appId: com.slavs109.frontierlookdev
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Ready: farmer"
+    timeout: 120000
+- assertVisible: "1 actual animation"
+- takeScreenshot: frontier-farmer
+- tapOn: "Pause"
+- assertVisible: "Resume"
+- tapOn: "Resume"
+- tapOn: "Zoom in"
+- tapOn: "Reset camera"
+- tapOn: "Reference"
+- assertVisible: "CONCEPT REFERENCE · 2D"
+- takeScreenshot: frontier-reference
+- tapOn: "Hide ref"
+- tapOn: "Fox"
+- extendedWaitUntil:
+    visible: "Ready: fox"
+    timeout: 120000
+- assertVisible: "11 actual animations"
+- takeScreenshot: frontier-fox
+- tapOn: "Environment"
+- extendedWaitUntil:
+    visible: "Ready: environment"
+    timeout: 120000
+- assertVisible: "Four real environment modules"
+- takeScreenshot: frontier-environment
+- tapOn: "Reset camera"
+- tapOn: "Farmer"
+- extendedWaitUntil:
+    visible: "Ready: farmer"
+    timeout: 120000

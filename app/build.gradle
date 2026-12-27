@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' }
+def code=(System.getenv('VERSION_CODE') ?: '1').toInteger()
+def version="1.0.${code}"
+android {
+ namespace 'com.slavs109.frontierlookdev'
+ compileSdk 35
+ defaultConfig { applicationId 'com.slavs109.frontierlookdev'; minSdk 26; targetSdk 35; versionCode code; versionName version }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ applicationVariants.all { variant -> variant.outputs.all { outputFileName="FrontierLookdev-${version}-preview.apk" } }
+ lint { disable 'SetJavaScriptEnabled' }
+}

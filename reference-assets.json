@@ -1,0 +1,56 @@
+[
+  {
+    "id": "farmer",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/0d7ef35cfecf24105e8b65ed99c628dcb2aa4aef/assets/3d/frontier-hybrid-farmer-lookdev/hybrid-farmer-close.glb",
+    "sha256": "ec499bc596e1fa6847460a6ccff12adb445872f674735733f0f868f273fa4437",
+    "clips": 1
+  },
+  {
+    "id": "fox",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/0dabbf5a7c6cd0b9cf2c58114e6caa5e866d6f93/assets/3d/frontier-fauna-reference-lookdev/frontier-fox-v3-close.glb",
+    "sha256": "6d9bc5805f6dfa670952751f68f2593e13d9fbb8f34f0eac5405a230f3bb5013",
+    "clips": 11
+  },
+  {
+    "id": "farmhouse",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/a3a03ba60efd2c939ca88038dc534e98d4cdc9cf/assets/3d/frontier-environment-refined/modules/Farmhouse.glb",
+    "sha256": "50c6d52e7746c1941a4e7acfb1bfae2f72d1a2727f9e9f19e22d7b7107cfc90f",
+    "clips": 0
+  },
+  {
+    "id": "landscape",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/a3a03ba60efd2c939ca88038dc534e98d4cdc9cf/assets/3d/frontier-environment-refined/modules/Landscape.glb",
+    "sha256": "e11ddbbcc66e5f3ebca17c38600f7014d7dcf679eda8fb5404c0f8ca6e7df425",
+    "clips": 0
+  },
+  {
+    "id": "woodland",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/a3a03ba60efd2c939ca88038dc534e98d4cdc9cf/assets/3d/frontier-environment-refined/modules/Woodland.glb",
+    "sha256": "f199af53c94d679c4c3d905697f996ea6218cc53c6d4112c55783416d089b1d2",
+    "clips": 0
+  },
+  {
+    "id": "ruins",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/a3a03ba60efd2c939ca88038dc534e98d4cdc9cf/assets/3d/frontier-environment-refined/modules/Hushed-Ruins.glb",
+    "sha256": "8d4d2c5b9c7e4ba7016fa09ba95ad2fa0c4e723e435ff04db89a33aaf24caaea",
+    "clips": 0
+  },
+  {
+    "id": "reference-farmer",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111/assets/3d/frontier-visual-reference/Frontier-characters-reference.png",
+    "sha256": "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf",
+    "clips": -1
+  },
+  {
+    "id": "reference-fox",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111/assets/3d/frontier-visual-reference/Frontier-fauna-reference.png",
+    "sha256": "6e8c81538e4cd2604f425644850de575b9b8cdfb8d1ae7349f7121cacc1a8f7d",
+    "clips": -1
+  },
+  {
+    "id": "reference-environment",
+    "url": "https://raw.githubusercontent.com/Slavs109/Sprite-studio/89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111/assets/3d/frontier-visual-reference/Frontier-environment-reference.png",
+    "sha256": "a30fef1a50cf68bedf0376242397fc7f0bd1b3f060e493604d5003865e54bb51",
+    "clips": -1
+  }
+]

@@ -1,0 +1,54 @@
+name: Frontier Lookdev APK
+on:
+  push:
+    branches: [frontier-lookdev-viewer-apk]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: frontier-lookdev-apk
+  cancel-in-progress: true
+jobs:
+  security:
+    uses: Slavs109/android-build-tools/.github/workflows/security-scan.yml@4c3624461cc939c0da12b35db899f8572c1c71f0
+  preview:
+    needs: security
+    uses: Slavs109/android-build-tools/.github/workflows/android-apk.yml@4c3624461cc939c0da12b35db899f8572c1c71f0
+    permissions:
+      contents: write
+    with:
+      node-version: '22'
+      pre-build: 'python3 scripts/prepare_frontier.py && npm install --prefix web --ignore-scripts --no-audit --no-fund && web/node_modules/.bin/esbuild web/viewer.js --bundle --minify --outfile=app/src/main/assets/viewer.js && cp web/node_modules/three/LICENSE app/src/main/assets/THREE-LICENSE.txt && gradle wrapper --gradle-version 8.9'
+      test-task: testDebugUnitTest
+      quality-tasks: lintDebug
+      gradle-task: assembleDebug
+      apk-glob: app/build/outputs/apk/debug/*.apk
+      require-maestro: true
+      emulator-target: default
+      device-script: scripts/frontier-device-check.sh
+      max-apk-mib: 45
+      check-update: false
+      release: false
+  publish-preview:
+    needs: preview
+    if: github.ref == 'refs/heads/frontier-lookdev-viewer-apk' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-apks
+          path: dist
+      - name: Publish verified test-signed APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum -c SHA256SUMS.txt
+          tag="frontier-lookdev-v1.0.${GITHUB_RUN_NUMBER}-preview"
+          gh release create "$tag" FrontierLookdev-*.apk SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Frontier Lookdev 1.0.${GITHUB_RUN_NUMBER} Preview" --notes "Standalone offline 3D candidate viewer, not the game or approved art. Hybrid farmer, fox and refined environment from pinned asset commits. Ephemeral test signing; not upgrade-safe."
+          mkdir verified
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" -p '*.apk' -D verified
+          (cd verified && sha256sum -c ../SHA256SUMS.txt)
