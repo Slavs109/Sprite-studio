@@ -8,6 +8,9 @@ bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filep
 for ob in list(bpy.context.scene.objects):
  if ob.type=='MESH' and ob!=body:bpy.data.objects.remove(ob,do_unlink=True)
 rig.data.pose_position='REST';bpy.context.view_layer.update();
+# Weld coincident source vertices BEFORE decimation so UV islands cannot separate into open cracks. UV loops and skin weights remain.
+bpy.ops.object.select_all(action='DESELECT');body.select_set(True);bpy.context.view_layer.objects.active=body;bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.remove_doubles(threshold=.00002);bpy.ops.mesh.normals_make_consistent(inside=False);bpy.ops.object.mode_set(mode='OBJECT')
+
 # Anatomical silhouette adaptation against the owner-approved PNG: fuller plume, compact cheeks and slightly raised chest ruff. Mesh edits preserve original UVs and weights.
 for v in body.data.vertices:
  q=v.co
@@ -21,6 +24,11 @@ for v in body.data.vertices:
 for p in body.data.polygons:p.use_smooth=True
 body.data.update();
 mat=body.data.materials[0];nodes=mat.node_tree.nodes;bs=next(n for n in nodes if n.type=='BSDF_PRINCIPLED');bs.inputs['Metallic'].default_value=0
+for l in list(bs.inputs['Metallic'].links):mat.node_tree.links.remove(l)
+for n in nodes:
+ if n.type=='NORMAL_MAP':n.inputs['Strength'].default_value=.32
+ if n.type=='TEX_IMAGE' and n.image and 'orm' in n.image.name.lower():
+  im=n.image;ww,hh=im.size;data=np.array(im.pixels[:],dtype='float32').reshape(hh,ww,4);data[:,:,1]=np.clip(data[:,:,1],.68,.96);data[:,:,2]=0;im.pixels.foreach_set(data.flatten());im.pack()
 base=next(n.image for n in nodes if n.type=='TEX_IMAGE' and n.image and n.image.colorspace_settings.name=='sRGB');w,h=base.size;pixels=np.array(base.pixels[:],dtype='float32').reshape(h,w,4)
 # Reference colors are warm rust and cream with fine, non-periodic surface breakup. Paint low-frequency variation over the baked image, retain anatomy/markings.
 rr,gg,bb=pixels[:,:,:3].transpose(2,0,1);orange=(rr>gg*1.12)&(gg>bb*1.08);yy,xx=np.mgrid[:h,:w];noise=np.random.default_rng(42).normal(0,.02,(h,w));patch=.034*np.sin(xx*.19+yy*.07)+.028*np.cos(xx*.03-yy*.13)+noise
@@ -50,7 +58,7 @@ for tri in body.data.loop_triangles:
  elif y<-.10 and z<.34 and z>.19 and (abs(x)>.025 or n.y<-.2):region='ruff'
  elif z>.31 and -.12<y<.13:region='back'
  if not region:continue
- us=[uv[i].uv for i in tri.loops];u=sum(q.x for q in us)/3;v=sum(q.y for q in us)/3; c=pixels[int((v%1)*(h-1)),int((u%1)*(w-1)),:3]; c=np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4);
+ us=[uv[i].uv for i in tri.loops];u=sum(q.x for q in us)/3;v=sum(q.y for q in us)/3; c=pixels[int((v%1)*(h-1)),int((u%1)*(w-1)),:3]; c=np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4);c=np.power(c,.85);
  if region=='tail' and y>.36:c=c*.15+np.array([.53,.43,.30])*.85
  weights={}
  for ve in vs:

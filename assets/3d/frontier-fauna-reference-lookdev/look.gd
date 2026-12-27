@@ -3,9 +3,9 @@ const CLIPS = ["Idle","LookAround","Walk","Trot","Run","Eat","Attack","Hit","Cal
 const MODELS = [preload("res://frontier-fox-v3-close.glb"),preload("res://frontier-fox-v3-standard.glb")]
 func _ready():
     var env=WorldEnvironment.new();env.environment=Environment.new();env.environment.background_mode=Environment.BG_COLOR;env.environment.background_color=Color("817168");env.environment.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.environment.ambient_light_color=Color("d6cbbe");env.environment.ambient_light_energy=0.72;add_child(env)
-    var ground=MeshInstance3D.new();ground.mesh=PlaneMesh.new();ground.mesh.size=Vector2(15,15);var gm=StandardMaterial3D.new();gm.albedo_color=Color("77645a");ground.material_override=gm;ground.position.y=-0.006;add_child(ground)
-    var light=DirectionalLight3D.new();light.rotation_degrees=Vector3(-42,-38,0);light.light_color=Color("ffe2c5");light.light_energy=1.4;light.shadow_enabled=true;add_child(light)
-    var fill=DirectionalLight3D.new();fill.rotation_degrees=Vector3(-30,145,0);fill.light_color=Color("c8dbf2");fill.light_energy=0.55;add_child(fill)
+    var ground=MeshInstance3D.new();ground.mesh=PlaneMesh.new();ground.mesh.size=Vector2(15,15);var gm=StandardMaterial3D.new();gm.albedo_color=Color("82776f");ground.material_override=gm;ground.position.y=-0.006;add_child(ground)
+    var light=DirectionalLight3D.new();light.rotation_degrees=Vector3(-42,-38,0);light.light_color=Color("f4e7d9");light.light_energy=0.95;light.shadow_enabled=true;add_child(light)
+    var fill=DirectionalLight3D.new();fill.rotation_degrees=Vector3(-30,145,0);fill.light_color=Color("d7dde4");fill.light_energy=0.55;add_child(fill)
     var cam=Camera3D.new();add_child(cam);cam.projection=Camera3D.PROJECTION_ORTHOGONAL;cam.size=0.94;cam.current=true
     for idx in range(MODELS.size()):
         var animal=MODELS[idx].instantiate();add_child(animal)
