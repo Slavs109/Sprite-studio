@@ -1,0 +1,70 @@
+{
+  "style_id": "semi-realistic-3d-chibi-fantasy",
+  "style_version": 1,
+  "asset_id": "frontier-citizen-candidate-03",
+  "category": "humanoid",
+  "source": {
+    "repository": "Slavs109/Sprite-studio",
+    "commit": "a00a5e5485c7549637f93ba7aa875da4e6415490",
+    "path": "assets/3d/frontier-lookdev/frontier-citizen-close.glb",
+    "sha256": "f16c3e8aab4d35cadd813b8630d79d978aa2396fe0740ee970b0b225b2ecb81f",
+    "license": "Owner-provided reference and original Sprite-studio rig/asset; TripoSR MIT code and model provenance at assets/3d/reference-pilot/README.md. No new third-party asset or external redistribution approval claimed."
+  },
+  "metrics": {
+    "head_ratio": null,
+    "standard_triangles": 4412,
+    "close_triangles": 14156
+  },
+  "evidence": {
+    "engine_import": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034986281/artifacts/17946370949 (import.log and validation.log)",
+    "game_camera_capture": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034986281/artifacts/17946370949 (capture-0.png)",
+    "capture_sha256": "f3cedbc9601f656a2e9ee68bf0a9d468dba15321e620039bdb87af4f7510b438",
+    "rig_deformation": "30 clip skeletal movement tests and 95 bone assertions passed. Contact, clipping and visual deformation not measured.",
+    "material_check": "Five PBR channels verified on all three imports; material appearance independently reviewed below.",
+    "mobile_profile": "",
+    "gl_shutdown_repair": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035437780 (candidate03 geometry unchanged; later sky reuse patch, zero actual capture leaks; isolated replacement control reproduces error)"
+  },
+  "builder": "Sprite Studio look-development builder",
+  "reviewer": "Independent visual QA",
+  "scores": {
+    "anatomy": {
+      "score": 2,
+      "evidence": "capture-0: jagged tan iris rings, indistinct eyelid, nose/lips, mitten hands, unified garments."
+    },
+    "material": {
+      "score": 2,
+      "evidence": "capture-0/2: darkened lighting improved but uniformly noisy surfaces and clay hair."
+    },
+    "silhouette": {
+      "score": 3,
+      "evidence": "capture-0/1: more upright candidate; timber structure recognizable and new leaf-cluster outlines, but hair/face/hand silhouette still legacy."
+    },
+    "deformation": {
+      "score": null,
+      "evidence": "Static captures only, no independent rendered motion/contact assessment."
+    },
+    "environment_coherence": {
+      "score": 2,
+      "evidence": "capture-2: attached crown cards create more layered silhouette but angular squares/diamonds float above sparse branches. Understory/horizon still inadequate."
+    },
+    "readability": {
+      "score": 3,
+      "evidence": "Day less washed, path flush, preserved cottage/person visibility; Hush still uniform."
+    },
+    "polish": {
+      "score": 2,
+      "evidence": "capture-0–4: stronger night lighting but proportions, hair, cloth and foliage need substantial work."
+    }
+  },
+  "blocking_findings": [
+    "Anatomical crown-to-chin height unverified; do not substitute hair-inclusive estimate.",
+    "Anatomy, face, apparel, hands, boots and hair still legacy stylized; new sculpt/retopology required.",
+    "Visual rig deformation/equipment/IK and actual physical phone profile untested.",
+    "No user approval; not eligible for promotion.",
+    "Capture 03 desktop rendered triangles 203972–225024 and draw calls 100–110 meet technical ceilings, not phone profile."
+  ],
+  "owner_approval": {
+    "decision": "pending",
+    "evidence": ""
+  }
+}
