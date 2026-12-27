@@ -32,7 +32,7 @@ jobs:
           free -h
           df -h .
           python -m pip install --disable-pip-version-check --index-url https://download.pytorch.org/whl/cpu torch==2.4.1 torchvision==0.19.1
-          python -m pip install --disable-pip-version-check numpy==1.26.4 Pillow==10.1.0 omegaconf==2.3.0 einops==0.7.0 transformers==4.35.0 trimesh==4.0.5 huggingface-hub==0.26.5 imageio==2.36.1 scikit-image==0.24.0 matplotlib==3.9.2
+          python -m pip install --disable-pip-version-check numpy==1.26.4 Pillow==10.1.0 omegaconf==2.3.0 einops==0.7.0 transformers==4.35.0 trimesh==4.0.5 huggingface-hub==0.17.3 tokenizers==0.14.1 imageio==2.36.1 scikit-image==0.24.0 matplotlib==3.9.2
           git init "${RUNNER_TEMP}/TripoSR"
           git -C "${RUNNER_TEMP}/TripoSR" fetch --depth=1 https://github.com/VAST-AI-Research/TripoSR.git 107cefdc244c39106fa830359024f6a2f1c78871
           git -C "${RUNNER_TEMP}/TripoSR" checkout --detach FETCH_HEAD
