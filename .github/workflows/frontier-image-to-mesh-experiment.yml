@@ -1,0 +1,53 @@
+name: Frontier CPU image-to-mesh experiment
+on:
+  push:
+    branches: [frontier-image-to-mesh-experiment]
+    paths:
+      - '.github/workflows/frontier-image-to-mesh-experiment.yml'
+      - 'tools/frontier_triposr_cpu.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      OPENBLAS_NUM_THREADS: '4'
+      HF_HUB_DISABLE_XET: '1'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      MPLBACKEND: Agg
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Install isolated CPU inference dependencies
+        run: |
+          free -h
+          df -h .
+          python -m pip install --disable-pip-version-check --index-url https://download.pytorch.org/whl/cpu torch==2.4.1 torchvision==0.19.1
+          python -m pip install --disable-pip-version-check numpy==1.26.4 Pillow==10.1.0 omegaconf==2.3.0 einops==0.7.0 transformers==4.35.0 trimesh==4.0.5 huggingface-hub==0.26.5 imageio==2.36.1 scikit-image==0.24.0 matplotlib==3.9.2
+          git init "${RUNNER_TEMP}/TripoSR"
+          git -C "${RUNNER_TEMP}/TripoSR" fetch --depth=1 https://github.com/VAST-AI-Research/TripoSR.git 107cefdc244c39106fa830359024f6a2f1c78871
+          git -C "${RUNNER_TEMP}/TripoSR" checkout --detach FETCH_HEAD
+          test "$(git -C "${RUNNER_TEMP}/TripoSR" rev-parse HEAD)" = 107cefdc244c39106fa830359024f6a2f1c78871
+          grep -q 'MIT License' "${RUNNER_TEMP}/TripoSR/LICENSE"
+      - name: Reconstruct approved source crop on CPU
+        run: |
+          mkdir -p experiment-output
+          PYTHONPATH="${RUNNER_TEMP}/TripoSR" timeout 540s /usr/bin/time -v python tools/frontier_triposr_cpu.py assets/3d/frontier-visual-reference/Frontier-characters-reference.png experiment-output 2>&1 | tee experiment-output/inference.log
+          test -s experiment-output/farmer.glb
+          test -s experiment-output/mesh-views.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontier-cpu-image-to-mesh-unapproved
+          path: experiment-output/
+          retention-days: 7
+          if-no-files-found: warn
