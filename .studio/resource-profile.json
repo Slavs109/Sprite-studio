@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "Slavs109/Sprite-studio",
+  "target_branch": "frontier-chibi-fantasy",
+  "inspected_commit": "ebf993f01fa54914790199428c882740a9a65906",
+  "mode": "asset_authoring",
+  "markers": [
+    "studio.py",
+    "assets/3d/frontier-environment-refined/project.godot",
+    "assets/3d/frontier-lookdev/project.godot"
+  ],
+  "tasks": [
+    "assets",
+    "animation",
+    "visual",
+    "performance",
+    "playtest"
+  ],
+  "default_task": "assets",
+  "resource_allowlist": [
+    "Arminando/GameRig",
+    "canitcode/video2rig",
+    "st-tech/ppf-contact-solver",
+    "gamedev-skills/awesome-gamedev-agent-skills",
+    "godotengine/godot",
+    "RodZill4/material-maker",
+    "ahujasid/mcp-for-blender",
+    "VAST-AI-Research/TripoSR",
+    "TencentARC/InstantMesh",
+    "microsoft/TRELLIS",
+    "htdt/godogen"
+  ],
+  "scenario": "Compare approved immutable reference to actual farmhouse/oak and rig preview at fixed views, LOD and distances.",
+  "acceptance": "Material and silhouette match; deterministic LOD, motion and import, verified frame/triangle budget; owner accepts exact asset.",
+  "native_test": "Existing Frontier lookdev and refined environment Godot tests, review render and device evidence.",
+  "art_boundary": "Only approved original chibi-fantasy references; no unverified art promotion."
+}
