@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="Frontier | Art Look Development"
+run/main_scene="res://look.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="mobile"
+textures/default_filters/use_nearest_mipmap_filter=false
