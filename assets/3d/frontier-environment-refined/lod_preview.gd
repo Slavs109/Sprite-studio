@@ -39,13 +39,16 @@ func run():
 						ma.cull_mode=BaseMaterial3D.CULL_DISABLED
 			models.append(m)
 		camera.size=19 if family=="Farmhouse" else 15.5
-		camera.position=Vector3(3.2,5.0,18.0)
-		camera.look_at(Vector3(0,2.9,0))
-		for i in range(8):await process_frame
-		await RenderingServer.frame_post_draw
-		var im=root.get_texture().get_image()
-		assert(im.save_png("res://lod-preview-"+family+".png")==OK)
-		print("PASS LOD render ",family)
+		var views=["front","side","rear"] if family=="Farmhouse" else ["front"]
+		for view in views:
+			camera.position=Vector3(3.2,5.0,18.0) if view=="front" else (Vector3(10.0,6.0,17.0) if view=="side" else Vector3(-3.2,5.0,-18.0))
+			camera.look_at(Vector3(0,2.9,0))
+			for i in range(8):await process_frame
+			await RenderingServer.frame_post_draw
+			var im=root.get_texture().get_image()
+			var suffix="" if view=="front" else "-"+view
+			assert(im.save_png("res://lod-preview-"+family+suffix+".png")==OK)
+			print("PASS LOD render ",family," ",view)
 		for m in models:m.queue_free()
 		await process_frame
 	n.queue_free()

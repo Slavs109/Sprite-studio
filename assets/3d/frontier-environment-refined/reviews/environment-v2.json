@@ -1,0 +1,68 @@
+{
+  "style_id": "semi-realistic-3d-chibi-fantasy",
+  "style_version": 1,
+  "asset_id": "frontier-refined-environment-v2",
+  "category": "environment",
+  "source": {
+    "repository": "Slavs109/Sprite-studio",
+    "commit": "a3a03ba60efd2c939ca88038dc534e98d4cdc9cf",
+    "path": "assets/3d/frontier-environment-refined/modules/Farmhouse.glb",
+    "sha256": "50c6d52e7746c1941a4e7acfb1bfae2f72d1a2727f9e9f19e22d7b7107cfc90f",
+    "license": "Original owner-directed geometry with CC0 1.0 ambientCG and Poly Haven source assets; exact source-manifest.json in sibling path."
+  },
+  "metrics": {
+    "head_ratio": null,
+    "standard_triangles": null,
+    "close_triangles": null
+  },
+  "evidence": {
+    "engine_import": "https://github.com/Slavs109/Sprite-studio/actions/runs/52038514035/artifacts/17946164867",
+    "game_camera_capture": "https://github.com/Slavs109/Sprite-studio/actions/runs/52038514035/artifacts/17946164867 capture-1.png",
+    "capture_sha256": "c8c49be196498ac40bbe6530fa3815c3b99e614caada0d0902e59d8765afb12d",
+    "rig_deformation": "",
+    "material_check": "156 mesh surfaces, 12 imported textured PBR materials; 146 textured surfaces runtime, actual texture-driven colors and tangent normals, no projected reference.",
+    "mobile_profile": ""
+  },
+  "builder": "Sprite Studio environment modeling",
+  "reviewer": "Independent visual QA",
+  "scores": {
+    "anatomy": {
+      "score": "not_applicable",
+      "evidence": "Environment asset, prior placeholder scale citizen is not part of environment approval."
+    },
+    "material": {
+      "score": 3,
+      "evidence": "V2 capture-1/2: warm timber and green ground improved, but hard contrast and repeating surfaces, bright lime grass and river stripes."
+    },
+    "silhouette": {
+      "score": 2,
+      "evidence": "V2 capture-1/2: timber house/roof readable; stiff tree branches, repeated fan foliage and diamond ivy."
+    },
+    "deformation": {
+      "score": "not_applicable",
+      "evidence": "Static environment mesh; standalone LOD integrity separately reviewed."
+    },
+    "environment_coherence": {
+      "score": 2,
+      "evidence": "River/ruins/forest established real composition; empty horizon, sparse undergrowth, simple blocks do not match owner reference."
+    },
+    "readability": {
+      "score": 3,
+      "evidence": "Dusk warm and Hushed cold views differentiated with clearer roof; shadows still harsh."
+    },
+    "polish": {
+      "score": 2,
+      "evidence": "V2 real captures not premium; reference environment much richer in weathering, organic anatomy, depth and water."
+    }
+  },
+  "blocking_findings": [
+    "Independent visual verdict REVISE versus exact owner-approved PNG. No owner approval.",
+    "V2 standard farmhouse visible open holes due aggressive decimation despite triangle count pass; shell-preservation fix tested separately before promotion.",
+    "Physical phone performance, LOD distance switching, complete material atlas/compression and broader environment variants untested.",
+    "Candidate actual desktop GL 90731–217695 render triangles/110–232 calls; not phone performance."
+  ],
+  "owner_approval": {
+    "decision": "pending",
+    "evidence": ""
+  }
+}

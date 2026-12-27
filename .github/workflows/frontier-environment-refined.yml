@@ -44,7 +44,7 @@ jobs:
               assert float(t)<=350000, (i,t)
               assert float(c)<=350, (i,c)
           PY
-      - name: Capture actual standalone LOD comparisons
+      - name: Capture actual standalone LOD comparisons including farmhouse rear and 3/4
         if: always()
         run: |
           set -euo pipefail
@@ -52,7 +52,7 @@ jobs:
           G="$RUNNER_TEMP/godot-engine/godot"
           LIBGL_ALWAYS_SOFTWARE=1 timeout 90 xvfb-run -a -s "-screen 0 1280x800x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility --resolution 1280x800 -s lod_preview.gd 2>&1 | tee "$D/lod-preview.log"
           ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load|Texture with GL ID.*leaked' "$D/lod-preview.log"
-          test "$(find "$D" -maxdepth 1 -name 'lod-preview-*.png' | wc -l)" -eq 2
+          test "$(find "$D" -maxdepth 1 -name 'lod-preview-*.png' | wc -l)" -eq 4
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -1,5 +1,7 @@
 """Non-destructive standalone building and vegetation LOD examples from authored mesh.
-Output geometry only, camera view comparison still required for promotion.
+Preserve opaque plaster wall/gable, dark structural roof backing and window glass;
+aggressive collapse of these closed volumes was rejected in actual Godot screenshot.
+Output geometry, camera view comparison still required for promotion.
 """
 import bpy,bmesh,math,struct,json
 from pathlib import Path
@@ -26,7 +28,8 @@ for family,prefix,pivot,levels in [
   for orig in src:
    ob=orig.copy();ob.data=orig.data.copy();bpy.context.scene.collection.objects.link(ob)
    ob.location-=Vector(pivot)
-   if ratio<1 and tri(ob.data)>20:
+   preserve_shell=(family=="Farmhouse" and any(name in orig.name for name in ["Old lime render","Shadowed opening","Amber glass"]))
+   if ratio<1 and tri(ob.data)>20 and not preserve_shell:
     if 'Textured leaf clusters' in orig.name:
      # Preserve the geometry and UV boundaries of individual leaf cutouts.
      bm=bmesh.new();bm.from_mesh(ob.data);bm.faces.ensure_lookup_table()
