@@ -24,6 +24,10 @@ norm=nodes.new('ShaderNodeTexImage');norm.image=mi; normal=nodes.new('ShaderNode
 # Original image uses nearest filtering for faceted colors, use linear for softened texture transitions.
 for node in nodes:
  if node.type=='TEX_IMAGE':node.interpolation='Linear'
+# Hand-directed texture redevelopment: retain licensed coat pattern; reduce flatness with directional tonal variation, muted russet and cream.
+base=next(n.image for n in nodes if n.type=='TEX_IMAGE' and n.image not in (mi,ri)); w,h=base.size; px=np.array(base.pixels[:],dtype='float32').reshape(h,w,4); rr,gg,bb=px[:,:,:3].transpose(2,0,1); orange=(rr>gg*1.15)&(gg>bb*1.12); white=(abs(rr-gg)<.15)&(abs(gg-bb)<.15)&(rr>.45); yy,xx=np.mgrid[:h,:w]; strand=(.012*np.sin(xx*2.1+yy*.19)+.009*np.sin(xx*4.8-yy*.11)+.055*np.sin(xx*.11+yy*.12)+.015*rng.normal(size=(h,w)));
+px[orange,0]*=.82;px[orange,1]*=.62;px[orange,2]*=.66;px[:,:,:3]*=(1+strand[:,:,None]);px[white,:3]*=.89;px=np.clip(px,0,1); base.pixels.foreach_set(px.flatten());base.pack()
+
 for a in bpy.data.actions:
  a.name=a.name.removesuffix('_root')
 # Keep animated bones and NLA tracks; Catmull-Clark before skinning with export_morph disabled.
@@ -37,7 +41,20 @@ for v in fox.data.vertices:
  q=fox.matrix_world@v.co
  if q.y<-.40 and q.z>.67 and abs(q.x)>.052:
   influence=min(1,(q.z-.67)/.065)*min(1,(abs(q.x)-.052)/.04)
-  q.z+=.145*influence; q.x+=math.copysign(.022*influence,q.x);v.co=fox.matrix_world.inverted()@q
+  q.z+=.10*influence; q.x+=math.copysign(.022*influence,q.x);v.co=fox.matrix_world.inverted()@q
+# Develop cheek ruff, a fuller tapering brush and narrower shoulder silhouette. Modest displacements preserve skin weights.
+for v in fox.data.vertices:
+ q=fox.matrix_world@v.co
+ if -.46<q.y<-.28 and .49<q.z<.67:
+  u=max(0,1-abs(q.y+.36)/.10)*max(0,1-abs(q.z-.58)/.105);q.x*=1+.40*u;q.z-=.018*u
+ if .43<q.y and q.z>.20:
+  taper=min(1,max(0,(q.y-.43)/.40));q.x*=1+.35*math.sin(taper*math.pi);q.z+=.035*math.sin(taper*math.pi)
+  if q.y>.78:q.x*=max(.66,1-(q.y-.78)*1.4)
+ if q.z<.115:
+  u=max(0,1-q.z/.115); side=math.copysign(1,q.x);q.x=side*.071+(q.x-side*.071)*(1+.31*u);q.y-=.045*u
+ if .14<q.z<.32 and q.y>.15:
+  q.y+=.027*math.sin((q.z-.14)/.18*math.pi)
+ v.co=fox.matrix_world.inverted()@q
 # Preserve substantial mobile budget for modeled eyes and nose.
 dec=fox.modifiers.new('Mobile reduction','DECIMATE');dec.ratio=.76;bpy.ops.object.modifier_move_up(modifier=dec.name);bpy.ops.object.modifier_apply(modifier=dec.name)
 def mat(name,color,rough):
@@ -53,6 +70,10 @@ for side in [-1,1]:
  ellipsoid('Amber iris',(side*.106,-.494,.62),(.009,.020,.0135),eye)
  ellipsoid('Pupil',(side*.113,-.496,.620),(.004,.010,.012),pupil)
 ellipsoid('Nose',(0,-.663,.551),(.027,.019,.019),nosemat)
+# Fine tapered mouth corners, not an oversized cartoon grin.
+for side in [-1,1]:
+ p=ellipsoid('Muzzle lip',(side*.037,-.593,.533),(.007,.052,.0045),lid);p.rotation_euler.z=side*.30
+
 # join to weighted original mesh in rest space
 bpy.ops.object.select_all(action='DESELECT');fox.select_set(True)
 for ob in parts:ob.select_set(True)
