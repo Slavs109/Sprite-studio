@@ -1,0 +1,37 @@
+{
+  "source_sha256": "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf",
+  "crop": [
+    1024,
+    490,
+    1536,
+    1024
+  ],
+  "subject": "merchant",
+  "alpha_bbox": [
+    37,
+    13,
+    311,
+    526
+  ],
+  "model_revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+  "code_revision": "107cefdc244c39106fa830359024f6a2f1c78871",
+  "license": "MIT upstream and model weights",
+  "device": "CPU",
+  "resolution": 128,
+  "vertices": 10776,
+  "triangles": 21544,
+  "bounds": [
+    [
+      -0.19760346412658691,
+      -0.251035213470459,
+      -0.4860788881778717
+    ],
+    [
+      0.2492814064025879,
+      0.2658153772354126,
+      0.4868905544281006
+    ]
+  ],
+  "rigged": false,
+  "status": "candidate_not_approved"
+}

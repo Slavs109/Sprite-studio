@@ -1,0 +1,3 @@
+# Merchant silhouette reconstruction — REVISE / NOT APPROVED
+
+Actual CPU TripoSR run 52037887399, exact tested commit b912bc11549f45b5e909917c8bab44e4b19c153a. Source exact authorized character atlas, cropped lower right (see manifest), original alpha. Raw GLB SHA256 c70062cc4a2584db0afb64bf99b4017f6e26ddeecdd3172e64a2a2ef56094993, 10,776 vertices and 21,544 triangles. Actual geometry preview inspected: recognizable dress, head scarf, basket and stance, but blurred uncanny facial features, fused equipment, simplified feet and surface details. No rig, PBR, import validation, runtime performance or owner approval. Silhouette reference only; never promote as production.
