@@ -14,26 +14,26 @@ jobs:
       - uses: actions/checkout@v4
       - run: bash tools/engine.sh
       - run: sudo apt-get update -q && sudo apt-get install -yq xvfb libgl1-mesa-dri
-      - name: Import actual farmer project
+      - name: Import and exercise all actual farmer LODs
         run: |
           set -euo pipefail
-          D=assets/3d/frontier-farmer-reference-lookdev
+          D=assets/3d/frontier-farmer-reference-lookdev/v4
           G="$RUNNER_TEMP/godot-engine/godot"
           "$G" --headless --path "$D" --editor --import --quit 2>&1 | tee "$D/import.log"
           ! grep -E 'SCRIPT ERROR|Parse Error|Failed to load' "$D/import.log"
           "$G" --headless --path "$D" --script validate.gd 2>&1 | tee "$D/validate-ci.log"
           test "$(grep -c '^PASS ' "$D/validate-ci.log")" -eq 3
-      - name: Capture actual Godot viewport
+      - name: Capture actual posed Godot view
         run: |
           set -euo pipefail
-          D=assets/3d/frontier-farmer-reference-lookdev
+          D=assets/3d/frontier-farmer-reference-lookdev/v4
           G="$RUNNER_TEMP/godot-engine/godot"
           LIBGL_ALWAYS_SOFTWARE=1 timeout 90 xvfb-run -a -s "-screen 0 960x960x24" "$G" --audio-driver Dummy --path "$D" --rendering-method gl_compatibility --resolution 960x960 --script capture.gd 2>&1 | tee "$D/capture.log"
           test -s "$D/capture-farmer.png" && test -s "$D/capture-face.png"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: frontier-farmer-reference-evidence
+          name: frontier-farmer-v4-reference-evidence
           path: |
-            assets/3d/frontier-farmer-reference-lookdev/capture-*.png
-            assets/3d/frontier-farmer-reference-lookdev/*.log
+            assets/3d/frontier-farmer-reference-lookdev/v4/capture-*.png
+            assets/3d/frontier-farmer-reference-lookdev/v4/*.log

@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="Frontier Farmer Reference Lookdev"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=960
