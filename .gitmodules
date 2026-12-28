@@ -1,0 +1,19 @@
+[submodule "kaykit-adventurers"]
+	path = assets/3d/external/kaykit/adventurers
+	url = https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0.git
+
+[submodule "kaykit-skeletons"]
+	path = assets/3d/external/kaykit/skeletons
+	url = https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0.git
+
+[submodule "kaykit-medieval-hexagon"]
+	path = assets/3d/external/kaykit/medieval-hexagon
+	url = https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0.git
+
+[submodule "kaykit-dungeon-remastered"]
+	path = assets/3d/external/kaykit/dungeon-remastered
+	url = https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0.git
+
+[submodule "kaykit-furniture-bits"]
+	path = assets/3d/external/kaykit/furniture-bits
+	url = https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0.git

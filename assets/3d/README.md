@@ -44,3 +44,7 @@ Original procedural models and generator; CC0-1.0 for the generated models. Prov
 ## Hollowmere game-ready asset pack
 
 [Browse the imported Hollowmere assets](hollowmere/README.md): 54 GLB/glTF models including animated characters and animals, village props, terrain materials, studio pilot LODs and the Knight combat animation library. Existing 3D citizen assets remain unchanged.
+
+## Free external asset packs
+
+[External asset library](external/README.md): seven verified CC0 model packs with 582 indexed GLB/glTF model files, including KayKit's pinned official repositories and 56 directly vendored Quaternius models. See the catalog for duplicate references and license receipts.

@@ -36,3 +36,7 @@ Decisions:
 ## Hollowmere model import (2026-12-28)
 
 Imported [Hollowmere's 3D model pack](assets/3d/hollowmere/README.md) from pinned main commit `6b89af7064909333a995516fc1ecbaaecd9a1c47`: 54 model files, 95 exact model/dependency blobs, 13 rigged animated GLBs, and the separately licensed Knight combat AnimationLibrary with provenance. Byte counts, Git blob identities and glTF dependency closure verified; no engine import/render or APK run for the asset-only transfer. Existing library retained.
+
+## External CC0 source library (2026-12-28)
+
+Added [free source pack catalog](assets/3d/external/README.md): five official pinned KayKit Git submodules (526 indexed GLB/glTF files) plus 56 directly vendored Quaternius models, including 12 rigged animals with 150 clip entries and 44 village GLBs. 37 known exact-duplicate references recorded; no existing assets replaced. Remaining sources queued for free archive acquisition. Run tools/external_assets.py to fetch and check selected packs; no APK or runtime visual test for asset-only import.

@@ -1,0 +1,2896 @@
+{
+  "schema": 1,
+  "updated": "2026-12-28",
+  "purpose": "Free, reusable model sources; do not automatically export whole libraries into a game. Path-level inventory, Git blob checks, license receipts and duplicate pointers.",
+  "packs": [
+    {
+      "id": "kaykit-adventurers",
+      "provider": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+      "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+      "license": "CC0-1.0",
+      "license_path": "LICENSE.txt",
+      "checkout_path": "assets/3d/external/kaykit/adventurers",
+      "delivery": "pinned_git_submodule",
+      "model_file_count": 32,
+      "models": [
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/arrow.gltf",
+          "git_blob_sha1": "1bc0ca184be48cf16eed8924c349aea4e189201f"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/arrow_bundle.gltf",
+          "git_blob_sha1": "a8b92bf249a4a9aada3deaa53ca3306adfbda180"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/axe_1handed.gltf",
+          "git_blob_sha1": "b367258502ed8f8b172d18c72c71d81befbb39f4"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/axe_2handed.gltf",
+          "git_blob_sha1": "d0295aca8c5354070a58c6e9fca1647812b71067"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/crossbow_1handed.gltf",
+          "git_blob_sha1": "a34c011544e29ada99ce9464edd1d040a1fa1621"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/crossbow_2handed.gltf",
+          "git_blob_sha1": "6c70f58913d64db677e6a2cd8e62b9aa4cf24ae3"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/dagger.gltf",
+          "git_blob_sha1": "f090037e4ecdd0e6e891a412b2c4a9409226825e"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/mug_empty.gltf",
+          "git_blob_sha1": "6b1887233bd6d4698e57ffdfe8938a1b4cf91676"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf",
+          "git_blob_sha1": "5646fcca80b4a37740b694147d8e89843ddb6fbf"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/quiver.gltf",
+          "git_blob_sha1": "6ed3f94fff3fb02773f6437db8b0089e8ed1493d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_badge.gltf",
+          "git_blob_sha1": "ea24d093f903e4b0eec8131a112e3699c6297da9"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_badge_color.gltf",
+          "git_blob_sha1": "92f4326f2a98d9db1ec092ad49d6ce5a32198f27"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_round.gltf",
+          "git_blob_sha1": "d1a20d3ce24239a540236806c4ce424e137439ea"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_round_barbarian.gltf",
+          "git_blob_sha1": "0902b868b44661f9a939929013524048b0cab06e"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_round_color.gltf",
+          "git_blob_sha1": "e1cbbc93dc970a212421e6665f3138442fc57d9e"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_spikes.gltf",
+          "git_blob_sha1": "161bc365e18b6bce5ce65f45c3f2f9a3979e9e46"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_spikes_color.gltf",
+          "git_blob_sha1": "5f30cfe9a24220bda5bfb669f02f521ed9487729"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_square.gltf",
+          "git_blob_sha1": "0dc58f2180923885e082279d39b40f153b695508"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/shield_square_color.gltf",
+          "git_blob_sha1": "a0b349271958803dda64c7d808a1d13f17e3133b"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/smokebomb.gltf",
+          "git_blob_sha1": "1360a2237a5531ad4b9fbee592dc96cd43c62054"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/spellbook_closed.gltf",
+          "git_blob_sha1": "eba2a0592cc6b74863e94bd1e1677cc8090456fd"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/spellbook_open.gltf",
+          "git_blob_sha1": "2a35e30896d0ef68a4fac4d7e939ec3bb8c2acff"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/staff.gltf",
+          "git_blob_sha1": "d8bbebc6f3f6fb59e152d6b45de52add254f0697"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/sword_1handed.gltf",
+          "git_blob_sha1": "ea5115c52ee9c07b2128105c0701fe706add7593"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/sword_2handed.gltf",
+          "git_blob_sha1": "593016769c491c37ce4705bc76f80e2a042ccaee"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/sword_2handed_color.gltf",
+          "git_blob_sha1": "2409353269dede23008b6fc702233ec5eb8d090d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Assets/gltf/wand.gltf",
+          "git_blob_sha1": "67f272fb273bdeb403674509464d7948a3aeb826"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Barbarian.glb",
+          "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+          "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb",
+          "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb",
+          "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733"
+        },
+        {
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Rogue_Hooded.glb",
+          "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8"
+        }
+      ]
+    },
+    {
+      "id": "kaykit-skeletons",
+      "provider": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+      "commit": "15b62b9bad122f72926c10fb14d622c73819fa54",
+      "license": "CC0-1.0",
+      "license_path": "LICENSE.txt",
+      "checkout_path": "assets/3d/external/kaykit/skeletons",
+      "delivery": "pinned_git_submodule",
+      "model_file_count": 17,
+      "models": [
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Arrow.gltf",
+          "git_blob_sha1": "715b688872ed0ca7273fde0b933f19d5a8b58d3d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Arrow_Broken.gltf",
+          "git_blob_sha1": "f0f4781789d5e6904a48e32691d8616065b824ca"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Arrow_Broken_Half.gltf",
+          "git_blob_sha1": "54b2ca76eb88f9ef6df7e5cbfc3bb59255be1f33"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Arrow_Half.gltf",
+          "git_blob_sha1": "aac5e7add6bd5758d314dd8dcf4fae5961a3064d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Axe.gltf",
+          "git_blob_sha1": "79d77edd260b727980571b4b2836f942e0b31d3d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Blade.gltf",
+          "git_blob_sha1": "4ebd36b31663c00936b6270c15b6af751b5be091"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Crossbow.gltf",
+          "git_blob_sha1": "11b414738856ae5611437373fcb4369ae6b90dca"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Quiver.gltf",
+          "git_blob_sha1": "55069d42cbab011c0950a38a22a8e468960d0fed"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Shield_Large_A.gltf",
+          "git_blob_sha1": "933c7dafe964bf6732dedbcbae703826d10dde42"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Shield_Large_B.gltf",
+          "git_blob_sha1": "0131a29a8a59ec8af25ba2f1a1b7f891ef6d6904"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Shield_Small_A.gltf",
+          "git_blob_sha1": "9fd9e757faacd046f8e6801c86b38b91e3a826df"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Shield_Small_B.gltf",
+          "git_blob_sha1": "7c1e7e7200857a908048dd7bde299e766d51f709"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Assets/gltf/Skeleton_Staff.gltf",
+          "git_blob_sha1": "d0cff560383244e2ebbc4a593c0afb890082a514"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Mage.glb",
+          "git_blob_sha1": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Minion.glb",
+          "git_blob_sha1": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Rogue.glb",
+          "git_blob_sha1": "182403932e4d4e00aa4182f2ac882ac27326dd19"
+        },
+        {
+          "path": "addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Warrior.glb",
+          "git_blob_sha1": "769e85c9e4cee8d1bd0952ddb3e9d26293144581"
+        }
+      ]
+    },
+    {
+      "id": "kaykit-medieval-hexagon",
+      "provider": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "commit": "84fa4e91af6a88989be7c99e0891cede11f2ca38",
+      "license": "CC0-1.0",
+      "license_path": "LICENSE.txt",
+      "checkout_path": "assets/3d/external/kaykit/medieval-hexagon",
+      "delivery": "pinned_git_submodule",
+      "model_file_count": 221,
+      "models": [
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_archeryrange_blue.gltf",
+          "git_blob_sha1": "10a446ddbf2ef737d0d2a1873cd21236b40c10fd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_barracks_blue.gltf",
+          "git_blob_sha1": "aee98cc91e1315ed2dc983c5b7838a3b3b9f4d8f"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_blacksmith_blue.gltf",
+          "git_blob_sha1": "e428d9e8ab287b41537b8985f6521580c678db4b",
+          "same_blob_as": "assets/3d/hollowmere/props/building_blacksmith_blue.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_castle_blue.gltf",
+          "git_blob_sha1": "4bef1d6389808a1d9c9b0987dfb77292f65a4145"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_church_blue.gltf",
+          "git_blob_sha1": "df0c0308da6d739ecadefa731385d66b0e5cc916"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_home_A_blue.gltf",
+          "git_blob_sha1": "885c5741a74ac355cdf136d7d6753d0ac0eb0568",
+          "same_blob_as": "assets/3d/hollowmere/props/building_home_A_blue.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_home_B_blue.gltf",
+          "git_blob_sha1": "c566f9b0f3d8ca6c2356be1d45dfc9d937b0ca37"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_lumbermill_blue.gltf",
+          "git_blob_sha1": "af4545b1ccdc46aabc46bfc563dba0798b1441eb"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_market_blue.gltf",
+          "git_blob_sha1": "cc62f9f07150afdf1176c032dfc69a362cc548ed"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_mine_blue.gltf",
+          "git_blob_sha1": "cd08245bd343e733b6afdd18ab5b78524882304c"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tavern_blue.gltf",
+          "git_blob_sha1": "f28fb0881fe8fcd2bec6d785edf38cd5a623f4a9"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_A_blue.gltf",
+          "git_blob_sha1": "db031eb0466f5e551837516b381cf32c1b46baab",
+          "same_blob_as": "assets/3d/hollowmere/props/building_tower_A_blue.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_B_blue.gltf",
+          "git_blob_sha1": "747a746dcc1d6947cee99bf0033c8fb47d19973b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_base_blue.gltf",
+          "git_blob_sha1": "cda13a6c1b9494779344eddaec046d2c4faebe63"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_catapult_blue.gltf",
+          "git_blob_sha1": "4818c234a9f5ed77ecf85a4e83f77dc5850b44ff"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_watermill_blue.gltf",
+          "git_blob_sha1": "b11bfe895e5e97719ffd090634e0146153b0b606"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_well_blue.gltf",
+          "git_blob_sha1": "f946bc0981abd4dfc7a303491f2ff9303362c2f3",
+          "same_blob_as": "assets/3d/hollowmere/props/building_well_blue.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_windmill_blue.gltf",
+          "git_blob_sha1": "e06dbffe42909541c9b918b8116f7eafea944135"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_archeryrange_green.gltf",
+          "git_blob_sha1": "c9b998512c31b141d9b6edb16375bb2cbc852287"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_barracks_green.gltf",
+          "git_blob_sha1": "d459a66eecf1bc9693831478cc4bcc015497bf59"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_blacksmith_green.gltf",
+          "git_blob_sha1": "0d4ad62b03c449040fb5a14410e02a1fa012ccd6"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_castle_green.gltf",
+          "git_blob_sha1": "71e5aa1774b98d7ecdfe33fcb754e927a7efda0d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_church_green.gltf",
+          "git_blob_sha1": "3ccf2511173d234f002bf36a56bd6833dea3a64f"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_home_A_green.gltf",
+          "git_blob_sha1": "9c96c7d032b8fd77772c58c59e90170241202b0f"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_home_B_green.gltf",
+          "git_blob_sha1": "c4318c4afe49be61a53c33fc42409f2ce70351f8"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_lumbermill_green.gltf",
+          "git_blob_sha1": "235a3535dbc8ea56d3948ab299a223232e5d0865"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_market_green.gltf",
+          "git_blob_sha1": "c3b09e4ab2c5fef3806746cc468c62c1bd4fd057",
+          "same_blob_as": "assets/3d/hollowmere/props/building_market_green.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_mine_green.gltf",
+          "git_blob_sha1": "78abe98dcb2b364cbe742c44ccb0e795bb6d6ea6"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tavern_green.gltf",
+          "git_blob_sha1": "68f6d055a7c0171e933e0fbc8e5622d6c4b7f85e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_A_green.gltf",
+          "git_blob_sha1": "a1796b156445596445143c4afc07a7f99feccede"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_B_green.gltf",
+          "git_blob_sha1": "eb74fa28d54b70a935e898f02b6b0c0a3997fc20"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_base_green.gltf",
+          "git_blob_sha1": "f2b66656f91edbcb9eeeb04839203ee8ff4cee0d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_catapult_green.gltf",
+          "git_blob_sha1": "efceafdab5a88ebacac7033fb31e35fe9ef42e73"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_watermill_green.gltf",
+          "git_blob_sha1": "fe5b1a02871a0cd3aae7b7c6cc5c7452897678b1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_well_green.gltf",
+          "git_blob_sha1": "7ba57e910857099027a14692fa421593b0b30c7b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_windmill_green.gltf",
+          "git_blob_sha1": "5bc968a7d9f4f1d2db803caf2d9067c877ea255e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_bridge_A.gltf",
+          "git_blob_sha1": "df1ed184db0f1f8aade09280fd52017ff6fa3d6b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_bridge_B.gltf",
+          "git_blob_sha1": "ebcef98b62b557ac8936cf793d42c4f0d8bf88b2"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_destroyed.gltf",
+          "git_blob_sha1": "3b054c0ef4e6e9582182285ecae02844e6d827a9"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_dirt.gltf",
+          "git_blob_sha1": "23155a3f44b2ed48265e81918bd5596a6c4cd9cd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_grain.gltf",
+          "git_blob_sha1": "999c9d427a8006eddef06e176a7193e94dad984a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_scaffolding.gltf",
+          "git_blob_sha1": "c8c0cccbf61ee6c09eea915019d83db4fbc70570"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_A.gltf",
+          "git_blob_sha1": "21d094aa0867b8007540e722623d22cc3cae17f1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_B.gltf",
+          "git_blob_sha1": "a0f5ae3e0e201bb3a4f4ef02991f6e67c59c59e2"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_C.gltf",
+          "git_blob_sha1": "34fcbf1d2adf7c0d622cd76e3c3cea6920003a87"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_stone_straight.gltf",
+          "git_blob_sha1": "17f95cceef1bd3509b6f69e1201fea13ca515343",
+          "same_blob_as": "assets/3d/hollowmere/props/fence_stone_straight.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_stone_straight_gate.gltf",
+          "git_blob_sha1": "09cb3f44ce309150185e63e77408f7adf1a8582d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_wood_straight.gltf",
+          "git_blob_sha1": "a9090265d508aca1215a8e3bcad4b40fb081b2e1",
+          "same_blob_as": "assets/3d/hollowmere/props/fence_wood_straight.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_wood_straight_gate.gltf",
+          "git_blob_sha1": "9c17b2f766c5058e53db66d8e2a3517f3867282f"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/projectile_catapult.gltf",
+          "git_blob_sha1": "477e4929b37b24a016ef3405355cec44d7045dba"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_gate.gltf",
+          "git_blob_sha1": "050bf25274f34d26d9ed2521c6e13a899f2d5aeb"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_inside.gltf",
+          "git_blob_sha1": "a29739486b59f3512b1500fa825f64cadc63f08b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_outside.gltf",
+          "git_blob_sha1": "233d45e8f69e8a4f306ddfd0036520b3cf95eca4"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_B_inside.gltf",
+          "git_blob_sha1": "93f114beb33c0d659a564cf939d4050afc63ed8b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_B_outside.gltf",
+          "git_blob_sha1": "3734a8daf8c22483441a20f40df3f1d74bb6baca"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_straight.gltf",
+          "git_blob_sha1": "a8607789eb10a3b560acae88c0e9a3d1b79cd182"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_straight_gate.gltf",
+          "git_blob_sha1": "09e685590e51613ce2b96d0f7d3a87770fa6bb98"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_archeryrange_red.gltf",
+          "git_blob_sha1": "157ba0faa0a5dcbe9681cc59ce9c164722ed0cbb"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_barracks_red.gltf",
+          "git_blob_sha1": "ed9dabed353a4097f7c6a74e18b9c4db8b01bc1d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_blacksmith_red.gltf",
+          "git_blob_sha1": "230d04dc40acfdfded49b92dcfe141a5ec17aea0"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_castle_red.gltf",
+          "git_blob_sha1": "796eeb010c01ce97376749b77233417505646d5d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_church_red.gltf",
+          "git_blob_sha1": "be40daba080b7e5a5f97e4bb304dd11b66a94735"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_home_A_red.gltf",
+          "git_blob_sha1": "853afb548b9d9271d8d96408fc15e99042411585"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_home_B_red.gltf",
+          "git_blob_sha1": "836528131ecba18d36b1f59c3f5965471e89173b",
+          "same_blob_as": "assets/3d/hollowmere/props/building_home_B_red.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_lumbermill_red.gltf",
+          "git_blob_sha1": "b7b832d1e466bad153c8d8ee827a1790c76fc5e4"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_market_red.gltf",
+          "git_blob_sha1": "7c9a573ecfb49ddaff4a292fb9f010949591f891"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_mine_red.gltf",
+          "git_blob_sha1": "7cafe6f43ef1e590016a17ec98c4c431e74fbe26"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tavern_red.gltf",
+          "git_blob_sha1": "b9bcd775e83b058dcf01a765239c8e30a541dfd4",
+          "same_blob_as": "assets/3d/hollowmere/props/building_tavern_red.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_A_red.gltf",
+          "git_blob_sha1": "fb69ca77b600c5c6c62ff6e4a42b7bca8ffe8914"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_B_red.gltf",
+          "git_blob_sha1": "bfb56edb9e509216d72716be985c3fb03797333a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_base_red.gltf",
+          "git_blob_sha1": "93102659d9b9b36c41e2bf635216faa89bd230e5"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_catapult_red.gltf",
+          "git_blob_sha1": "e2e50d456da3171f6423e704ec75265e8ae42cbd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_watermill_red.gltf",
+          "git_blob_sha1": "1cf8fcf11b26e12c94b552c34d39c845f69554ee"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_well_red.gltf",
+          "git_blob_sha1": "8cc2ec48f04688c4cd5292c21b0939a52f5a06c3"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_windmill_red.gltf",
+          "git_blob_sha1": "51e478234194509d21ef066a2a52245410b354da",
+          "same_blob_as": "assets/3d/hollowmere/props/building_windmill_red.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_archeryrange_yellow.gltf",
+          "git_blob_sha1": "49af696f21746f75478040c14eb3c9123dd215ad"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_barracks_yellow.gltf",
+          "git_blob_sha1": "f3b97fd391588ce1b741f0b1c346f1773586a70a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_blacksmith_yellow.gltf",
+          "git_blob_sha1": "1f3b36bf210bd94141f7c19225da32c475dc61fb"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_castle_yellow.gltf",
+          "git_blob_sha1": "30bfc07a191587e29f16ac32f4b79e543c3bc04a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_church_yellow.gltf",
+          "git_blob_sha1": "2bbd0ff0817072d145ebb12c340e213ba292acf8",
+          "same_blob_as": "assets/3d/hollowmere/props/building_church_yellow.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_home_A_yellow.gltf",
+          "git_blob_sha1": "dce9dea32ecd5ac65923a9ebe2e8bf1158667a35",
+          "same_blob_as": "assets/3d/hollowmere/props/building_home_A_yellow.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_home_B_yellow.gltf",
+          "git_blob_sha1": "153ab8c821beab4894b34218b5037bf723ddc070"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_lumbermill_yellow.gltf",
+          "git_blob_sha1": "b3e5eb5f0772c2a958c5bea1f80c5fc7b607e932"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_market_yellow.gltf",
+          "git_blob_sha1": "40dda0b05c62552acbf6677fedf2f4005b4a8464"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_mine_yellow.gltf",
+          "git_blob_sha1": "6c00732f699a1b346e6edb75b77d36c56f245922"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tavern_yellow.gltf",
+          "git_blob_sha1": "0d84f53bdb4723458540ed0446ef8224335c75af"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_A_yellow.gltf",
+          "git_blob_sha1": "7cfe8ea44bc8cc819aec3563b0762787fbf4f777"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_B_yellow.gltf",
+          "git_blob_sha1": "59c7a4cdd3587973323df24dbfb782a70a24a07e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_base_yellow.gltf",
+          "git_blob_sha1": "56bc733ae3908b174a29f0f42c144a198f34ae83"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_catapult_yellow.gltf",
+          "git_blob_sha1": "b442bbaef6d07b44526a36201f67aa177c2f331b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_watermill_yellow.gltf",
+          "git_blob_sha1": "c92cb2677a55f6ebe859e77bdd9d0af85662dc2a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_well_yellow.gltf",
+          "git_blob_sha1": "81422a8177ef2b99cf9e66f6f3c1a586236dc211"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_windmill_yellow.gltf",
+          "git_blob_sha1": "b74f1b9948e8ac57741a95d5007429a60f80e830"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/cloud_big.gltf",
+          "git_blob_sha1": "3954a6ce65d0432724166c50ab4a36b55d7637d1",
+          "same_blob_as": "assets/3d/hollowmere/props/cloud_big.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/cloud_small.gltf",
+          "git_blob_sha1": "ac0c9201bc2f50a439e524d5b55c7abf18beb751"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_A.gltf",
+          "git_blob_sha1": "7309269cfe6b26810ce87210ae88b603931b3351"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_B.gltf",
+          "git_blob_sha1": "be6219f07eb9c26c61d977372785cbabf6dd4799"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_C.gltf",
+          "git_blob_sha1": "7a7aaeaafa61a9368e79fd1dd8d1d21e9e8245d0"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_A.gltf",
+          "git_blob_sha1": "1b5a0b19e93fddba35d869224b8614e6b7734600"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_A_trees.gltf",
+          "git_blob_sha1": "e35da7aaa34333ffcdefcd3b01967de8663c13c2",
+          "same_blob_as": "assets/3d/hollowmere/props/hills_A_trees.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_B.gltf",
+          "git_blob_sha1": "42e0db7b31d8878a88ee1a0c2733e7ff18f2c7b7"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_B_trees.gltf",
+          "git_blob_sha1": "df51dda972e179b0e481555e0666c0983dd826bd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_C.gltf",
+          "git_blob_sha1": "10673edf927b09eef398af1715e53a1bacc5b6a5"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_C_trees.gltf",
+          "git_blob_sha1": "eded6966a53b9c65c4ba6df3dc3c445059afaf98"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A.gltf",
+          "git_blob_sha1": "f8ce69f06b252df9953f7658091be9fee6814328"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A_grass.gltf",
+          "git_blob_sha1": "4abe5d4dc704031c074f547a001353f5022ee74a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A_grass_trees.gltf",
+          "git_blob_sha1": "ecc9e36da6e5fb34e19f99e775cdb7ee6f78e249",
+          "same_blob_as": "assets/3d/hollowmere/props/mountain_A_grass_trees.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B.gltf",
+          "git_blob_sha1": "3c9a82e1d039bd3f0ab6044f9981b64bc71fae46"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B_grass.gltf",
+          "git_blob_sha1": "845c758f8818175ca31ba52366af468b0da65147"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B_grass_trees.gltf",
+          "git_blob_sha1": "746d049f5044568f7bd77ea803d5d7ab98a89b03"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C.gltf",
+          "git_blob_sha1": "2c4102bac9b31c498535ee77eb70c299bc23f1ce"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C_grass.gltf",
+          "git_blob_sha1": "8dc30a9df474ebb2b0d4fdd5d8721f3fb5f948cc"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C_grass_trees.gltf",
+          "git_blob_sha1": "d54e92c878b5f78bc8f41676812eec6916838e9e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.gltf",
+          "git_blob_sha1": "5f073d602b53ec59fd623f5c2962fc0e2627c37f",
+          "same_blob_as": "assets/3d/hollowmere/props/rock_single_A.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_B.gltf",
+          "git_blob_sha1": "3b00fedb74416251e359a24dc1d066df352615a6"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.gltf",
+          "git_blob_sha1": "6d9895fdce1ab8ca25a4c379e66bf7b6530c304c",
+          "same_blob_as": "assets/3d/hollowmere/props/rock_single_C.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_D.gltf",
+          "git_blob_sha1": "abdc154f698d8a9b92a94ab55b4652a04c8e1208"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.gltf",
+          "git_blob_sha1": "a8d6bdd8ffb58e22513696101269db3dd830ff7b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_A.gltf",
+          "git_blob_sha1": "0c230093dab0c16d5dd65974917fd95bd119eb04",
+          "same_blob_as": "assets/3d/hollowmere/props/tree_single_A.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_A_cut.gltf",
+          "git_blob_sha1": "73df2cb53508ecf03426b80d45605754527ced55"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_B.gltf",
+          "git_blob_sha1": "174c5b4181ccf0e0c7d6cbf143bd5f0c6d9b4cd4",
+          "same_blob_as": "assets/3d/hollowmere/props/tree_single_B.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_B_cut.gltf",
+          "git_blob_sha1": "f3bace7d87d616264011a40ff42a53936d3666d4"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_cut.gltf",
+          "git_blob_sha1": "fac78937fb93a69eb281ef742df732ec071f58fc"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_large.gltf",
+          "git_blob_sha1": "e3717a0312d4a87cc71b74bc3668a8ec76fc87ca"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_medium.gltf",
+          "git_blob_sha1": "600b235aef16712e335e3dce695dd44cc8248f50",
+          "same_blob_as": "assets/3d/hollowmere/props/trees_A_medium.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_small.gltf",
+          "git_blob_sha1": "b01b8e6353be40381cd072908cf6aad2d6220965"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_cut.gltf",
+          "git_blob_sha1": "e3962665c0d3894bcac3525f6e7e2ecc8a9b78ec"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_large.gltf",
+          "git_blob_sha1": "b719290d1ea99889197721b86df91fc6b792b0ac",
+          "same_blob_as": "assets/3d/hollowmere/props/trees_B_large.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_medium.gltf",
+          "git_blob_sha1": "d8e824b0e9aed6eaf777bea93123763c1a4bcc03"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_small.gltf",
+          "git_blob_sha1": "6ef51731c4348f0d53bdf4da8eccc8f616324c54"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterlily_A.gltf",
+          "git_blob_sha1": "18499492965a2730d9052620f1310b59a70fcdce"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterlily_B.gltf",
+          "git_blob_sha1": "19b4f45c858d18449b6d58484804f1ee81062bff"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_A.gltf",
+          "git_blob_sha1": "d5b7441b7a2013cf3443b1f860840ba9f6913f82",
+          "same_blob_as": "assets/3d/hollowmere/props/waterplant_A.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_B.gltf",
+          "git_blob_sha1": "5a256cbc60409afa5e99cba0a0f8400111d4b31c"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_C.gltf",
+          "git_blob_sha1": "70a294bba1402d9f92a5d5ee82a36c4f2226a4b8"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/barrel.gltf",
+          "git_blob_sha1": "f79490d9488d6188cc7140088e26c350e8cb8ad8",
+          "same_blob_as": "assets/3d/hollowmere/props/barrel.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_arrows.gltf",
+          "git_blob_sha1": "50425f30e7548723941559b3346ad9b9672952c9"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_empty.gltf",
+          "git_blob_sha1": "7e656240f23ad4d795c49fb265d6f29d97e2a853"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_water.gltf",
+          "git_blob_sha1": "7cdfcaf5800202d40a40535f5cc1aff463b902f7"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_A_big.gltf",
+          "git_blob_sha1": "281aa7d9962f1fa30757039fe09ddbd10d7949d5",
+          "same_blob_as": "assets/3d/hollowmere/props/crate_A_big.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_A_small.gltf",
+          "git_blob_sha1": "fd7b8fe5c723fdf9fabf3ea1dd680a54d439e5ce"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_B_big.gltf",
+          "git_blob_sha1": "5ad78316aa8daecae728ee3a3c43b6327488f2fd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_B_small.gltf",
+          "git_blob_sha1": "2da1b4aa42262b100f120360f3b094cfdc7e4f3e",
+          "same_blob_as": "assets/3d/hollowmere/props/crate_B_small.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_A.gltf",
+          "git_blob_sha1": "d629964632cfcd13badec3b0e8afd79fc2ac9683"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_B.gltf",
+          "git_blob_sha1": "01409a7377eecf6d20b711a948102658638f7c9d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_C.gltf",
+          "git_blob_sha1": "e61b952c23e3781d71591a61cd23acf14e2982e8"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_empty.gltf",
+          "git_blob_sha1": "86eb364b81eee7afda9a4cac8548ac9cb6441e59"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_open.gltf",
+          "git_blob_sha1": "1a6569aa07c12d077f43e75e21124807c64d39e1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_blue.gltf",
+          "git_blob_sha1": "12c3b09199f1c88b1be65a96e1749f43276394ea",
+          "same_blob_as": "assets/3d/hollowmere/props/flag_blue.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_green.gltf",
+          "git_blob_sha1": "a18cc7c7d4144e2cf14cd4feb01fea49fbfbccf1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_red.gltf",
+          "git_blob_sha1": "c22dd22d70da9ac97cd0893d59f7f0c38052a93a"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_yellow.gltf",
+          "git_blob_sha1": "6a492dd6c1bbf336157b5c4dd66e7500eda03b39"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/ladder.gltf",
+          "git_blob_sha1": "9e82493a2c37449e7ac3f5c57c4efcbbc08d0031"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/pallet.gltf",
+          "git_blob_sha1": "0b75093092d17d3187bdb11618e5f84e139e26b7"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/resource_lumber.gltf",
+          "git_blob_sha1": "e92d5dd4012745fedc8d54de4fb22284ac408d69",
+          "same_blob_as": "assets/3d/hollowmere/props/resource_lumber.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/resource_stone.gltf",
+          "git_blob_sha1": "95d9b504c4dc3cbd0a66dc6e61a9ccc3e0dc6c52"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/sack.gltf",
+          "git_blob_sha1": "34cfaa315f34d6759ee714d3c76cd9855ee1701e",
+          "same_blob_as": "assets/3d/hollowmere/props/sack.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/target.gltf",
+          "git_blob_sha1": "67a0cf5fbd549ce9a528571c73e4c2437dc28b43"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/tent.gltf",
+          "git_blob_sha1": "cf47e095e55f76d8f7d40ef13b3eb284d74c86c2",
+          "same_blob_as": "assets/3d/hollowmere/props/tent.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/weaponrack.gltf",
+          "git_blob_sha1": "53978c5b63f87bbc80643e9bd03a3c25cbfe63f2",
+          "same_blob_as": "assets/3d/hollowmere/props/weaponrack.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/wheelbarrow.gltf",
+          "git_blob_sha1": "497a01a2f101e6d351e4a4bf471ecad91d020682",
+          "same_blob_as": "assets/3d/hollowmere/props/wheelbarrow.gltf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass.gltf",
+          "git_blob_sha1": "b2a4608f8935afbbc3261dd71af015900d8ec925"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_bottom.gltf",
+          "git_blob_sha1": "baba30afa6cf0a72637a0eff462963693132afe0"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_sloped_high.gltf",
+          "git_blob_sha1": "08f88dc13291f32fb60cbdea94695fce9e482cd1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_sloped_low.gltf",
+          "git_blob_sha1": "0f6ce1c91a490b6ea4c3a8c8eb3d7972cbcd2b92"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_water.gltf",
+          "git_blob_sha1": "8895c9fb448d344d1e77640a6fb4dda6b8617e8c"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_A.gltf",
+          "git_blob_sha1": "c5e36c4cb843476e1c889fe24d16b6d4adf66436"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_B.gltf",
+          "git_blob_sha1": "5b7eede8f6fb6157e8e658a25bc743269ffd9dab"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_C.gltf",
+          "git_blob_sha1": "9e99ecefef98df1dcd1c61a12e102d486b041ecf"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_D.gltf",
+          "git_blob_sha1": "3bd77da2fd77e30c1c5217a887f4cf30c25ff523"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_E.gltf",
+          "git_blob_sha1": "a579d4465c577c1f18ae013caf82d93fd5832d47"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_A_waterless.gltf",
+          "git_blob_sha1": "ec23b951f4e23987b34379bf97e840d18101605d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_B_waterless.gltf",
+          "git_blob_sha1": "90d82b3f78f206b4f320a27c58a8a4c8b8916357"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_C_waterless.gltf",
+          "git_blob_sha1": "a73efdf68c2a9239cacded029a49496e08f1d55e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_D_waterless.gltf",
+          "git_blob_sha1": "acdd9bab788c35bb47da7db1e9e774a73e46447e"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_E_waterless.gltf",
+          "git_blob_sha1": "85fd79843f0fbd2e5988b8619b34261b14fb9973"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_A.gltf",
+          "git_blob_sha1": "befc84d61ce2e09865b4cf34f7ea3e31c925ad79"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_A_curvy.gltf",
+          "git_blob_sha1": "a544fa4f000d33072714257fa33818d5379cb8dd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_B.gltf",
+          "git_blob_sha1": "bf78f04f05638112a0541852cc4243b969c62439"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_C.gltf",
+          "git_blob_sha1": "314fcf0e9f5dc15a72a28a15630736d5c55c3671"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_D.gltf",
+          "git_blob_sha1": "3cd6fc76a960a6acf56fc16dbf055035b07921db"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_E.gltf",
+          "git_blob_sha1": "2f302192229000d576c095efe50b61e037ada9b5"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_F.gltf",
+          "git_blob_sha1": "139c5f3a25374c35a35f03a6a8c218cb68a0adfe"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_G.gltf",
+          "git_blob_sha1": "3adf9217d29c816cfe24072d1833a39d2ac45f2d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_H.gltf",
+          "git_blob_sha1": "abc7339b8ed613aab0c26ecb3b61317e5a0bae72"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_I.gltf",
+          "git_blob_sha1": "00ab50eadc3201619cd29f3fd2943637a2a9ec57"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_J.gltf",
+          "git_blob_sha1": "e60bf5eb8909b49f61ea0378b2aae7685d471413"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_K.gltf",
+          "git_blob_sha1": "8bbb1fd57601bae97fc033a9db5fa2aa119b2f02"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_L.gltf",
+          "git_blob_sha1": "27da3ca02fedf83956c88aef35e5d452b453b130"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_crossing_A.gltf",
+          "git_blob_sha1": "23353abf1cd8b6110a215d3f242edd2d9ea518f1"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_crossing_B.gltf",
+          "git_blob_sha1": "ea83825747f60084fe42b0c12897fea8b9b959fd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_A_curvy_waterless.gltf",
+          "git_blob_sha1": "2c8b2913e6eff5eef13c68c989fdaa3f34f031ef"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_A_waterless.gltf",
+          "git_blob_sha1": "5e65ca0f5f001554a7250f55d54a9310ffe8af74"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_B_waterless.gltf",
+          "git_blob_sha1": "3f93d13d06fc6f22088445333b9d986494ab36ba"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_C_waterless.gltf",
+          "git_blob_sha1": "bf5393bfcc92bdd2fba4e5feb2057c88f01a0953"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_D_waterless.gltf",
+          "git_blob_sha1": "f04b02f962177ac3d3faa1fbe40053ddcb74ba6b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_E_waterless.gltf",
+          "git_blob_sha1": "4f22771c01e562487ce426e8f8b4c0c4bc9a5b48"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_F_waterless.gltf",
+          "git_blob_sha1": "be094623e5db53ef5e2df2e52eeee78be437ee5d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_G_waterless.gltf",
+          "git_blob_sha1": "84d40c626043fddd4092a96b5062b6523620afe4"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_H_waterless.gltf",
+          "git_blob_sha1": "d9f1ee66b7ebf421bd26de790910cb736945e0cd"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_I_waterless.gltf",
+          "git_blob_sha1": "af64664e5174c50151f3a8c956c87151576c7a6d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_J_waterless.gltf",
+          "git_blob_sha1": "176d41085ae6be9c038745b91e4e279e3661d109"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_K_waterless.gltf",
+          "git_blob_sha1": "cf8c4c11fcceafcba6500a3bdce4e211305c0f21"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_L_waterless.gltf",
+          "git_blob_sha1": "f3ac7c32f4c59e9a1966a1d5f4da45c9ce81765d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_crossing_A_waterless.gltf",
+          "git_blob_sha1": "926e2a218aabad29fce6d3fd185db9cd95bc063d"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_crossing_B_waterless.gltf",
+          "git_blob_sha1": "fff730dc6193538ecf68058d7f99acbd7c3f8747"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A.gltf",
+          "git_blob_sha1": "1de60d28b32742161229764d00d969dc6284d2d3"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A_sloped_high.gltf",
+          "git_blob_sha1": "b4bcda39f29a7c375bce49069e713626b6fd8b21"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A_sloped_low.gltf",
+          "git_blob_sha1": "0a0cbf853838ec15ee841380a10bf912a3179806"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_B.gltf",
+          "git_blob_sha1": "bd8e8310406699564bd5a6778b4108a2fe02774b"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_C.gltf",
+          "git_blob_sha1": "3b49c729fc805ae8d82a184ff5e587fc7d19f611"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_D.gltf",
+          "git_blob_sha1": "f9a5ce9c64b722e3f7dd73c2a866aa20cfe86223"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_E.gltf",
+          "git_blob_sha1": "2798fc6db12c60b25934c511a9706e42a03127e2"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_F.gltf",
+          "git_blob_sha1": "fe0a396d80c3bf1e4b15b7aecc763dfde2af3fa6"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_G.gltf",
+          "git_blob_sha1": "93d9f470fc1e16cec273b2e9223938bcdc8273ec"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_H.gltf",
+          "git_blob_sha1": "45f6565e7ab2c88ef9d7ad7dd458e5bdedfac2ed"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_I.gltf",
+          "git_blob_sha1": "92c44abba374c9c1ab2aef86515d78ff1453323c"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_J.gltf",
+          "git_blob_sha1": "c8d492d107569b3c88f43bdcc7ac6a91d5bd3070"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_K.gltf",
+          "git_blob_sha1": "cff6ed366f3627c5c1c4338e778fd2aeacf95705"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_L.gltf",
+          "git_blob_sha1": "0edc56285f37a545171d983efa1f868f3c1d7fc5"
+        },
+        {
+          "path": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_M.gltf",
+          "git_blob_sha1": "d0860b498f3101a4ccbbd930dd38b6b0c6dda976"
+        }
+      ]
+    },
+    {
+      "id": "kaykit-dungeon-remastered",
+      "provider": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "commit": "b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07",
+      "license": "CC0-1.0",
+      "license_path": "LICENSE.txt",
+      "checkout_path": "assets/3d/external/kaykit/dungeon-remastered",
+      "delivery": "pinned_git_submodule",
+      "model_file_count": 203,
+      "models": [
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_blue.gltf.glb",
+          "git_blob_sha1": "0137c7ba67ee729a570c95b262aca3094b509a85"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_brown.gltf.glb",
+          "git_blob_sha1": "148a91721cd255ec63e8e1c60fc9e834b315eb8d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_green.gltf.glb",
+          "git_blob_sha1": "f3a9d1c787085c774c4c0555a6916ce55c4e9f07"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_blue.gltf.glb",
+          "git_blob_sha1": "099f1bb033b21d8b7f04a4fab170b632e549cd20"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_brown.gltf.glb",
+          "git_blob_sha1": "5c6145ee933e277c1531d8a315265d8aa456b02e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_green.gltf.glb",
+          "git_blob_sha1": "0c29db5f0f31e0adef86b08ce5488bd65633d4bf"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_red.gltf.glb",
+          "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174",
+          "same_blob_as": "assets/3d/hollowmere/props/banner_patternA_red.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_white.gltf.glb",
+          "git_blob_sha1": "8d449062747bb71788cd40a849c700f905fdbc99"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_yellow.gltf.glb",
+          "git_blob_sha1": "f134bdbdb0439c53c1c79b69313f4d7e9f6a7a32"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_blue.gltf.glb",
+          "git_blob_sha1": "6c3e364454cd882307bf2cf94e9d51c363c1f58e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_brown.gltf.glb",
+          "git_blob_sha1": "17cc1375af176669d1a57470f460077a287d8d94"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_green.gltf.glb",
+          "git_blob_sha1": "080d68db8472ddf2a7b72a042c98c2d9e9ed3f74"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_red.gltf.glb",
+          "git_blob_sha1": "cf2987ed7854775be4ed7075d7529005c1320b43"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_white.gltf.glb",
+          "git_blob_sha1": "be2071a15b498c6dc59272e6a0dd367573d4866e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternB_yellow.gltf.glb",
+          "git_blob_sha1": "3cb2080f6dcdee7a6844242ee773e98a95e71a05"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_blue.gltf.glb",
+          "git_blob_sha1": "c273c9d101b96ff476f3df4bc19df13c0dcb3004"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_brown.gltf.glb",
+          "git_blob_sha1": "809ac1e7610de760d0968ac7c509c6563a566443"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_green.gltf.glb",
+          "git_blob_sha1": "beba2a40cdf81db0ed94a88b15150ee403d1ca3e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_red.gltf.glb",
+          "git_blob_sha1": "c1b65e8fd25d062f96e6abdb2ad04c83eeebdf8f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_white.gltf.glb",
+          "git_blob_sha1": "8eeaeda4f6f0566dfa5b70110ada43930bb55d47"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_yellow.gltf.glb",
+          "git_blob_sha1": "a07366d745f4dc3561a2a91e331e0c30efa1cc0b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_red.gltf.glb",
+          "git_blob_sha1": "aa438c0140ed09f613e3334264d0df58e83f0575"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_blue.gltf.glb",
+          "git_blob_sha1": "ee9cb3f4575ba011fd5d0e3279458c80cbf7e151"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_brown.gltf.glb",
+          "git_blob_sha1": "03140b1cdc7f506a00a2eff3f5ba0da6a63d2b18"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_green.gltf.glb",
+          "git_blob_sha1": "ab301a74ea7f14d8ad750c910bfbb6d2437fb79f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_red.gltf.glb",
+          "git_blob_sha1": "7e81382d8c57efce6fa89a0c8785eab15ab9576b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_white.gltf.glb",
+          "git_blob_sha1": "5d10e0a1e8350d262bc0b55d2c17ea2cd362548d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_yellow.gltf.glb",
+          "git_blob_sha1": "33e6736303d96b2751af818a27e28ba7d9871f67"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_blue.gltf.glb",
+          "git_blob_sha1": "703c989f82ee958d8c2c834f520655ff7ecc65af"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_brown.gltf.glb",
+          "git_blob_sha1": "f421673ff067b5e62f393a5a6d165671e3bf652f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_green.gltf.glb",
+          "git_blob_sha1": "ce8357fc9405e374aeb872f63ebe6138a5613369"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_red.gltf.glb",
+          "git_blob_sha1": "f7472d75b951d65b1aecb0ba156707cb0ee4e71c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_white.gltf.glb",
+          "git_blob_sha1": "895a0368e2360631ad4d764675ff75405b3ac45f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_thin_yellow.gltf.glb",
+          "git_blob_sha1": "50297c70c9d03e5470587ac83306dfb5a6f892ab"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_blue.gltf.glb",
+          "git_blob_sha1": "37144eeb5a85d2115e9b20f43b6e61dfad79d264"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_brown.gltf.glb",
+          "git_blob_sha1": "1d1cadb6ebd279f38859672b70ec5ea4f1aa956a"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_green.gltf.glb",
+          "git_blob_sha1": "d9a6f69546eb79ce074d86093a610b2c57e71099"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_red.gltf.glb",
+          "git_blob_sha1": "6cae20d93e8dd5f092aa73369adcfcccc0aae297"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_white.gltf.glb",
+          "git_blob_sha1": "67896b834ed8a2d312f41f5dbc71ab2154bc99f8"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_triple_yellow.gltf.glb",
+          "git_blob_sha1": "f8fbca4bfe1997b2015eb2f31fffc47582a7ef19"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_white.gltf.glb",
+          "git_blob_sha1": "f00bf0406287f0f60ace025e75484d592265a19b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/banner_yellow.gltf.glb",
+          "git_blob_sha1": "78041b68129c9e97a43475a47670761fbc52496e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb",
+          "git_blob_sha1": "7a88d9bcca79d21b2033a1681b71577fe06e8717"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large_decorated.gltf.glb",
+          "git_blob_sha1": "dd8b97dde32e6b1a08b217ef0c640b1d7c93f283"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_small.gltf.glb",
+          "git_blob_sha1": "327119c21a6e5c13ee7ffa0d02f408c0a09281fe"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_small_stack.gltf.glb",
+          "git_blob_sha1": "8e34afa28ef8a9a3b8124e1c8bf961b61eb093e9"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrier.gltf.glb",
+          "git_blob_sha1": "94b189369d0685e9e054eaed18c2bd5dd5be4bb6"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrier_colum_half.gltf.glb",
+          "git_blob_sha1": "0c15ea789019fc85dbc8ce00612387a6fcbcae31"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrier_column.gltf.glb",
+          "git_blob_sha1": "30776b706d4f8d63424963ba8007ad68b5ada28b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrier_corner.gltf.glb",
+          "git_blob_sha1": "9222c56f87c3db72f5f254fddd36dd43276b14fd"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/barrier_half.gltf.glb",
+          "git_blob_sha1": "72bd5f54a44954101d907973c334a562f623921a"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bed_decorated.gltf.glb",
+          "git_blob_sha1": "b7195b9fad17836ed2140f5ae15f45bb118e87e1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bed_floor.gltf.glb",
+          "git_blob_sha1": "101a79b7702e3ee957fe751c39315a5ddae8917b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bed_frame.gltf.glb",
+          "git_blob_sha1": "bcc4963a64c1d0bb378f46bee70c4a456f6d1151"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_brown.gltf.glb",
+          "git_blob_sha1": "34209142a8f15d1e205e753a9f42e754ba92d51f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_green.gltf.glb",
+          "git_blob_sha1": "7c65aca05a0e82a64c70c62b51c7053b209ad9f3"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_labeled_brown.gltf.glb",
+          "git_blob_sha1": "1863eccff4c7e0eb0360f7e9c3608dcc9c6c5825"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_labeled_green.gltf.glb",
+          "git_blob_sha1": "aae096063cddd74853eba75d3c33577533c7ab98"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_B_brown.gltf.glb",
+          "git_blob_sha1": "51dd2ddf235e28e6061a607aecab85baff47401b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_B_green.gltf.glb",
+          "git_blob_sha1": "7300b1c563d7a3bf1e2106e66c03d2dd605b4769"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_C_brown.gltf.glb",
+          "git_blob_sha1": "503269db1444bbea700c2ae2e50c0aa6d09c46ad"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/bottle_C_green.gltf.glb",
+          "git_blob_sha1": "9d48472db8feb38e87df780266b4a6f03d31488e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb",
+          "git_blob_sha1": "ba2666dcffae6e59f6c36e592d84f0732f369b07"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/box_small.gltf.glb",
+          "git_blob_sha1": "afe14e93cf5f5068e270184116eb6eab2ec4d7eb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/box_small_decorated.gltf.glb",
+          "git_blob_sha1": "7ce90474db9145edd27aa7a46447cb9812d7ea3b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/box_stacked.gltf.glb",
+          "git_blob_sha1": "e12a56efed1ea39a661acdad207eb5b038908d3a"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle.gltf.glb",
+          "git_blob_sha1": "a991df53d0560d1d9ed787cd324cb499afd0bffa"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle_lit.gltf.glb",
+          "git_blob_sha1": "b79333506e47e0288472b770a11c2e4b5ded93cc"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle_melted.gltf.glb",
+          "git_blob_sha1": "13a9de780e6ba98107356c3ba09cdad7d1560fd0"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle_thin.gltf.glb",
+          "git_blob_sha1": "fc09366b908acc1420a7565e374fb67ef92f653b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle_thin_lit.gltf.glb",
+          "git_blob_sha1": "cfe90d36ea351e2463e2783f37f23f5be83a6d60"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/candle_triple.gltf.glb",
+          "git_blob_sha1": "c8c7e63300d6b689607be6f13d828348f0ecc2e6"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/chair.gltf.glb",
+          "git_blob_sha1": "d714e3eace33b64d3a2190025a57dd9762e50a6f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/chest.glb",
+          "git_blob_sha1": "534c76a794d4b531a91619871845e92e3ca6e432",
+          "same_blob_as": "assets/3d/hollowmere/props/chest.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/chest_gold.glb",
+          "git_blob_sha1": "8dd05d691d4954009c94b9bb052e56db5c4f3432"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/coin.gltf.glb",
+          "git_blob_sha1": "f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af",
+          "same_blob_as": "assets/3d/hollowmere/props/coin.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/coin_stack_large.gltf.glb",
+          "git_blob_sha1": "a806b1238fbd21299a8f2a1a06eab6486dbcaad2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/coin_stack_medium.gltf.glb",
+          "git_blob_sha1": "8d371ebea5090dff9a6229dc34d5044b5786d546"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/coin_stack_small.gltf.glb",
+          "git_blob_sha1": "0a07fbd0b1890e19ee42db256a472941f1dcfd22"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/column.gltf.glb",
+          "git_blob_sha1": "a4b5779f50f006cb49524742d489b49ae2249c66"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/crates_stacked.gltf.glb",
+          "git_blob_sha1": "7f273be5ebd143b58135ecc1d061d22a633cad92"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_large.gltf.glb",
+          "git_blob_sha1": "9e0cd900a8fe185ab171279d075e374ce2549c2c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_large_rocky.gltf.glb",
+          "git_blob_sha1": "280dd6f91bef8de1f60b1d5cab0e887bd1c43635"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_A.gltf.glb",
+          "git_blob_sha1": "afcbbd09911899007abb4d7fd270e3c9fc8265e4"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_B.gltf.glb",
+          "git_blob_sha1": "675a471b7699f60408f3dfe237f217b74d49e98e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_C.gltf.glb",
+          "git_blob_sha1": "8a2cc6ab4c949f60646dd68d3b258e04bd242530"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_D.gltf.glb",
+          "git_blob_sha1": "82a0e7ff143079f168662e554ca62165c875c5fb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_corner.gltf.glb",
+          "git_blob_sha1": "a07fcc4c20c9298ca1ef43cbc4529075a5e06877"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_weeds.gltf.glb",
+          "git_blob_sha1": "ba39f5f8ce3ba75c94229165d865eb3fd10bc271"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_allsides.gltf.glb",
+          "git_blob_sha1": "7d9366690a13d07c199db97014f6f6025f5ce261"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_corner.gltf.glb",
+          "git_blob_sha1": "d0c8b22bb2b94b415dfb42618661d9790f96dd2d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_diagonal_corner.gltf.glb",
+          "git_blob_sha1": "9dbb542d2b32d5104f43cca311c1c84f28d65bb1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front.gltf.glb",
+          "git_blob_sha1": "4a699d17ff33a8d27715f02491069c6ed066cadb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front_and_back.gltf.glb",
+          "git_blob_sha1": "6408b2cc5b4a9871d26ca7a7c5d1da21010b831e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front_and_sides.gltf.glb",
+          "git_blob_sha1": "eb7113865bb5f58af0f74bf65a165bff5a6df2b7"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_grate.gltf.glb",
+          "git_blob_sha1": "56ff3f57b0130ecf695fdce200b94d1505b4a638"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_grate_open.gltf.glb",
+          "git_blob_sha1": "4d55430ad3fefc7e191be1ae3723e8f27788e73d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_spikes.glb",
+          "git_blob_sha1": "e4ea4b93de249a365238787b06cf9f7b4c19106f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_extralarge_grates.gltf.glb",
+          "git_blob_sha1": "e094df83cc4b2b7b093a82b41cb8919189e8197b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_extralarge_grates_open.gltf.glb",
+          "git_blob_sha1": "7128b35434da075db290ae61c229cad55057fd8d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate.gltf.glb",
+          "git_blob_sha1": "762bf0120896fc3a77ddd19921bd21a7fcdbe442"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate_open.gltf.glb",
+          "git_blob_sha1": "47be004921dd27c7a47928f3beb4fc4c3a40e08f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_large.gltf.glb",
+          "git_blob_sha1": "953468a2f75ae10a673f7f064ccea4b088628f53"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_large_rocks.gltf.glb",
+          "git_blob_sha1": "5c1379a202cb5caf95eee3b114d44036fd68481b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small.gltf.glb",
+          "git_blob_sha1": "18fd07c66d68c040f3f24f0095fc63334307d865"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_broken_A.gltf.glb",
+          "git_blob_sha1": "11bcf371ced6a99a8011fce08b9d180af8946c62"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_broken_B.gltf.glb",
+          "git_blob_sha1": "73f41f5fda92230bf85dd5f45b7eb915bb3d033f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_corner.gltf.glb",
+          "git_blob_sha1": "623395cdd35866ea08e8ff0b6b7f2f1ae5e3b304"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_decorated.gltf.glb",
+          "git_blob_sha1": "47e9eebb55f0cd6f10c02419ba361adca39fb81d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_weeds_A.gltf.glb",
+          "git_blob_sha1": "ac5027c60929782304feaa6266ae2abae4ee6552"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_weeds_B.gltf.glb",
+          "git_blob_sha1": "58bd57d3e3ceadd488f402d1ab80b261ff1a7990"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_wood_large.gltf.glb",
+          "git_blob_sha1": "8a883f18915f071f9057a46a21844140019ed968"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_wood_large_dark.gltf.glb",
+          "git_blob_sha1": "613aa0855869461836c3b6c12fcb45aee070e9a1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_wood_small.gltf.glb",
+          "git_blob_sha1": "be492dd1ebdf53501b6c59cbea3f70d164b74c3a"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/floor_wood_small_dark.gltf.glb",
+          "git_blob_sha1": "f7be70fada296323dac415f66e22ab33ab0c5184"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/keg.gltf.glb",
+          "git_blob_sha1": "47a84fa90788c644a022c2394fe16c2b4e912706",
+          "same_blob_as": "assets/3d/hollowmere/props/keg.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/keg_decorated.gltf.glb",
+          "git_blob_sha1": "6420a0e39f8d76005cdbf3471e6de799099937b3"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/key.gltf.glb",
+          "git_blob_sha1": "4686f074eb25d66451c537084ebda255d4954c38"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/keyring.gltf.glb",
+          "git_blob_sha1": "02a14d0685f4fcbc52ab8dabab667f9eeacd65f4"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/keyring_hanging.gltf.glb",
+          "git_blob_sha1": "51c110f8f77e4b49b4fb1a856c57cf060d6b9884"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/pillar.gltf.glb",
+          "git_blob_sha1": "3b228d747c4ef1f9552743880906fc647dabcec3"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/pillar_decorated.gltf.glb",
+          "git_blob_sha1": "7eda56c427e1824bca02b03f1eca93696302a1aa"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/plate.gltf.glb",
+          "git_blob_sha1": "8dcec4f8789eb6b9811b36b884f7b3a210c511ca"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/plate_food_A.gltf.glb",
+          "git_blob_sha1": "365d534238607d303750485bb0f1d412ce93b0ae"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/plate_food_B.gltf.glb",
+          "git_blob_sha1": "da81a50020073d6bb52c8e0810c0caf0e4629b47"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/plate_small.gltf.glb",
+          "git_blob_sha1": "0e6c0c9f1387ac2061b13589142cdd74b49eec3d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/plate_stack.gltf.glb",
+          "git_blob_sha1": "f32ccc4df733e18ea1a98076e2b5d02e4ede5be5"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/rubble_half.gltf.glb",
+          "git_blob_sha1": "4a4c48135629764469ab6570a2f118cb92df532c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/rubble_large.gltf.glb",
+          "git_blob_sha1": "4ddb08100ba5203d1ef7427c54d0ceb3868f170c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/shelf_large.gltf.glb",
+          "git_blob_sha1": "e1b7e9752aa4b2b7cc14106bbfb417a33396e432"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/shelf_small.gltf.glb",
+          "git_blob_sha1": "b4af23b46dfc2a2d4df987902c5dbe0b3ba44068"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/shelf_small_candles.gltf.glb",
+          "git_blob_sha1": "8d4603c8fbeb547052f11458b82e0e7afb49700f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/shelves.gltf.glb",
+          "git_blob_sha1": "fea1c9db748f01bf7d6000bfee95e8da49dfa6f2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs.gltf.glb",
+          "git_blob_sha1": "e780d3d62d3fb62055ded1f0c7aaf0e917f60e32"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_narrow.gltf.glb",
+          "git_blob_sha1": "437acb175139f64577632409083debdc9eb76559"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wall_left.gltf.glb",
+          "git_blob_sha1": "4afe3002f27a7226b1e95f9382cc3ce4f7b9d6cd"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wall_right.gltf.glb",
+          "git_blob_sha1": "e461d579d4c71b98e0cdfe3eca65c24f11d280ad"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_walled.gltf.glb",
+          "git_blob_sha1": "1b7da3c55996a77ede474fadcc93c1bb06aea41b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wide.gltf.glb",
+          "git_blob_sha1": "71189ad7b883e8a9a218280c79d843b887dd68b8"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wood.gltf.glb",
+          "git_blob_sha1": "1852cd6ec6994479d0a3f25090943c51ab35297c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wood_decorated.gltf.glb",
+          "git_blob_sha1": "86f0e8d90c81ed0192aed0fd031cae652afeb22f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/stool.gltf.glb",
+          "git_blob_sha1": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/sword_shield.gltf.glb",
+          "git_blob_sha1": "156a15e16804239ca065d4d8777b638fd731b8fc"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/sword_shield_broken.gltf.glb",
+          "git_blob_sha1": "b57c464a5df15977290178adb48efdc78e296a8c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/sword_shield_gold.gltf.glb",
+          "git_blob_sha1": "7d67e13d2a5a25f5a037b8852c760f2b6496b25c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long.gltf.glb",
+          "git_blob_sha1": "5b364d5c58e7d217e87698b3962dd144fddc74a1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long_broken.gltf.glb",
+          "git_blob_sha1": "44d32429481bf2147274ceb13780188652399987"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long_decorated_A.gltf.glb",
+          "git_blob_sha1": "ad1b253c1e159203c260fa8568109a1dd5ee49f2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long_decorated_C.gltf.glb",
+          "git_blob_sha1": "9b93de01ade71d23061213f087e7ffbc8e5de3d2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long_tablecloth.gltf.glb",
+          "git_blob_sha1": "8219a1e10e44edba8fefc9073140c1389c5522a5"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_long_tablecloth_decorated_A.gltf.glb",
+          "git_blob_sha1": "58d3970efa2e715f606423489e39bf0d2823202f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_medium.gltf.glb",
+          "git_blob_sha1": "eee20e6273e9fd1ecb4111bd74b5b298fc8bb12d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_medium_broken.gltf.glb",
+          "git_blob_sha1": "ff80a3a3452bbb0c47fe4f3c4cc0fae7cc7b0bed"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_medium_decorated_A.gltf.glb",
+          "git_blob_sha1": "7f03c5737c14557db5ceaf8fcb032011482490f1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_medium_tablecloth.gltf.glb",
+          "git_blob_sha1": "82101b7616647a5c5a95db7b0e0052c05a0d56c3",
+          "same_blob_as": "assets/3d/hollowmere/props/table_medium_tablecloth.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_medium_tablecloth_decorated_B.gltf.glb",
+          "git_blob_sha1": "0042fd20542e33f8a00ecea6eeb5d889814d2020"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_small.gltf.glb",
+          "git_blob_sha1": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_small_decorated_A.gltf.glb",
+          "git_blob_sha1": "b9cc0649c28efca90df08cfd0ab1dbc8310bffe8"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/table_small_decorated_B.gltf.glb",
+          "git_blob_sha1": "f02a130be03fdf5776de80412dcba4e2aa9c29a1"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/torch.gltf.glb",
+          "git_blob_sha1": "5fcf9a8ab8818adf2630e5260c50589593855da2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/torch_lit.gltf.glb",
+          "git_blob_sha1": "7976a030114d40da7e46ca719f35d973d9d9f55c",
+          "same_blob_as": "assets/3d/hollowmere/props/torch_lit.glb"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/torch_mounted.gltf.glb",
+          "git_blob_sha1": "5c3892703d75e029192aa63b9cbfb1c1f11efa01"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_large_A.gltf.glb",
+          "git_blob_sha1": "0b1beabe9a3813bf1a0dc929c894ea8de1523fdd"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_large_B.gltf.glb",
+          "git_blob_sha1": "01bb3fb0a1b9cb22c5c9a79e5cca9c8c2ff169fd"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_large_C.gltf.glb",
+          "git_blob_sha1": "983821f3d6ff7a1dd44e25cdfda1e5bf97038113"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_medium_A.gltf.glb",
+          "git_blob_sha1": "642868e66eef1ed09f6d207761b5a3856a362186"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_medium_B.gltf.glb",
+          "git_blob_sha1": "579a5046ccd9bd1f41d01b351a7a7d782587461d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_medium_C.gltf.glb",
+          "git_blob_sha1": "daca478d8d5df61e87292d5349541c5ce0a316a2"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_small_A.gltf.glb",
+          "git_blob_sha1": "869fa48ef5c9fdf302b1f037632bbc8b5fb92709"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_small_B.gltf.glb",
+          "git_blob_sha1": "fa54b78ab58449537f53ff2775046550c7d56a64"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/trunk_small_C.gltf.glb",
+          "git_blob_sha1": "23618e67fe89e0bf03fd3b0167bba91c22d03fcc"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall.gltf.glb",
+          "git_blob_sha1": "5bb502fe4392ee9813760794b583acbfa71814a3"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_Tsplit.gltf.glb",
+          "git_blob_sha1": "0c6477b8a502e1ad760477e1ed5e1a873d79cf43"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_Tsplit_sloped.gltf.glb",
+          "git_blob_sha1": "c9328473824e5c786a87eab67f93e100dc2cef0b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_arched.gltf.glb",
+          "git_blob_sha1": "d049ace889b606edb5d638b9996aeb580f095387"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated.gltf.glb",
+          "git_blob_sha1": "5ebea6d493f274297edc16b571e6acc738f28442"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated_scaffold.gltf.glb",
+          "git_blob_sha1": "f594bb45a8995226d1564e947b96bf58774b1b2b"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_open.gltf.glb",
+          "git_blob_sha1": "14621d09869ab624bbfdd63e251cd55a0fa58097"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_broken.gltf.glb",
+          "git_blob_sha1": "c67687c36ed383eed5708580cd7c80977f6ace3f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_corner.gltf.glb",
+          "git_blob_sha1": "e594aa8ebfedf0bb92ebc5d1603cd4a18ef3f637"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_corner_gated.gltf.glb",
+          "git_blob_sha1": "d83efd31ce75306473647086960a6fd68bbdc410"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_corner_scaffold.gltf.glb",
+          "git_blob_sha1": "5da5a21a38050f499da59620630c6c4fa33109c5"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_corner_small.gltf.glb",
+          "git_blob_sha1": "ead9031578d6b8e322dbf3d8c1eaf2a9911a11d3"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_cracked.gltf.glb",
+          "git_blob_sha1": "13440aaa23012aa42554c683e92b5c31ed319352"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_crossing.gltf.glb",
+          "git_blob_sha1": "bcf02be1a5f5c10d2e70f4eae8fce87638bb0677"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway.glb",
+          "git_blob_sha1": "bce214e25088ec62599bde0c18569b2d26a22e7a"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway_Tsplit.gltf.glb",
+          "git_blob_sha1": "30a615633e315972a0062f16bf5efef65a47f590"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway_scaffold.glb",
+          "git_blob_sha1": "0ca509f6b36e82c4eb7591f947f149cc4f786782"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway_sides.gltf.glb",
+          "git_blob_sha1": "e28414d3af5121e8cd0ae28bb1044f2c3146aa84"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_endcap.gltf.glb",
+          "git_blob_sha1": "f386e524ac41ff002d4a5e1efa97696054b54a4c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_gated.gltf.glb",
+          "git_blob_sha1": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_half.gltf.glb",
+          "git_blob_sha1": "e1bfabe58ee53c21b6a18ad37fa04c496c07cb1d"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_half_endcap.gltf.glb",
+          "git_blob_sha1": "561bf077664a969c748baed5c965d03113a70d18"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_half_endcap_sloped.gltf.glb",
+          "git_blob_sha1": "cfc1c5ec8d4b41e2f6e418424ce79b696cb1e54c"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_open_scaffold.gltf.glb",
+          "git_blob_sha1": "207531fa1fc257932e4ce76eaf1f2c644a6f978f"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_pillar.gltf.glb",
+          "git_blob_sha1": "6f50b79deb38f243f9a87893f01dea839e1d1558"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_scaffold.gltf.glb",
+          "git_blob_sha1": "f6dcff62b13a66f903c5829bb8ddc8922b3be3ef"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_shelves.gltf.glb",
+          "git_blob_sha1": "a9c0c666da9a5b1815fd47d8529bbf14907fb3e7"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_sloped.gltf.glb",
+          "git_blob_sha1": "471dbfbd45001f364a590d643c96fe10da686528"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_closed.gltf.glb",
+          "git_blob_sha1": "7b8894bef4f7ed0ab958ae4d0455701e9cea100e"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_closed_scaffold.gltf.glb",
+          "git_blob_sha1": "da5ac723366fe2f3215277132705fb8b86a92c30"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_open.gltf.glb",
+          "git_blob_sha1": "b3f82fabb6a6ee3e876d6e6c1d4956aceeca2c64"
+        },
+        {
+          "path": "addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_open_scaffold.gltf.glb",
+          "git_blob_sha1": "85c498d0ea37d368dd40fe1f88289bbf229b1625"
+        }
+      ]
+    },
+    {
+      "id": "kaykit-furniture-bits",
+      "provider": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+      "commit": "96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+      "license": "CC0-1.0",
+      "license_path": "LICENSE.txt",
+      "checkout_path": "assets/3d/external/kaykit/furniture-bits",
+      "delivery": "pinned_git_submodule",
+      "model_file_count": 53,
+      "models": [
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/armchair.gltf",
+          "git_blob_sha1": "9688c7722a9650fefebb922620f9d5880fdafeee"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf",
+          "git_blob_sha1": "216d94a53c37d0d2bf13bd62c60907381e372e5c"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/bed_double_A.gltf",
+          "git_blob_sha1": "2e968e0357ebda1d527d99301e2e4c42b41a26ca"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/bed_double_B.gltf",
+          "git_blob_sha1": "ab075abf8556c21cc3680923514d867dbfa46985"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf",
+          "git_blob_sha1": "4f7db3128a0d5da65133dc3707fc7c8738cb41cb"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/bed_single_B.gltf",
+          "git_blob_sha1": "cdeb80297698aa5e892c57653518c3cd270706e8"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/book_set.gltf",
+          "git_blob_sha1": "e08bf02872d2a768d297f37e89dd499ffc4c7bf9"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/book_single.gltf",
+          "git_blob_sha1": "43e3c35b272527d91db509c56f27a13b3c059aff"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium.gltf",
+          "git_blob_sha1": "e7933c7ea8f0474b5a75eab6a68b8a9f83422312"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium_decorated.gltf",
+          "git_blob_sha1": "2747eef4cc5c8445b8c8bab92e333bd5d08c3064"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cabinet_small.gltf",
+          "git_blob_sha1": "a7e13c37e23e71a71bbaeb4bac5be6bfbfa20551"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cabinet_small_decorated.gltf",
+          "git_blob_sha1": "a04fa5d18045b69e3e6f89766ad8461828151e45"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_A.gltf",
+          "git_blob_sha1": "1ff6f91bd1f7d511ed90068523e4c26b00b68b7d"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_B.gltf",
+          "git_blob_sha1": "db34631a719555b3d4a0885ab7d519decb4b29a3"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cactus_small_A.gltf",
+          "git_blob_sha1": "24f6f20dac7acb9f0f949b61e03bbe7ac9b7ad50"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/cactus_small_B.gltf",
+          "git_blob_sha1": "2e41b9e8f7d55a98162ddfc87481235ef52cf06c"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+          "git_blob_sha1": "0abce79347d23989cb358b8e11386d72a871935c"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_A_wood.gltf",
+          "git_blob_sha1": "a90c48ea69ce5a126912e3cd65d9bb4af5ec1e58"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+          "git_blob_sha1": "bff882919a9f742160b5015e03f56aa2c71c6854"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_B_wood.gltf",
+          "git_blob_sha1": "a9f7d1d89f28144577a841f187d19690bffaf7fd"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+          "git_blob_sha1": "67dbb3c1d32972859aa5525d27b8d47198729781"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_stool.gltf",
+          "git_blob_sha1": "10301747e2a9f8c2cb9e180d614562ef1a4d526b"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_stool_wood.gltf",
+          "git_blob_sha1": "210a7c99a2942db520e3dc618526c6685698442e"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/couch.gltf",
+          "git_blob_sha1": "2967f09b107236305896af7a4ebd4a078c3a31d1"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/couch_pillows.gltf",
+          "git_blob_sha1": "437551d854210d5b7bd16cfb3c3b49715d9fe0ad"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf",
+          "git_blob_sha1": "5261373088eef01b9bff3cdeaabbedcbf6b01389"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/lamp_table.gltf",
+          "git_blob_sha1": "704f7442932f3b2e2ea726214d2277c4716d07d0"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_large_A.gltf",
+          "git_blob_sha1": "198f9096aecb30456b772ec9b8acb7f30e2a0c43"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_large_B.gltf",
+          "git_blob_sha1": "a5a508636bec78acece1ea3c4197812b3b839108"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_medium.gltf",
+          "git_blob_sha1": "d159480c12996bfb125b7c7e2ea7ab6af54b5d04"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_small_A.gltf",
+          "git_blob_sha1": "099e9f1fe22f5161abf2bff6ba2b76df6fd189fa"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_small_B.gltf",
+          "git_blob_sha1": "f09655794609705c9b94beabfe070e2f6b2477d2"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_small_C.gltf",
+          "git_blob_sha1": "2d2b70cd85ca231c573540346686f9e1156f1a04"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_standing_A.gltf",
+          "git_blob_sha1": "e5964203878a76382f410a1bcfa773113db5ecae"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pictureframe_standing_B.gltf",
+          "git_blob_sha1": "6e55ec5108ee35b0a9172d49438f7b54cb58a37a"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pillow_A.gltf",
+          "git_blob_sha1": "2bb85928c35d15947f881b315f1260d768b80a40"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/pillow_B.gltf",
+          "git_blob_sha1": "b6eb6901e46807f64d59e73d0eb8ea6beec7d5a1"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_oval_A.gltf",
+          "git_blob_sha1": "0ad680b18b502d6c6f2c4a786b2fbabaa4acf6e1"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_oval_B.gltf",
+          "git_blob_sha1": "cd81b37d1bbfc612688f172eaaa76a0e56b7e92e"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_A.gltf",
+          "git_blob_sha1": "5f35d271c1dd53607d8e15dd041091b2b0cc4098"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_B.gltf",
+          "git_blob_sha1": "d110f67327e5a316a8f51054e04fc5d30a85f0ab"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_stripes_A.gltf",
+          "git_blob_sha1": "5a4bb728ffda2c27f85998205270609f70dbaf81"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_stripes_B.gltf",
+          "git_blob_sha1": "37c4d9ae50ce8ed57575c3298fe3bb0b0186f729"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_A_big.gltf",
+          "git_blob_sha1": "1d44ed363869a99d4499662b09c6d2351d85f806"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_A_small.gltf",
+          "git_blob_sha1": "a8e54c2b1b3a708e13e1225fc99b28a6cd566f9a"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_B_large.gltf",
+          "git_blob_sha1": "9812e6b4e556f342baeaa25d41c19bb6ed1245a7"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_B_large_decorated.gltf",
+          "git_blob_sha1": "14b50e51c021286e77705649e081f1060d4ef8e5"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_B_small.gltf",
+          "git_blob_sha1": "76953ed4a343189d1727ea06e38de56469d64876"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/shelf_B_small_decorated.gltf",
+          "git_blob_sha1": "95ba46412b98b03450420fb5911b35825acece54"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/table_low.gltf",
+          "git_blob_sha1": "26fb7a6b82ec77ccb54f4edd420c56efa21f3d5d"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf",
+          "git_blob_sha1": "1010ced1225495d02d02a3cc3ee40ec80e05a0b3"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/table_medium_long.gltf",
+          "git_blob_sha1": "0ee42efe85a8727d68da39af49c9d9a6ae790337"
+        },
+        {
+          "path": "addons/kaykit_furniture_bits/Assets/gltf/table_small.gltf",
+          "git_blob_sha1": "d2b443d44029c55e7c5d74158ed6f0d9bc17550e"
+        }
+      ]
+    },
+    {
+      "id": "quaternius-ultimate-animated-animals",
+      "provider": "Quaternius",
+      "source": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "mirror": "https://github.com/trebeljahr/quaternius-showcase",
+      "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e",
+      "license": "CC0-1.0",
+      "license_path": "assets/3d/external/quaternius/PROVENANCE.md",
+      "delivery": "vendored_exact_blobs",
+      "checkout_path": "assets/3d/external/quaternius/animals_pack",
+      "model_file_count": 12,
+      "models": [
+        {
+          "path": "Alpaca.glb",
+          "source_path": "public/glb/animals_pack/Alpaca.glb",
+          "git_blob_sha1": "792a5519086eaa185a6c8041292273f1b43e1534",
+          "bytes": 647464,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Bull.glb",
+          "source_path": "public/glb/animals_pack/Bull.glb",
+          "git_blob_sha1": "8f8e87107de3a257cff99566693aa545fe41cbd7",
+          "bytes": 647140,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Cow.glb",
+          "source_path": "public/glb/animals_pack/Cow.glb",
+          "git_blob_sha1": "04ea9fa6880c94dfa58e2790e96cc80df7bfe664",
+          "bytes": 643984,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Deer.glb",
+          "source_path": "public/glb/animals_pack/Deer.glb",
+          "git_blob_sha1": "0c1a5a5d55ec13ca7899dd3a57256724cd9fca4e",
+          "bytes": 662108,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Donkey.glb",
+          "source_path": "public/glb/animals_pack/Donkey.glb",
+          "git_blob_sha1": "b52459dca0873eeff89332e4af8fc03a97a7c83e",
+          "bytes": 667168,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Fox.glb",
+          "source_path": "public/glb/animals_pack/Fox.glb",
+          "git_blob_sha1": "4b9e53701955206f394e3ebfd12831d74e0e3d31",
+          "bytes": 590112,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_2_HeadLow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_ToIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Horse_White.glb",
+          "source_path": "public/glb/animals_pack/Horse_White.glb",
+          "git_blob_sha1": "43a357043f44d585328beeb590813b08c01f8d1b",
+          "bytes": 682260,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Horse.glb",
+          "source_path": "public/glb/animals_pack/Horse.glb",
+          "git_blob_sha1": "c93b598005fd4a6163f12782eeb31b10b6e4bc48",
+          "bytes": 682356,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Husky.glb",
+          "source_path": "public/glb/animals_pack/Husky.glb",
+          "git_blob_sha1": "1e93d4432adbc6ba85bca43f0af4771f9c20e821",
+          "bytes": 577176,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_2_HeadLow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_ToIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "ShibaInu.glb",
+          "source_path": "public/glb/animals_pack/ShibaInu.glb",
+          "git_blob_sha1": "021a72f7b781bf7a0e62a6000966c253970e5897",
+          "bytes": 540592,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_2_HeadLow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_ToIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Stag.glb",
+          "source_path": "public/glb/animals_pack/Stag.glb",
+          "git_blob_sha1": "18927223c253a8ac497a442c1a419d3c287fb84c",
+          "bytes": 685176,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack_Headbutt",
+            "AnimalArmature|Attack_Kick",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_Headlow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_toIdle",
+            "AnimalArmature|Walk"
+          ]
+        },
+        {
+          "path": "Wolf.glb",
+          "source_path": "public/glb/animals_pack/Wolf.glb",
+          "git_blob_sha1": "c54b02936167a3b0d9a7e8d467432ba4fa788d6b",
+          "bytes": 608660,
+          "skins": 1,
+          "animations": [
+            "AnimalArmature|Attack",
+            "AnimalArmature|Death",
+            "AnimalArmature|Eating",
+            "AnimalArmature|Gallop",
+            "AnimalArmature|Gallop_Jump",
+            "AnimalArmature|Idle",
+            "AnimalArmature|Idle_2",
+            "AnimalArmature|Idle_2_HeadLow",
+            "AnimalArmature|Idle_HitReact_Left",
+            "AnimalArmature|Idle_HitReact_Right",
+            "AnimalArmature|Jump_ToIdle",
+            "AnimalArmature|Walk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quaternius-medieval-village",
+      "provider": "Quaternius",
+      "source": "https://quaternius.com/packs/medievalvillage.html",
+      "mirror": "https://github.com/trebeljahr/quaternius-showcase",
+      "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e",
+      "license": "CC0-1.0",
+      "license_path": "assets/3d/external/quaternius/PROVENANCE.md",
+      "delivery": "vendored_exact_blobs",
+      "checkout_path": "assets/3d/external/quaternius/medieval_village_pack",
+      "model_file_count": 44,
+      "models": [
+        {
+          "path": "Bag_Open.glb",
+          "source_path": "public/glb/medieval_village_pack/Bag_Open.glb",
+          "git_blob_sha1": "0c1341295e4d462aa7b059edae872ef546f03668",
+          "bytes": 11068,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bag.glb",
+          "source_path": "public/glb/medieval_village_pack/Bag.glb",
+          "git_blob_sha1": "10c9fa9c47ccc66ff6d774eabe12f5a9eed7f181",
+          "bytes": 8164,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bags.glb",
+          "source_path": "public/glb/medieval_village_pack/Bags.glb",
+          "git_blob_sha1": "732c2d22a687ea2dd057a9928047d27427464aa7",
+          "bytes": 21124,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Barrel.glb",
+          "source_path": "public/glb/medieval_village_pack/Barrel.glb",
+          "git_blob_sha1": "1457721d6f0782804d5da0946f9f14661c65c66b",
+          "bytes": 52384,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bell_Tower.glb",
+          "source_path": "public/glb/medieval_village_pack/Bell_Tower.glb",
+          "git_blob_sha1": "8b3941789f75e5a8e9a960f57b921fe1f7935950",
+          "bytes": 728440,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bell.glb",
+          "source_path": "public/glb/medieval_village_pack/Bell.glb",
+          "git_blob_sha1": "58a22101b2a46c7c080642caeb30649f5149279f",
+          "bytes": 20164,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bench_1.glb",
+          "source_path": "public/glb/medieval_village_pack/Bench_1.glb",
+          "git_blob_sha1": "2ae6b656f39d553bd6fa7471e79dc937650452f4",
+          "bytes": 21952,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bench_2.glb",
+          "source_path": "public/glb/medieval_village_pack/Bench_2.glb",
+          "git_blob_sha1": "cff409648a0fd36a037f23f564aca77986d84819",
+          "bytes": 16452,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Blacksmith.glb",
+          "source_path": "public/glb/medieval_village_pack/Blacksmith.glb",
+          "git_blob_sha1": "83917c55b132d8e51e6c2b969911e14c857956a8",
+          "bytes": 670832,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bonfire_Lit.glb",
+          "source_path": "public/glb/medieval_village_pack/Bonfire_Lit.glb",
+          "git_blob_sha1": "f1d44c5f2f5edfa18eb1b56e9d55faf9585b9255",
+          "bytes": 50168,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Bonfire.glb",
+          "source_path": "public/glb/medieval_village_pack/Bonfire.glb",
+          "git_blob_sha1": "b936e46d0a1b43a16d548fc80bf538e02211320a",
+          "bytes": 30592,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Cart.glb",
+          "source_path": "public/glb/medieval_village_pack/Cart.glb",
+          "git_blob_sha1": "b69da9a51ecdcdeb8494f178644734459c06555f",
+          "bytes": 108660,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Cauldron.glb",
+          "source_path": "public/glb/medieval_village_pack/Cauldron.glb",
+          "git_blob_sha1": "144156e4beb1b084ee6a17cc9502aa5ee07f0703",
+          "bytes": 46712,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Crate.glb",
+          "source_path": "public/glb/medieval_village_pack/Crate.glb",
+          "git_blob_sha1": "1643dc194a7141b2cc7eefbbf3e9a871f8b76cc6",
+          "bytes": 35776,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Door_Round.glb",
+          "source_path": "public/glb/medieval_village_pack/Door_Round.glb",
+          "git_blob_sha1": "a6011029a794b15c78827f281d5c755f4f7cde16",
+          "bytes": 56644,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Door_Straight.glb",
+          "source_path": "public/glb/medieval_village_pack/Door_Straight.glb",
+          "git_blob_sha1": "4e16d7eaf834fb5235ce61c05e13198fa80cffab",
+          "bytes": 57184,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Fence.glb",
+          "source_path": "public/glb/medieval_village_pack/Fence.glb",
+          "git_blob_sha1": "562e389e169379e55e8a8419646a98a4a2b5af0c",
+          "bytes": 12348,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Gazebo.glb",
+          "source_path": "public/glb/medieval_village_pack/Gazebo.glb",
+          "git_blob_sha1": "7d96b269fe1ece33607361c9691ef2453ea56c13",
+          "bytes": 51956,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Hay.glb",
+          "source_path": "public/glb/medieval_village_pack/Hay.glb",
+          "git_blob_sha1": "f6b0f88222c411fc8369254eb25ca884d4e8090f",
+          "bytes": 27464,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "House_1.glb",
+          "source_path": "public/glb/medieval_village_pack/House_1.glb",
+          "git_blob_sha1": "b2733641f276a98615436b998d8f0d1c5e68a441",
+          "bytes": 410268,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "House_2.glb",
+          "source_path": "public/glb/medieval_village_pack/House_2.glb",
+          "git_blob_sha1": "daaa54f0be323aa63a3d1b54843a2327130c3e8c",
+          "bytes": 509876,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "House_3.glb",
+          "source_path": "public/glb/medieval_village_pack/House_3.glb",
+          "git_blob_sha1": "8beb250ade5125a93f9ce2e3a3c6bb3abfe3efec",
+          "bytes": 258580,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "House_4.glb",
+          "source_path": "public/glb/medieval_village_pack/House_4.glb",
+          "git_blob_sha1": "74e71b5fd358ef9933e298b4ae6f89d86963505b",
+          "bytes": 205028,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Inn.glb",
+          "source_path": "public/glb/medieval_village_pack/Inn.glb",
+          "git_blob_sha1": "773f9184c4c80f20ec37de300b3f7e4106754e83",
+          "bytes": 468600,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "MarketStand_1.glb",
+          "source_path": "public/glb/medieval_village_pack/MarketStand_1.glb",
+          "git_blob_sha1": "3894530a8476c5411cb685278eafcaedd90e1249",
+          "bytes": 84992,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "MarketStand_2.glb",
+          "source_path": "public/glb/medieval_village_pack/MarketStand_2.glb",
+          "git_blob_sha1": "049e04ad14ee535ce134a3e41bccf6e20da79cfa",
+          "bytes": 63640,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Mill.glb",
+          "source_path": "public/glb/medieval_village_pack/Mill.glb",
+          "git_blob_sha1": "bf421e0d3493f6192971a90b25e91969f27c14de",
+          "bytes": 575508,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Package_1.glb",
+          "source_path": "public/glb/medieval_village_pack/Package_1.glb",
+          "git_blob_sha1": "ada9cafe5a17ec4e89d4875c2953fb8c19fd1993",
+          "bytes": 14340,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Package_2.glb",
+          "source_path": "public/glb/medieval_village_pack/Package_2.glb",
+          "git_blob_sha1": "a57fb458bdfb5920d758f8f6ea424b36aa6b9dd4",
+          "bytes": 15952,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Path_Square.glb",
+          "source_path": "public/glb/medieval_village_pack/Path_Square.glb",
+          "git_blob_sha1": "71c67d8443cf992069310ba7a50b055bbb2f6d82",
+          "bytes": 19928,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Path_Straight.glb",
+          "source_path": "public/glb/medieval_village_pack/Path_Straight.glb",
+          "git_blob_sha1": "1fb0e9e5048b770536a7c572fcd7524731acfdd0",
+          "bytes": 38356,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Rock_1.glb",
+          "source_path": "public/glb/medieval_village_pack/Rock_1.glb",
+          "git_blob_sha1": "dabf12c84199053cc76e597324ab810bc91bec66",
+          "bytes": 3200,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Rock_2.glb",
+          "source_path": "public/glb/medieval_village_pack/Rock_2.glb",
+          "git_blob_sha1": "7bda2442cfcef859faeef2c17f232ca931a85555",
+          "bytes": 4720,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Rock_3.glb",
+          "source_path": "public/glb/medieval_village_pack/Rock_3.glb",
+          "git_blob_sha1": "7a5be72fc8c88cbe0f8ed4e100023faa6bc61e7e",
+          "bytes": 5940,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Sawmill_saw.glb",
+          "source_path": "public/glb/medieval_village_pack/Sawmill_saw.glb",
+          "git_blob_sha1": "c7b8450b5446027c8a578528533a3bba41bd2175",
+          "bytes": 21900,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Sawmill.glb",
+          "source_path": "public/glb/medieval_village_pack/Sawmill.glb",
+          "git_blob_sha1": "61bb00a510792562bcad524ab874f8dcd6542b86",
+          "bytes": 309568,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Smoke.glb",
+          "source_path": "public/glb/medieval_village_pack/Smoke.glb",
+          "git_blob_sha1": "c7fd8f5e1e3a20af9f5b70b6f943b9dc41d83308",
+          "bytes": 23708,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Stable.glb",
+          "source_path": "public/glb/medieval_village_pack/Stable.glb",
+          "git_blob_sha1": "0a5d8cf36222f8a579bb44c9402a8f8df1b50da6",
+          "bytes": 444596,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Stairs.glb",
+          "source_path": "public/glb/medieval_village_pack/Stairs.glb",
+          "git_blob_sha1": "67ec6739a5f048e1986d01eafa3e2030b2e53535",
+          "bytes": 13712,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Well.glb",
+          "source_path": "public/glb/medieval_village_pack/Well.glb",
+          "git_blob_sha1": "80996c09cdb0680e5f62b62535cdb8bbebba700b",
+          "bytes": 110340,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Window_1.glb",
+          "source_path": "public/glb/medieval_village_pack/Window_1.glb",
+          "git_blob_sha1": "7321b0c34b803b8762ad7c91a02cf69b6002f608",
+          "bytes": 7280,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Window_2.glb",
+          "source_path": "public/glb/medieval_village_pack/Window_2.glb",
+          "git_blob_sha1": "1633ad743e31019db4a9e1dc20072461b9eee3bf",
+          "bytes": 9248,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Window_3.glb",
+          "source_path": "public/glb/medieval_village_pack/Window_3.glb",
+          "git_blob_sha1": "e89b4b8b54db8c356201cbd7fe860dcc672f9424",
+          "bytes": 9248,
+          "skins": 0,
+          "animations": []
+        },
+        {
+          "path": "Window_4.glb",
+          "source_path": "public/glb/medieval_village_pack/Window_4.glb",
+          "git_blob_sha1": "197cace1d0cf0f099981a1fa9e8a39e1e2e2d306",
+          "bytes": 10328,
+          "skins": 0,
+          "animations": []
+        }
+      ]
+    }
+  ],
+  "acquisition_queue": [
+    {
+      "id": "quaternius-farm-animals",
+      "source": "https://quaternius.com/packs/farmanimal.html",
+      "alternate": "https://poly.pizza/bundle/Farm-Animal-Pack-1kUvRTPLzT",
+      "license": "CC0-1.0 per pack page",
+      "status": "manual free download; not vendored"
+    },
+    {
+      "id": "quaternius-fantasy-props",
+      "source": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "license": "CC0 per pack page; Standard subset only",
+      "status": "free archive not retrieved; no paid tier"
+    },
+    {
+      "id": "quaternius-fantasy-outfits",
+      "source": "https://quaternius.com/packs/modularcharacteroutfitsfantasy.html",
+      "license": "CC0 per pack page; Standard subset only",
+      "status": "free archive not retrieved"
+    },
+    {
+      "id": "quaternius-universal-animation-2",
+      "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "license": "verify specific downloaded archive; free subset",
+      "status": "free archive not retrieved"
+    },
+    {
+      "id": "poly-pizza",
+      "source": "https://poly.pizza/bundles",
+      "license": "varies by asset; confirm before redistribution",
+      "status": "discovery source"
+    },
+    {
+      "id": "kenney",
+      "source": "https://kenney.nl/assets",
+      "license": "verify selected pack's license",
+      "status": "discovery source"
+    },
+    {
+      "id": "poly-haven",
+      "source": "https://polyhaven.com/",
+      "license": "verify per asset source receipt",
+      "status": "discovery source"
+    }
+  ]
+}
