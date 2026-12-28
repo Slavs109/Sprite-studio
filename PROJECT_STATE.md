@@ -32,3 +32,7 @@ Decisions:
 - Retargeted the existing citizen 40-joint hierarchy and all 38 authored human animations directly from the shared `skeletons.json` and `clips.json`. Three socket joints and role-specific work/talk/cheer aliases result in 43 joints and 41 clips per model. Source duration and gameplay event/gear metadata are retained. No changes to the existing 2D sprite assets.
 - Local verification: Blender 4.3.2 exports; all 16 desktop/regression tests passed, 45 GLBs validated for geometry/weights/joint hierarchy/durations and aliases, 1,845 actual animation clips imported and exercised in Godot 4.8 headless, checksum list verified. Three Blender renders visually reviewed for the atlas, turnaround and motion. Approx. 94 MB standalone GLB total, 4,768–7,276 triangles per model.
 - Limitations: baked motion retargeting is not the original 2D live terrain/target IK solver. Dynamic tool switching, precise two-handed grips, mobile profiling and integration into Tiny Kingdom are not yet done. No APK claimed for this asset-only update.
+
+## Hollowmere model import (2026-12-28)
+
+Imported [Hollowmere's 3D model pack](assets/3d/hollowmere/README.md) from pinned main commit `6b89af7064909333a995516fc1ecbaaecd9a1c47`: 54 model files, 95 exact model/dependency blobs, 13 rigged animated GLBs, and the separately licensed Knight combat AnimationLibrary with provenance. Byte counts, Git blob identities and glTF dependency closure verified; no engine import/render or APK run for the asset-only transfer. Existing library retained.

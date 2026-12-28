@@ -1,0 +1,131 @@
+[
+  {
+    "bytes": 4888988,
+    "sha256": "733c6c2ac3583b594679d9afa82a80f13268a861c100f09e2ec0f7ac372a3a8b",
+    "git_blob_sha1": "081f55343e13669aeebad46e0223570091a9df4a",
+    "file": "Farmhouse-close.glb",
+    "source": "Farmhouse-close.glb",
+    "source_sha256": "952d5c8498eb0748b6bfbf17fa1a51651482cf5c605d0137ad3d3047c6d9c286",
+    "normalized_size": [
+      0.9999999999999999,
+      0.8773030174562065,
+      0.9928801903417859
+    ],
+    "pivot": "same close-derived center xz/base y across both tiers"
+  },
+  {
+    "bytes": 4322440,
+    "sha256": "48501cfd3b0f7f8561a8457f9340267833be8307f21b5fdef2728294d626be82",
+    "git_blob_sha1": "1cdb941b52b9909606c7029fdc5370829f2fa199",
+    "file": "Farmhouse-standard.glb",
+    "source": "Farmhouse-standard.glb",
+    "source_sha256": "1fc1fe53a4eba9df2cd5b93e937144c93f4a8ff567a52d376e91dd017dcea018",
+    "normalized_size": [
+      0.9999999999999999,
+      0.8773030174562065,
+      0.9928801903417859
+    ],
+    "pivot": "same close-derived center xz/base y across both tiers"
+  },
+  {
+    "bytes": 1595380,
+    "sha256": "370e6eac6a70ef5d85871039dbbd5d415e9d029952b4a37632e5aa5e79638afa",
+    "git_blob_sha1": "e24fd1033bd0e01da8162b0fd4ccac286aef273f",
+    "file": "Mature-Oak-close.glb",
+    "source": "Mature-Oak-close.glb",
+    "source_sha256": "0ffd1dd0d7e0d8aa7fdf4616e4c1397eb78bae98f79f330cf3a8eadec0305be4",
+    "normalized_size": [
+      1,
+      0.6925631775471734,
+      0.9997946589856989
+    ],
+    "pivot": "same close-derived center xz/base y across both tiers"
+  },
+  {
+    "bytes": 1546648,
+    "sha256": "19bbb230c4b2063be2d6cbd624a7388ba3485fcde2946e9325f5cdfb30617231",
+    "git_blob_sha1": "df4b9a169bc05bc555ea708b061081f4c879b131",
+    "file": "Mature-Oak-standard.glb",
+    "source": "Mature-Oak-standard.glb",
+    "source_sha256": "0accd1b21ace9479485f07522ad2488227fdab9589470ef4fcdb57a217712dbb",
+    "normalized_size": [
+      1,
+      0.6925631775471734,
+      0.9997946589856989
+    ],
+    "pivot": "same close-derived center xz/base y across both tiers"
+  },
+  {
+    "bytes": 2151736,
+    "sha256": "3b4790a0bdccad939c8cc45ef42bf80568b55f5bfb6328dab863e3a44965bc68",
+    "git_blob_sha1": "3967fa9073c225a2ee38aeb556b23a97799781e6",
+    "file": "Knight-Studio.glb",
+    "source": "knight_sculpt_lod1.glb",
+    "source_sha256": "6853efcd8fe9ee584e720f6bef28cf6dd3c06db87e3316861be80d1162b87725",
+    "motion_transfer": [
+      {
+        "source": "combat_motion.glb",
+        "source_sha256": "ef53e3a20ebc50336309eeef94e2847e443b6a1f9e3b8280eb9d404ce2552d95",
+        "selected_clips": [
+          "hurt"
+        ],
+        "same_95_joint_names_and_parents": true,
+        "maximum_inverse_bind_delta": 0,
+        "accessor_views_exact": 287
+      },
+      {
+        "source": "locomotion_motion.glb",
+        "source_sha256": "cf255dfff83d5ac54cb465fee85ba4d481f5b95e751246bc444f8c8f3cfecf07",
+        "selected_clips": [
+          "die",
+          "jump_forward"
+        ],
+        "same_95_joint_names_and_parents": true,
+        "maximum_inverse_bind_delta": 0,
+        "accessor_views_exact": 574
+      },
+      {
+        "source": "daily_life_motion.glb",
+        "source_sha256": "d1f6fe22643198bdf988c2ebe3633cc72b13cc02a4aa70581bc529d71857405d",
+        "selected_clips": [
+          "cheer"
+        ],
+        "same_95_joint_names_and_parents": true,
+        "maximum_inverse_bind_delta": 0,
+        "accessor_views_exact": 287
+      }
+    ],
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "talk",
+      "work",
+      "interact",
+      "emote",
+      "attack",
+      "block",
+      "parry",
+      "hurt",
+      "die",
+      "jump_forward",
+      "cheer"
+    ]
+  },
+  {
+    "file": "Farmer-Studio.glb",
+    "bytes": 1877232,
+    "sha256": "eadeae553dbdce4de3f6368db060ba7236c7bfda4e7e1943249946a460127bed",
+    "git_blob_sha1": "9c15ede083bab8e6f2d0600a831e2634508b1154",
+    "source": "farmer_sculpt_lod1.glb",
+    "source_sha256": "eadeae553dbdce4de3f6368db060ba7236c7bfda4e7e1943249946a460127bed"
+  },
+  {
+    "file": "Undead-Studio.glb",
+    "bytes": 1860852,
+    "sha256": "6ca3c51411f6fa6dd337e30b47b6c1e032ca57f5dc0d6f6c61a3a95a28cc5481",
+    "git_blob_sha1": "99020436690794833f88aff2c34036d09ad1115e",
+    "source": "undead_sculpt_lod1.glb",
+    "source_sha256": "6ca3c51411f6fa6dd337e30b47b6c1e032ca57f5dc0d6f6c61a3a95a28cc5481"
+  }
+]

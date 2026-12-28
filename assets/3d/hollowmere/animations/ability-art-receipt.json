@@ -1,0 +1,19 @@
+{
+  "source_repository": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+  "source_commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+  "source_path": "addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+  "source_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab",
+  "source_sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+  "license": "CC0-1.0",
+  "method": "24 authored clips extracted to compressed Godot AnimationLibrary, exact original matching hero rig; source GLB not bundled",
+  "files": {
+    "rpg/knight_ability_clips.res": {
+      "sha256": "7d3a1899304b37cf6b7f3fa9220687325df16ba73a815a456c7cafde43d35b2a",
+      "size": 389757
+    },
+    "rpg/KayKit-ability-license.txt": {
+      "sha256": "ae322141814056dda0deea7540d74c41d87aee1da319977cd1bd84ee5a923629",
+      "size": 891
+    }
+  }
+}

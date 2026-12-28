@@ -40,3 +40,7 @@ The empty animals, buildings, crops, props, rigs, materials and textures directo
 ## Licensing
 
 Original procedural models and generator; CC0-1.0 for the generated models. Provided concept artwork was used only as visual direction; no reference pixels, third-party meshes, textures or license-restricted models are bundled.
+
+## Hollowmere game-ready asset pack
+
+[Browse the imported Hollowmere assets](hollowmere/README.md): 54 GLB/glTF models including animated characters and animals, village props, terrain materials, studio pilot LODs and the Knight combat animation library. Existing 3D citizen assets remain unchanged.

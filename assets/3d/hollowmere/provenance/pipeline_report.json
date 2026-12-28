@@ -1,0 +1,195 @@
+{
+ "Knight": {
+  "triangles_before": 6952,
+  "triangles": 5296,
+  "bytes_before": 3659532,
+  "bytes": 843428,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Barbarian": {
+  "triangles_before": 6543,
+  "triangles": 5051,
+  "bytes_before": 3613268,
+  "bytes": 811152,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Mage": {
+  "triangles_before": 5683,
+  "triangles": 4509,
+  "bytes_before": 3589240,
+  "bytes": 794904,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Rogue": {
+  "triangles_before": 6377,
+  "triangles": 4347,
+  "bytes_before": 3616284,
+  "bytes": 787792,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Skeleton_Warrior": {
+  "triangles_before": 5934,
+  "triangles": 5934,
+  "bytes_before": 4863620,
+  "bytes": 933536,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Skeleton_Minion": {
+  "triangles_before": 5288,
+  "triangles": 5288,
+  "bytes_before": 4814296,
+  "bytes": 881968,
+  "clips": [
+   "1H_Melee_Attack_Chop",
+   "1H_Melee_Attack_Slice_Horizontal",
+   "2H_Melee_Attack_Chop",
+   "Block",
+   "Cheer",
+   "Death_A",
+   "Dodge_Forward",
+   "Hit_A",
+   "Idle",
+   "Interact",
+   "PickUp",
+   "Running_A",
+   "Sit_Floor_Idle",
+   "Unarmed_Idle",
+   "Walking_A"
+  ]
+ },
+ "Smith": {
+  "retargeted_from": "Knight.glb",
+  "bones_mapped": 16,
+  "bytes": 396444,
+  "triangles": 5676,
+  "clips": [
+   "kk_1H_Melee_Attack_Chop",
+   "kk_Cheer",
+   "kk_Idle",
+   "kk_Interact",
+   "kk_Walking_A",
+   "talk"
+  ]
+ },
+ "sheep": {
+  "generated": true,
+  "triangles": 1216,
+  "bones": 7,
+  "bytes": 205268,
+  "clips": [
+   "idle",
+   "walk"
+  ]
+ },
+ "dog": {
+  "generated": true,
+  "triangles": 1216,
+  "bones": 7,
+  "bytes": 205104,
+  "clips": [
+   "idle",
+   "walk"
+  ]
+ },
+ "chicken": {
+  "generated": true,
+  "triangles": 960,
+  "bones": 5,
+  "bytes": 167016,
+  "clips": [
+   "idle",
+   "walk"
+  ]
+ },
+ "pbr_textures": {
+  "sets": [
+   "grass",
+   "dirt",
+   "cobble"
+  ],
+  "size": 512
+ },
+ "props": {
+  "count": 37
+ }
+}

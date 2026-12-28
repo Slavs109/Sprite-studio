@@ -1,0 +1,998 @@
+{
+  "schema": 1,
+  "source_repository": "Slavs109/Hollowmere",
+  "source_commit": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
+  "scope": "All 3D models and associated geometry buffers and textures listed in source asset provenance. No game code, fonts, icon, splash or saves.",
+  "verification": {
+    "file_count": 95,
+    "model_count": 54,
+    "animated_glb_count": 13,
+    "embedded_animation_count": 138,
+    "model_counts": {
+      "animals": 3,
+      "characters": 7,
+      "props": 37,
+      "studio_pilot": 7
+    },
+    "source_bytes": 29049756,
+    "all_model_and_dependency_git_blobs_match": true,
+    "all_external_gltf_uris_resolve": true,
+    "engine_import_and_visual_review": "not run"
+  },
+  "assets": [
+    {
+      "source_path": "assets/animals/chicken.glb",
+      "path": "animals/chicken.glb",
+      "git_blob_sha1": "625fde236f1d5880818958d98ce6c8f3719baf65",
+      "bytes": 167016,
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "skins": 1,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/animals/dog.glb",
+      "path": "animals/dog.glb",
+      "git_blob_sha1": "9b2665546ada7a0bf0d20328526f65e04ac9b233",
+      "bytes": 205104,
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "skins": 1,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/animals/sheep.glb",
+      "path": "animals/sheep.glb",
+      "git_blob_sha1": "f453dcca08f69a39c5712b6e701d5ed155f3bf85",
+      "bytes": 205268,
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "skins": 1,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Barbarian.glb",
+      "path": "characters/Barbarian.glb",
+      "git_blob_sha1": "b828cbd367d223ebf5495d2fe51b0723060ffdbc",
+      "bytes": 811152,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 9,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Knight.glb",
+      "path": "characters/Knight.glb",
+      "git_blob_sha1": "1f4922580d502623cadf3952b4fbb78d9236c26f",
+      "bytes": 843428,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 10,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Mage.glb",
+      "path": "characters/Mage.glb",
+      "git_blob_sha1": "45cea74fcef9c2993653fe062aed6b78e993da8e",
+      "bytes": 794904,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 8,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Rogue.glb",
+      "path": "characters/Rogue.glb",
+      "git_blob_sha1": "ad649a4a816cb54e394ad434ddf9f5b94cc00c7d",
+      "bytes": 787792,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 7,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Skeleton_Minion.glb",
+      "path": "characters/Skeleton_Minion.glb",
+      "git_blob_sha1": "3911ab91a8501e546f60f8d65d466c08865d1b56",
+      "bytes": 881968,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 9,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Skeleton_Warrior.glb",
+      "path": "characters/Skeleton_Warrior.glb",
+      "git_blob_sha1": "0949ca93de96a56d381fa1e5943b6f9e9a5b87b3",
+      "bytes": 933536,
+      "animations": [
+        "1H_Melee_Attack_Chop",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Chop",
+        "Block",
+        "Cheer",
+        "Death_A",
+        "Dodge_Forward",
+        "Hit_A",
+        "Idle",
+        "Interact",
+        "PickUp",
+        "Running_A",
+        "Sit_Floor_Idle",
+        "Unarmed_Idle",
+        "Walking_A"
+      ],
+      "skins": 1,
+      "meshes": 10,
+      "uris": []
+    },
+    {
+      "source_path": "assets/characters/Smith.glb",
+      "path": "characters/Smith.glb",
+      "git_blob_sha1": "8910c710522c12580c4fa1ac345d8fb77ac98678",
+      "bytes": 396444,
+      "animations": [
+        "kk_1H_Melee_Attack_Chop",
+        "kk_Cheer",
+        "kk_Idle",
+        "kk_Interact",
+        "kk_Walking_A",
+        "talk"
+      ],
+      "skins": 1,
+      "meshes": 5,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/banner_patternA_red.glb",
+      "path": "props/banner_patternA_red.glb",
+      "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174",
+      "bytes": 25164,
+      "animations": [],
+      "skins": 0,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/barrel.bin",
+      "path": "props/barrel.bin",
+      "git_blob_sha1": "fe27176f0908e4607a67b8b4c5b76bd45da07cac",
+      "bytes": 15552
+    },
+    {
+      "source_path": "assets/props/barrel.gltf",
+      "path": "props/barrel.gltf",
+      "git_blob_sha1": "f79490d9488d6188cc7140088e26c350e8cb8ad8",
+      "bytes": 3042,
+      "uris": [
+        "barrel.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_blacksmith_blue.bin",
+      "path": "props/building_blacksmith_blue.bin",
+      "git_blob_sha1": "d2b30606ea933e0afeb5bc7cb707dcd7e1cc2c8e",
+      "bytes": 123036
+    },
+    {
+      "source_path": "assets/props/building_blacksmith_blue.gltf",
+      "path": "props/building_blacksmith_blue.gltf",
+      "git_blob_sha1": "e428d9e8ab287b41537b8985f6521580c678db4b",
+      "bytes": 3103,
+      "uris": [
+        "building_blacksmith_blue.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_church_yellow.bin",
+      "path": "props/building_church_yellow.bin",
+      "git_blob_sha1": "37650dc3fd2fd34ac2004336c9d59c4e56354d59",
+      "bytes": 89736
+    },
+    {
+      "source_path": "assets/props/building_church_yellow.gltf",
+      "path": "props/building_church_yellow.gltf",
+      "git_blob_sha1": "2bbd0ff0817072d145ebb12c340e213ba292acf8",
+      "bytes": 3095,
+      "uris": [
+        "building_church_yellow.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_home_A_blue.bin",
+      "path": "props/building_home_A_blue.bin",
+      "git_blob_sha1": "e39e8b69221983fa326441b148cfe06318aa6720",
+      "bytes": 55348
+    },
+    {
+      "source_path": "assets/props/building_home_A_blue.gltf",
+      "path": "props/building_home_A_blue.gltf",
+      "git_blob_sha1": "885c5741a74ac355cdf136d7d6753d0ac0eb0568",
+      "bytes": 3090,
+      "uris": [
+        "building_home_A_blue.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_home_A_yellow.bin",
+      "path": "props/building_home_A_yellow.bin",
+      "git_blob_sha1": "86bdd37d5c878b14f3d081e6d5b5161c74e9c308",
+      "bytes": 55348
+    },
+    {
+      "source_path": "assets/props/building_home_A_yellow.gltf",
+      "path": "props/building_home_A_yellow.gltf",
+      "git_blob_sha1": "dce9dea32ecd5ac65923a9ebe2e8bf1158667a35",
+      "bytes": 3096,
+      "uris": [
+        "building_home_A_yellow.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_home_B_red.bin",
+      "path": "props/building_home_B_red.bin",
+      "git_blob_sha1": "0a0659cb774ff22d7240a8459f00cef424fbea24",
+      "bytes": 82120
+    },
+    {
+      "source_path": "assets/props/building_home_B_red.gltf",
+      "path": "props/building_home_B_red.gltf",
+      "git_blob_sha1": "836528131ecba18d36b1f59c3f5965471e89173b",
+      "bytes": 3087,
+      "uris": [
+        "building_home_B_red.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_market_green.bin",
+      "path": "props/building_market_green.bin",
+      "git_blob_sha1": "7a32a77f0e3b3ffc68559c3753f03aca404ad0f6",
+      "bytes": 152160
+    },
+    {
+      "source_path": "assets/props/building_market_green.gltf",
+      "path": "props/building_market_green.gltf",
+      "git_blob_sha1": "c3b09e4ab2c5fef3806746cc468c62c1bd4fd057",
+      "bytes": 3094,
+      "uris": [
+        "building_market_green.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_tavern_red.bin",
+      "path": "props/building_tavern_red.bin",
+      "git_blob_sha1": "e9766292e81d04b09ffe6d675bc3f30f692925ea",
+      "bytes": 170848
+    },
+    {
+      "source_path": "assets/props/building_tavern_red.gltf",
+      "path": "props/building_tavern_red.gltf",
+      "git_blob_sha1": "b9bcd775e83b058dcf01a765239c8e30a541dfd4",
+      "bytes": 3090,
+      "uris": [
+        "building_tavern_red.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_tower_A_blue.bin",
+      "path": "props/building_tower_A_blue.bin",
+      "git_blob_sha1": "f97ed43cd0aa1527ffda15efa6e0cd03a484ca61",
+      "bytes": 112860
+    },
+    {
+      "source_path": "assets/props/building_tower_A_blue.gltf",
+      "path": "props/building_tower_A_blue.gltf",
+      "git_blob_sha1": "db031eb0466f5e551837516b381cf32c1b46baab",
+      "bytes": 5047,
+      "uris": [
+        "building_tower_A_blue.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_well_blue.bin",
+      "path": "props/building_well_blue.bin",
+      "git_blob_sha1": "318facf88857f72122f5f79d17a3ad04b7bb6360",
+      "bytes": 42340
+    },
+    {
+      "source_path": "assets/props/building_well_blue.gltf",
+      "path": "props/building_well_blue.gltf",
+      "git_blob_sha1": "f946bc0981abd4dfc7a303491f2ff9303362c2f3",
+      "bytes": 3083,
+      "uris": [
+        "building_well_blue.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/building_windmill_red.bin",
+      "path": "props/building_windmill_red.bin",
+      "git_blob_sha1": "368df4d2fe93cf65990a25079c47516750200427",
+      "bytes": 141680
+    },
+    {
+      "source_path": "assets/props/building_windmill_red.gltf",
+      "path": "props/building_windmill_red.gltf",
+      "git_blob_sha1": "51e478234194509d21ef066a2a52245410b354da",
+      "bytes": 7321,
+      "uris": [
+        "building_windmill_red.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/chest.glb",
+      "path": "props/chest.glb",
+      "git_blob_sha1": "534c76a794d4b531a91619871845e92e3ca6e432",
+      "bytes": 81412,
+      "animations": [],
+      "skins": 0,
+      "meshes": 2,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/cloud_big.bin",
+      "path": "props/cloud_big.bin",
+      "git_blob_sha1": "4a1b976a64881095628b3023ef589afc445dad6f",
+      "bytes": 14848
+    },
+    {
+      "source_path": "assets/props/cloud_big.gltf",
+      "path": "props/cloud_big.gltf",
+      "git_blob_sha1": "3954a6ce65d0432724166c50ab4a36b55d7637d1",
+      "bytes": 3043,
+      "uris": [
+        "cloud_big.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/coin.glb",
+      "path": "props/coin.glb",
+      "git_blob_sha1": "f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af",
+      "bytes": 21776,
+      "animations": [],
+      "skins": 0,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/crate_A_big.bin",
+      "path": "props/crate_A_big.bin",
+      "git_blob_sha1": "0c7ce3dc295af41d4e8bcefe04bc2077a7454113",
+      "bytes": 7000
+    },
+    {
+      "source_path": "assets/props/crate_A_big.gltf",
+      "path": "props/crate_A_big.gltf",
+      "git_blob_sha1": "281aa7d9962f1fa30757039fe09ddbd10d7949d5",
+      "bytes": 3055,
+      "uris": [
+        "crate_A_big.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/crate_B_small.bin",
+      "path": "props/crate_B_small.bin",
+      "git_blob_sha1": "a652e024310c7cee02d58305b7cccb8185265c2c",
+      "bytes": 7000
+    },
+    {
+      "source_path": "assets/props/crate_B_small.gltf",
+      "path": "props/crate_B_small.gltf",
+      "git_blob_sha1": "2da1b4aa42262b100f120360f3b094cfdc7e4f3e",
+      "bytes": 3059,
+      "uris": [
+        "crate_B_small.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/fence_stone_straight.bin",
+      "path": "props/fence_stone_straight.bin",
+      "git_blob_sha1": "0f6b80da317750d2aafe076262a5a53bb9d13d9f",
+      "bytes": 13800
+    },
+    {
+      "source_path": "assets/props/fence_stone_straight.gltf",
+      "path": "props/fence_stone_straight.gltf",
+      "git_blob_sha1": "17f95cceef1bd3509b6f69e1201fea13ca515343",
+      "bytes": 3079,
+      "uris": [
+        "fence_stone_straight.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/fence_wood_straight.bin",
+      "path": "props/fence_wood_straight.bin",
+      "git_blob_sha1": "4274ef781c63d9af533b94004c5d4806438fe19c",
+      "bytes": 15032
+    },
+    {
+      "source_path": "assets/props/fence_wood_straight.gltf",
+      "path": "props/fence_wood_straight.gltf",
+      "git_blob_sha1": "a9090265d508aca1215a8e3bcad4b40fb081b2e1",
+      "bytes": 3061,
+      "uris": [
+        "fence_wood_straight.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/flag_blue.bin",
+      "path": "props/flag_blue.bin",
+      "git_blob_sha1": "832a88f1569f878e89d826259ff6e81923b149ec",
+      "bytes": 2464
+    },
+    {
+      "source_path": "assets/props/flag_blue.gltf",
+      "path": "props/flag_blue.gltf",
+      "git_blob_sha1": "12c3b09199f1c88b1be65a96e1749f43276394ea",
+      "bytes": 3023,
+      "uris": [
+        "flag_blue.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/hexagons_medieval.png",
+      "path": "props/hexagons_medieval.png",
+      "git_blob_sha1": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+      "bytes": 15783
+    },
+    {
+      "source_path": "assets/props/hills_A_trees.bin",
+      "path": "props/hills_A_trees.bin",
+      "git_blob_sha1": "c90d8d1bb2037db72b04b4974ba844c6cfb6af42",
+      "bytes": 31044
+    },
+    {
+      "source_path": "assets/props/hills_A_trees.gltf",
+      "path": "props/hills_A_trees.gltf",
+      "git_blob_sha1": "e35da7aaa34333ffcdefcd3b01967de8663c13c2",
+      "bytes": 3043,
+      "uris": [
+        "hills_A_trees.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/keg.glb",
+      "path": "props/keg.glb",
+      "git_blob_sha1": "47a84fa90788c644a022c2394fe16c2b4e912706",
+      "bytes": 59912,
+      "animations": [],
+      "skins": 0,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/mountain_A_grass_trees.bin",
+      "path": "props/mountain_A_grass_trees.bin",
+      "git_blob_sha1": "61bbd3925a753be58fd8b0ef11fda35448f3353f",
+      "bytes": 27320
+    },
+    {
+      "source_path": "assets/props/mountain_A_grass_trees.gltf",
+      "path": "props/mountain_A_grass_trees.gltf",
+      "git_blob_sha1": "ecc9e36da6e5fb34e19f99e775cdb7ee6f78e249",
+      "bytes": 3085,
+      "uris": [
+        "mountain_A_grass_trees.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/resource_lumber.bin",
+      "path": "props/resource_lumber.bin",
+      "git_blob_sha1": "3e8789b829af828e4384f09758fcc6222d662a40",
+      "bytes": 11880
+    },
+    {
+      "source_path": "assets/props/resource_lumber.gltf",
+      "path": "props/resource_lumber.gltf",
+      "git_blob_sha1": "e92d5dd4012745fedc8d54de4fb22284ac408d69",
+      "bytes": 3060,
+      "uris": [
+        "resource_lumber.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/rock_single_A.bin",
+      "path": "props/rock_single_A.bin",
+      "git_blob_sha1": "f2201a5a7a3a7f9f41414134a093ca4223bee52f",
+      "bytes": 1228
+    },
+    {
+      "source_path": "assets/props/rock_single_A.gltf",
+      "path": "props/rock_single_A.gltf",
+      "git_blob_sha1": "5f073d602b53ec59fd623f5c2962fc0e2627c37f",
+      "bytes": 3031,
+      "uris": [
+        "rock_single_A.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/rock_single_C.bin",
+      "path": "props/rock_single_C.bin",
+      "git_blob_sha1": "5a4a612c23f8965ec846aea8d98360293be50a5d",
+      "bytes": 2192
+    },
+    {
+      "source_path": "assets/props/rock_single_C.gltf",
+      "path": "props/rock_single_C.gltf",
+      "git_blob_sha1": "6d9895fdce1ab8ca25a4c379e66bf7b6530c304c",
+      "bytes": 3052,
+      "uris": [
+        "rock_single_C.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/sack.bin",
+      "path": "props/sack.bin",
+      "git_blob_sha1": "8e428963ed7985d7100751e1e4673ab1cc898724",
+      "bytes": 3240
+    },
+    {
+      "source_path": "assets/props/sack.gltf",
+      "path": "props/sack.gltf",
+      "git_blob_sha1": "34cfaa315f34d6759ee714d3c76cd9855ee1701e",
+      "bytes": 3031,
+      "uris": [
+        "sack.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/table_medium_tablecloth.glb",
+      "path": "props/table_medium_tablecloth.glb",
+      "git_blob_sha1": "82101b7616647a5c5a95db7b0e0052c05a0d56c3",
+      "bytes": 35160,
+      "animations": [],
+      "skins": 0,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/tent.bin",
+      "path": "props/tent.bin",
+      "git_blob_sha1": "182c7763f3fbfc2e091596612e2087d2fcd4d5d7",
+      "bytes": 6148
+    },
+    {
+      "source_path": "assets/props/tent.gltf",
+      "path": "props/tent.gltf",
+      "git_blob_sha1": "cf47e095e55f76d8f7d40ef13b3eb284d74c86c2",
+      "bytes": 3008,
+      "uris": [
+        "tent.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/torch_lit.glb",
+      "path": "props/torch_lit.glb",
+      "git_blob_sha1": "7976a030114d40da7e46ca719f35d973d9d9f55c",
+      "bytes": 31244,
+      "animations": [],
+      "skins": 0,
+      "meshes": 1,
+      "uris": []
+    },
+    {
+      "source_path": "assets/props/tree_single_A.bin",
+      "path": "props/tree_single_A.bin",
+      "git_blob_sha1": "a3baf092cbc2c649bbfc40b9ffe81d6b27dd60ea",
+      "bytes": 3340
+    },
+    {
+      "source_path": "assets/props/tree_single_A.gltf",
+      "path": "props/tree_single_A.gltf",
+      "git_blob_sha1": "0c230093dab0c16d5dd65974917fd95bd119eb04",
+      "bytes": 3053,
+      "uris": [
+        "tree_single_A.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/tree_single_B.bin",
+      "path": "props/tree_single_B.bin",
+      "git_blob_sha1": "e548757b12d728fbe86291e86521624eedb014c0",
+      "bytes": 7368
+    },
+    {
+      "source_path": "assets/props/tree_single_B.gltf",
+      "path": "props/tree_single_B.gltf",
+      "git_blob_sha1": "174c5b4181ccf0e0c7d6cbf143bd5f0c6d9b4cd4",
+      "bytes": 3056,
+      "uris": [
+        "tree_single_B.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/trees_A_medium.bin",
+      "path": "props/trees_A_medium.bin",
+      "git_blob_sha1": "f4af83b43b5086d12eac5ba13d1e3a12d2f27681",
+      "bytes": 31680
+    },
+    {
+      "source_path": "assets/props/trees_A_medium.gltf",
+      "path": "props/trees_A_medium.gltf",
+      "git_blob_sha1": "600b235aef16712e335e3dce695dd44cc8248f50",
+      "bytes": 3066,
+      "uris": [
+        "trees_A_medium.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/trees_B_large.bin",
+      "path": "props/trees_B_large.bin",
+      "git_blob_sha1": "2072b15b6137eb3a65149823ea1c54d740f6de41",
+      "bytes": 51960
+    },
+    {
+      "source_path": "assets/props/trees_B_large.gltf",
+      "path": "props/trees_B_large.gltf",
+      "git_blob_sha1": "b719290d1ea99889197721b86df91fc6b792b0ac",
+      "bytes": 3067,
+      "uris": [
+        "trees_B_large.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/waterplant_A.bin",
+      "path": "props/waterplant_A.bin",
+      "git_blob_sha1": "62b24f8e20d74fee49cbd9e49cd04b6ae83564a0",
+      "bytes": 2988
+    },
+    {
+      "source_path": "assets/props/waterplant_A.gltf",
+      "path": "props/waterplant_A.gltf",
+      "git_blob_sha1": "d5b7441b7a2013cf3443b1f860840ba9f6913f82",
+      "bytes": 3049,
+      "uris": [
+        "waterplant_A.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/weaponrack.bin",
+      "path": "props/weaponrack.bin",
+      "git_blob_sha1": "eba2b52fed6ecac2297a66813b15e5ff075fbeda",
+      "bytes": 2940
+    },
+    {
+      "source_path": "assets/props/weaponrack.gltf",
+      "path": "props/weaponrack.gltf",
+      "git_blob_sha1": "53978c5b63f87bbc80643e9bd03a3c25cbfe63f2",
+      "bytes": 3027,
+      "uris": [
+        "weaponrack.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/props/wheelbarrow.bin",
+      "path": "props/wheelbarrow.bin",
+      "git_blob_sha1": "d694896837c76633c823005cf001ba8f3ade96a4",
+      "bytes": 19016
+    },
+    {
+      "source_path": "assets/props/wheelbarrow.gltf",
+      "path": "props/wheelbarrow.gltf",
+      "git_blob_sha1": "497a01a2f101e6d351e4a4bf471ecad91d020682",
+      "bytes": 3059,
+      "uris": [
+        "wheelbarrow.bin",
+        "hexagons_medieval.png"
+      ]
+    },
+    {
+      "source_path": "assets/studio_pilot/Farmer-Studio.glb",
+      "path": "studio_pilot/Farmer-Studio.glb",
+      "git_blob_sha1": "9c15ede083bab8e6f2d0600a831e2634508b1154",
+      "bytes": 1877232,
+      "animations": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work",
+        "interact",
+        "emote",
+        "plant",
+        "water",
+        "harvest",
+        "hoe"
+      ],
+      "skins": 1,
+      "meshes": 11,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Farmhouse-close.glb",
+      "path": "studio_pilot/Farmhouse-close.glb",
+      "git_blob_sha1": "081f55343e13669aeebad46e0223570091a9df4a",
+      "bytes": 4888988,
+      "animations": [],
+      "skins": 0,
+      "meshes": 11,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Farmhouse-standard.glb",
+      "path": "studio_pilot/Farmhouse-standard.glb",
+      "git_blob_sha1": "1cdb941b52b9909606c7029fdc5370829f2fa199",
+      "bytes": 4322440,
+      "animations": [],
+      "skins": 0,
+      "meshes": 11,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Knight-Studio.glb",
+      "path": "studio_pilot/Knight-Studio.glb",
+      "git_blob_sha1": "3967fa9073c225a2ee38aeb556b23a97799781e6",
+      "bytes": 2151736,
+      "animations": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work",
+        "interact",
+        "emote",
+        "attack",
+        "block",
+        "parry",
+        "hurt",
+        "die",
+        "jump_forward",
+        "cheer"
+      ],
+      "skins": 1,
+      "meshes": 10,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Mature-Oak-close.glb",
+      "path": "studio_pilot/Mature-Oak-close.glb",
+      "git_blob_sha1": "e24fd1033bd0e01da8162b0fd4ccac286aef273f",
+      "bytes": 1595380,
+      "animations": [],
+      "skins": 0,
+      "meshes": 2,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Mature-Oak-standard.glb",
+      "path": "studio_pilot/Mature-Oak-standard.glb",
+      "git_blob_sha1": "df4b9a169bc05bc555ea708b061081f4c879b131",
+      "bytes": 1546648,
+      "animations": [],
+      "skins": 0,
+      "meshes": 2,
+      "uris": []
+    },
+    {
+      "source_path": "assets/studio_pilot/Undead-Studio.glb",
+      "path": "studio_pilot/Undead-Studio.glb",
+      "git_blob_sha1": "99020436690794833f88aff2c34036d09ad1115e",
+      "bytes": 1860852,
+      "animations": [
+        "idle",
+        "walk",
+        "run",
+        "talk",
+        "work",
+        "interact",
+        "emote",
+        "attack",
+        "hurt",
+        "die",
+        "ready"
+      ],
+      "skins": 1,
+      "meshes": 10,
+      "uris": []
+    },
+    {
+      "source_path": "assets/textures/cobble_albedo.png",
+      "path": "textures/cobble_albedo.png",
+      "git_blob_sha1": "0db29ef0d416653cd57efade2768f95ad23a632d",
+      "bytes": 270076
+    },
+    {
+      "source_path": "assets/textures/cobble_normal.png",
+      "path": "textures/cobble_normal.png",
+      "git_blob_sha1": "60e06d482811bc9b79626200f068454f0499a4da",
+      "bytes": 594559
+    },
+    {
+      "source_path": "assets/textures/cobble_rough.png",
+      "path": "textures/cobble_rough.png",
+      "git_blob_sha1": "38ceeb328d67e845471fba9aa6012c87c64bc04c",
+      "bytes": 129636
+    },
+    {
+      "source_path": "assets/textures/dirt_albedo.png",
+      "path": "textures/dirt_albedo.png",
+      "git_blob_sha1": "476341ae1aeb0b783a01e4fd85e4c8e2be86e3de",
+      "bytes": 268790
+    },
+    {
+      "source_path": "assets/textures/dirt_normal.png",
+      "path": "textures/dirt_normal.png",
+      "git_blob_sha1": "d2084d62b419945b12b68d7f86f17cc1272c33aa",
+      "bytes": 579864
+    },
+    {
+      "source_path": "assets/textures/dirt_rough.png",
+      "path": "textures/dirt_rough.png",
+      "git_blob_sha1": "85f42ee9a7f4d7f4496ba12c55718f200fcda2be",
+      "bytes": 132778
+    },
+    {
+      "source_path": "assets/textures/grass_albedo.png",
+      "path": "textures/grass_albedo.png",
+      "git_blob_sha1": "b1cdd010800926c83f19cd06d488ef90a904dc00",
+      "bytes": 305181
+    },
+    {
+      "source_path": "assets/textures/grass_normal.png",
+      "path": "textures/grass_normal.png",
+      "git_blob_sha1": "1bf5c62daee16ff46321268ed00ca21f251541b9",
+      "bytes": 669953
+    },
+    {
+      "source_path": "assets/textures/grass_rough.png",
+      "path": "textures/grass_rough.png",
+      "git_blob_sha1": "c1ed5c6d46343e59b0f402903be799fadc75d248",
+      "bytes": 153909
+    }
+  ],
+  "additional_files": [
+    {
+      "source_path": "docs/STUDIO_PILOT_ASSET_RECEIPTS.json",
+      "path": "provenance/STUDIO_PILOT_ASSET_RECEIPTS.json",
+      "git_blob_sha1": "57b77d4ab646aac9d385eee9af20e57da71088d0"
+    },
+    {
+      "source_path": "docs/STUDIO_PILOT_ENVIRONMENT_SOURCE_MANIFEST.json",
+      "path": "provenance/STUDIO_PILOT_ENVIRONMENT_SOURCE_MANIFEST.json",
+      "git_blob_sha1": "3b3d9c12cb2e378385c6dd9967208e84edf82a1b"
+    },
+    {
+      "source_path": "assets/pack.json",
+      "path": "provenance/pack.json",
+      "git_blob_sha1": "bf0768ed7ee15804f7692363ffa08618371a7429"
+    },
+    {
+      "source_path": "rpg/KayKit-ability-license.txt",
+      "path": "animations/KayKit-ability-license.txt",
+      "git_blob_sha1": "877e44735b5869c10e17a59e3b757905aa390626"
+    },
+    {
+      "source_path": "assets/pipeline_report.json",
+      "path": "provenance/pipeline_report.json",
+      "git_blob_sha1": "076dce1fdf1437fc682ef614eb8224e0931ce6e3"
+    },
+    {
+      "source_path": "rpg/ability-art-receipt.json",
+      "path": "animations/ability-art-receipt.json",
+      "git_blob_sha1": "bd720d3fa4f6512ae6fe795315f3f84f0f22945f"
+    },
+    {
+      "source_path": "rpg/knight_ability_clips.res",
+      "path": "animations/knight_ability_clips.res",
+      "git_blob_sha1": "324636c9382f421c10eef5a5db11f3d81fbab09f"
+    }
+  ]
+}
