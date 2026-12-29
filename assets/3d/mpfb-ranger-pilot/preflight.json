@@ -1,0 +1,28 @@
+{
+  "blender": "4.3.2",
+  "mpfb_enabled": [
+    "bl_ext.user_default.mpfb"
+  ],
+  "minimum_blender": "4.2.0",
+  "expected_mpfb": "2.0.18",
+  "mpfb_version": [
+    2,
+    0,
+    18
+  ],
+  "ready": true,
+  "meshes": [
+    "ranger.body",
+    "ranger.low-poly",
+    "ranger.eyelashes01",
+    "ranger.eyebrow001",
+    "ranger.short03",
+    "ranger.male_casualsuit01",
+    "ranger.shoes01"
+  ],
+  "armatures": [
+    "ranger"
+  ],
+  "status": "raw_authoring_only",
+  "production_approved": false
+}

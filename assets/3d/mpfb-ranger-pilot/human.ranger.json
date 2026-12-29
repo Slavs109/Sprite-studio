@@ -1,0 +1,39 @@
+{
+    "clothes": [
+        "male_casualsuit01/male_casualsuit01.mhclo",
+        "shoes01/shoes01.mhclo"
+    ],
+    "clothes_material_type": "GAMEENGINE",
+    "color_adjustments": {},
+    "expressions": [],
+    "eyebrows": "eyebrow001/eyebrow001.mhclo",
+    "eyelashes": "eyelashes01/eyelashes01.mhclo",
+    "eyes": "low-poly/low-poly.mhclo",
+    "eyes_material_settings": {},
+    "eyes_material_type": "GAMEENGINE",
+    "hair": "short03/short03.mhclo",
+    "makeup": [],
+    "phenotype": {
+        "age": 0.47999998927116394,
+        "cupsize": 0.5,
+        "firmness": 0.5,
+        "gender": 0.15000000596046448,
+        "height": 0.5,
+        "muscle": 0.6499999761581421,
+        "proportions": 0.5,
+        "race": {
+            "african": 0.33000001311302185,
+            "asian": 0.33000001311302185,
+            "caucasian": 0.33000001311302185
+        },
+        "weight": 0.47999998927116394
+    },
+    "proxy": "",
+    "rig": "game_engine",
+    "skin_material_settings": {},
+    "skin_material_type": "GAMEENGINE",
+    "skin_mhmat": "young_caucasian_male/young_caucasian_male.mhmat",
+    "targets": [],
+    "teeth": "",
+    "tongue": ""
+}
