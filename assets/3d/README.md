@@ -48,3 +48,7 @@ Original procedural models and generator; CC0-1.0 for the generated models. Prov
 ## Free external asset packs
 
 [External asset library](external/README.md): seven verified CC0 model packs with 582 indexed GLB/glTF model files, including KayKit's pinned official repositories and 56 directly vendored Quaternius models. See the catalog for duplicate references and license receipts.
+
+## Optional MakeHuman / MPFB2 humanoid authoring
+
+Use the [shared humanoid production route](https://github.com/Slavs109/android-build-tools/blob/main/docs/studio-humanoid-pipeline.md) and [desktop pilot runner](https://github.com/Slavs109/android-build-tools/blob/main/scripts/humanoid-pilot.py) for new approved human base meshes, outfits and morphs after reuse of this existing library. Keep this citizen rig, animation index and wardrobe compatibility; verify imported weights and map/bake motions onto the canonical hierarchy. Stage one character and capture comparable renders and motion evidence before seeking owner approval for wider adoption. MPFB 2.0.18 / Blender >= 4.2 is a desktop evaluation route, not an APK dependency. Current preflight found Blender 4.3.2 but no enabled MPFB addon; raw generation, retargeting, visual review and mobile verification are pending. Claude and Codex share the same runner and approval process. Existing assets and approved project art are unchanged.
