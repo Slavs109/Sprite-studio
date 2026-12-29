@@ -34,3 +34,7 @@ Verified on 2026-12-28: 63 mesh parts, one skin (41 joints), 76 animation clips,
 ## Female characters and nature classes V3
 
 [Eight additional female characters, druids, cleric, witch, and 210 modular parts](v3/README.md). V3 includes all prior presets. Run the verified unpack script to obtain the compressed GLB and use the V3 manifest/controller together.
+
+## Feminine sculpt V4
+
+[Redesigned geometry on all eleven female heads and tailored eight female outfits](v4/README.md), preserving the existing weapons, equipment and animations.
