@@ -8,3 +8,5 @@
 | Pillow | 13.0.0 (tools/rigs), 12.0.0 (desktop studio) | MIT-CMU | pictures |
 
 Nothing of the build tools ships in a game.
+
+Premium witch build only (not shipped): bpy 5.3.1 (GPL-3.0-or-later), numpy, scipy, Pillow, meshoptimizer (MIT).

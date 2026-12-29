@@ -1,0 +1,869 @@
+{
+ "version": 1,
+ "source": "CC0 MPFB2/MakeHuman base mesh and targets; CC0 KayKit Adventurers motions via modular-knight V4; Sprite Studio citizen motions; all hair, clothing, props and textures original",
+ "default": "witch",
+ "slots": {
+  "head": [
+   "Head_Witch"
+  ],
+  "body_torso": [
+   "Body_Torso"
+  ],
+  "body_arms": [
+   "Body_Arms"
+  ],
+  "body_hands": [
+   "Body_Hands"
+  ],
+  "body_legs": [
+   "Body_Legs"
+  ],
+  "hair": [
+   "Hair_LongWaves",
+   "Hair_BraidedCrown"
+  ],
+  "headgear": [
+   "Hat_Witch",
+   "Headgear_StarCirclet"
+  ],
+  "torso": [
+   "Torso_Robe"
+  ],
+  "lower": [
+   "Lower_LayeredSkirt"
+  ],
+  "sleeves": [
+   "Sleeves_Bell"
+  ],
+  "belt": [
+   "Belt_Apothecary"
+  ],
+  "boots": [
+   "Boots_Pointed"
+  ],
+  "legwear": [
+   "Legwear_Stockings"
+  ],
+  "legwear_upper": [
+   "Legwear_StockingTops"
+  ],
+  "jewelry": [
+   "Jewelry_MoonChoker"
+  ],
+  "main_hand": [
+   "Weapon_CrescentStaff",
+   "Weapon_Broom",
+   "Weapon_HexWand"
+  ],
+  "off_hand": [
+   "Offhand_Spellbook",
+   "Offhand_PotionFlask",
+   "Shield_MoonWard"
+  ],
+  "cape": [
+   "Cape_Nightfall"
+  ],
+  "gloves": [
+   "Gloves_Fingerless"
+  ],
+  "armor": [
+   "Armor_MoonPauldrons"
+  ],
+  "prop": [
+   "Prop_Cauldron"
+  ]
+ },
+ "presets": {
+  "witch": [
+   "Head_Witch",
+   "Body_Hands",
+   "Hair_LongWaves",
+   "Hat_Witch",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Weapon_CrescentStaff"
+  ],
+  "witch_spellbook": [
+   "Head_Witch",
+   "Body_Hands",
+   "Hair_LongWaves",
+   "Hat_Witch",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Weapon_HexWand",
+   "Offhand_Spellbook"
+  ],
+  "witch_broom": [
+   "Head_Witch",
+   "Body_Hands",
+   "Hair_LongWaves",
+   "Hat_Witch",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Weapon_Broom"
+  ],
+  "witch_traveller": [
+   "Head_Witch",
+   "Body_Hands",
+   "Hair_LongWaves",
+   "Hat_Witch",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Weapon_CrescentStaff",
+   "Cape_Nightfall",
+   "Gloves_Fingerless"
+  ],
+  "star_seer": [
+   "Head_Witch",
+   "Body_Hands",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Hair_BraidedCrown",
+   "Headgear_StarCirclet",
+   "Weapon_HexWand",
+   "Offhand_PotionFlask"
+  ],
+  "battle_witch": [
+   "Head_Witch",
+   "Body_Hands",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Hair_BraidedCrown",
+   "Armor_MoonPauldrons",
+   "Gloves_Fingerless",
+   "Weapon_CrescentStaff",
+   "Cape_Nightfall"
+  ],
+  "moon_warden": [
+   "Head_Witch",
+   "Body_Hands",
+   "Hair_LongWaves",
+   "Hat_Witch",
+   "Torso_Robe",
+   "Lower_LayeredSkirt",
+   "Sleeves_Bell",
+   "Belt_Apothecary",
+   "Boots_Pointed",
+   "Legwear_Stockings",
+   "Jewelry_MoonChoker",
+   "Armor_MoonPauldrons",
+   "Gloves_Fingerless",
+   "Weapon_HexWand",
+   "Shield_MoonWard"
+  ]
+ },
+ "required": [
+  "head"
+ ],
+ "two_handed": [
+  "Weapon_CrescentStaff",
+  "Weapon_Broom"
+ ],
+ "body_mask": {
+  "Body_Torso": [
+   "torso"
+  ],
+  "Body_Arms": [
+   "sleeves"
+  ],
+  "Body_Legs": [
+   "legwear",
+   "boots"
+  ]
+ },
+ "covered_by": {
+  "Legwear_StockingTops": [
+   "Lower_LayeredSkirt"
+  ]
+ },
+ "mask_note": "body_mask: a body region is hidden while every listed slot is filled; covered_by: a part is hidden while any listed part is worn",
+ "chair_seat_height": 0.544,
+ "expressions": [
+  "blink_l",
+  "blink_r",
+  "happy",
+  "angry",
+  "surprised",
+  "combat",
+  "smirk",
+  "mouth_open",
+  "mouth_o",
+  "brows_up"
+ ],
+ "sockets": {
+  "main_hand": "tool",
+  "off_hand": "offhand",
+  "projectile": "nock"
+ },
+ "hair_colors": {
+  "auburn": "d9662a",
+  "raven": "2b2733",
+  "silver": "c9cbd8",
+  "honey": "d9a04a",
+  "plum": "6a2f6e"
+ },
+ "cloth_colors": {
+  "nightshade": [
+   "2c2833",
+   "6a34a6"
+  ],
+  "crimson": [
+   "2f2326",
+   "a3283a"
+  ],
+  "forest": [
+   "232d27",
+   "3f8a4c"
+  ],
+  "frost": [
+   "3a4458",
+   "7fb2d9"
+  ]
+ },
+ "eye_textures": [
+  "iris_green",
+  "iris_violet",
+  "iris_amber"
+ ],
+ "clips": {
+  "idle": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "idle_combat": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "walk": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "walk_back": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "run": {
+   "duration": 0.833,
+   "loop": true
+  },
+  "sprint": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "strafe_left": {
+   "duration": 0.833,
+   "loop": true
+  },
+  "strafe_right": {
+   "duration": 0.833,
+   "loop": true
+  },
+  "jump": {
+   "duration": 1.208,
+   "loop": false
+  },
+  "jump_start": {
+   "duration": 0.625,
+   "loop": false
+  },
+  "jump_air": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "land": {
+   "duration": 0.708,
+   "loop": false
+  },
+  "dodge_forward": {
+   "duration": 0.417,
+   "loop": false
+  },
+  "dodge_back": {
+   "duration": 0.417,
+   "loop": false
+  },
+  "dodge_left": {
+   "duration": 0.417,
+   "loop": false
+  },
+  "dodge_right": {
+   "duration": 0.417,
+   "loop": false
+  },
+  "block": {
+   "duration": 1.083,
+   "loop": false
+  },
+  "block_idle": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "block_hit": {
+   "duration": 1.083,
+   "loop": false
+  },
+  "melee_1h_chop": {
+   "duration": 1.083,
+   "loop": false
+  },
+  "melee_1h_slice": {
+   "duration": 1.042,
+   "loop": false
+  },
+  "melee_1h_stab": {
+   "duration": 1.625,
+   "loop": false
+  },
+  "melee_2h_chop": {
+   "duration": 1.667,
+   "loop": false
+  },
+  "melee_2h_slice": {
+   "duration": 1.125,
+   "loop": false
+  },
+  "melee_2h_spin": {
+   "duration": 2.417,
+   "loop": false
+  },
+  "melee_2h_stab": {
+   "duration": 1.625,
+   "loop": false
+  },
+  "ranged_1h_aim": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "ranged_1h_shoot": {
+   "duration": 1.083,
+   "loop": false
+  },
+  "ranged_2h_aim": {
+   "duration": 1.625,
+   "loop": true
+  },
+  "ranged_2h_shoot": {
+   "duration": 1.083,
+   "loop": false
+  },
+  "throw": {
+   "duration": 1.375,
+   "loop": false
+  },
+  "cast_1h": {
+   "duration": 0.958,
+   "loop": false
+  },
+  "cast_2h": {
+   "duration": 2.542,
+   "loop": false
+  },
+  "cast_channel": {
+   "duration": 0.708,
+   "loop": true
+  },
+  "heal": {
+   "duration": 2.125,
+   "loop": false
+  },
+  "summon": {
+   "duration": 3.188,
+   "loop": false
+  },
+  "hit_a": {
+   "duration": 0.708,
+   "loop": false
+  },
+  "hit_b": {
+   "duration": 0.875,
+   "loop": false
+  },
+  "death_a": {
+   "duration": 0.833,
+   "loop": false
+  },
+  "death_b": {
+   "duration": 2.667,
+   "loop": false
+  },
+  "sit_down": {
+   "duration": 0.833,
+   "loop": false
+  },
+  "sit_idle": {
+   "duration": 3.625,
+   "loop": true
+  },
+  "sit_up": {
+   "duration": 0.833,
+   "loop": false
+  },
+  "sit_floor_idle": {
+   "duration": 4.042,
+   "loop": true
+  },
+  "interact": {
+   "duration": 1.333,
+   "loop": false
+  },
+  "pickup": {
+   "duration": 1.333,
+   "loop": false
+  },
+  "use_item": {
+   "duration": 1.625,
+   "loop": false
+  },
+  "cheer": {
+   "duration": 1.708,
+   "loop": false
+  },
+  "idle_staff": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "walk_staff": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "idle_spellbook": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "turn_left": {
+   "duration": 0.813,
+   "loop": false
+  },
+  "turn_right": {
+   "duration": 0.813,
+   "loop": false
+  },
+  "broom_ride": {
+   "duration": 3.625,
+   "loop": true
+  }
+ },
+ "citizen_clips": {
+  "citizen_idle": {
+   "duration": 2.792,
+   "loop": true
+  },
+  "citizen_walk": {
+   "duration": 0.708,
+   "loop": true
+  },
+  "citizen_run": {
+   "duration": 0.458,
+   "loop": true
+  },
+  "citizen_carry": {
+   "duration": 0.875,
+   "loop": true
+  },
+  "citizen_dig": {
+   "duration": 1.5,
+   "loop": true
+  },
+  "citizen_hoe": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "citizen_hammer": {
+   "duration": 0.875,
+   "loop": true
+  },
+  "citizen_chop": {
+   "duration": 1.042,
+   "loop": true
+  },
+  "citizen_mine": {
+   "duration": 1.083,
+   "loop": true
+  },
+  "citizen_saw": {
+   "duration": 0.792,
+   "loop": true
+  },
+  "citizen_water": {
+   "duration": 2.208,
+   "loop": true
+  },
+  "citizen_plant": {
+   "duration": 2.0,
+   "loop": true
+  },
+  "citizen_harvest": {
+   "duration": 1.292,
+   "loop": true
+  },
+  "citizen_cook": {
+   "duration": 1.583,
+   "loop": true
+  },
+  "citizen_fish": {
+   "duration": 4.0,
+   "loop": true
+  },
+  "citizen_eat": {
+   "duration": 1.5,
+   "loop": true
+  },
+  "citizen_drink": {
+   "duration": 2.208,
+   "loop": true
+  },
+  "citizen_sleep": {
+   "duration": 3.583,
+   "loop": true
+  },
+  "citizen_sit": {
+   "duration": 3.0,
+   "loop": true
+  },
+  "citizen_talk": {
+   "duration": 2.417,
+   "loop": true
+  },
+  "citizen_wave": {
+   "duration": 1.208,
+   "loop": true
+  },
+  "citizen_dance": {
+   "duration": 1.583,
+   "loop": true
+  },
+  "citizen_cheer": {
+   "duration": 0.917,
+   "loop": true
+  },
+  "citizen_hurt": {
+   "duration": 0.5,
+   "loop": false
+  },
+  "citizen_attack": {
+   "duration": 0.5,
+   "loop": true
+  },
+  "citizen_block": {
+   "duration": 1.583,
+   "loop": true
+  },
+  "citizen_shoot": {
+   "duration": 1.5,
+   "loop": true
+  },
+  "citizen_cast": {
+   "duration": 1.292,
+   "loop": true
+  },
+  "citizen_climb": {
+   "duration": 1.0,
+   "loop": true
+  },
+  "citizen_jump": {
+   "duration": 0.792,
+   "loop": false
+  },
+  "citizen_sweep": {
+   "duration": 1.208,
+   "loop": true
+  },
+  "citizen_read": {
+   "duration": 4.0,
+   "loop": true
+  },
+  "citizen_kneel": {
+   "duration": 2.583,
+   "loop": true
+  },
+  "citizen_sad": {
+   "duration": 3.417,
+   "loop": true
+  },
+  "citizen_hug": {
+   "duration": 2.792,
+   "loop": true
+  },
+  "citizen_ready": {
+   "duration": 0.958,
+   "loop": true
+  },
+  "citizen_crouch": {
+   "duration": 0.917,
+   "loop": true
+  },
+  "citizen_die": {
+   "duration": 1.0,
+   "loop": false
+  },
+  "citizen_work": {
+   "duration": 1.292,
+   "loop": true
+  },
+  "citizen_interact": {
+   "duration": 2.417,
+   "loop": true
+  },
+  "citizen_emote": {
+   "duration": 0.917,
+   "loop": true
+  }
+ },
+ "joints": [
+  "root",
+  "pelvis",
+  "spine_lower",
+  "spine_upper",
+  "chest",
+  "neck",
+  "head",
+  "jaw",
+  "eye_l",
+  "eye_r",
+  "brow_l",
+  "brow_r",
+  "hair_front",
+  "hair_back",
+  "clavicle_l",
+  "upper_arm_l",
+  "forearm_l",
+  "hand_l",
+  "thumb_l",
+  "fingers_l",
+  "offhand",
+  "clavicle_r",
+  "upper_arm_r",
+  "forearm_r",
+  "hand_r",
+  "thumb_r",
+  "fingers_r",
+  "tool",
+  "nock",
+  "cape_upper",
+  "cape_lower",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r",
+  "coat_l",
+  "coat_r",
+  "skirt_front",
+  "skirt_back",
+  "thumb_tip_l",
+  "index_l",
+  "index_tip_l",
+  "fingers_tip_l",
+  "thumb_tip_r",
+  "index_r",
+  "index_tip_r",
+  "fingers_tip_r",
+  "skirt_fl",
+  "skirt_bl",
+  "skirt_br",
+  "skirt_fr",
+  "skirt_front_2",
+  "skirt_front_3",
+  "skirt_fl_2",
+  "skirt_fl_3",
+  "coat_l_2",
+  "coat_l_3",
+  "skirt_bl_2",
+  "skirt_bl_3",
+  "skirt_back_2",
+  "skirt_back_3",
+  "skirt_br_2",
+  "skirt_br_3",
+  "coat_r_2",
+  "coat_r_3",
+  "skirt_fr_2",
+  "skirt_fr_3",
+  "hair_l_1",
+  "hair_l_2",
+  "hair_l_3",
+  "hair_r_1",
+  "hair_r_2",
+  "hair_r_3",
+  "hair_bl_1",
+  "hair_bl_2",
+  "hair_bl_3",
+  "hair_br_1",
+  "hair_br_2",
+  "hair_br_3",
+  "sleeve_l",
+  "sleeve_r",
+  "hat_1",
+  "hat_2",
+  "hat_3",
+  "cape_tip"
+ ],
+ "triangles": {
+  "Witch.glb": 145110,
+  "WitchLibrary.glb": 244646,
+  "Witch_LOD1.glb": 55416,
+  "Witch_LOD2.glb": 20572,
+  "Head_Witch": 12488,
+  "Body_Torso": 2330,
+  "Body_Arms": 2152,
+  "Body_Hands": 6436,
+  "Body_Legs": 6478,
+  "Hair_LongWaves": 37728,
+  "Hat_Witch": 10424,
+  "Torso_Robe": 11274,
+  "Lower_LayeredSkirt": 22238,
+  "Sleeves_Bell": 14208,
+  "Belt_Apothecary": 10486,
+  "Boots_Pointed": 12222,
+  "Legwear_Stockings": 1804,
+  "Legwear_StockingTops": 4402,
+  "Jewelry_MoonChoker": 1020,
+  "Weapon_CrescentStaff": 4782,
+  "Weapon_Broom": 11870,
+  "Weapon_HexWand": 1232,
+  "Offhand_Spellbook": 2624,
+  "Offhand_PotionFlask": 622,
+  "Shield_MoonWard": 2136,
+  "Cape_Nightfall": 17638,
+  "Gloves_Fingerless": 16052,
+  "Headgear_StarCirclet": 1500,
+  "Armor_MoonPauldrons": 7464,
+  "Hair_BraidedCrown": 19024,
+  "Prop_Cauldron": 4012
+ },
+ "rest_height_m": 1.136,
+ "grip": {
+  "l": {
+   "index_l": {
+    "axis": [
+     0.45781,
+     -0.4685,
+     -0.75559
+    ],
+    "degrees": 58
+   },
+   "index_tip_l": {
+    "axis": [
+     0.45781,
+     -0.4685,
+     -0.75559
+    ],
+    "degrees": 84
+   },
+   "fingers_l": {
+    "axis": [
+     0.45781,
+     -0.4685,
+     -0.75559
+    ],
+    "degrees": 66
+   },
+   "fingers_tip_l": {
+    "axis": [
+     0.45781,
+     -0.4685,
+     -0.75559
+    ],
+    "degrees": 88
+   },
+   "thumb_l": {
+    "axis": [
+     0.91845,
+     -0.34001,
+     0.20208
+    ],
+    "degrees": 26
+   },
+   "thumb_tip_l": {
+    "axis": [
+     0.91845,
+     -0.34001,
+     0.20208
+    ],
+    "degrees": 34
+   }
+  },
+  "r": {
+   "index_r": {
+    "axis": [
+     0.45781,
+     0.4685,
+     0.75559
+    ],
+    "degrees": 58
+   },
+   "index_tip_r": {
+    "axis": [
+     0.45781,
+     0.4685,
+     0.75559
+    ],
+    "degrees": 84
+   },
+   "fingers_r": {
+    "axis": [
+     0.45781,
+     0.4685,
+     0.75559
+    ],
+    "degrees": 66
+   },
+   "fingers_tip_r": {
+    "axis": [
+     0.45781,
+     0.4685,
+     0.75559
+    ],
+    "degrees": 88
+   },
+   "thumb_r": {
+    "axis": [
+     0.91845,
+     0.34001,
+     -0.20208
+    ],
+    "degrees": 26
+   },
+   "thumb_tip_r": {
+    "axis": [
+     0.91845,
+     0.34001,
+     -0.20208
+    ],
+    "degrees": 34
+   }
+  }
+ }
+}

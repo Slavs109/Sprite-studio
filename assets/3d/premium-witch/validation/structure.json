@@ -1,0 +1,226 @@
+{
+ "Witch.glb": {
+  "triangles": 145110,
+  "vertices": 84304,
+  "clips": 54,
+  "materials": 26,
+  "bytes": 15575472
+ },
+ "WitchCitizenAnimations.glb": {
+  "triangles": 6436,
+  "vertices": 3680,
+  "clips": 41,
+  "materials": 1,
+  "bytes": 3314596
+ },
+ "WitchLibrary.glb": {
+  "triangles": 244646,
+  "vertices": 143466,
+  "clips": 54,
+  "materials": 35,
+  "bytes": 19770984
+ },
+ "Witch_LOD1.glb": {
+  "triangles": 55416,
+  "vertices": 34324,
+  "clips": 54,
+  "materials": 26,
+  "bytes": 8102160
+ },
+ "Witch_LOD2.glb": {
+  "triangles": 20572,
+  "vertices": 14262,
+  "clips": 54,
+  "materials": 26,
+  "bytes": 5522592
+ },
+ "modules/Armor_MoonPauldrons.glb": {
+  "triangles": 7464,
+  "vertices": 4784,
+  "clips": 0,
+  "materials": 3,
+  "bytes": 333588
+ },
+ "modules/Belt_Apothecary.glb": {
+  "triangles": 10486,
+  "vertices": 6524,
+  "clips": 0,
+  "materials": 11,
+  "bytes": 461076
+ },
+ "modules/Body_Arms.glb": {
+  "triangles": 2152,
+  "vertices": 1186,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 96792
+ },
+ "modules/Body_Hands.glb": {
+  "triangles": 6436,
+  "vertices": 3680,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 262172
+ },
+ "modules/Body_Legs.glb": {
+  "triangles": 6478,
+  "vertices": 3645,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 260464
+ },
+ "modules/Body_Torso.glb": {
+  "triangles": 2330,
+  "vertices": 1298,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 104136
+ },
+ "modules/Boots_Pointed.glb": {
+  "triangles": 12222,
+  "vertices": 7463,
+  "clips": 0,
+  "materials": 5,
+  "bytes": 515264
+ },
+ "modules/Cape_Nightfall.glb": {
+  "triangles": 17638,
+  "vertices": 9930,
+  "clips": 0,
+  "materials": 4,
+  "bytes": 684480
+ },
+ "modules/Gloves_Fingerless.glb": {
+  "triangles": 16052,
+  "vertices": 9126,
+  "clips": 0,
+  "materials": 2,
+  "bytes": 626784
+ },
+ "modules/Hair_BraidedCrown.glb": {
+  "triangles": 19024,
+  "vertices": 11339,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 766792
+ },
+ "modules/Hair_LongWaves.glb": {
+  "triangles": 37728,
+  "vertices": 21808,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 1465276
+ },
+ "modules/Hat_Witch.glb": {
+  "triangles": 10424,
+  "vertices": 5921,
+  "clips": 0,
+  "materials": 5,
+  "bytes": 418084
+ },
+ "modules/Head_Witch.glb": {
+  "triangles": 12488,
+  "vertices": 6726,
+  "clips": 0,
+  "materials": 6,
+  "bytes": 2114308
+ },
+ "modules/Headgear_StarCirclet.glb": {
+  "triangles": 1500,
+  "vertices": 843,
+  "clips": 0,
+  "materials": 2,
+  "bytes": 75256
+ },
+ "modules/Jewelry_MoonChoker.glb": {
+  "triangles": 1020,
+  "vertices": 610,
+  "clips": 0,
+  "materials": 3,
+  "bytes": 61052
+ },
+ "modules/Legwear_StockingTops.glb": {
+  "triangles": 4402,
+  "vertices": 2284,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 171960
+ },
+ "modules/Legwear_Stockings.glb": {
+  "triangles": 1804,
+  "vertices": 988,
+  "clips": 0,
+  "materials": 1,
+  "bytes": 83776
+ },
+ "modules/Lower_LayeredSkirt.glb": {
+  "triangles": 22238,
+  "vertices": 12682,
+  "clips": 0,
+  "materials": 6,
+  "bytes": 869412
+ },
+ "modules/Offhand_PotionFlask.glb": {
+  "triangles": 622,
+  "vertices": 422,
+  "clips": 0,
+  "materials": 4,
+  "bytes": 49528
+ },
+ "modules/Offhand_Spellbook.glb": {
+  "triangles": 2624,
+  "vertices": 1765,
+  "clips": 0,
+  "materials": 5,
+  "bytes": 138972
+ },
+ "modules/Prop_Cauldron.glb": {
+  "triangles": 4012,
+  "vertices": 2517,
+  "clips": 0,
+  "materials": 3,
+  "bytes": 185612
+ },
+ "modules/Shield_MoonWard.glb": {
+  "triangles": 2136,
+  "vertices": 1337,
+  "clips": 0,
+  "materials": 3,
+  "bytes": 108532
+ },
+ "modules/Sleeves_Bell.glb": {
+  "triangles": 14208,
+  "vertices": 8134,
+  "clips": 0,
+  "materials": 4,
+  "bytes": 563328
+ },
+ "modules/Torso_Robe.glb": {
+  "triangles": 11274,
+  "vertices": 6691,
+  "clips": 0,
+  "materials": 4,
+  "bytes": 464592
+ },
+ "modules/Weapon_Broom.glb": {
+  "triangles": 11870,
+  "vertices": 7853,
+  "clips": 0,
+  "materials": 5,
+  "bytes": 535584
+ },
+ "modules/Weapon_CrescentStaff.glb": {
+  "triangles": 4782,
+  "vertices": 3077,
+  "clips": 0,
+  "materials": 4,
+  "bytes": 223560
+ },
+ "modules/Weapon_HexWand.glb": {
+  "triangles": 1232,
+  "vertices": 833,
+  "clips": 0,
+  "materials": 3,
+  "bytes": 74800
+ }
+}

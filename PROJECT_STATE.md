@@ -42,3 +42,11 @@ Imported [Hollowmere's 3D model pack](assets/3d/hollowmere/README.md) from pinne
 Added [free source pack catalog](assets/3d/external/README.md): five official pinned KayKit Git submodules (526 indexed GLB/glTF files) plus 56 directly vendored Quaternius models, including 12 rigged animals with 150 clip entries and 44 village GLBs. 37 known exact-duplicate references recorded; no existing assets replaced. Remaining sources queued for free archive acquisition. Run tools/external_assets.py to fetch and check selected packs; no APK or runtime visual test for asset-only import.
 
 Local checkout verified all five exact pinned KayKit submodules, CC0 licenses and all 582 model blobs / glTF dependencies (7/7 packs, 582/582 files). [Verification record](assets/3d/external/VERIFICATION.md). No render or engine test claim.
+
+## Premium modular witch, prototype 1 (2026-12-28, branch premium-witch-v1)
+
+[New witch](assets/3d/premium-witch/README.md) replacing the look of the V4 Hexweaver, with V1-V4 left untouched. CC0 MPFB base data restyled; original hair, clothes, props and textures; 27 modules, 7 presets, 54 clips plus 41 retargeted citizen clips, 10 face morphs, 89 joints including all 43 citizen names, 3 detail levels, Godot controller and limb IK.
+
+Evidence: 32 GLBs pass `test_premium_witch.py`; Godot 4.5.1 headless run made 26,311 checks with no failures; Blender and Godot renders reviewed by the building agent only.
+
+Open: owner visual approval (the reference image never arrived, so no comparison was made); phone performance; triangle budget exceeded at every detail level; boots poke through the skirt when seated. Do not start other classes before approval.
