@@ -26,3 +26,7 @@ Copy `ModularEquipment.gd` and the generated `equipment.json` alongside each oth
 Godot 4.8 headless import and runtime tests in test.gd; run by placing the GLB, controller and manifest alongside test.gd in a Godot project. Tests assert all six presets, actual visible mesh counts, gear slot restrictions, helmet hair fitting, two-handed rule and playback of six original clips. All 76 source animation names are preserved. Headless testing is not mobile performance profiling. Review each gear/animation combination for clipping before production and add more original hairstyles, armor geometry and material tiers after visual approval.
 
 Verified on 2026-12-28: 63 mesh parts, one skin (41 joints), 76 animation clips, all six loadouts pass Godot visibility checks, and all listed runtime tests pass. The mage and barbarian hair clipping seen in the first render was corrected and the updated renders inspected. The supplied Blender source is editable; the dark variation changes material definition and hair styling rather than resculpting the original armor silhouette.
+
+## Armory V2
+
+[Eight additional loadouts, 131 modular parts and 76 original animations](v2/README.md). V1 remains available unchanged; use the V2 GLB, manifest and controller together for the expanded library.
