@@ -42,3 +42,10 @@ Imported [Hollowmere's 3D model pack](assets/3d/hollowmere/README.md) from pinne
 Added [free source pack catalog](assets/3d/external/README.md): five official pinned KayKit Git submodules (526 indexed GLB/glTF files) plus 56 directly vendored Quaternius models, including 12 rigged animals with 150 clip entries and 44 village GLBs. 37 known exact-duplicate references recorded; no existing assets replaced. Remaining sources queued for free archive acquisition. Run tools/external_assets.py to fetch and check selected packs; no APK or runtime visual test for asset-only import.
 
 Local checkout verified all five exact pinned KayKit submodules, CC0 licenses and all 582 model blobs / glTF dependencies (7/7 packs, 582/582 files). [Verification record](assets/3d/external/VERIFICATION.md). No render or engine test claim.
+
+## Knight classes (2026-12-29)
+
+Added [twelve characters](assets/3d/knight-classes/README.md) on the modular knight rig: Samurai, Necromancer, Dragoon, Corsair, Plague Doctor and Archer, each male and female, with editable Blender source and generator. Existing assets unchanged.
+
+- Local evidence: `validate.py` passes for all 12 GLBs (41 joints, 76 clips, clip lengths and skin weights match the V4 source). Godot 4.8 headless imported all 12 and played all 76 clips on each. Pictures reviewed for idle, two-handed idle and running poses.
+- Not verified: gear clipping in the other clips, two-handed grips, mobile performance, use in a game. No APK for this asset-only update.
