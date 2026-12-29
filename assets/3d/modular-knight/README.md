@@ -30,3 +30,7 @@ Verified on 2026-12-28: 63 mesh parts, one skin (41 joints), 76 animation clips,
 ## Armory V2
 
 [Eight additional loadouts, 131 modular parts and 76 original animations](v2/README.md). V1 remains available unchanged; use the V2 GLB, manifest and controller together for the expanded library.
+
+## Female characters and nature classes V3
+
+[Eight additional female characters, druids, cleric, witch, and 210 modular parts](v3/README.md). V3 includes all prior presets. Run the verified unpack script to obtain the compressed GLB and use the V3 manifest/controller together.
