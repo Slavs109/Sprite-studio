@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ember Ranger: character editor</title>
+<meta name="claude:search" content="An interactive 3D character editor for a dark fantasy semi-chibi warrior. Turn and zoom the model, swap hoods, armour, capes, weapons, hair and beards while animations play, change colours, face and body, add weathering and magic, and inspect the skeleton and wireframe. A character creator, dress-up or rig viewer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#17151b;--panel:#211e27;--key:#322d3a;--ink:#f1ebe4;--soft:#b4aab4;--ember:#ff7a33;--teal:#36dcc0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 'Alegreya Sans',system-ui,sans-serif;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:0;border-radius:8px;background:var(--key);padding:0 13px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ember);color:#1c0f07;font-weight:700}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+h1,h2{font-family:'Grenze Gotisch',Georgia,serif;font-weight:700;margin:0;line-height:1}
+.scroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.scroll>*{flex:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#app{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto minmax(0,46%)}
+#view{position:relative;background:#15131a}
+#c{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#head{position:absolute;left:14px;top:12px;right:14px;pointer-events:none;text-shadow:0 1px 6px #000}
+h1{font-size:27px}#stat{margin:3px 0 0;font-size:14px;color:#ddd3d3}
+#msg{position:absolute;left:14px;right:14px;bottom:62px;margin:0;pointer-events:none;text-shadow:0 1px 5px #000}
+#cams{position:absolute;left:0;right:0;bottom:8px;padding:0 10px}#cams button{background:#0009}#cams button[aria-pressed=true]{background:var(--ember)}
+#tabs{background:var(--bg);padding:8px 10px}
+#panel{background:var(--panel);overflow-y:auto;padding:14px 14px 30px;overscroll-behavior:contain}
+section[hidden]{display:none}
+h2{font-size:24px;margin:20px 0 8px}section>h2:first-child{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
+.items button{padding:4px 4px 7px;font-size:14px;line-height:1.1;display:flex;flex-direction:column;align-items:center}
+.items i{width:100%;aspect-ratio:1;background:url(thumbs.webp) 0 0/700% auto no-repeat;margin-top:auto}
+.items b{font-weight:500;display:grid;place-items:center;min-height:32px;margin-top:auto}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.sw button{width:40px;min-height:40px;padding:0;border:3px solid #0006}.sw button[aria-pressed=true]{border-color:#fff}
+.sw input{width:52px;height:40px;padding:0;border:0;background:none}
+label.sl{display:grid;grid-template-columns:7.4em minmax(0,1fr) 2.8em;gap:8px;align-items:center;min-height:44px}
+input[type=range]{width:100%;height:32px;accent-color:var(--ember)}output{text-align:right;color:var(--soft);font-size:14px}
+p.n{color:var(--soft);margin:6px 0;max-width:62ch}
+textarea{width:100%;height:120px;background:var(--bg);border:1px solid #544c5e;border-radius:8px;padding:8px;font:13px/1.35 ui-monospace,monospace}
+input[type=text]{min-height:44px;background:var(--bg);border:1px solid #544c5e;border-radius:8px;padding:0 10px;width:10em;font-size:16px}
+#facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:4px 16px}#facts div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #3d3646;padding:5px 0}#facts span{color:var(--soft)}
+@media(min-width:900px){#app{grid-template:auto minmax(0,1fr)/minmax(0,1fr) 440px}#view{grid-row:1/3}#tabs{flex-wrap:wrap}h1{font-size:50px}#head{left:26px;top:22px}#cams{padding:0 22px;bottom:18px}#msg{left:26px;bottom:78px}}
+@media(max-width:899px) and (max-height:520px){#app{grid-template:auto minmax(0,1fr)/1fr 1fr}#view{grid-row:1/3}}
+</style></head><body>
+<div id="app">
+<div id="view"><canvas id="c" aria-label="3D character. Drag to turn, pinch to zoom, two fingers to pan."></canvas>
+ <div id="head"><h1 id="who">Ember Ranger</h1><p id="stat">Prototype 1, awaiting your approval</p></div>
+ <p id="msg" role="status">Loading the character…</p>
+ <div id="cams" class="scroll" aria-label="Camera"></div></div>
+<div id="tabs" class="scroll" role="tablist"></div>
+<main id="panel">
+ <section id="s-presets"><h2>Outfit sets</h2><div class="row" id="presets"></div>
+  <h2>Random character</h2><div class="row"><button id="rand">Randomize</button><input id="seed" type="text" aria-label="Seed" value="hollow-1" autocomplete="off"><button id="seedgo">Use seed</button></div><p class="n" id="gen">The same seed always gives the same character.</p>
+  <h2>Your presets</h2><div class="row"><input id="pname" type="text" aria-label="Preset name" placeholder="Name" autocomplete="off"><button id="save">Save</button></div><div class="row" id="mine" style="margin-top:6px"></div>
+  <h2>Export and import</h2><div class="row"><button id="copy">Copy settings</button><button id="paste">Load from box</button></div><p class="n">Saved presets stay in this browser. Copy the settings to keep or share them.</p><textarea id="json" aria-label="Character settings as JSON" spellcheck="false"></textarea></section>
+ <section id="s-gear" hidden><div class="scroll" id="slots"></div><h2 id="slotname"></h2><div class="items" id="items"></div><div id="dyes"></div><p class="n" id="why"></p></section>
+ <section id="s-look" hidden><h2>Skin</h2><div class="sw" id="skin"></div><h2>Eyes</h2><div class="sw" id="eyes"></div><h2>Hair and beard</h2><div class="sw" id="hairc"></div><h2>Face paint and scars</h2><div class="row" id="marks"></div><h2>Body</h2><div id="body"></div><h2>Face</h2><div id="facem"></div></section>
+ <section id="s-move" hidden><div class="row"><button id="pause" aria-pressed="false">Pause</button><button id="back1">Frame back</button><button id="fwd1">Frame on</button></div>
+  <label class="sl">Position<input type="range" id="scrub" min="0" max="1" step=".001" value="0"><output id="o-scrub"></output></label><label class="sl">Speed<input type="range" id="speed" min=".1" max="2" step=".05" value="1"><output id="o-speed">1</output></label>
+  <div id="clips"></div><h2>Upper body layer</h2><p class="n">Plays on the arms, chest and head while the legs keep the clip above.</p><div class="row" id="upper"></div><h2>Expression</h2><div class="row" id="expr"></div><label class="sl">Strength<input type="range" id="exprw" min="0" max="1" step=".05" value="1"><output id="o-exprw">1</output></label>
+  <h2>Behaviour</h2><div class="row" id="behave"></div></section>
+ <section id="s-wear" hidden><h2>Wear and weather</h2><div id="cond"></div><h2>Magic</h2><div class="row" id="fx"></div><div class="sw" id="glow"></div></section>
+ <section id="s-stage" hidden><h2>Place</h2><div class="row" id="env"></div><h2>Light</h2><div id="light"></div><h2>Inspect</h2><div class="row" id="inspect"></div><p class="n" id="bone"></p><h2>Detail level</h2><div class="row" id="lod"></div><h2>Numbers</h2><div id="facts"></div><p class="n">Frame rate and memory are measured on the device you are using now.</p></section>
+</main></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","three-vrm-springbone":"https://cdn.jsdelivr.net/npm/@pixiv/three-vrm-springbone@3.3.3/lib/three-vrm-springbone.module.min.js"}}</script>
+<script type="module" src="editor.js"></script>
+</body></html>

@@ -1,0 +1,2812 @@
+{
+ "items": {
+  "trousers_baggy": {
+   "id": "trousers_baggy",
+   "name": "Baggy trousers",
+   "slot": "legs",
+   "layer": 0,
+   "file": "items/trousers_baggy.glb",
+   "lod1": "items/trousers_baggy_lod1.glb",
+   "regions": [
+    "hips",
+    "shin",
+    "thigh"
+   ],
+   "covers": [
+    "hips",
+    "thigh",
+    "shin"
+   ],
+   "dyes": {
+    "A": "#46525f"
+   },
+   "triangles": 1900,
+   "materials": 1,
+   "bytes": 904632,
+   "lod1_triangles": 645,
+   "thumb": 0
+  },
+  "trousers_wool": {
+   "id": "trousers_wool",
+   "name": "Wool trousers",
+   "slot": "legs",
+   "layer": 0,
+   "file": "items/trousers_wool.glb",
+   "lod1": "items/trousers_wool_lod1.glb",
+   "regions": [
+    "hips",
+    "shin",
+    "thigh"
+   ],
+   "covers": [
+    "hips",
+    "thigh",
+    "shin"
+   ],
+   "dyes": {
+    "A": "#5d5142"
+   },
+   "triangles": 1699,
+   "materials": 1,
+   "bytes": 383136,
+   "lod1_triangles": 578,
+   "thumb": 1
+  },
+  "briefs": {
+   "id": "briefs",
+   "name": "Linen undergarment",
+   "slot": "under",
+   "layer": -0.5,
+   "file": "items/briefs.glb",
+   "lod1": "items/briefs_lod1.glb",
+   "regions": [
+    "hips"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#8c8274"
+   },
+   "triangles": 900,
+   "materials": 1,
+   "bytes": 183640,
+   "lod1_triangles": 306,
+   "thumb": 2
+  },
+  "tunic_dark": {
+   "id": "tunic_dark",
+   "name": "Shadow tunic",
+   "slot": "torso",
+   "layer": 1,
+   "file": "items/tunic_dark.glb",
+   "lod1": "items/tunic_dark_lod1.glb",
+   "regions": [
+    "farm",
+    "hips",
+    "skirt",
+    "torso",
+    "uarm",
+    "yoke"
+   ],
+   "covers": [
+    "torso",
+    "uarm",
+    "yoke",
+    "farm",
+    "hips"
+   ],
+   "dyes": {
+    "A": "#33323a"
+   },
+   "triangles": 2800,
+   "materials": 1,
+   "bytes": 1071116,
+   "lod1_triangles": 952,
+   "thumb": 3
+  },
+  "shirt_linen": {
+   "id": "shirt_linen",
+   "name": "Linen shirt",
+   "slot": "torso",
+   "layer": 1,
+   "file": "items/shirt_linen.glb",
+   "lod1": "items/shirt_linen_lod1.glb",
+   "regions": [
+    "farm",
+    "hips",
+    "skirt",
+    "torso",
+    "uarm",
+    "yoke"
+   ],
+   "covers": [
+    "torso",
+    "uarm",
+    "yoke",
+    "farm",
+    "hips"
+   ],
+   "dyes": {
+    "A": "#b3a68c"
+   },
+   "triangles": 2599,
+   "materials": 1,
+   "bytes": 1069176,
+   "lod1_triangles": 882,
+   "thumb": 4
+  },
+  "hauberk": {
+   "id": "hauberk",
+   "name": "Mail hauberk",
+   "slot": "torso",
+   "layer": 1,
+   "file": "items/hauberk.glb",
+   "lod1": "items/hauberk_lod1.glb",
+   "regions": [
+    "farm",
+    "hips",
+    "skirt",
+    "torso",
+    "uarm",
+    "yoke"
+   ],
+   "covers": [
+    "torso",
+    "uarm",
+    "yoke",
+    "farm",
+    "hips"
+   ],
+   "dyes": {
+    "A": "#4a2a28"
+   },
+   "triangles": 2799,
+   "materials": 2,
+   "bytes": 1655808,
+   "lod1_triangles": 950,
+   "thumb": 5
+  },
+  "harness_leather": {
+   "id": "harness_leather",
+   "name": "Leather harness",
+   "slot": "torso_over",
+   "layer": 2,
+   "file": "items/harness_leather.glb",
+   "lod1": "items/harness_leather_lod1.glb",
+   "regions": [
+    "harness"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#6b452e"
+   },
+   "triangles": 1699,
+   "materials": 2,
+   "bytes": 764200,
+   "lod1_triangles": 578,
+   "thumb": 6
+  },
+  "bracers_leather": {
+   "id": "bracers_leather",
+   "name": "Leather bracers",
+   "slot": "hands",
+   "layer": 2,
+   "file": "items/bracers_leather.glb",
+   "lod1": "items/bracers_leather_lod1.glb",
+   "regions": [
+    "bracers"
+   ],
+   "covers": [
+    "farm"
+   ],
+   "dyes": {
+    "A": "#5a3a28"
+   },
+   "triangles": 2400,
+   "materials": 2,
+   "bytes": 1421200,
+   "lod1_triangles": 816,
+   "thumb": 7
+  },
+  "belt_ember": {
+   "id": "belt_ember",
+   "name": "Ember belt",
+   "slot": "belt",
+   "layer": 3,
+   "file": "items/belt_ember.glb",
+   "lod1": "items/belt_ember_lod1.glb",
+   "regions": [
+    "backcloth",
+    "belt"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#5a3826",
+    "B": "#8c2f1f"
+   },
+   "triangles": 4199,
+   "materials": 4,
+   "bytes": 1568764,
+   "lod1_triangles": 1428,
+   "thumb": 8
+  },
+  "belt_simple": {
+   "id": "belt_simple",
+   "name": "Simple belt",
+   "slot": "belt",
+   "layer": 3,
+   "file": "items/belt_simple.glb",
+   "lod1": "items/belt_simple_lod1.glb",
+   "regions": [
+    "belt"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#6a4a30"
+   },
+   "triangles": 900,
+   "materials": 2,
+   "bytes": 317340,
+   "lod1_triangles": 306,
+   "thumb": 9
+  },
+  "boots_strapped": {
+   "id": "boots_strapped",
+   "name": "Strapped boots",
+   "slot": "feet",
+   "layer": 2,
+   "file": "items/boots_strapped.glb",
+   "lod1": "items/boots_strapped_lod1.glb",
+   "regions": [
+    "boots"
+   ],
+   "covers": [
+    "foot",
+    "shin_low"
+   ],
+   "dyes": {
+    "A": "#4b3226"
+   },
+   "triangles": 3200,
+   "materials": 2,
+   "bytes": 1462404,
+   "lod1_triangles": 1088,
+   "thumb": 10
+  },
+  "boots_low": {
+   "id": "boots_low",
+   "name": "Turnshoes",
+   "slot": "feet",
+   "layer": 2,
+   "file": "items/boots_low.glb",
+   "lod1": "items/boots_low_lod1.glb",
+   "regions": [
+    "boots"
+   ],
+   "covers": [
+    "foot",
+    "shin_low"
+   ],
+   "dyes": {
+    "A": "#6d4c33"
+   },
+   "triangles": 2200,
+   "materials": 2,
+   "bytes": 556016,
+   "lod1_triangles": 748,
+   "thumb": 11
+  },
+  "hair_bob": {
+   "id": "hair_bob",
+   "name": "Ranger cut",
+   "slot": "hair",
+   "layer": 1,
+   "file": "items/hair_bob.glb",
+   "lod1": "items/hair_bob_lod1.glb",
+   "regions": [
+    "hair"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 5200,
+   "materials": 1,
+   "bytes": 400336,
+   "lod1_triangles": 1767,
+   "thumb": 12
+  },
+  "hair_swept": {
+   "id": "hair_swept",
+   "name": "Swept crop",
+   "slot": "hair",
+   "layer": 1,
+   "file": "items/hair_swept.glb",
+   "lod1": "items/hair_swept_lod1.glb",
+   "regions": [
+    "hair"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 5200,
+   "materials": 1,
+   "bytes": 402276,
+   "lod1_triangles": 1767,
+   "thumb": 13
+  },
+  "hair_tied": {
+   "id": "hair_tied",
+   "name": "Tied back",
+   "slot": "hair",
+   "layer": 1,
+   "file": "items/hair_tied.glb",
+   "lod1": "items/hair_tied_lod1.glb",
+   "regions": [
+    "hair"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 4600,
+   "materials": 2,
+   "bytes": 387904,
+   "lod1_triangles": 1563,
+   "thumb": 14
+  },
+  "brows": {
+   "id": "brows",
+   "name": "Brows",
+   "slot": "brows",
+   "layer": 0,
+   "file": "items/brows.glb",
+   "lod1": "items/brows_lod1.glb",
+   "regions": [
+    "brows"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#35190f"
+   },
+   "triangles": 256,
+   "materials": 1,
+   "bytes": 187740,
+   "lod1_triangles": 86,
+   "thumb": 15
+  },
+  "beard_goatee": {
+   "id": "beard_goatee",
+   "name": "Goatee",
+   "slot": "beard",
+   "layer": 1,
+   "file": "items/beard_goatee.glb",
+   "lod1": "items/beard_goatee_lod1.glb",
+   "regions": [
+    "beard"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 900,
+   "materials": 1,
+   "bytes": 270936,
+   "lod1_triangles": 306,
+   "thumb": 16
+  },
+  "beard_full": {
+   "id": "beard_full",
+   "name": "Full beard",
+   "slot": "beard",
+   "layer": 1,
+   "file": "items/beard_full.glb",
+   "lod1": "items/beard_full_lod1.glb",
+   "regions": [
+    "beard"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 2400,
+   "materials": 1,
+   "bytes": 433276,
+   "lod1_triangles": 816,
+   "thumb": 17
+  },
+  "beard_braided": {
+   "id": "beard_braided",
+   "name": "Braided beard",
+   "slot": "beard",
+   "layer": 1,
+   "file": "items/beard_braided.glb",
+   "lod1": "items/beard_braided_lod1.glb",
+   "regions": [
+    "beard"
+   ],
+   "covers": [],
+   "dyes": {
+    "H": "#a34a22"
+   },
+   "triangles": 3198,
+   "materials": 2,
+   "bytes": 551916,
+   "lod1_triangles": 1088,
+   "thumb": 18
+  },
+  "hood_crested": {
+   "id": "hood_crested",
+   "name": "Crested hood",
+   "slot": "head",
+   "layer": 3,
+   "file": "items/hood_crested.glb",
+   "lod1": "items/hood_crested_lod1.glb",
+   "regions": [
+    "hood"
+   ],
+   "covers": [
+    "ears"
+   ],
+   "dyes": {
+    "A": "#2f2c33"
+   },
+   "triangles": 1480,
+   "materials": 2,
+   "bytes": 680672,
+   "hat": true,
+   "lod1_triangles": 502,
+   "thumb": 19
+  },
+  "scarf": {
+   "id": "scarf",
+   "name": "Heavy scarf",
+   "slot": "neck",
+   "layer": 4,
+   "file": "items/scarf.glb",
+   "lod1": "items/scarf_lod1.glb",
+   "regions": [
+    "backcloth",
+    "scarf"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#2c2a30"
+   },
+   "triangles": 1900,
+   "materials": 2,
+   "bytes": 1013048,
+   "lod1_triangles": 645,
+   "thumb": 20
+  },
+  "sword_fang": {
+   "id": "sword_fang",
+   "name": "Fang blade",
+   "slot": "main_hand",
+   "layer": 5,
+   "file": "items/sword_fang.glb",
+   "lod1": "items/sword_fang_lod1.glb",
+   "regions": [
+    "weapon"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#d4d8e0"
+   },
+   "triangles": 1297,
+   "materials": 2,
+   "bytes": 710052,
+   "prop": "one_hand",
+   "trail": [
+    [
+     0,
+     0.1,
+     0.03
+    ],
+    [
+     0,
+     0.49,
+     0.09
+    ]
+   ],
+   "sheath": "back_socket_l",
+   "socket": "hand_socket_r",
+   "lod1_triangles": 439,
+   "thumb": 21
+  },
+  "vest_leather": {
+   "id": "vest_leather",
+   "name": "Leather vest",
+   "slot": "torso_over",
+   "layer": 2,
+   "file": "items/vest_leather.glb",
+   "lod1": "items/vest_leather_lod1.glb",
+   "regions": [
+    "vest"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#5b3f2a"
+   },
+   "triangles": 2600,
+   "materials": 2,
+   "bytes": 1083640,
+   "lod1_triangles": 883,
+   "thumb": 22
+  },
+  "gauntlets_plate": {
+   "id": "gauntlets_plate",
+   "name": "Plate gauntlets",
+   "slot": "hands",
+   "layer": 2,
+   "file": "items/gauntlets_plate.glb",
+   "lod1": "items/gauntlets_plate_lod1.glb",
+   "regions": [
+    "bracers"
+   ],
+   "covers": [
+    "farm",
+    "hand"
+   ],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 5600,
+   "materials": 2,
+   "bytes": 1807256,
+   "lod1_triangles": 1904,
+   "thumb": 23
+  },
+  "cuirass_steel": {
+   "id": "cuirass_steel",
+   "name": "Forged cuirass",
+   "slot": "torso_over",
+   "layer": 2,
+   "file": "items/cuirass_steel.glb",
+   "lod1": "items/cuirass_steel_lod1.glb",
+   "regions": [
+    "vest"
+   ],
+   "covers": [
+    "torso"
+   ],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 5200,
+   "materials": 2,
+   "bytes": 1479016,
+   "lod1_triangles": 1768,
+   "thumb": 24
+  },
+  "pauldrons_steel": {
+   "id": "pauldrons_steel",
+   "name": "Steel pauldrons",
+   "slot": "shoulders",
+   "layer": 3,
+   "file": "items/pauldrons_steel.glb",
+   "lod1": "items/pauldrons_steel_lod1.glb",
+   "regions": [
+    "shoulders"
+   ],
+   "covers": [],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 3400,
+   "materials": 2,
+   "bytes": 849696,
+   "lod1_triangles": 1156,
+   "thumb": 25
+  },
+  "legplates_steel": {
+   "id": "legplates_steel",
+   "name": "Cuisses and greaves",
+   "slot": "legs_over",
+   "layer": 2,
+   "file": "items/legplates_steel.glb",
+   "lod1": "items/legplates_steel_lod1.glb",
+   "regions": [
+    "plates"
+   ],
+   "covers": [
+    "shin"
+   ],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 4600,
+   "materials": 2,
+   "bytes": 1422036,
+   "lod1_triangles": 1564,
+   "thumb": 26
+  },
+  "sabatons_steel": {
+   "id": "sabatons_steel",
+   "name": "Sabatons",
+   "slot": "feet",
+   "layer": 2,
+   "file": "items/sabatons_steel.glb",
+   "lod1": "items/sabatons_steel_lod1.glb",
+   "regions": [
+    "boots"
+   ],
+   "covers": [
+    "foot",
+    "shin_low"
+   ],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 3400,
+   "materials": 2,
+   "bytes": 1627220,
+   "lod1_triangles": 1156,
+   "thumb": 27
+  },
+  "belt_warlord": {
+   "id": "belt_warlord",
+   "name": "Warbelt and tabard",
+   "slot": "belt",
+   "layer": 3,
+   "file": "items/belt_warlord.glb",
+   "lod1": "items/belt_warlord_lod1.glb",
+   "regions": [
+    "backcloth",
+    "belt"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#40291d",
+    "B": "#7a2019"
+   },
+   "triangles": 3600,
+   "materials": 4,
+   "bytes": 1323044,
+   "lod1_triangles": 1223,
+   "thumb": 28
+  },
+  "helm_warlord": {
+   "id": "helm_warlord",
+   "name": "Horned warhelm",
+   "slot": "head",
+   "layer": 3,
+   "file": "items/helm_warlord.glb",
+   "lod1": "items/helm_warlord_lod1.glb",
+   "regions": [
+    "hood"
+   ],
+   "covers": [
+    "ears"
+   ],
+   "dyes": {
+    "M": "#a4a8b2"
+   },
+   "triangles": 4200,
+   "materials": 2,
+   "bytes": 874360,
+   "hat": true,
+   "lod1_triangles": 1428,
+   "thumb": 29
+  },
+  "cap_fur": {
+   "id": "cap_fur",
+   "name": "Fur-lined cap",
+   "slot": "head",
+   "layer": 3,
+   "file": "items/cap_fur.glb",
+   "lod1": "items/cap_fur_lod1.glb",
+   "regions": [
+    "hood"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#5c3d29"
+   },
+   "triangles": 2599,
+   "materials": 2,
+   "bytes": 1278496,
+   "hat": true,
+   "lod1_triangles": 884,
+   "thumb": 30
+  },
+  "cape_tattered": {
+   "id": "cape_tattered",
+   "name": "Tattered cape",
+   "slot": "cape",
+   "layer": 4,
+   "file": "items/cape_tattered.glb",
+   "lod1": "items/cape_tattered_lod1.glb",
+   "regions": [
+    "cape"
+   ],
+   "covers": [
+    "backcloth"
+   ],
+   "dyes": {
+    "B": "#6e1f1a"
+   },
+   "triangles": 2200,
+   "materials": 2,
+   "bytes": 965556,
+   "lod1_triangles": 748,
+   "thumb": 31
+  },
+  "cape_fur": {
+   "id": "cape_fur",
+   "name": "Wolf-collar cloak",
+   "slot": "cape",
+   "layer": 4,
+   "file": "items/cape_fur.glb",
+   "lod1": "items/cape_fur_lod1.glb",
+   "regions": [
+    "cape"
+   ],
+   "covers": [
+    "backcloth"
+   ],
+   "dyes": {
+    "A": "#2c3036"
+   },
+   "triangles": 3200,
+   "materials": 2,
+   "bytes": 1103208,
+   "lod1_triangles": 1088,
+   "thumb": 32
+  },
+  "axe_bearded": {
+   "id": "axe_bearded",
+   "name": "War axe",
+   "slot": "main_hand",
+   "layer": 5,
+   "file": "items/axe_bearded.glb",
+   "lod1": "items/axe_bearded_lod1.glb",
+   "regions": [
+    "weapon"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#ffffff"
+   },
+   "triangles": 1300,
+   "materials": 2,
+   "bytes": 260220,
+   "prop": "one_hand",
+   "trail": [
+    [
+     0,
+     0.3,
+     0.1
+    ],
+    [
+     0,
+     0.44,
+     0.12
+    ]
+   ],
+   "sheath": "back_socket_l",
+   "socket": "hand_socket_r",
+   "lod1_triangles": 442,
+   "thumb": 33
+  },
+  "staff_ember": {
+   "id": "staff_ember",
+   "name": "Ember staff",
+   "slot": "main_hand",
+   "layer": 5,
+   "file": "items/staff_ember.glb",
+   "lod1": "items/staff_ember_lod1.glb",
+   "regions": [
+    "weapon"
+   ],
+   "covers": [],
+   "dyes": {
+    "G": "#ff6a1e"
+   },
+   "triangles": 1600,
+   "materials": 2,
+   "bytes": 264580,
+   "prop": "staff",
+   "trail": [
+    [
+     0,
+     0.62,
+     0
+    ],
+    [
+     0,
+     0.78,
+     0
+    ]
+   ],
+   "sheath": "back_socket_l",
+   "socket": "hand_socket_r",
+   "lod1_triangles": 544,
+   "thumb": 34
+  },
+  "shield_round": {
+   "id": "shield_round",
+   "name": "Oak round shield",
+   "slot": "off_hand",
+   "layer": 5,
+   "file": "items/shield_round.glb",
+   "lod1": "items/shield_round_lod1.glb",
+   "regions": [
+    "weapon"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#8a5a36"
+   },
+   "triangles": 1900,
+   "materials": 2,
+   "bytes": 1036944,
+   "prop": "shield",
+   "sheath": "back_socket_r",
+   "socket": "hand_socket_l",
+   "lod1_triangles": 646,
+   "thumb": 35
+  },
+  "shield_heater": {
+   "id": "shield_heater",
+   "name": "Warlord heater",
+   "slot": "off_hand",
+   "layer": 5,
+   "file": "items/shield_heater.glb",
+   "lod1": "items/shield_heater_lod1.glb",
+   "regions": [
+    "weapon"
+   ],
+   "covers": [],
+   "dyes": {
+    "B": "#7a2019"
+   },
+   "triangles": 2100,
+   "materials": 2,
+   "bytes": 899088,
+   "prop": "shield",
+   "sheath": "back_socket_r",
+   "socket": "hand_socket_l",
+   "lod1_triangles": 714,
+   "thumb": 36
+  },
+  "backpack": {
+   "id": "backpack",
+   "name": "Travel pack",
+   "slot": "back",
+   "layer": 4,
+   "file": "items/backpack.glb",
+   "lod1": "items/backpack_lod1.glb",
+   "regions": [
+    "back"
+   ],
+   "covers": [],
+   "dyes": {
+    "A": "#5d412c",
+    "B": "#4b5146"
+   },
+   "triangles": 1500,
+   "materials": 3,
+   "bytes": 486608,
+   "lod1_triangles": 509,
+   "thumb": 37
+  },
+  "amulet": {
+   "id": "amulet",
+   "name": "Ember amulet",
+   "slot": "accessory",
+   "layer": 4,
+   "file": "items/amulet.glb",
+   "lod1": "items/amulet_lod1.glb",
+   "regions": [
+    "neck"
+   ],
+   "covers": [],
+   "dyes": {
+    "G": "#ff6a1e"
+   },
+   "triangles": 700,
+   "materials": 2,
+   "bytes": 112228,
+   "lod1_triangles": 238,
+   "thumb": 38
+  }
+ },
+ "stat": {
+  "base0": {
+   "triangles": 29252,
+   "bytes": 5814868
+  },
+  "base1": {
+   "triangles": 9996,
+   "bytes": 831464
+  }
+ },
+ "version": 1,
+ "skeleton": "humanoid-95",
+ "units": "metres, Y up, facing +Z",
+ "slots": [
+  {
+   "id": "under",
+   "name": "Undergarment",
+   "optional": 0,
+   "hidden": 1
+  },
+  {
+   "id": "head",
+   "name": "Head",
+   "optional": 1
+  },
+  {
+   "id": "hair",
+   "name": "Hair",
+   "optional": 1
+  },
+  {
+   "id": "beard",
+   "name": "Beard",
+   "optional": 1
+  },
+  {
+   "id": "brows",
+   "name": "Brows",
+   "optional": 1
+  },
+  {
+   "id": "neck",
+   "name": "Neck",
+   "optional": 1
+  },
+  {
+   "id": "torso",
+   "name": "Shirt",
+   "optional": 1
+  },
+  {
+   "id": "torso_over",
+   "name": "Chest armour",
+   "optional": 1
+  },
+  {
+   "id": "shoulders",
+   "name": "Shoulders",
+   "optional": 1
+  },
+  {
+   "id": "hands",
+   "name": "Gloves",
+   "optional": 1
+  },
+  {
+   "id": "belt",
+   "name": "Belt",
+   "optional": 1
+  },
+  {
+   "id": "legs",
+   "name": "Trousers",
+   "optional": 1
+  },
+  {
+   "id": "legs_over",
+   "name": "Leg armour",
+   "optional": 1
+  },
+  {
+   "id": "feet",
+   "name": "Boots",
+   "optional": 1
+  },
+  {
+   "id": "cape",
+   "name": "Cape",
+   "optional": 1
+  },
+  {
+   "id": "back",
+   "name": "Back",
+   "optional": 1
+  },
+  {
+   "id": "accessory",
+   "name": "Necklace",
+   "optional": 1
+  },
+  {
+   "id": "main_hand",
+   "name": "Main hand",
+   "optional": 1
+  },
+  {
+   "id": "off_hand",
+   "name": "Off hand",
+   "optional": 1
+  }
+ ],
+ "grip": {
+  "thumb_01_l": [
+   0.07183,
+   0.15775,
+   0.11227,
+   0.97844
+  ],
+  "thumb_02_l": [
+   0.11612,
+   0.25501,
+   0.18149,
+   0.94263
+  ],
+  "thumb_03_l": [
+   0.11612,
+   0.25501,
+   0.18149,
+   0.94263
+  ],
+  "index_01_l": [
+   0.22559,
+   -0.26623,
+   -0.45432,
+   0.81965
+  ],
+  "index_02_l": [
+   0.22559,
+   -0.26623,
+   -0.45432,
+   0.81965
+  ],
+  "index_03_l": [
+   0.18463,
+   -0.21789,
+   -0.37184,
+   0.88327
+  ],
+  "middle_01_l": [
+   0.23533,
+   -0.27772,
+   -0.47393,
+   0.8018
+  ],
+  "middle_02_l": [
+   0.23533,
+   -0.27772,
+   -0.47393,
+   0.8018
+  ],
+  "middle_03_l": [
+   0.19306,
+   -0.22784,
+   -0.38882,
+   0.87157
+  ],
+  "ring_01_l": [
+   0.24107,
+   -0.28449,
+   -0.48549,
+   0.79073
+  ],
+  "ring_02_l": [
+   0.24107,
+   -0.28449,
+   -0.48549,
+   0.79073
+  ],
+  "ring_03_l": [
+   0.19807,
+   -0.23375,
+   -0.3989,
+   0.8643
+  ],
+  "pinky_01_l": [
+   0.24485,
+   -0.28895,
+   -0.49311,
+   0.7832
+  ],
+  "pinky_02_l": [
+   0.24485,
+   -0.28895,
+   -0.49311,
+   0.7832
+  ],
+  "pinky_03_l": [
+   0.20138,
+   -0.23766,
+   -0.40557,
+   0.85935
+  ],
+  "thumb_01_r": [
+   0.07183,
+   -0.15775,
+   -0.11227,
+   0.97844
+  ],
+  "thumb_02_r": [
+   0.11612,
+   -0.25501,
+   -0.18149,
+   0.94263
+  ],
+  "thumb_03_r": [
+   0.11612,
+   -0.25501,
+   -0.18149,
+   0.94263
+  ],
+  "index_01_r": [
+   0.22559,
+   0.26623,
+   0.45432,
+   0.81965
+  ],
+  "index_02_r": [
+   0.22559,
+   0.26623,
+   0.45432,
+   0.81965
+  ],
+  "index_03_r": [
+   0.18463,
+   0.21789,
+   0.37184,
+   0.88327
+  ],
+  "middle_01_r": [
+   0.23533,
+   0.27772,
+   0.47393,
+   0.8018
+  ],
+  "middle_02_r": [
+   0.23533,
+   0.27772,
+   0.47393,
+   0.8018
+  ],
+  "middle_03_r": [
+   0.19306,
+   0.22784,
+   0.38882,
+   0.87157
+  ],
+  "ring_01_r": [
+   0.24107,
+   0.28449,
+   0.48549,
+   0.79073
+  ],
+  "ring_02_r": [
+   0.24107,
+   0.28449,
+   0.48549,
+   0.79073
+  ],
+  "ring_03_r": [
+   0.19807,
+   0.23375,
+   0.3989,
+   0.8643
+  ],
+  "pinky_01_r": [
+   0.24485,
+   0.28895,
+   0.49311,
+   0.7832
+  ],
+  "pinky_02_r": [
+   0.24485,
+   0.28895,
+   0.49311,
+   0.7832
+  ],
+  "pinky_03_r": [
+   0.20138,
+   0.23766,
+   0.40557,
+   0.85935
+  ]
+ },
+ "springs": [
+  {
+   "chain": [
+    "cape_l_01",
+    "cape_l_02",
+    "cape_l_03",
+    "cape_l_04"
+   ],
+   "stiffness": 0.55,
+   "drag": 0.42,
+   "gravity": 0.32,
+   "radius": 0.035,
+   "colliders": [
+    "body",
+    "legs"
+   ],
+   "tail": [
+    0,
+    -0.16,
+    -0.03
+   ]
+  },
+  {
+   "chain": [
+    "cape_c_01",
+    "cape_c_02",
+    "cape_c_03",
+    "cape_c_04"
+   ],
+   "stiffness": 0.55,
+   "drag": 0.42,
+   "gravity": 0.32,
+   "radius": 0.035,
+   "colliders": [
+    "body",
+    "legs"
+   ],
+   "tail": [
+    0,
+    -0.16,
+    -0.03
+   ]
+  },
+  {
+   "chain": [
+    "cape_r_01",
+    "cape_r_02",
+    "cape_r_03",
+    "cape_r_04"
+   ],
+   "stiffness": 0.55,
+   "drag": 0.42,
+   "gravity": 0.32,
+   "radius": 0.035,
+   "colliders": [
+    "body",
+    "legs"
+   ],
+   "tail": [
+    0,
+    -0.16,
+    -0.03
+   ]
+  },
+  {
+   "chain": [
+    "hair_front"
+   ],
+   "stiffness": 2.6,
+   "drag": 0.4,
+   "gravity": 0.05,
+   "radius": 0.02,
+   "colliders": [],
+   "tail": [
+    0,
+    -0.1,
+    0.05
+   ]
+  },
+  {
+   "chain": [
+    "hair_back"
+   ],
+   "stiffness": 2.0,
+   "drag": 0.4,
+   "gravity": 0.12,
+   "radius": 0.02,
+   "colliders": [
+    "body"
+   ],
+   "tail": [
+    0,
+    -0.16,
+    -0.03
+   ]
+  },
+  {
+   "chain": [
+    "hair_l"
+   ],
+   "stiffness": 2.2,
+   "drag": 0.4,
+   "gravity": 0.1,
+   "radius": 0.02,
+   "colliders": [
+    "body"
+   ],
+   "tail": [
+    0.02,
+    -0.16,
+    0
+   ]
+  },
+  {
+   "chain": [
+    "hair_r"
+   ],
+   "stiffness": 2.2,
+   "drag": 0.4,
+   "gravity": 0.1,
+   "radius": 0.02,
+   "colliders": [
+    "body"
+   ],
+   "tail": [
+    -0.02,
+    -0.16,
+    0
+   ]
+  },
+  {
+   "chain": [
+    "skirt_front"
+   ],
+   "stiffness": 0.9,
+   "drag": 0.4,
+   "gravity": 0.35,
+   "radius": 0.02,
+   "colliders": [
+    "legs"
+   ],
+   "tail": [
+    0,
+    -0.34,
+    0.03
+   ]
+  },
+  {
+   "chain": [
+    "skirt_back"
+   ],
+   "stiffness": 0.9,
+   "drag": 0.4,
+   "gravity": 0.35,
+   "radius": 0.02,
+   "colliders": [
+    "legs"
+   ],
+   "tail": [
+    0,
+    -0.3,
+    -0.03
+   ]
+  },
+  {
+   "chain": [
+    "coat_l"
+   ],
+   "stiffness": 4.0,
+   "drag": 0.4,
+   "gravity": 0.05,
+   "radius": 0.02,
+   "colliders": [],
+   "tail": [
+    0.03,
+    -0.14,
+    0
+   ]
+  },
+  {
+   "chain": [
+    "coat_r"
+   ],
+   "stiffness": 4.0,
+   "drag": 0.4,
+   "gravity": 0.05,
+   "radius": 0.02,
+   "colliders": [],
+   "tail": [
+    -0.03,
+    -0.14,
+    0
+   ]
+  }
+ ],
+ "colliders": {
+  "body": [
+   {
+    "bone": "chest",
+    "a": [
+     0,
+     0.02,
+     -0.005
+    ],
+    "b": [
+     0,
+     0.15,
+     -0.005
+    ],
+    "r": 0.128
+   },
+   {
+    "bone": "pelvis",
+    "a": [
+     0,
+     0,
+     0
+    ],
+    "b": [
+     0,
+     0.06,
+     0
+    ],
+    "r": 0.135
+   }
+  ],
+  "legs": [
+   {
+    "bone": "thigh_l",
+    "a": [
+     0,
+     -0.02,
+     0.0
+    ],
+    "b": [
+     0.0257,
+     -0.2557,
+     0.0207
+    ],
+    "r": 0.092
+   },
+   {
+    "bone": "thigh_r",
+    "a": [
+     0,
+     -0.02,
+     0.0
+    ],
+    "b": [
+     -0.0257,
+     -0.2557,
+     0.0207
+    ],
+    "r": 0.092
+   },
+   {
+    "bone": "shin_l",
+    "a": [
+     0,
+     0,
+     0
+    ],
+    "b": [
+     0.0263,
+     -0.2609,
+     -0.0071
+    ],
+    "r": 0.075
+   },
+   {
+    "bone": "shin_r",
+    "a": [
+     0,
+     0,
+     0
+    ],
+    "b": [
+     -0.0263,
+     -0.2609,
+     -0.0071
+    ],
+    "r": 0.075
+   }
+  ]
+ },
+ "hitboxes": [
+  {
+   "name": "head",
+   "bone": "head",
+   "a": [
+    0,
+    0.09,
+    0.02
+   ],
+   "b": [
+    0,
+    0.13,
+    0.02
+   ],
+   "r": 0.2,
+   "damage": 1.6
+  },
+  {
+   "name": "chest",
+   "bone": "chest",
+   "a": [
+    0,
+    0.02,
+    0
+   ],
+   "b": [
+    0,
+    0.15,
+    0
+   ],
+   "r": 0.15,
+   "damage": 1
+  },
+  {
+   "name": "hips",
+   "bone": "pelvis",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0.05,
+    0
+   ],
+   "r": 0.145,
+   "damage": 0.9
+  },
+  {
+   "name": "upper_arm_l",
+   "bone": "upper_arm_l",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0.1036,
+    -0.1685,
+    -0.0014
+   ],
+   "r": 0.062,
+   "damage": 0.7
+  },
+  {
+   "name": "forearm_l",
+   "bone": "forearm_l",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0.0824,
+    -0.0784,
+    0.1125
+   ],
+   "r": 0.055,
+   "damage": 0.6
+  },
+  {
+   "name": "thigh_l",
+   "bone": "thigh_l",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0.0257,
+    -0.2557,
+    0.0207
+   ],
+   "r": 0.09,
+   "damage": 0.8
+  },
+  {
+   "name": "shin_l",
+   "bone": "shin_l",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0.0263,
+    -0.2609,
+    -0.0071
+   ],
+   "r": 0.072,
+   "damage": 0.7
+  },
+  {
+   "name": "upper_arm_r",
+   "bone": "upper_arm_r",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    -0.1036,
+    -0.1685,
+    -0.0014
+   ],
+   "r": 0.062,
+   "damage": 0.7
+  },
+  {
+   "name": "forearm_r",
+   "bone": "forearm_r",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    -0.0824,
+    -0.0784,
+    0.1125
+   ],
+   "r": 0.055,
+   "damage": 0.6
+  },
+  {
+   "name": "thigh_r",
+   "bone": "thigh_r",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    -0.0257,
+    -0.2557,
+    0.0207
+   ],
+   "r": 0.09,
+   "damage": 0.8
+  },
+  {
+   "name": "shin_r",
+   "bone": "shin_r",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    -0.0263,
+    -0.2609,
+    -0.0071
+   ],
+   "r": 0.072,
+   "damage": 0.7
+  }
+ ],
+ "palettes": {
+  "skin": [
+   "#f6d3bb",
+   "#ffeadd",
+   "#e2bb9d",
+   "#c8946f",
+   "#9c6846",
+   "#6e4630",
+   "#a8b59a",
+   "#a9b8c9"
+  ],
+  "hair": [
+   "#a34a22",
+   "#2a1a12",
+   "#0f0d0e",
+   "#5a3a1e",
+   "#b98945",
+   "#8d8f93",
+   "#d9d6cf",
+   "#5b1414"
+  ],
+  "eyes": [
+   "#1fd6b8",
+   "#4b8fe0",
+   "#7a4a22",
+   "#6aa84f",
+   "#8c93a0",
+   "#d9a227",
+   "#b03a3a",
+   "#9b6be0"
+  ],
+  "cloth": [
+   "#33323a",
+   "#46525f",
+   "#4a2a28",
+   "#5d5142",
+   "#b3a68c",
+   "#3b4a3c",
+   "#2b3550",
+   "#5a4a63"
+  ],
+  "accent": [
+   "#8c2f1f",
+   "#6e1f1a",
+   "#2f4d6b",
+   "#3f5a3a",
+   "#8a6a2b",
+   "#4c3560",
+   "#2e2e33",
+   "#9aa0a6"
+  ],
+  "leather": [
+   "#6b452e",
+   "#4b3226",
+   "#40291d",
+   "#6d4c33",
+   "#8a5a36",
+   "#2f2622",
+   "#5a3a28",
+   "#7b6a55"
+  ],
+  "metal": [
+   "#ffffff",
+   "#c9b08a",
+   "#9aa4b5",
+   "#7d6f68",
+   "#5c5f66",
+   "#d8c27a"
+  ],
+  "glow": [
+   "#ff6a1e",
+   "#1fd6b8",
+   "#4fa3ff",
+   "#b06bff",
+   "#8fe04a",
+   "#ff3a3a"
+  ]
+ },
+ "morphs": {
+  "body": [
+   [
+    "body_muscular",
+    "Muscle"
+   ],
+   [
+    "body_heavy",
+    "Weight"
+   ],
+   [
+    "body_slim",
+    "Slim"
+   ]
+  ],
+  "face": [
+   [
+    "face_jaw_wide",
+    "Wide jaw"
+   ],
+   [
+    "face_jaw_narrow",
+    "Narrow jaw"
+   ],
+   [
+    "face_nose_big",
+    "Large nose"
+   ],
+   [
+    "face_nose_hook",
+    "Hooked nose"
+   ],
+   [
+    "face_eyes_narrow",
+    "Narrow eyes"
+   ],
+   [
+    "face_cheeks_gaunt",
+    "Gaunt cheeks"
+   ],
+   [
+    "face_lips_full",
+    "Full lips"
+   ],
+   [
+    "face_ears_pointed",
+    "Pointed ears"
+   ],
+   [
+    "face_age",
+    "Age"
+   ]
+  ]
+ },
+ "expressions": [
+  [
+   "neutral",
+   "Neutral"
+  ],
+  [
+   "exp_happy",
+   "Happy"
+  ],
+  [
+   "exp_angry",
+   "Angry"
+  ],
+  [
+   "exp_sad",
+   "Sad"
+  ],
+  [
+   "exp_fear",
+   "Fear"
+  ],
+  [
+   "exp_surprise",
+   "Surprise"
+  ],
+  [
+   "exp_pain",
+   "Pain"
+  ]
+ ],
+ "marks": [
+  [
+   "ember_paint",
+   "Ember paint"
+  ],
+  [
+   "old_scars",
+   "Old scars"
+  ],
+  [
+   "rune_tattoo",
+   "Rune tattoo"
+  ]
+ ],
+ "presets": {
+  "Ember Ranger": {
+   "equip": {
+    "head": "hood_crested",
+    "hair": "hair_bob",
+    "brows": "brows",
+    "neck": "scarf",
+    "torso": "tunic_dark",
+    "torso_over": "harness_leather",
+    "hands": "bracers_leather",
+    "belt": "belt_ember",
+    "legs": "trousers_baggy",
+    "feet": "boots_strapped",
+    "main_hand": "sword_fang"
+   },
+   "marks": [
+    "ember_paint"
+   ],
+   "colors": {},
+   "skin": "#f6d3bb",
+   "hair": "#a34a22",
+   "eyes": "#1fd6b8",
+   "morphs": {},
+   "expression": "exp_angry",
+   "exprWeight": 0.85,
+   "clip": "combat_idle",
+   "scale": {
+    "height": 1,
+    "head": 1.15,
+    "hands": 1.08,
+    "feet": 1.06
+   }
+  },
+  "Iron Warlord": {
+   "equip": {
+    "hair": "hair_swept",
+    "beard": "beard_full",
+    "brows": "brows",
+    "torso": "hauberk",
+    "torso_over": "cuirass_steel",
+    "shoulders": "pauldrons_steel",
+    "hands": "gauntlets_plate",
+    "belt": "belt_warlord",
+    "legs": "trousers_wool",
+    "legs_over": "legplates_steel",
+    "feet": "sabatons_steel",
+    "cape": "cape_tattered",
+    "main_hand": "axe_bearded",
+    "off_hand": "shield_heater"
+   },
+   "marks": [
+    "old_scars"
+   ],
+   "colors": {
+    "trousers_wool": {
+     "A": "#2b2a2e"
+    }
+   },
+   "skin": "#f3dccb",
+   "hair": "#2a1a12",
+   "eyes": "#4b8fe0",
+   "morphs": {
+    "body_muscular": 0.8,
+    "face_jaw_wide": 0.7
+   },
+   "expression": "exp_angry",
+   "exprWeight": 0.7,
+   "clip": "idle",
+   "scale": {
+    "height": 1,
+    "head": 1.12,
+    "hands": 1.05,
+    "feet": 1.03
+   }
+  },
+  "Hedge Villager": {
+   "equip": {
+    "hair": "hair_tied",
+    "beard": "beard_goatee",
+    "brows": "brows",
+    "torso": "shirt_linen",
+    "torso_over": "vest_leather",
+    "belt": "belt_simple",
+    "legs": "trousers_wool",
+    "feet": "boots_low",
+    "back": "backpack",
+    "accessory": "amulet",
+    "main_hand": "staff_ember"
+   },
+   "marks": [],
+   "colors": {},
+   "skin": "#f3dccb",
+   "hair": "#5a3a1e",
+   "eyes": "#7a4a22",
+   "morphs": {
+    "body_slim": 0.4
+   },
+   "expression": "exp_happy",
+   "exprWeight": 0.5,
+   "clip": "idle",
+   "scale": {
+    "height": 1,
+    "head": 1.12,
+    "hands": 1.05,
+    "feet": 1.03
+   }
+  },
+  "Base body": {
+   "equip": {
+    "hair": "hair_swept",
+    "brows": "brows"
+   },
+   "marks": [],
+   "colors": {},
+   "skin": "#f6d3bb",
+   "hair": "#a34a22",
+   "eyes": "#1fd6b8",
+   "morphs": {},
+   "expression": "neutral",
+   "exprWeight": 1,
+   "clip": "idle",
+   "scale": {
+    "height": 1,
+    "head": 1.12,
+    "hands": 1.05,
+    "feet": 1.03
+   }
+  }
+ },
+ "classes": {
+  "ranger": {
+   "weight": 4,
+   "torso": [
+    "tunic_dark"
+   ],
+   "torso_over": [
+    "harness_leather",
+    null
+   ],
+   "legs": [
+    "trousers_baggy",
+    "trousers_wool"
+   ],
+   "legs_over": [
+    null
+   ],
+   "feet": [
+    "boots_strapped"
+   ],
+   "hands": [
+    "bracers_leather"
+   ],
+   "belt": [
+    "belt_ember",
+    "belt_simple"
+   ],
+   "shoulders": [
+    null
+   ],
+   "head": [
+    "hood_crested",
+    "hood_crested",
+    "cap_fur",
+    null
+   ],
+   "neck": [
+    "scarf",
+    "scarf",
+    null
+   ],
+   "cape": [
+    null,
+    null,
+    "cape_tattered"
+   ],
+   "back": [
+    null,
+    "backpack"
+   ],
+   "main_hand": [
+    "sword_fang",
+    "axe_bearded"
+   ],
+   "off_hand": [
+    null,
+    null,
+    "shield_round"
+   ]
+  },
+  "warrior": {
+   "weight": 4,
+   "torso": [
+    "hauberk"
+   ],
+   "torso_over": [
+    "cuirass_steel",
+    "cuirass_steel",
+    "harness_leather"
+   ],
+   "legs": [
+    "trousers_wool"
+   ],
+   "legs_over": [
+    "legplates_steel",
+    "legplates_steel",
+    null
+   ],
+   "feet": [
+    "sabatons_steel",
+    "boots_strapped"
+   ],
+   "hands": [
+    "gauntlets_plate",
+    "bracers_leather"
+   ],
+   "belt": [
+    "belt_warlord"
+   ],
+   "shoulders": [
+    "pauldrons_steel",
+    "pauldrons_steel",
+    null
+   ],
+   "head": [
+    "helm_warlord",
+    null,
+    "cap_fur"
+   ],
+   "neck": [
+    null
+   ],
+   "cape": [
+    "cape_tattered",
+    "cape_fur",
+    null
+   ],
+   "back": [
+    null
+   ],
+   "main_hand": [
+    "sword_fang",
+    "axe_bearded"
+   ],
+   "off_hand": [
+    "shield_heater",
+    "shield_round",
+    null
+   ]
+  },
+  "mage": {
+   "weight": 2,
+   "torso": [
+    "tunic_dark",
+    "shirt_linen"
+   ],
+   "torso_over": [
+    null,
+    "vest_leather"
+   ],
+   "legs": [
+    "trousers_baggy"
+   ],
+   "legs_over": [
+    null
+   ],
+   "feet": [
+    "boots_low",
+    "boots_strapped"
+   ],
+   "hands": [
+    null,
+    "bracers_leather"
+   ],
+   "belt": [
+    "belt_ember"
+   ],
+   "shoulders": [
+    null
+   ],
+   "head": [
+    "hood_crested",
+    null
+   ],
+   "neck": [
+    "scarf",
+    null
+   ],
+   "cape": [
+    "cape_fur",
+    "cape_tattered"
+   ],
+   "back": [
+    null
+   ],
+   "accessory": [
+    "amulet"
+   ],
+   "main_hand": [
+    "staff_ember"
+   ],
+   "off_hand": [
+    null
+   ]
+  },
+  "villager": {
+   "weight": 3,
+   "torso": [
+    "shirt_linen"
+   ],
+   "torso_over": [
+    "vest_leather",
+    null
+   ],
+   "legs": [
+    "trousers_wool"
+   ],
+   "legs_over": [
+    null
+   ],
+   "feet": [
+    "boots_low"
+   ],
+   "hands": [
+    null
+   ],
+   "belt": [
+    "belt_simple"
+   ],
+   "shoulders": [
+    null
+   ],
+   "head": [
+    "cap_fur",
+    null,
+    null
+   ],
+   "neck": [
+    null
+   ],
+   "cape": [
+    null
+   ],
+   "back": [
+    "backpack",
+    null
+   ],
+   "accessory": [
+    "amulet",
+    null,
+    null
+   ],
+   "main_hand": [
+    null
+   ],
+   "off_hand": [
+    null
+   ]
+  }
+ },
+ "rules": [
+  {
+   "if_slot": "main_hand",
+   "is_prop": "staff",
+   "then_clear": "off_hand",
+   "why": "a staff needs both hands"
+  },
+  {
+   "if_slot": "torso_over",
+   "item": "cuirass_steel",
+   "then_clear": "back",
+   "why": "the pack straps do not fit over plate"
+  }
+ ],
+ "factions": {
+  "Ashen Hand": {
+   "accent": "#8c2f1f",
+   "cloth": "#33323a"
+  },
+  "Frost March": {
+   "accent": "#2f4d6b",
+   "cloth": "#46525f"
+  },
+  "Greenward": {
+   "accent": "#3f5a3a",
+   "cloth": "#3b4a3c"
+  },
+  "Gilded Court": {
+   "accent": "#8a6a2b",
+   "cloth": "#5a4a63"
+  },
+  "Free folk": {
+   "accent": "#6e1f1a",
+   "cloth": "#5d5142"
+  }
+ },
+ "clips": {
+  "idle": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 3.0,
+   "source": "authored"
+  },
+  "walk": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 1.07,
+   "source": "KayKit:Walking_A"
+  },
+  "walk_back": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 1.07,
+   "source": "KayKit:Walking_Backwards"
+  },
+  "run": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 0.8,
+   "source": "KayKit:Running_A"
+  },
+  "strafe_left": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 0.8,
+   "source": "KayKit:Running_Strafe_Left"
+  },
+  "strafe_right": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 0.8,
+   "source": "KayKit:Running_Strafe_Right"
+  },
+  "sprint": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 0.6,
+   "source": "KayKit:Running_B"
+  },
+  "jump": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 1.17,
+   "source": "KayKit:Jump_Full_Short"
+  },
+  "jump_long": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 2.33,
+   "source": "KayKit:Jump_Full_Long"
+  },
+  "land": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.67,
+   "source": "KayKit:Jump_Land"
+  },
+  "dodge_forward": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.4,
+   "source": "KayKit:Dodge_Forward"
+  },
+  "dodge_back": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.4,
+   "source": "KayKit:Dodge_Backward"
+  },
+  "dodge_left": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.4,
+   "source": "KayKit:Dodge_Left"
+  },
+  "dodge_right": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.4,
+   "source": "KayKit:Dodge_Right"
+  },
+  "turn_left": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 1.0,
+   "source": "authored"
+  },
+  "turn_right": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 1.0,
+   "source": "authored"
+  },
+  "crouch_idle": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 2.0,
+   "source": "authored"
+  },
+  "crouch_walk": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 1.0,
+   "source": "authored"
+  },
+  "crawl": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 1.2,
+   "source": "authored"
+  },
+  "roll": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "authored"
+  },
+  "climb": {
+   "group": "locomotion",
+   "loop": true,
+   "seconds": 1.33,
+   "source": "authored"
+  },
+  "stumble": {
+   "group": "locomotion",
+   "loop": false,
+   "seconds": 0.9,
+   "source": "authored"
+  },
+  "combat_idle": {
+   "group": "combat",
+   "loop": true,
+   "seconds": 2.0,
+   "source": "authored"
+  },
+  "attack_light": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.87,
+   "source": "KayKit:1H_Melee_Attack_Slice_Horizontal",
+   "events": [
+    [
+     0.38,
+     "swing_start"
+    ],
+    [
+     0.46,
+     "hit"
+    ],
+    [
+     0.6,
+     "swing_end"
+    ]
+   ]
+  },
+  "attack_diagonal": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "KayKit:1H_Melee_Attack_Slice_Diagonal",
+   "events": [
+    [
+     0.36,
+     "swing_start"
+    ],
+    [
+     0.44,
+     "hit"
+    ],
+    [
+     0.58,
+     "swing_end"
+    ]
+   ]
+  },
+  "attack_heavy": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.13,
+   "source": "KayKit:1H_Melee_Attack_Chop",
+   "events": [
+    [
+     0.36,
+     "swing_start"
+    ],
+    [
+     0.48,
+     "hit"
+    ],
+    [
+     0.6,
+     "swing_end"
+    ]
+   ]
+  },
+  "attack_stab": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.07,
+   "source": "KayKit:1H_Melee_Attack_Stab",
+   "events": [
+    [
+     0.34,
+     "swing_start"
+    ],
+    [
+     0.42,
+     "hit"
+    ],
+    [
+     0.5,
+     "swing_end"
+    ]
+   ]
+  },
+  "attack_two_hand": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.37,
+   "source": "KayKit:2H_Melee_Attack_Chop",
+   "events": [
+    [
+     0.4,
+     "swing_start"
+    ],
+    [
+     0.5,
+     "hit"
+    ],
+    [
+     0.6,
+     "swing_end"
+    ]
+   ]
+  },
+  "attack_spin": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.6,
+   "source": "KayKit:2H_Melee_Attack_Spin",
+   "events": [
+    [
+     0.3,
+     "swing_start"
+    ],
+    [
+     0.5,
+     "hit"
+    ],
+    [
+     0.72,
+     "swing_end"
+    ]
+   ]
+  },
+  "block_idle": {
+   "group": "combat",
+   "loop": true,
+   "seconds": 1.07,
+   "source": "KayKit:Blocking"
+  },
+  "block_hit": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.97,
+   "source": "KayKit:Block_Hit"
+  },
+  "parry": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "KayKit:Block_Attack",
+   "events": [
+    [
+     0.4,
+     "parry"
+    ]
+   ]
+  },
+  "counter": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.83,
+   "source": "KayKit:1H_Melee_Attack_Stab",
+   "events": [
+    [
+     0.34,
+     "swing_start"
+    ],
+    [
+     0.42,
+     "hit"
+    ],
+    [
+     0.5,
+     "swing_end"
+    ]
+   ]
+  },
+  "hit_light": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.67,
+   "source": "KayKit:Hit_A"
+  },
+  "hit_heavy": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.87,
+   "source": "KayKit:Hit_B"
+  },
+  "death": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 2.63,
+   "source": "KayKit:Death_B"
+  },
+  "knockdown": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "KayKit:Death_A"
+  },
+  "recover": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.87,
+   "source": "KayKit:Lie_StandUp"
+  },
+  "throw": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.37,
+   "source": "KayKit:Throw"
+  },
+  "cast_bolt": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 0.93,
+   "source": "KayKit:Spellcast_Shoot",
+   "events": [
+    [
+     0.45,
+     "cast"
+    ]
+   ]
+  },
+  "cast_raise": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 2.1,
+   "source": "KayKit:Spellcast_Raise",
+   "events": [
+    [
+     0.55,
+     "cast"
+    ]
+   ]
+  },
+  "cast_channel": {
+   "group": "combat",
+   "loop": true,
+   "seconds": 0.67,
+   "source": "KayKit:Spellcasting"
+  },
+  "knockback": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.0,
+   "source": "authored",
+   "events": [
+    [
+     0.05,
+     "impact"
+    ]
+   ]
+  },
+  "draw_weapon": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.0,
+   "source": "authored",
+   "events": [
+    [
+     0.42,
+     "attach_hand"
+    ]
+   ]
+  },
+  "sheathe_weapon": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.0,
+   "source": "authored",
+   "events": [
+    [
+     0.62,
+     "attach_back"
+    ]
+   ]
+  },
+  "sit_down": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "KayKit:Sit_Chair_Down"
+  },
+  "sit_idle": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 3.6,
+   "source": "KayKit:Sit_Chair_Idle"
+  },
+  "sit_up": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 0.8,
+   "source": "KayKit:Sit_Chair_StandUp"
+  },
+  "sit_floor": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 4.0,
+   "source": "KayKit:Sit_Floor_Idle"
+  },
+  "lie_down": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 3.0,
+   "source": "KayKit:Lie_Down"
+  },
+  "sleep": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 2.67,
+   "source": "KayKit:Lie_Idle"
+  },
+  "pick_up": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 1.3,
+   "source": "KayKit:PickUp",
+   "events": [
+    [
+     0.45,
+     "grab"
+    ]
+   ]
+  },
+  "open_door": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 1.3,
+   "source": "KayKit:Interact",
+   "events": [
+    [
+     0.5,
+     "use"
+    ]
+   ]
+  },
+  "use_item": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 1.6,
+   "source": "KayKit:Use_Item"
+  },
+  "cheer": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 1.67,
+   "source": "KayKit:Cheer"
+  },
+  "gather": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 1.5,
+   "source": "KayKit:2H_Melee_Attack_Chop",
+   "events": [
+    [
+     0.5,
+     "hit"
+    ]
+   ]
+  },
+  "talk": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 3.0,
+   "source": "authored"
+  },
+  "wave": {
+   "group": "interaction",
+   "loop": false,
+   "seconds": 2.0,
+   "source": "authored"
+  },
+  "eat": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 3.0,
+   "source": "authored"
+  },
+  "drink": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 3.0,
+   "source": "authored"
+  },
+  "carry_idle": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 2.0,
+   "source": "authored"
+  },
+  "carry_walk": {
+   "group": "interaction",
+   "loop": true,
+   "seconds": 1.07,
+   "source": "authored"
+  },
+  "attack_combo": {
+   "group": "combat",
+   "loop": false,
+   "seconds": 1.77,
+   "source": "KayKit: blended",
+   "events": [
+    [
+     0.163,
+     "swing_start"
+    ],
+    [
+     0.199,
+     "hit"
+    ],
+    [
+     0.263,
+     "swing_end"
+    ],
+    [
+     0.354,
+     "swing_start"
+    ],
+    [
+     0.393,
+     "hit"
+    ],
+    [
+     0.462,
+     "swing_end"
+    ],
+    [
+     0.582,
+     "swing_start"
+    ],
+    [
+     0.659,
+     "hit"
+    ],
+    [
+     0.736,
+     "swing_end"
+    ]
+   ]
+  }
+ }
+}

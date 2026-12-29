@@ -1,0 +1,104 @@
+{
+ "skeleton": {
+  "joints": 94,
+  "identical_in_every_file": true,
+  "max_influences": 4,
+  "worst_weight_sum_error": 1.1920928955078125e-07
+ },
+ "uv_outside_0_1": 2,
+ "degenerate_triangles": 0,
+ "foot_slide": {
+  "walk": {
+   "ground_speed": 0.96,
+   "slide_cm_per_frame": 0.76
+  },
+  "walk_back": {
+   "ground_speed": 0.99,
+   "slide_cm_per_frame": 0.75
+  },
+  "run": {
+   "ground_speed": 5.8,
+   "slide_cm_per_frame": 0.62
+  },
+  "sprint": "no planted frames",
+  "strafe_left": {
+   "ground_speed": 5.8,
+   "slide_cm_per_frame": 0.62
+  },
+  "strafe_right": {
+   "ground_speed": 5.8,
+   "slide_cm_per_frame": 0.38
+  },
+  "crouch_walk": {
+   "ground_speed": 0.47,
+   "slide_cm_per_frame": 0.16
+  },
+  "carry_walk": {
+   "ground_speed": 0.51,
+   "slide_cm_per_frame": 0.15
+  }
+ },
+ "loop_seam_deg": {
+  "worst": 0.0
+ },
+ "clipping": {
+  "trousers_wool/thigh under legplates_steel": {
+   "points": 9,
+   "mean_percent": 1.2,
+   "worst_percent": 11.1,
+   "worst_at": "walk frame 21"
+  },
+  "tunic_dark/uarm under harness_leather": {
+   "points": 5,
+   "mean_percent": 10.6,
+   "worst_percent": 60.0,
+   "worst_at": "roll frame 8"
+  },
+  "shirt_linen/torso under vest_leather": {
+   "points": 538,
+   "mean_percent": 1.2,
+   "worst_percent": 13.2,
+   "worst_at": "roll frame 16"
+  },
+  "trousers_baggy/shin under boots_strapped": {
+   "points": 95,
+   "mean_percent": 0.1,
+   "worst_percent": 2.1,
+   "worst_at": "roll frame 16"
+  },
+  "hauberk/uarm under pauldrons_steel": {
+   "points": 13,
+   "mean_percent": 14.3,
+   "worst_percent": 38.5,
+   "worst_at": "roll frame 16"
+  }
+ },
+ "presets": {
+  "Ember Ranger": {
+   "items": 11,
+   "gear_triangles_close": 26331,
+   "gear_triangles_gameplay": 8946,
+   "download_mb": 16.0
+  },
+  "Iron Warlord": {
+   "items": 14,
+   "gear_triangles_close": 43754,
+   "gear_triangles_gameplay": 14872,
+   "download_mb": 19.5
+  },
+  "Hedge Villager": {
+   "items": 11,
+   "gear_triangles_close": 19554,
+   "gear_triangles_gameplay": 6643,
+   "download_mb": 10.9
+  },
+  "Base body": {
+   "items": 2,
+   "gear_triangles_close": 5456,
+   "gear_triangles_gameplay": 1853,
+   "download_mb": 6.4
+  }
+ },
+ "clips": 63,
+ "items": 39
+}

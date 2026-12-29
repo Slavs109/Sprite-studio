@@ -1,0 +1,2 @@
+const v=require('gltf-validator'),fs=require('fs'),p=process.argv[2];
+(async()=>{let bad=0,sum={};for(const f of [...fs.readdirSync(p).map(x=>p+'/'+x),...fs.readdirSync(p+'/items').map(x=>p+'/items/'+x)].filter(x=>x.endsWith('.glb'))){const r=await v.validateBytes(new Uint8Array(fs.readFileSync(f)),{maxIssues:2000});if(r.issues.numErrors){bad++;console.log(f,r.issues.numErrors,r.issues.messages.filter(m=>m.severity==0).slice(0,3))}for(const m of r.issues.messages)if(m.severity<2)sum[m.code]=(sum[m.code]||0)+1}console.log('files with errors',bad,sum)})()
