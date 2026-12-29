@@ -1,0 +1,113 @@
+{
+  "source": "../modular-knight/v4 (KayKit Adventurers 1.0, CC0)",
+  "classes": [
+    {
+      "id": "Samurai",
+      "file": "Samurai.glb",
+      "bytes": 3426028,
+      "triangles": 11252,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "5aa7128f267e2bccce268024831e94f57e9e3a2921e10b213cea7a0770b5662b"
+    },
+    {
+      "id": "Samurai_F",
+      "file": "Samurai_F.glb",
+      "bytes": 3541448,
+      "triangles": 14614,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "543ac783ed3952ff58a6c1dab82a13f5451ba74dd8bcffcac9f79740ab16ebd9"
+    },
+    {
+      "id": "Necromancer",
+      "file": "Necromancer.glb",
+      "bytes": 3287844,
+      "triangles": 8807,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "b332018cb27bf9ab628c61c2b0572572724b60033ca230dfc2155596a21b052e"
+    },
+    {
+      "id": "Necromancer_F",
+      "file": "Necromancer_F.glb",
+      "bytes": 3559748,
+      "triangles": 15132,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "943b2773a43a62138b0d767ca2f069b3c755118b4a4a78111234799188cbd6cf"
+    },
+    {
+      "id": "Dragoon",
+      "file": "Dragoon.glb",
+      "bytes": 3364016,
+      "triangles": 10600,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "89dc6f47d0178b45c90b2911484190276414c3cece88600efc62dbf87d275719"
+    },
+    {
+      "id": "Dragoon_F",
+      "file": "Dragoon_F.glb",
+      "bytes": 3577220,
+      "triangles": 15438,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "252306d34b38fcc7f3cac0868a841d4a03032f93bf5441c27fbbccb458a032c3"
+    },
+    {
+      "id": "Corsair",
+      "file": "Corsair.glb",
+      "bytes": 3313812,
+      "triangles": 9198,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "a7087d657c00c57d30a7d8399833470bd06fd822df31b12f20f163595a1ec780"
+    },
+    {
+      "id": "Corsair_F",
+      "file": "Corsair_F.glb",
+      "bytes": 3595952,
+      "triangles": 15509,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "aad75e9ebc288d0b20a8c0543182ab409ed21d93c4083dcd7042d2b3a0c0624c"
+    },
+    {
+      "id": "Plague_Doctor",
+      "file": "Plague_Doctor.glb",
+      "bytes": 3312940,
+      "triangles": 9039,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "a3612aef9e79b520a75033ff245b7def075056e0418b81a994906795a8659951"
+    },
+    {
+      "id": "Plague_Doctor_F",
+      "file": "Plague_Doctor_F.glb",
+      "bytes": 3551592,
+      "triangles": 14439,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "ad5562fd8576d990e777c85231ae00b06cf63a1e4e55284f0a125273e1e0574a"
+    },
+    {
+      "id": "Archer",
+      "file": "Archer.glb",
+      "bytes": 3208044,
+      "triangles": 7379,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "f14cf70b5699210cc744ef3b47b10d5e9a3e26ec923d15a04f90b01889ef4792"
+    },
+    {
+      "id": "Archer_F",
+      "file": "Archer_F.glb",
+      "bytes": 3541696,
+      "triangles": 14476,
+      "joints": 41,
+      "clips": 76,
+      "sha256": "b98161137b2f042bfe432845109c956d5646f1079543418fb9ffe1581383b456"
+    }
+  ]
+}
