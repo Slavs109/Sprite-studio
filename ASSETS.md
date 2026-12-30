@@ -10,5 +10,8 @@ Original Blender-generated chibi models inspired by the owner's supplied visual 
 
 [External asset catalog](assets/3d/external/catalog.json) lists pinned KayKit submodules and exact Quaternius blobs, source license receipts and duplicate references. Third-party models are now bundled or linked separately under assets/3d/external, with per-pack CC0 records; the original starter artwork is unchanged.
 
+## Knight classes
+Twelve characters in [assets/3d/knight-classes](assets/3d/knight-classes/README.md). Adapted from the CC0 KayKit-based modular knight V4, with redesigned women and the approved Dusk Knight finish. Look awaiting owner approval.
+
 ## Dusk Knight, refined
 [Refined Dusk Knight](assets/3d/modular-knight/dusk-refined/README.md): same rig and identity with improved armour, three detail levels and editable source. Look approved by the owner on 2026-12-29.
