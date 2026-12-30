@@ -1,6 +1,6 @@
 # Dusk Knight, refined
 
-The [Dusk Knight](../README.md) with better-made armour: rounded worn edges, belt, helmet and shield rivets, a wrapped sword grip, and hammered metal, leather and cloth surfaces. His face, proportions, colours, 41-bone rig and 76 clips are unchanged, and the earlier model stays as it was. **Owner approval of this look is pending.**
+The [Dusk Knight](../README.md) with better-made armour: rounded worn edges, belt, helmet and shield rivets, a wrapped sword grip, and hammered metal, leather and cloth surfaces. His face, proportions, colours, 41-bone rig and 76 clips are unchanged, and the earlier model stays as it was. **The owner approved this look on 2026-12-29.** Use it as the reference for dark-fantasy knights.
 
 | File | Triangles | Contents |
 | --- | --- | --- |
