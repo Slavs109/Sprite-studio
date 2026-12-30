@@ -47,5 +47,9 @@ Local checkout verified all five exact pinned KayKit submodules, CC0 licenses an
 
 Added [twelve characters](assets/3d/knight-classes/README.md) on the modular knight rig: Samurai, Necromancer, Dragoon, Corsair, Plague Doctor and Archer, each male and female, with editable Blender source and generator. Existing assets unchanged.
 
-- Local evidence: `validate.py` passes for all 12 GLBs (41 joints, 76 clips, clip lengths and skin weights match the V4 source). Godot 4.8 headless imported all 12 and played all 76 clips on each. Pictures reviewed for idle, two-handed idle and running poses.
+- Redesign: the six women have new bodies, faces, hair and outfits; all twelve carry the approved Dusk Knight finish, one texture set each and a lighter distance version. Owner approval of the look is pending.
+- Local evidence: `validate.py` passes for all 12 (41 joints, 76 clips, clip lengths and skin weights match V4). Godot 4.8 imports all 24 GLBs without errors. Pictures reviewed for idle, walking, running and overhead attack.
 - Not verified: gear clipping in the other clips, two-handed grips, mobile performance, use in a game. No APK for this asset-only update.
+
+## Dusk Knight refinement (2026-12-29)
+Added [a refined Dusk Knight](assets/3d/modular-knight/dusk-refined/README.md) beside the unchanged original. Godot 4.8 import verified (41 bones, 76 clips). The owner approved the look on 2026-12-29. Phone performance and in-game use are pending. No APK for this asset-only update.

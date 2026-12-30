@@ -4,110 +4,218 @@
     {
       "id": "Samurai",
       "file": "Samurai.glb",
-      "bytes": 3426028,
-      "triangles": 11252,
+      "bytes": 4861248,
+      "triangles": 20000,
       "joints": 41,
       "clips": 76,
-      "sha256": "5aa7128f267e2bccce268024831e94f57e9e3a2921e10b213cea7a0770b5662b"
+      "sha256": "7545f978bd46343fb9c2aa6668c1d8f24ebe6f11c8303f15423d313ea527c25e"
+    },
+    {
+      "id": "Samurai-lod1",
+      "file": "Samurai-lod1.glb",
+      "bytes": 1550000,
+      "triangles": 8000,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "993f9d3a21cc55851807bfdf77029b417030ce9f48886449bebad771480c5400"
     },
     {
       "id": "Samurai_F",
       "file": "Samurai_F.glb",
-      "bytes": 3541448,
-      "triangles": 14614,
+      "bytes": 5096148,
+      "triangles": 19999,
       "joints": 41,
       "clips": 76,
-      "sha256": "543ac783ed3952ff58a6c1dab82a13f5451ba74dd8bcffcac9f79740ab16ebd9"
+      "sha256": "92924a031fe0813aa277750aaa6f7689a1127050a4757d988899dbd891731974"
+    },
+    {
+      "id": "Samurai_F-lod1",
+      "file": "Samurai_F-lod1.glb",
+      "bytes": 1603140,
+      "triangles": 7963,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "6a346a43faffc8dc2236c7f73b812eaef65916ec8e43641ac422004b1ce8ea25"
     },
     {
       "id": "Necromancer",
       "file": "Necromancer.glb",
-      "bytes": 3287844,
-      "triangles": 8807,
+      "bytes": 4689392,
+      "triangles": 18725,
       "joints": 41,
       "clips": 76,
-      "sha256": "b332018cb27bf9ab628c61c2b0572572724b60033ca230dfc2155596a21b052e"
+      "sha256": "fc1ad93afbc47900b964e45fba6e2a4afb3bebe4a8f0b8480c614d07dea3d875"
+    },
+    {
+      "id": "Necromancer-lod1",
+      "file": "Necromancer-lod1.glb",
+      "bytes": 1435648,
+      "triangles": 7997,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "81ca38092c9e5875143400723043e2448d16781325f45862f3797899c5188122"
     },
     {
       "id": "Necromancer_F",
       "file": "Necromancer_F.glb",
-      "bytes": 3559748,
-      "triangles": 15132,
+      "bytes": 5131960,
+      "triangles": 19998,
       "joints": 41,
       "clips": 76,
-      "sha256": "943b2773a43a62138b0d767ca2f069b3c755118b4a4a78111234799188cbd6cf"
+      "sha256": "8f1628f97d5af6696afe74413b701ad538cc3678f8ad1fbeb0622c43490dff25"
+    },
+    {
+      "id": "Necromancer_F-lod1",
+      "file": "Necromancer_F-lod1.glb",
+      "bytes": 1653656,
+      "triangles": 7991,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "8960b7eaf802e0af5111db841e083b72952f3adc56b1aebc31ae40935b7c9caf"
     },
     {
       "id": "Dragoon",
       "file": "Dragoon.glb",
-      "bytes": 3364016,
-      "triangles": 10600,
+      "bytes": 4931084,
+      "triangles": 19999,
       "joints": 41,
       "clips": 76,
-      "sha256": "89dc6f47d0178b45c90b2911484190276414c3cece88600efc62dbf87d275719"
+      "sha256": "38eb640e00bf545a59fb1e458cbfd5319325f9398e3866f5f6744750fcca84f6"
+    },
+    {
+      "id": "Dragoon-lod1",
+      "file": "Dragoon-lod1.glb",
+      "bytes": 1628104,
+      "triangles": 7999,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "9cb03ab7a55307a8e28d7d59862fec9b7eaec4ceb70b81fbf3a75e2a724c6879"
     },
     {
       "id": "Dragoon_F",
       "file": "Dragoon_F.glb",
-      "bytes": 3577220,
-      "triangles": 15438,
+      "bytes": 5698904,
+      "triangles": 19999,
       "joints": 41,
       "clips": 76,
-      "sha256": "252306d34b38fcc7f3cac0868a841d4a03032f93bf5441c27fbbccb458a032c3"
+      "sha256": "5a24075a4984629d3e4dfe3972004d39c062be3a896e1e9450ed5fc4ec186b7e"
+    },
+    {
+      "id": "Dragoon_F-lod1",
+      "file": "Dragoon_F-lod1.glb",
+      "bytes": 2082576,
+      "triangles": 7995,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "c7b7bf427b0402f5cdd27276c79ab620cdcfc064274462e1a6996a5156278da0"
     },
     {
       "id": "Corsair",
       "file": "Corsair.glb",
-      "bytes": 3313812,
-      "triangles": 9198,
+      "bytes": 4644352,
+      "triangles": 19998,
       "joints": 41,
       "clips": 76,
-      "sha256": "a7087d657c00c57d30a7d8399833470bd06fd822df31b12f20f163595a1ec780"
+      "sha256": "96c2c556fabbac5eccdb80183b7fcb19a1eb1931e90db69bbf4bf2f8fcb317c0"
+    },
+    {
+      "id": "Corsair-lod1",
+      "file": "Corsair-lod1.glb",
+      "bytes": 1342992,
+      "triangles": 8000,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "b5857b1331bd38fdd6e34d555ce2d7524c6a8ba2634e2d7027f3be317dfb5d1c"
     },
     {
       "id": "Corsair_F",
       "file": "Corsair_F.glb",
-      "bytes": 3595952,
-      "triangles": 15509,
+      "bytes": 5469236,
+      "triangles": 19993,
       "joints": 41,
       "clips": 76,
-      "sha256": "aad75e9ebc288d0b20a8c0543182ab409ed21d93c4083dcd7042d2b3a0c0624c"
+      "sha256": "3bac3a6850c96714cf67890dbe984f3def853a9233fa364d631ff6dd2dea191b"
+    },
+    {
+      "id": "Corsair_F-lod1",
+      "file": "Corsair_F-lod1.glb",
+      "bytes": 1877060,
+      "triangles": 7972,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "5eba171b4c023cdd8c68b689a4e95e856b6c28c4c213c45e45f7cb34f50ed424"
     },
     {
       "id": "Plague_Doctor",
       "file": "Plague_Doctor.glb",
-      "bytes": 3312940,
-      "triangles": 9039,
+      "bytes": 4669792,
+      "triangles": 19603,
       "joints": 41,
       "clips": 76,
-      "sha256": "a3612aef9e79b520a75033ff245b7def075056e0418b81a994906795a8659951"
+      "sha256": "b4a0fde58bb7960281b38d1d18f7b1c87eb2abb9910d7705adf32913d7e94945"
+    },
+    {
+      "id": "Plague_Doctor-lod1",
+      "file": "Plague_Doctor-lod1.glb",
+      "bytes": 1383436,
+      "triangles": 7999,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "d09f8592b40d5976df27602e2a35405fee3cfaeaf3a16936de914a22dd44d795"
     },
     {
       "id": "Plague_Doctor_F",
       "file": "Plague_Doctor_F.glb",
-      "bytes": 3551592,
-      "triangles": 14439,
+      "bytes": 5374392,
+      "triangles": 20000,
       "joints": 41,
       "clips": 76,
-      "sha256": "ad5562fd8576d990e777c85231ae00b06cf63a1e4e55284f0a125273e1e0574a"
+      "sha256": "e3865da7b8ca9c9b0bdbe4f43f3e69ddc4c4f0dbaf4029b98d428929af255b70"
+    },
+    {
+      "id": "Plague_Doctor_F-lod1",
+      "file": "Plague_Doctor_F-lod1.glb",
+      "bytes": 1798320,
+      "triangles": 7953,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "d12cab4771592967635c7a3e4c94462ebe2f105b4bac726e87372910a0289ab8"
     },
     {
       "id": "Archer",
       "file": "Archer.glb",
-      "bytes": 3208044,
-      "triangles": 7379,
+      "bytes": 4553028,
+      "triangles": 16899,
       "joints": 41,
       "clips": 76,
-      "sha256": "f14cf70b5699210cc744ef3b47b10d5e9a3e26ec923d15a04f90b01889ef4792"
+      "sha256": "1e724e4f42dd6d3533fb4c6ab7889e51169b29d38419f14a08b30a195fe46e29"
+    },
+    {
+      "id": "Archer-lod1",
+      "file": "Archer-lod1.glb",
+      "bytes": 1388252,
+      "triangles": 7999,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "cd4440a0608f7af3bfc08e31854857be3de02475a6f570c6cae6cdfd2f923cb5"
     },
     {
       "id": "Archer_F",
       "file": "Archer_F.glb",
-      "bytes": 3541696,
-      "triangles": 14476,
+      "bytes": 5400680,
+      "triangles": 20000,
       "joints": 41,
       "clips": 76,
-      "sha256": "b98161137b2f042bfe432845109c956d5646f1079543418fb9ffe1581383b456"
+      "sha256": "07618bff8ebfb48757e9592fc041cea82a6110946807688c5c57cc79160edb12"
+    },
+    {
+      "id": "Archer_F-lod1",
+      "file": "Archer_F-lod1.glb",
+      "bytes": 1850292,
+      "triangles": 7958,
+      "joints": 41,
+      "clips": 0,
+      "sha256": "9c6fd95a20eb2cf6da67e935ce414a8353ab6ad29f3838a75db8e2630b5a66ca"
     }
   ]
 }

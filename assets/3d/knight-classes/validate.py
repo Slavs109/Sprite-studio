@@ -31,5 +31,8 @@ for c in CLASSES:
     assert all('uri' not in i for i in j.get('images',[])) and b'Users' not in raw,(c,'external path')
     rows.append({'id':c,'file':c+'.glb','bytes':len(raw),'triangles':tris,'joints':len(joints(j)),'clips':len(got),'sha256':hashlib.sha256(raw).hexdigest()})
     print('PASS',c,tris,'triangles',len(got),'clips')
+    raw=(DIR/(c+'-lod1.glb')).read_bytes();j,b=load(raw);assert joints(j)==joints(src) and b'Users' not in raw,(c,'lod1')
+    n=sum(j['accessors'][p['indices']]['count']//3 for m in j['meshes'] for p in m['primitives']);assert n<tris*.6,(c,'lod1 size')
+    rows.append({'id':c+'-lod1','file':c+'-lod1.glb','bytes':len(raw),'triangles':n,'joints':len(joints(j)),'clips':0,'sha256':hashlib.sha256(raw).hexdigest()})
 (DIR/'manifest.json').write_text(json.dumps({'source':'../modular-knight/v4 (KayKit Adventurers 1.0, CC0)','classes':rows},indent=2)+'\n',newline='\n')
 (DIR/'SHA256SUMS').write_text(''.join(f"{hashlib.sha256((DIR/f).read_bytes()).hexdigest()}  {f}\n" for f in [r['file'] for r in rows]+['KnightClasses.blend']),newline='\n')
